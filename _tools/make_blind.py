@@ -3,13 +3,17 @@ make_blind.py — Strip author details for double-blind review
 Creates: MANUSCRIPT_DRAFT_v0.1_BLIND.md + TITLE_PAGE.md
 """
 import re
+from pathlib import Path
 
-src = r'D:\Yoka\Workspace\Provolution-main\10_ENGLISH\MANUSCRIPT_DRAFT_v0.1.md'
-blind_out = r'D:\Yoka\Workspace\Provolution-main\10_ENGLISH\MANUSCRIPT_DRAFT_v0.1_BLIND.md'
-title_out = r'D:\Yoka\Workspace\Provolution-main\10_ENGLISH\TITLE_PAGE.md'
+ROOT = Path(__file__).resolve().parent.parent
+src = ROOT / 'manuscript' / 'MANUSCRIPT_DRAFT_v0.1.md'
+out_dir = ROOT / 'manuscript' / '_blind_out'   # nicht eingecheckt (.gitignore)
+out_dir.mkdir(exist_ok=True)
+blind_out = out_dir / 'MANUSCRIPT_DRAFT_v0.1_BLIND.md'
+title_out = out_dir / 'TITLE_PAGE.md'
 
 with open(src, encoding='utf-8') as f:
-    content = f.read()
+    content = f.read().replace('\r\n', '\n')
 
 # Extract author block (between first --- and ## Abstract)
 author_block_match = re.search(
