@@ -13,3 +13,4 @@ Wo der Name **sachlich gebraucht** wird (Zitierdaten, Einreichung, Blind-Skript)
 - **Unverändert:** Git-Verlauf und die GitHub-Releases v2.2 und v2.3. Es existiert noch keine Zenodo-DOI.
 - **Offen:** ORCID-Profil (veröffentlichter Name) und die tatsächliche Einreichung bei der Zeitschrift, beides liegt bei Yoka.
 **Prüfung:** `_tools/spec_consistency_audit.py --ci` besteht, `make_blind.py` kompiliert.
+**Blind-Skript getestet (2026-12-01):** `_tools/make_blind.py` nutzt jetzt Pfade relativ zum Repo (`manuscript/MANUSCRIPT_DRAFT_v0.1.md`, Ausgabe in `manuscript/_blind_out/`, nicht eingecheckt) und liest auch Dateien mit Windows-Zeilenenden. Die Blind-Fassung enthält weder den Namen noch Kontakt-Mail, ORCID, Ort oder Repo-URL (0 Treffer). Nicht geprüft: weitere Hinweise auf die Autorschaft im Text, etwa Projektname oder Domäne (`provolution.org`).
