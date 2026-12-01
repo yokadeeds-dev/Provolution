@@ -10,7 +10,7 @@ Probatio Systemica & Provolution: A Systematic, Quantified Framework for Climate
 ---
 
 **Author:**
-Yoka Tobias Dietz
+Tobias Dietz
 ORCID: 0009-0006-2349-9002
 Contact: yokadeeds-dev@provolution.org
 
@@ -26,5 +26,5 @@ Independent Researcher, Hamm (Westfalen), Germany
 ---
 
 **Corresponding Author:**
-Yoka Tobias Dietz
+Tobias Dietz
 yokadeeds-dev@provolution.org

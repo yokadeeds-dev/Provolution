@@ -293,7 +293,7 @@ Backups:         4 files
 ```bibtex
 @software{provolution2026,
   title = {Provolution Multi-Impact Framework v2.0},
-  author = {Yoka Dietz},
+  author = {Tobias Dietz},
   year = {2026},
   url = {https://github.com/yokadeeds-dev/Provolution},
   version = {2.0}

@@ -36,7 +36,7 @@ Thank you for your consideration. I look forward to your response.
 
 Sincerely,
 
-**Yoka Tobias Dietz**
+**Tobias Dietz**
 Independent Researcher, Hamm (Westfalen), Germany
 ORCID: 0009-0006-2349-9002
 yokadeeds-dev@provolution.org

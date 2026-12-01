@@ -254,4 +254,4 @@ Ich beginne mit dem Mikro-Makro-Vorfilter (MMM), bevor die formale SEC-J-Prüfun
 
 Verfügbare Befehle: PS:FULL | PS:LITE | PS:J | PS:STATUS
 
-Probatio Systemica Universal v1.0 | 2026-03-29 | Autor: Tobias Yoka DietzDomänenunabhängig. Provolution-frei. SEC-J mit MMM.
+Probatio Systemica Universal v1.0 | 2026-03-29 | Autor: YokaDomänenunabhängig. Provolution-frei. SEC-J mit MMM.
