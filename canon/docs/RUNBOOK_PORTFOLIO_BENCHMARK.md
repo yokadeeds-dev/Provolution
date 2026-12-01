@@ -36,7 +36,7 @@ Ohne regelmäßige Neuberechnung werden E(M)-Scores **für alle Apps driftend fa
 | Q3 | September (Woche 1–2) | 30. September |
 | Q4 | Dezember (Woche 1–2) | 31. Dezember |
 
-**Verantwortliche Rolle:** Framework-Maintainer (aktuell: Tobias Yoka Dietz). Vertretung nach eigener Wahl.
+**Verantwortliche Rolle:** Framework-Maintainer (aktuell: Yoka). Vertretung nach eigener Wahl.
 
 **Trigger außerhalb des Quartals-Rhythmus (Ad-hoc-Kalibrierung nötig):**
 - Neue App wird via AUTO-INTEGRATE aufgenommen → sofortige Re-Kalibrierung
@@ -220,5 +220,5 @@ Solange Phase 2/3 nicht umgesetzt: **dieses Runbook manuell abarbeiten**.
 
 ---
 
-*Runbook v1.0 · 2026-04-18 · Autor: Tobias Yoka Dietz · Nachgezogen durch Claude Code Session 2026-04-18*
+*Runbook v1.0 · 2026-04-18 · Autor: Yoka · Nachgezogen durch Claude Code Session 2026-04-18*
 *Nächste Erwartete Kalibrierung: Q2/2026 (bis 30. Juni 2026)*

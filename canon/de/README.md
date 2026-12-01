@@ -60,4 +60,4 @@ Erzeugt `_notebooklm_export/CANON_MASTER_EXPORT_<datum>.md`
 
 ---
 
-*Letzte Aktualisierung: 2026-04-17 · Tobias Yoka Dietz*
+*Letzte Aktualisierung: 2026-04-17 · Yoka*

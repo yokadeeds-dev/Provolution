@@ -2,7 +2,7 @@
 
 **Datum:** 2026-05-28
 **Version:** 1.5 (Monte-Carlo Re-Run nach Drift-Resolution B09/B10 + D19-Promotion + K01-K04 Vollintegration)
-**Verfasser:** Tobias Yoka Dietz mit Claude Opus 4.7 (1M-Kontext, Session 2026-05-28)
+**Verfasser:** Yoka mit Claude Opus 4.7 (1M-Kontext, Session 2026-05-28)
 **Status:** intern-wissenschaftlich, externe Methodik-Prüfung PF v1.0.1 TEILBESTANDEN, nicht peer-reviewed
 **Zweck:** ehrliche Gesamtbilanz aller Provolution-Hebel inkl. Effekte 2./3. Ordnung, mit klar dokumentierten Annahmen, Unsicherheiten und Quellen.
 

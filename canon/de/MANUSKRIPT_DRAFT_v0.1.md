@@ -7,7 +7,7 @@
 ---
 
 **Autor:**
-Yoka Tobias Dietz¹
+Yoka¹
 ORCID: 0009-0006-2349-9002
 Kontakt: yokadeeds-dev@provolution.org
 
