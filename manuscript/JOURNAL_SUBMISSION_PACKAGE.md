@@ -167,7 +167,7 @@ Thank you for considering our manuscript. We believe this work represents a sign
 
 Sincerely,
 
-Yoka Tobias Dietz  
+Tobias Dietz  
 Independent Researcher, Hamm (Westfalen), Germany  
 yokadeeds-dev@provolution.org
 
@@ -559,7 +559,7 @@ This work provides decision-makers with evidence-based tools for climate policy 
 ## 📞 CONTACT INFORMATION FOR SUBMISSION
 
 **Corresponding Author:**
-Name: Yoka Tobias Dietz  
+Name: Tobias Dietz  
 Email: yokadeeds-dev@provolution.org  
 Affiliation: Independent Researcher, Hamm (Westfalen), Germany  
 ORCID: 0009-0006-2349-9002  

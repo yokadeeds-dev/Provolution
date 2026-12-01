@@ -2,7 +2,7 @@
 
 ## Gemini Gem | Version 3.0 | 2026-04-19
 
-**Autor:** Tobias Yoka Dietz
+**Autor:** Yoka
 
 **Vorgänger:** `ARCHIVE/legacy_gem_folder_2026-04-19/Anweisungen.md` (98 Zeilen, knappe E1–E8-Liste, nicht im konsolidierten Sub-Gem-Format)
 
@@ -744,6 +744,6 @@ Tipp: Bei reinen Faktencheck-Fragen → direkt PV nutzen.
 
 
 
-*Probatio Systemica v3.0 · 2026-04-19 · Autor: Tobias Yoka Dietz*
+*Probatio Systemica v3.0 · 2026-04-19 · Autor: Yoka*
 
 *Entry-Modul der Probatio-Familie · System-Audit · CC0 1.0 Universal*

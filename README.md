@@ -109,7 +109,7 @@ Manuskript eingereicht bei **Earth System Governance** (Elsevier) als Solo-Submi
 
 Siehe [`CITATION.cff`](CITATION.cff) oder:
 
-> Dietz, T. Y. (2026). *Probatio Systemica & Provolution: A Multi-Impact Framework for Climate Transformation.* https://github.com/yokadeeds-dev/Provolution
+> Dietz, T. (2026). *Probatio Systemica & Provolution: A Multi-Impact Framework for Climate Transformation.* https://github.com/yokadeeds-dev/Provolution
 
 ---
 
@@ -123,5 +123,5 @@ CC0 + OHL Dual-Lizenz. Siehe [`LICENSE.md`](LICENSE.md).
 
 ## Autor
 
-**Tobias Yoka Dietz** — Independent Climate Policy Researcher, Hamm, Deutschland
+**Yoka** — Independent Climate Policy Researcher, Hamm, Deutschland
 ORCID: [0009-0006-2349-9002](https://orcid.org/0009-0006-2349-9002)

@@ -27,7 +27,7 @@ blind = re.sub(
 )
 
 # Also anonymize any self-references in body (GitHub URL, framework name is ok, author name is not)
-blind = blind.replace('Yoka Tobias Dietz', '[Author]')
+blind = blind.replace('Tobias Dietz', '[Author]')
 blind = blind.replace('yokadeeds-dev@provolution.org', '[contact removed]')
 blind = blind.replace('ORCID: 0009-0006-2349-9002', '')
 blind = blind.replace('Independent Researcher, Hamm (Westfalen), Germany', '[Affiliation removed]')
@@ -51,7 +51,7 @@ Probatio Systemica & Provolution: A Systematic, Quantified Framework for Climate
 ---
 
 **Author:**
-Yoka Tobias Dietz
+Tobias Dietz
 ORCID: 0009-0006-2349-9002
 Contact: yokadeeds-dev@provolution.org
 
@@ -67,7 +67,7 @@ Independent Researcher, Hamm (Westfalen), Germany
 ---
 
 **Corresponding Author:**
-Yoka Tobias Dietz
+Tobias Dietz
 yokadeeds-dev@provolution.org
 """
 
