@@ -137,6 +137,8 @@ Performativer Bruch → INKOHÄRENT (Veto)
 C_int(a) = 1,00 - Malus   [min: 0,00]
 ```
 
+> **Klarstellung (2026-12-01, `canon/decisions/DEC_2026-12-01_pf_canon_klarstellungen.md`):** C = (C_ext + C_int) / 2, das ungewichtete Mittel (Skala 0–1, Gewicht 0,35 in der PP-Formel). Berichte nennen C_ext, C_int und C einzeln. Liegt der Score innerhalb von 0,05 einer Bandgrenze, nennt der Bericht, ob „niedrigerer der beiden Werte“ ein anderes Band ergäbe. Gewichte und Schwellen ändern sich nicht.
+
 ### J · Justice (Perspektivgerechtigkeit)
 ```
 J(a) = (0,20×J1) + (0,25×J2) + (0,30×J3) + (0,25×J4)
