@@ -249,6 +249,8 @@ Bedingungen (alle drei müssen gelten):
 -> Automatische PT-Übergabe zur Trendbeobachtung
 ```
 
+> **Klarstellung (2026-12-01, `canon/decisions/DEC_2026-12-01_pf_canon_klarstellungen.md`):** „S < EG-3“ bedeutet S < 0,35, die Untergrenze des EG-3-Bands (siehe Evidenzgrade oben). Keine Schwelle ändert sich.
+
 ### PT-Brücke
 ```
 PT-Übergabe wird ausgelöst bei:

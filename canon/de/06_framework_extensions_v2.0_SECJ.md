@@ -110,6 +110,8 @@ E < 0,40   →  Flag INEFFIZIENT (wie STANDARD)
 
 **Begründung der J<0,50-Hard-Stop-Schwelle:** das Antifragility-Prinzip *(siehe `canon/de/ANTIFRAGILITY_PRINCIPLE.md`)* legt J<0,50 als hartes Veto fest. PS-U:STANDARD nutzt eine weichere J<0,40-Flag, weil Justice dort Bewertungs-Filter ist; PS-U:JUSTICE setzt die Antifragility-Schwelle als Hard-Stop, weil hier Justice der Zweck ist.
 
+> **Klarstellung (2026-12-01, `canon/decisions/DEC_2026-12-01_pf_canon_klarstellungen.md`):** Das J-VETO folgt nur einem **belegten** J-Wert. Sind S oder E nicht belegbar (`?`), löst ein Score-Band unter 0,40 allein aus `?` = 0 kein Veto aus. Das Glied meldet dann den J-Befund aus dem belegten J, und das Score-Band nur, wenn es mit `?` = 0 und `?` = 1 dasselbe Band ergibt.
+
 ### Verdict-Schwellen *(JUSTICE-Modus)*
 
 | Score | Verdict | Plain |
