@@ -113,8 +113,8 @@ E(M) = Ressourcen-Optimalität, berechnet auf eine von zwei Weisen:
   Auswahl zwischen E-I und E-II wird pro Maßnahme-Typ festgelegt und im
   Scoring-Template dokumentiert.
 
-C(M) = 1 wenn konsistent     (Consistency: Keine Widersprüche)
-       0 sonst
+C(M) ∈ [0, 1]  abgestuftes Experten-Urteil (Consistency: Widerspruchsfreiheit)
+       1,0 = keine erkannten Widersprüche; Abstufung nach dokumentierten Konflikten und Abhängigkeiten
 
 J(M) = ( equity_score(M) + 1 ) / 2           (Justice: Verteilungsgerechtigkeit)
      equity_score(M) ∈ [−1, +1] aus Multi-Impact Dim. 3 (Social & Equity)
@@ -159,30 +159,30 @@ J(M) = ( equity_score(M) + 1 ) / 2           (Justice: Verteilungsgerechtigkeit)
 **Konsistenz (C):**
 - Keine systemischen Widersprüche
 - Kreislauf verstärkt andere Maßnahmen
-- C(B07) = 1.0
+- C(B07) = 0.92 (Legacy-Wert aus Band 4, übernommen in der PS-U-2.0-Nachrüstung 2026-05-28)
 
 **Gerechtigkeit (J):**
 - equity_score(B07) = +0.68 (progressiv: Nutzen zu 42% bei niedrigen Einkommen)
 - J(B07) = (0.68 + 1) / 2 = **0.84** (kein Veto)
 
 **Gesamt:**
-SEC-J(B07) = 0.30·0.95 + 0.25·0.90 + 0.30·1.0 + 0.15·0.84
-           = 0.285 + 0.225 + 0.300 + 0.126 = **0.936** (illustrativ; kanonisch 0,93)
+SEC-J(B07) = 0.30·0.95 + 0.25·0.90 + 0.30·0.92 + 0.15·0.84
+           = 0.285 + 0.225 + 0.276 + 0.126 = **0.912** (illustrativ; kanonisch 0,93 mit E = 0,92, J = 0,90)
 
 **Beispiel 2: C11 (Erneuerbare Integration) — kanonisch SEC-J = 0,93**
 
 - S = 0.95 (15 Gt CO₂/Jahr, W_min = 12 Gt)
 - E = 0.92 (sehr ressourceneffizient)
-- C = 1.0 (keine Widersprüche)
+- C = 0.92 (Legacy-Wert aus Band 4, Nachrüstung 2026-05-28)
 - J = 0.90 (Beispielwert, equity_score = +0.80)
-- SEC-J = 0.30·0.95 + 0.25·0.92 + 0.30·1.0 + 0.15·0.90
-        = 0.285 + 0.230 + 0.300 + 0.135 = **0.950** (illustrativ; kanonisch 0,93)
+- SEC-J = 0.30·0.95 + 0.25·0.92 + 0.30·0.92 + 0.15·0.90
+        = 0.285 + 0.230 + 0.276 + 0.135 = **0.926** (illustrativ; kanonisch 0,93)
 
 **Beispiel 3: A01 (SEC-Priorisierung) — illustrativ ≈ 0,99 (Domain A in impact_master batch-bewertet, Ø 0,92)**
 
 - S = 1.0 (ermöglicht alle anderen Maßnahmen)
 - E = 0.95 (minimaler Ressourcenverbrauch)
-- C = 1.0 (konsistent per Definition)
+- C = 1.0 (illustrativer Idealwert; Domain A ist in impact_master batch-bewertet, kein Einzel-C)
 - J = 1.0 (maximale Gerechtigkeit: universeller Zugang)
 - SEC-J = 0.30·1.0 + 0.25·0.95 + 0.30·1.0 + 0.15·1.0
         = 0.300 + 0.238 + 0.300 + 0.150 = **0.988 ≈ 0.99**
@@ -201,7 +201,7 @@ SEC-J(B07) = 0.30·0.95 + 0.25·0.90 + 0.30·1.0 + 0.15·0.84
 
 **Provolution-Status (49 Hebel über 11 Domänen A–K, Stand v1.5):**
 - Gesamt-Ø SEC-J: **0,90** (25 individuell kalkuliert + 5 Domain-Batch; Quelle `canon/data/impact_master.yaml`)
-- J-Veto-Auslösungen: 0 · J-Warnschwellen (J<0,80): 4 (B09/B11/B12/C12)
+- J-Veto-Auslösungen: 0 · J-Warnschwellen (J<0,80): 3 (B09/B11/B12)
 - Werte-Glossar und autoritative Zählung: `canon/STATUS.md`
 
 #### 2.4 Dynamische Anpassung
