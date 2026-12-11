@@ -8,7 +8,8 @@
 
 > ⚠️ **STATUS: SUPERSEDED (Snapshot 2026-01-23).** Submission-Target wurde
 > revidiert: tatsächlich eingereicht an **Earth System Governance**
-> (2026-04-19, BLIND). Corrigenda: [`canon/en/CORRIGENDUM_2026-04-27.md`](../canon/en/CORRIGENDUM_2026-04-27.md)
+> (2026-04-19, BLIND); **abgelehnt per Desk Rejection am 2026-06-22**
+> (Ms. Ref. ESG-D-26-00069). Corrigenda: [`canon/en/CORRIGENDUM_2026-04-27.md`](../canon/en/CORRIGENDUM_2026-04-27.md)
 > + [`CORRIGENDUM_2026-05-28.md`](../canon/en/CORRIGENDUM_2026-05-28.md). Werte (n=30, -50.7 Gt, SEC ohne J)
 > reflektieren Vor-Kanon-Stand. **Autoritativer Stand & Werte-Glossar:** [`canon/STATUS.md`](../canon/STATUS.md).
 

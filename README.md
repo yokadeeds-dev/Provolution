@@ -4,7 +4,7 @@
 
 > 📍 **Aktueller Stand, Werte-Glossar & Peer-Review-Status:** [`canon/STATUS.md`](canon/STATUS.md) — die einzige autoritative Quelle für gültige Methode, Kennzahlen und Dokument-Status. Bei Zahlen-Konflikten gewinnen `STATUS.md` + `canon/data/*.yaml`.
 >
-> **Status:** Preprint / living repository, eingereicht bei *Earth System Governance*. **Noch nicht extern peer-reviewed.** Alle Reduktions-Totale sind gescreente Potenziale unter Annahmen — keine Prognosen.
+> **Status:** Preprint / living repository, bei *Earth System Governance* abgelehnt (Desk Rejection, 2026-06-22), derzeit nicht eingereicht. **Noch nicht extern peer-reviewed.** Alle Reduktions-Totale sind gescreente Potenziale unter Annahmen — keine Prognosen.
 >
 > 🛡️ **Stärkste Einwände — offen benannt und beantwortet:** [`canon/LIMITATIONS.md`](canon/LIMITATIONS.md) (Limitations & Anticipated Critiques). Antifragil: das System besitzt seine Angriffsfläche, statt sie zu verstecken.
 >
@@ -78,7 +78,7 @@ Eine methodische Update-Notiz zur Migration vom dreiachsigen SEC- zum vierachsig
 
 ## Peer-Review & Publikation
 
-Manuskript eingereicht bei **Earth System Governance** (Elsevier) als Solo-Submission. Das eingereichte Dokument ist frozen — der hier im Repository sichtbare Stand entwickelt sich parallel weiter.
+Das Manuskript wurde bei **Earth System Governance** (Elsevier) als Solo-Submission eingereicht und am 2026-06-22 per Desk Rejection abgelehnt (vor dem Peer Review; Ms. Ref. ESG-D-26-00069). Das damals eingereichte Dokument ist frozen — der hier im Repository sichtbare Stand entwickelt sich parallel weiter.
 
 - Journal Submission Package: [`manuscript/JOURNAL_SUBMISSION_PACKAGE.md`](manuscript/JOURNAL_SUBMISSION_PACKAGE.md)
 - Peer Review Package: [`manuscript/PEER_REVIEW_PACKAGE.md`](manuscript/PEER_REVIEW_PACKAGE.md)

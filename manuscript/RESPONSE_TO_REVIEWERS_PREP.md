@@ -3,7 +3,7 @@
 **Stand:** 2026-05-29 · **Status:** INTERNES Vorbereitungs-Dokument — **nicht Teil der Einreichung**
 **Zweck:** Die wahrscheinlichsten ESG-Reviewer-Einwände vorab durchschreiben, damit auf jeden eine belegte Antwort bereitliegt. Konsolidiert aus [`canon/LIMITATIONS.md`](../canon/LIMITATIONS.md) + adversarialen KI-Pässen ([`studies/AI_AUDIT_2026-05-28/`](../studies/AI_AUDIT_2026-05-28/)).
 
-> **Hinweis:** Die *finale* Response-to-Reviewers an ESG ist auf **Englisch** zu verfassen. Dies ist die deutsche Arbeitsfassung der Argumente; bei den Reviews adaptieren/übersetzen.
+> **Hinweis:** Stand 2026-12-12: Das Manuskript wurde bei ESG per Desk Rejection abgelehnt (2026-06-22, vor dem Peer Review), es gibt keine laufende Response. Die Datei dient als Vorlage für künftige Reviews; eine finale Response ist auf **Englisch** zu verfassen. Dies ist die deutsche Arbeitsfassung der Argumente; bei den Reviews adaptieren/übersetzen.
 
 > **Zahlen-Hinweis (2026-10-14):** Werte in diesem Arbeitsdokument sind teils Stand v1.5 (−58,6 / −43,2 / −14,9). Für Antworten gelten die v2.3-Werte aus [`canon/STATUS.md`](../canon/STATUS.md) §2 (−57,05 / −42,2 / −14,3; alle Treibhausgase −68,90 brutto, −51,2 netto) — siehe [`canon/en/CORRIGENDUM_2026-10-14.md`](../canon/en/CORRIGENDUM_2026-10-14.md).
 
@@ -23,7 +23,7 @@
 
 ## 3. „Wo ist die Justice-Dimension? Das Manuskript sagt ‚under development'."
 
-**Vorbereitete Antwort:** SEC-J ist seit 2026-05-10 **kanonisch** (PS-U 2.0): fixe Formel, J-Veto bei J<0,50, J-Flag bei <0,40 (`canon/STATUS.md` §1). Die „under development"-Phrase stammt aus einem **älteren eingereichten Manuskript-Stand**; ein Corrigendum dokumentiert die SEC→SEC-J-Migration und wird ESG nachgereicht, sobald der Repo-Stand review-ready ist.
+**Vorbereitete Antwort:** SEC-J ist seit 2026-05-10 **kanonisch** (PS-U 2.0): fixe Formel, J-Veto bei J<0,50, J-Flag bei <0,40 (`canon/STATUS.md` §1). Die „under development"-Phrase stammt aus einem **älteren eingereichten Manuskript-Stand**; ein Corrigendum dokumentiert die SEC→SEC-J-Migration. (Nach der Desk Rejection entfällt der Versand an ESG; die Migration fließt in die konsolidierte Fassung, Schritt 8.)
 **Status:** ✅ im Canon · 📋 Corrigendum an ESG · **Beleg:** STATUS.md §1, `framework_extensions_v2.0_SECJ.md`.
 
 ## 4. „−58,6 Gt = Überclaiming. Double-Counting-Audit?"
@@ -39,7 +39,7 @@
 ## 6. „Abgrenzung zu MCDA / IAM / Robust Decision Making?"
 
 **Vorbereitete Antwort:** Die tabellarische Einordnung gegenüber AHP/ELECTRE/PROMETHEE (MCDA), DICE/FUND/PAGE (IAM) und Lempert et al. (RDM) liegt als Supplement vor: `canon/METHOD_POSITIONING.md`. Kern-Differenzierung — **ohne Neuheits-Alleinanspruch** (ELECTRE und lexikografische Verfahren kennen Veto-Schwellen): nicht die Existenz eines Vetos, sondern die **Kombination** ist neu — fixe universelle Gewichte (statt elicitierter Präferenzen), **eine** normativ verankerte Gerechtigkeits-Sperrschwelle (J-Veto aus dem Antifragilitäts-Prinzip, nicht paarweises Outranking), **Cross-Domain-Konsistenz als gescorte First-Class-Achse** und Screening statt Optimierung (komplementär zu IAM).
-**Status:** ✅ Entwurf vorhanden (`canon/METHOD_POSITIONING.md`) · 📋 volle Gewichts-Sensitivität + EN-Übertragung offen · **Beleg:** LIMITATIONS #14.
+**Status:** ✅ Entwurf vorhanden (`canon/METHOD_POSITIONING.md`) · ✅ Gewichts-Sensitivität liegt vor (`studies/SENSITIVITY_2026-05-30/`) · 📋 AHP/SMART-Abgleich, S/E/C/J-Score-Variation und EN-Übertragung offen · **Beleg:** LIMITATIONS #12, #14.
 
 ## 7. „Warum genau diese 49 Hebel? Was wurde ausgeschlossen?"
 
@@ -48,13 +48,13 @@
 
 ## 8. „Einzelautor, interne KI-Audits — Qualitätssicherung?"
 
-**Vorbereitete Antwort:** Offen ausgewiesen (STATUS.md §4): Preprint, **nicht extern peer-reviewed**. Die „Probatio Familia"-Läufe sind **selbst-administriert** (eigene Gemini-Gems), KI-Außenleser-Pässe sind als solche gelabelt (`studies/AI_AUDIT_2026-05-28/_README.md` + Provenance-Disclaimer in der Datei). Gegengewicht: explizit falsifizierbar, CC0/OHL, **forkbar zur unabhängigen Replikation**; Reliabilitäts-Studie (Inter-Rater + Blind-Retest, N=10) als Reproduzierbarkeits-Anfang. Externe Replikation ist ausdrücklich erwünscht.
-**Status:** ✅ transparent · **Beleg:** STATUS.md §4, LIMITATIONS #1, #4, AI_AUDIT/_README.
+**Vorbereitete Antwort:** Offen ausgewiesen (STATUS.md §4): Preprint, **nicht extern peer-reviewed**. Die „Probatio Familia"-Läufe sind **selbst-administriert** (eigene Gemini-Gems), KI-Außenleser-Pässe sind als solche gelabelt (`studies/AI_AUDIT_2026-05-28/_README.md` + Provenance-Disclaimer in der Datei). Gegengewicht: explizit falsifizierbar, CC0/OHL, **forkbar zur unabhängigen Replikation**. Eine früher genannte Reliabilitäts-Studie (Inter-Rater + Blind-Retest, N=10) ist **im Repo nicht auffindbar und daher zurückgezogen** (Prüfung 2026-10-14); ein unabhängiger SEC-J-Test ist als Arbeitspaket 2 der Roadmap geplant, bisher ohne Daten. Externe Replikation ist ausdrücklich erwünscht.
+**Status:** ✅ transparent · ⏳ unabhängiger SEC-J-Test geplant (keine Daten) · **Beleg:** STATUS.md §4, LIMITATIONS #1, #4, AI_AUDIT/_README, `canon/decisions/DEC_2026-10-14_roadmap_external_validation.md`.
 
 ## 9. „Manuskript-Text ≠ Repo-Canon (veraltete Formel/Werte)."
 
-**Vorbereitete Antwort:** Bewusster Zustand: eingereicht wurde ein älterer Stand; der aktuelle Canon (STATUS.md, YAMLs) ist neuer. Ein **Corrigendum** liegt im Repo und wird ESG nachgereicht, sobald der Repo-Stand vollständig review-ready ist (offene Punkte §4–§7 dieses Dokuments). STATUS.md ist die Brücke, die jederzeit den gültigen Stand ausweist.
-**Status:** 📋 Corrigendum-Versand · **Beleg:** STATUS.md §5, Corrigenda in `canon/en/`.
+**Vorbereitete Antwort:** Bewusster Zustand: eingereicht wurde ein älterer Stand; der aktuelle Canon (STATUS.md, YAMLs) ist neuer. Ein **Corrigendum** liegt im Repo. Ein Versand an ESG entfällt nach der Desk Rejection (2026-06-22); die Werte gehen in die konsolidierte Manuskriptfassung ein, sobald der Repo-Stand vollständig review-ready ist (offene Punkte §4–§7 dieses Dokuments). STATUS.md ist die Brücke, die jederzeit den gültigen Stand ausweist.
+**Status:** 📋 Konsolidierte Fassung statt Corrigendum-Versand (Schritt 8) · **Beleg:** STATUS.md §5, Corrigenda in `canon/en/`.
 
 ## 10. „Starke Begriffe (‚first', ‚validated', ‚konform')."
 
