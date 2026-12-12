@@ -156,7 +156,7 @@ gleichzeitig **fragil** gegen Legitimitätsstress. Sie überleben Stress
 *(robust)*, profitieren aber nicht von Stress *(nicht antifragil)*, weil
 ihnen das Sensorium für Verteilungs-Backlash fehlt.
 
-**Empirische Evidenz:** Yellow Vests (FR 2018), USA-Coal-Transition,
+**Fallbeispiele (Motivation, nicht als Evidenz geprüft):** Yellow Vests (FR 2018), USA-Coal-Transition,
 EU-Taxonomie Gas/Atom — methodisch konsistente Maßnahmen, die an
 fehlender J-Komponente politisch gekippt sind.
 
@@ -170,11 +170,25 @@ in SEC-J:
 | Lernfähigkeit | J liefert Legitimitätsstress als measurable input |
 
 **Mathematik:** Reine Gewichtung würde zulassen, dass hohe S/E/C-Werte
-niedrige J-Werte kompensieren. Das Veto macht aus der Aggregation eine
-lexikographische Bedingung — formal äquivalent zu Talebs
-Verlustbegrenzungs-Prinzip.
+niedrige J-Werte kompensieren. Das Veto setzt dem eine Untergrenze: Maßnahmen
+mit J < 0,50 erhalten keinen Score. Oberhalb der Schwelle werden die vier Achsen
+gewichtet summiert, die Aggregation ist also nur gegenüber J nicht-kompensatorisch.
+Formal ist das eine konjunktive Bedingung (J ≥ 0,50) vor einer gewichteten Summe.
+Es ist weder eine lexikographische Ordnung noch formal äquivalent zu Talebs
+Verlustbegrenzung; der Bezug zu Taleb ist ein Leitbild, kein Beweis.
 
-**Konsequenz:** SEC ohne J ist maximal robust. SEC-J ist antifragil.
+**Konsequenz:** SEC ohne J hat keine Untergrenze für Gerechtigkeit. SEC-J
+begrenzt diesen Verlust durch das J-Veto. „Antifragil" bezeichnet hier das
+Leitbild des Frameworks, keine nachgewiesene Eigenschaft des Scores.
+
+> **Revision 2026-12-12 (Yoka-Freigabe, Peer-Review-Bereinigung):** Die Absätze
+> „Mathematik" und „Konsequenz" lauteten ursprünglich: „Das Veto macht aus der
+> Aggregation eine lexikographische Bedingung — formal äquivalent zu Talebs
+> Verlustbegrenzungs-Prinzip." und „SEC ohne J ist maximal robust. SEC-J ist
+> antifragil." Begründung: Ein Schwellen-Veto vor einer gewichteten Summe ist
+> keine lexikographische Ordnung, und „formal äquivalent" ist nicht gezeigt.
+> Die Fallbeispiele (Yellow Vests, USA-Coal-Transition, EU-Taxonomie) sind nicht
+> als Evidenz für die Wirkung des Scores geprüft; sie illustrieren die Motivation.
 
 **Referenz:** `06_CANON/ANTIFRAGILITY_PRINCIPLE.md` (ausführliche
 Begründung, vier empirische Fallstudien, vollständige Quellen).
@@ -187,3 +201,4 @@ Begründung, vier empirische Fallstudien, vollständige Quellen).
 |---------|-------|------------|
 | 1.0 | 2026-04-27 | Erstdefinition: SEC-J als Theorie-Ebene, Multi-Impact als Operationalisierung, J-Score aus equity_score, J-Veto bei J < 0,50, Aggregationsformel mit Gewichten 0,40 / 0,25 / 0,15 / 0,20 |
 | 1.1 | 2026-05-09 | § 8 Antifragilitäts-Begründung ergänzt; Cross-Referenz auf `ANTIFRAGILITY_PRINCIPLE.md`; J-Veto explizit als Antifragilitäts-Schalter formal verankert |
+| 1.2 | 2026-12-12 | § 8 entschärft: Veto ist konjunktive Bedingung vor gewichteter Summe, nicht „lexikographisch" oder „formal äquivalent" zu Taleb; „antifragil" als Leitbild; Originalwortlaut im Revisionsvermerk |
