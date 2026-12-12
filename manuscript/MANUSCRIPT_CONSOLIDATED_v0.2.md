@@ -559,7 +559,7 @@ Climate transformation from this perspective is not primarily a technological pr
 
 4. Rockström, J. et al. Safe and just Earth system boundaries. *Nature* **619**, 102–111 (2023). https://doi.org/10.1038/s41586-023-06083-8
 
-5. UNFCCC. *Paris Agreement* (United Nations Framework Convention on Climate Change, 2015). https://unfccc.int/sites/default/files/english_paris_agreement.pdf
+5. UNFCCC. *Paris Agreement* (United Nations Framework Convention on Climate Change, 2015). https://unfccc.int/sites/default/files/resource/english_paris_agreement.pdf
 
 6. Popper, K.R. *The Logic of Scientific Discovery* (Hutchinson & Co., 1959; repr. Routledge, 2002). ISBN 978-0415278447.
 
