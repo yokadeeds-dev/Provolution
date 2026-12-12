@@ -13,7 +13,7 @@ Darstellung pro Szenario:
   - Median-Punkt
   - 50%-IQR-Box (p25-p75)
   - 90%-KI-Whisker (p5-p95)
-Referenzlinien: IPCC-AR6-Baseline (55 Gt) und Net-Zero.
+Referenzlinien: UNEP-Baseline 2024 (57,7 Gt, live aus co2_master.yaml) und Net-Zero.
 
 Ausgabe: Figure_MonteCarlo_CO2.png (300 dpi) + .svg
 """
@@ -50,7 +50,7 @@ for name, p in mc.szenarios.items():
     )
     distributions[name] = r["netto"]
 
-GLOBAL_EMISSIONS = mc.GLOBAL_EMISSIONS if hasattr(mc, "GLOBAL_EMISSIONS") else 55.0
+GLOBAL_EMISSIONS = mc.GLOBAL_EMISSIONS
 
 # ── Plot-Styling (publikationsreif, colorblind-freundlich) ────────────────────
 plt.style.use("seaborn-v0_8-whitegrid")
@@ -129,7 +129,7 @@ for pos, name in zip(positions, order):
 ax.axhline(0, color="black", lw=1.0, ls="-", alpha=0.6)
 ax.axhline(-GLOBAL_EMISSIONS, color="#E31A1C", lw=1.8, ls="--", zorder=2)
 ax.annotate(
-    f"Net-Zero (IPCC AR6 Baseline: {GLOBAL_EMISSIONS:.0f} Gt CO₂eq/yr)",
+    f"Net-Zero (UNEP-Baseline 2024: {GLOBAL_EMISSIONS:.1f} Gt CO₂eq/yr)",
     xy=(0.62, -GLOBAL_EMISSIONS), xytext=(0.62, -GLOBAL_EMISSIONS - 2.5),
     fontsize=9, color="#E31A1C", fontweight="bold", ha="left", va="top",
 )

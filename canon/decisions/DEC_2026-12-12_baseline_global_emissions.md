@@ -1,6 +1,6 @@
 # DEC 2026-12-12: Globale Emissions-Baseline (55 Gt) — ENTWURF, nicht entschieden
 
-**Status:** ENTWURF. Keine Zahl im Kanon ist geändert. Entscheidung liegt bei Yoka (Außenwirkung: die Headline „über 100 % der globalen Emissionen“ hängt an dieser Zahl).
+**Status:** ENTSCHIEDEN 2026-12-12: **Option A** (Yoka: „A“). Umsetzung im selben Tag, siehe Abschnitt „Umsetzung“. Die Außenwirkung (Headline „über 100 % der globalen Emissionen“) ändert sich damit: Schicht 1 = 98,9 %, Gesamtpotenzial = 148 %.
 
 ## Frage
 
@@ -49,4 +49,12 @@ Hinweis: Schicht 1 ist CO₂-basiert, die Baseline ist all-GHG (CO₂eq). Der Ve
 
 ## Entscheidung
 
-*(offen — Yoka: A / B / C)*
+**A** (Yoka, 2026-12-12): Baseline **57,7 Gt CO₂eq/a (2024, UNEP EGR 2025)** mit Quelle, Jahr und URL in `co2_master.yaml` (`validation.global_emissions_baseline*`).
+
+## Umsetzung (2026-12-12)
+
+- `co2_master.yaml`: Baseline 57,7, Jahr, Quelle, URL; `anteil_global_emissions` 0,989; `impact_master.yaml` gleich.
+- `studies/CO2_BILANZ_2026-05-28/`: `monte_carlo.py` liest die Baseline live aus der YAML; `ghg_monte_carlo.py` und die drei Figurenskripte übernehmen sie von dort. Skripte, Ergebnisse und Figuren neu erzeugt. Medianwerte unverändert (−42,2 / −14,3 / −51,2), nur die Prozentspalten ändern sich (Szenario B 73,1 %, all-GHG netto B 88,8 %).
+- `_tools/spec_consistency_audit.py`: neuer Check, dass Jahr, Quelle und URL der Baseline im YAML stehen.
+- Texte: `canon/STATUS.md`, `canon/LIMITATIONS.md` Nr. 2, Band 4 DE (3 Stellen), Executive Summary EN, Figurenlegenden DE/EN, `manuscript/MANUSCRIPT_CONSOLIDATED_v0.2.md`.
+- Unverändert (eingefroren oder datiert): Manuskript v0.1, BLIND, Cover Letter, Corrigenda, ältere DEC-Dateien, `CO2_BILANZ_KOMPLETT.md` (Stand 2026-05-28, Hinweis ergänzt).

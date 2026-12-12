@@ -37,6 +37,7 @@ def _co2_master():
 
 
 S1_BRUTTO_MEAN = float(_co2_master()["gesamt"]["reduktion_hart"])  # Gt CO2eq/yr
+GLOBAL_EMISSIONS = float(_co2_master()["validation"]["global_emissions_baseline"])  # Gt CO2eq/yr, live aus der YAML (UNEP 2024, DEC 2026-12-12)
 S1_BRUTTO_UNCERTAINTY = 0.10  # ±10% Methodik-Unsicherheit (YAML validation_approach)
 
 # Schicht 2: Kaskaden (Vermeidung Material-Vorketten, Klimaanlagen etc.)
@@ -202,8 +203,7 @@ for name, r in results.items():
 print()
 
 # Globaler Kontext
-GLOBAL_EMISSIONS = 55.0  # Gt CO2eq/yr 2023 baseline
-print(f"Globale Baseline (IPCC AR6, 2023): {GLOBAL_EMISSIONS} Gt CO2eq/yr")
+print(f"Globale Baseline (UNEP EGR 2025, 2024; live aus co2_master.yaml): {GLOBAL_EMISSIONS} Gt CO2eq/yr")
 print()
 print(f"{'Szenario':<48} {'% Baseline':>12}")
 print("─" * 78)

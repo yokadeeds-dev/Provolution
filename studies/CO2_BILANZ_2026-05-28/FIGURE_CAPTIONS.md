@@ -2,16 +2,16 @@
 
 Monte-Carlo-Unsicherheitsstudie, n = 10 000 Iterationen pro Szenario, seed = 42.
 Datengrundlage: `co2_master.yaml` v1.7 (Schicht 1 = −57,05 Gt, live gelesen) + Bilanz-Studie §6. Stand 2026-10-14 (D18-Drift-Resolution).
-Globale Baseline: IPCC AR6 (2023) = 55,0 Gt CO₂eq/yr.
+Globale Baseline: UNEP Emissions Gap Report 2025 (Jahr 2024) = 57,7 Gt CO₂eq/yr; live aus `canon/data/co2_master.yaml`.
 
 Szenarien:
 
 | Kürzel | Szenario | impl | rebound | Median (Gt CO₂eq/yr) | 90 % KI | % Baseline |
 |---|---|---|---|---|---|---|
-| **S** | Stresstest 50 %-Umsetzung | 50 % | 30 % | −14,3 | [−19,8; −9,4] | 26,0 % |
-| **A** | konservativ-realistisch | 70 % | 20 % | −30,4 | [−38,1; −23,5] | 55,3 % |
-| **B** | mittel-realistisch (Erwartungswert) | 75 % | 15 % | −42,2 | [−51,6; −33,8] | 76,7 % |
-| **C** | optimistisch-realistisch | 85 % | 8 % | −59,9 | [−71,7; −49,2] | 108,9 % |
+| **S** | Stresstest 50 %-Umsetzung | 50 % | 30 % | −14,3 | [−19,8; −9,4] | 24,8 % |
+| **A** | konservativ-realistisch | 70 % | 20 % | −30,4 | [−38,1; −23,5] | 52,7 % |
+| **B** | mittel-realistisch (Erwartungswert) | 75 % | 15 % | −42,2 | [−51,6; −33,8] | 73,1 % |
+| **C** | optimistisch-realistisch | 85 % | 8 % | −59,9 | [−71,7; −49,2] | 103,8 % |
 
 Negative Werte = Netto-Reduktion. Alle Kennzahlen sind reproduzierbar aus
 `monte_carlo.py` (Single Source of Truth); die Figuren-Skripte importieren das
@@ -26,10 +26,10 @@ Violin-Darstellung der vollständigen Netto-CO₂-Bilanz-Verteilung (n = 10 000)
 die vier Szenarien S/A/B/C. Pro Szenario überlagert: Median (weißer Punkt),
 50 %-Interquartilbereich (dicker Balken, p25–p75) und 90 %-Konfidenzintervall
 (dünner Whisker, p5–p95). Die rote gestrichelte Linie markiert Net-Zero
-(−55 Gt CO₂eq/yr = vollständige Kompensation der globalen Baseline). Median-
+(−57,7 Gt CO₂eq/yr = vollständige Kompensation der globalen Baseline). Median-
 Beschriftungen geben den prozentualen Anteil an der Baseline an. Nur Szenario C
 (optimistisch-realistisch) überschreitet im Median die Net-Zero-Schwelle
-(109 % Baseline); Szenario B liegt mit 77 % auf dem Klima-positiv-Pfad.
+(104 % Baseline); Szenario B liegt mit 73 % auf dem Klima-positiv-Pfad.
 
 ## Figure 2 — Sensitivitätsanalyse
 **Datei:** `Figure2_Sensitivity.png` / `.svg` · Daten: `variance_contributions.csv`
@@ -64,7 +64,7 @@ direkten Reduktion zunichtemacht.
 **Datei:** `Figure4_Exceedance.png` / `.svg`
 
 Empirische kumulierte Verteilungsfunktionen P(X ≤ x) der Netto-Bilanz je
-Szenario. Die Schwellen markieren Net-Zero (−55 Gt, rot gestrichelt) und den
+Szenario. Die Schwellen markieren Net-Zero (−57,7 Gt, rot gestrichelt) und den
 Klima-positiv-Pfad (−33 Gt = 60 % Baseline, blau gepunktet). Die eingebettete
 Tabelle gibt die Zielerreichungs-Wahrscheinlichkeiten an:
 

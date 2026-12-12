@@ -113,7 +113,7 @@ ghg_accounting:
       reduktion_hart: -57.05  # v2.10 (D18-Drift-Resolution, vorher -58.6). Gt CO₂eq/Jahr v2.1 — n=49 (v2.0 hatte -58.0 vor B09/B10-Drift-Resolution + D19-Promotion); n=49 = 38 band4-canonical + 5 yaml-only + 5 community + 1 STUB (nach J01-Promotion PR #15)
       vermeidung_weich: -28.5
       total_potenzial: -85.55  # v2.10: -57.05 + -28.5 (v2.1: -87.1)
-      anteil_global_emissions: 1.037  # v2.10: 103.7% (v2.1: 1.065)
+      anteil_global_emissions: 0.989  # 2026-12-12: 98,9 % von 57,7 Gt (UNEP 2024); v2.10: 1.037 (55 Gt); v2.1: 1.065
       korrelation_theorie_praxis: 0.94
 
     # Domain-Totals (A-K) — synchron zu co2_master.yaml v1.6

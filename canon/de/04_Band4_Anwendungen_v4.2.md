@@ -10,7 +10,7 @@
 
 Band 4 dokumentiert **n kanonische Provolution-Hebel** (aktuell **49 Hebel im Kanon über 11 Domänen A–K**, davon **38 band4-canonical** mit Vollkonzept; Stand v1.5 2026-05-29). n wächst dynamisch via AUTO-INTEGRATE. Autoritative Zählung und Werte-Glossar: [`canon/STATUS.md`](../STATUS.md).
 
-**Kernaussage:** Die n kanonischen Hebel bilden ein vollständiges, konsistentes System zur systematischen Klimatransformation. Bei voller Implementation reduzieren sie CO₂-Emissionen um **-57.05 Gt/Jahr** (103,7% globaler Emissionen; gescreentes Potenzial, keine Prognose — realistischer Netto-Median −42,2 Gt/Jahr, siehe canon/STATUS.md §2).
+**Kernaussage:** Die n kanonischen Hebel bilden ein vollständiges, konsistentes System zur systematischen Klimatransformation. Bei voller Implementation reduzieren sie CO₂-Emissionen um **-57.05 Gt/Jahr** (98,9 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; gescreentes Potenzial, keine Prognose — realistischer Netto-Median −42,2 Gt/Jahr, siehe canon/STATUS.md §2).
 
 **Basis:** Alle Hebel folgen dem **SEC-Prinzip** (Band 1) mit durchschnittlichem Score **0.895** (Exzellent).
 
@@ -2779,7 +2779,7 @@ Die n kanonischen Hebel bilden ein **vernetztes System** mit drei Ebenen:
 5. B10 Abfall-Ressource - -2 Gt CO₂eq/Jahr
 6. B08 Biopolymere Hanf - -1.5 Gt/Jahr
 
-**Total CO₂-Impact:** -57.05 Gt/Jahr (103,7% globaler Emissionen; Potenzial, keine Prognose)
+**Total CO₂-Impact:** -57.05 Gt/Jahr (98,9 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; Potenzial, keine Prognose)
 
 ---
 
@@ -2924,7 +2924,7 @@ Siehe `40_WORK/TEMPLATE_ANWENDUNG.md` für vollständiges Template und `40_WORK/
 ### Kernaussagen
 
 **1. Mathematischer Nachweis:**
-Provolution kann Klimakrise lösen. **-57.05 Gt CO₂/Jahr** Potenzial bei voller Implementation = 103,7% globaler Emissionen (realistischer Netto-Median −42,2 Gt CO₂ bzw. −51,2 Gt CO₂eq für alle Treibhausgase).
+Provolution kann Klimakrise lösen. **-57.05 Gt CO₂/Jahr** Potenzial bei voller Implementation = 98,9 % der globalen Emissionen (Baseline 57,7 Gt CO₂eq 2024; realistischer Netto-Median −42,2 Gt CO₂ bzw. −51,2 Gt CO₂eq für alle Treibhausgase).
 
 **2. System-Ansatz ist essentiell:**
 Einzelne Hebel reichen nicht. Die n kanonischen Hebel bilden ein vollständiges, konsistentes System.

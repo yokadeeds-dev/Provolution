@@ -17,8 +17,8 @@ Sensitivität · Rebound auch auf Gas-Schicht:
   C · optimistisch-realistisch                   GHG-Median -69.4 (Δ +0.8)
   S · Stresstest 50%-Umsetzung (PF-E7-Adressierung) GHG-Median -18.6 (Δ +1.8)
 
-Anteil an globaler Baseline (55.0 Gt CO₂eq/yr), GHG-Median:
-  A · konservativ-realistisch                     70.7 %
-  B · mittel-realistisch (Erwartungswert)         93.1 %
-  C · optimistisch-realistisch                   127.6 %
-  S · Stresstest 50%-Umsetzung (PF-E7-Adressierung)  37.0 %
+Anteil an globaler Baseline (57.7 Gt CO₂eq/yr), GHG-Median:
+  A · konservativ-realistisch                     67.4 %
+  B · mittel-realistisch (Erwartungswert)         88.8 %
+  C · optimistisch-realistisch                   121.6 %
+  S · Stresstest 50%-Umsetzung (PF-E7-Adressierung)  35.3 %

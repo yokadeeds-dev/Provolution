@@ -37,7 +37,7 @@ class _QuietBuf(io.StringIO):
 with contextlib.redirect_stdout(_QuietBuf()):
     import monte_carlo as mc
 
-GLOBAL_EMISSIONS = getattr(mc, "GLOBAL_EMISSIONS", 55.0)
+GLOBAL_EMISSIONS = mc.GLOBAL_EMISSIONS
 NET_ZERO = -GLOBAL_EMISSIONS
 CLIMATE_POS = -0.60 * GLOBAL_EMISSIONS
 
@@ -165,7 +165,7 @@ def figure1():
                     fontsize=9.5, fontweight="bold", color=col)
     ax.axhline(0, color="black", lw=1.0, alpha=0.6)
     ax.axhline(NET_ZERO, color="#E31A1C", lw=1.8, ls="--", zorder=2)
-    ax.annotate(f"Net-zero (IPCC AR6 baseline: {GLOBAL_EMISSIONS:.0f} Gt CO₂eq/yr)",
+    ax.annotate(f"Net-zero (UNEP 2024 baseline: {GLOBAL_EMISSIONS:.1f} Gt CO₂eq/yr)",
                 xy=(0.62, NET_ZERO), xytext=(0.62, NET_ZERO - 2.5),
                 fontsize=9, color="#E31A1C", fontweight="bold", ha="left", va="top")
     ax.set_xticks(pos)
@@ -276,7 +276,7 @@ def figure4():
         rows.append((SHORT[name], pc, pz))
     ax.axvline(NET_ZERO, color="#E31A1C", lw=1.6, ls="--")
     ax.axvline(CLIMATE_POS, color="#0072B2", lw=1.6, ls=":")
-    ax.text(NET_ZERO, 1.01, "net-zero\n(−55 Gt)", color="#E31A1C",
+    ax.text(NET_ZERO, 1.01, f"net-zero\n(−{GLOBAL_EMISSIONS:.1f} Gt)", color="#E31A1C",
             ha="center", va="bottom", fontsize=8.5, fontweight="bold")
     ax.text(CLIMATE_POS, 1.01, "climate-positive\n(−33 Gt)", color="#0072B2",
             ha="center", va="bottom", fontsize=8.5, fontweight="bold")

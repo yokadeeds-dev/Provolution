@@ -8,7 +8,7 @@
 
 ## The Challenge
 
-Global CO₂ emissions: **55 Gt/year**. Current approaches are fragmented, uncoordinated, and insufficient. Climate tipping points approach within decades.
+Global greenhouse gas emissions: **57.7 Gt CO₂eq/year** (2024, UNEP Emissions Gap Report 2025). Current approaches are fragmented, uncoordinated, and insufficient. Climate tipping points approach within decades.
 
 ## The Solution: Provolution
 
