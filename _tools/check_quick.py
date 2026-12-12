@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# LEGACY (PTc 2026-12-12): Pfade auf canon/ umgestellt, aber 03_PILOTEN u. a. existieren nicht mehr. Maßgeblich ist _tools/spec_consistency_audit.py.
 import yaml, json
 from pathlib import Path
 
@@ -11,8 +12,8 @@ issues = []
 # 1. YAML Konsistenz
 print("[1/5] YAML-Konsistenz...")
 try:
-    co2 = yaml.safe_load(open("20_CANON/data/co2_master.yaml", encoding='utf-8'))
-    impact = yaml.safe_load(open("20_CANON/data/impact_master.yaml", encoding='utf-8'))
+    co2 = yaml.safe_load(open("canon/data/co2_master.yaml", encoding='utf-8'))
+    impact = yaml.safe_load(open("canon/data/impact_master.yaml", encoding='utf-8'))
     
     if abs(co2['gesamt']['reduktion_hart'] - impact['ghg_accounting']['co2']['gesamt']['reduktion_hart']) < 0.1:
         print("  OK: CO2-Werte konsistent")
@@ -24,7 +25,7 @@ except Exception as e:
 # 2. Schema Vollstaendigkeit
 print("[2/5] Schema-Vollstaendigkeit...")
 try:
-    schema = json.load(open("20_CANON/templates/PROJECT_IMPACT_SCHEMA.json", encoding='utf-8'))
+    schema = json.load(open("canon/templates/PROJECT_IMPACT_SCHEMA.json", encoding='utf-8'))
     required = {'project_meta', 'ghg_accounting', 'environmental', 'social', 'governance'}
     if required.issubset(set(schema.get('required', []))):
         print("  OK: Schema komplett")
@@ -48,7 +49,7 @@ except Exception as e:
 
 # 4. Dokumentation
 print("[4/5] Dokumentations-Links...")
-if Path("20_CANON/docs/METHODOLOGY_CO2_ASSESSMENT.md").exists():
+if Path("canon/docs/METHODOLOGY_CO2_ASSESSMENT.md").exists():
     print("  OK: Methodik vorhanden")
 else:
     issues.append("Methodik fehlt")

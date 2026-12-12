@@ -12,29 +12,26 @@ import re
 from datetime import datetime
 from pathlib import Path
 
-REPO_ROOT = Path(__file__).parent
+REPO_ROOT = Path(__file__).resolve().parent.parent
 
 CANON_FILES = [
-    "06_CANON/00_PS_Familie_Uebersicht.md",
-    "06_CANON/01_Band1_SEC_Kanon.md",
-    "06_CANON/02_Entscheidungskarte.md",
-    "06_CANON/03_Band3_Scientific_Core.md",
-    "06_CANON/04_Band4_Anwendungen_v4.2.md",
-    "06_CANON/05_Band5_Steuerung_Score.md",
-    "06_CANON/06_framework_extensions_v1.0_SECJ.md",
-    "06_CANON/07_Probatio_Veritatis_v2.0.md",
-    "06_CANON/11_Probatio_Deliberativa_v1.0.md",
-    "06_CANON/12_Probatio_Institutionalis_v1.0.md",
-    "06_CANON/13_Probatio_Narrativa_v1.0.md",
-    "06_CANON/14_Probatio_Philosophica_v1.0.md",
-    "06_CANON/15_Probatio_Temporalis_v1.0.md",
+    "canon/de/00_PS_Familie_Uebersicht.md",
+    "canon/de/01_Band1_SEC_Kanon.md",
+    "canon/de/02_Entscheidungskarte.md",
+    "canon/de/03_Band3_Scientific_Core.md",
+    "canon/de/04_Band4_Anwendungen_v4.2.md",
+    "canon/de/05_Band5_Steuerung_Score.md",
+    "canon/de/06_framework_extensions_v1.0_SECJ.md",
+    "canon/de/07_Probatio_Veritatis_v2.0.md",
+    "canon/de/11_Probatio_Deliberativa_v1.0.md",
+    "canon/de/12_Probatio_Institutionalis_v1.0.md",
+    "canon/de/13_Probatio_Narrativa_v1.0.md",
+    "canon/de/14_Probatio_Philosophica_v1.0.md",
+    "canon/de/15_Probatio_Temporalis_v1.0.md",
 ]
 
-REFERENCE_FILES = [
-    "07_SOURCE/co2_gesamtbilanz_referenzblatt.md",
-    "08_INDEX/GLOSSARY.md",
-    "08_INDEX/MASTER_INDEX_ANWENDUNGEN.md",
-]
+# Legacy-Referenzdateien (07_SOURCE, 08_INDEX) existieren im sauberen Repo nicht mehr.
+REFERENCE_FILES = []
 
 OUTPUT_DIR = REPO_ROOT / "_notebooklm_export"
 NOTEBOOKLM_CHAR_LIMIT = 500_000

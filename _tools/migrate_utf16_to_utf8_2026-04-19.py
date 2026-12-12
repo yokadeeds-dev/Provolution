@@ -2,6 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 One-off: UTF-16 LE -> UTF-8 Korrektur der Canon-Extensions (2026-04-19).
+LEGACY: Pfade (06_CANON) stammen aus der Zeit vor der Repo-Neuordnung; heute canon/de/. Nicht erneut ausführen.
 
 Ablauf (zwei Durchgänge):
   PASS 1 (schon gelaufen): raw UTF-16 LE -> UTF-8. Ergebnis hatte

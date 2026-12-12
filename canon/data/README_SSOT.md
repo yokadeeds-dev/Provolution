@@ -29,7 +29,7 @@ Das CO₂-Bilanz SSOT-System gewährleistet **Konsistenz und Nachvollziehbarkeit
 ### Kernprinzip
 
 **Single Source of Truth:**  
-Alle CO₂-Werte werden **zentral** in `20_CANON/data/co2_master.yaml` gespeichert und **automatisch** in alle Dokumente propagiert.
+Alle CO₂-Werte werden **zentral** in `canon/data/co2_master.yaml` gespeichert und **automatisch** in alle Dokumente propagiert.
 
 ### Vorteile
 
@@ -43,7 +43,7 @@ Alle CO₂-Werte werden **zentral** in `20_CANON/data/co2_master.yaml` gespeiche
 ## Architektur
 
 ```
-20_CANON/data/
+canon/data/
 ├── co2_master.yaml          # SINGLE SOURCE OF TRUTH
 │   ├── Gesamt-Bilanz (-50.7 Gt/Jahr)
 │   ├── Domain-spezifisch (A-H)
@@ -51,14 +51,14 @@ Alle CO₂-Werte werden **zentral** in `20_CANON/data/co2_master.yaml` gespeiche
 │   ├── Methodik-Metadaten
 │   └── Emissionsfaktoren
 
-20_CANON/docs/
+canon/docs/
 └── METHODOLOGY_CO2_ASSESSMENT.md   # Wissenschaftliche Methodik
 
 Root/
 ├── build_co2_references.py    # Build-System (Platzhalter → Werte)
 ├── migrate_co2_values.py      # Migrations-Tool (Werte → Platzhalter)
 
-06_CANON/                       # Kanonische Dokumente
+canon/de/                       # Kanonische Dokumente
 ├── Band 1-5 (mit Platzhaltern)
 └── Automatisch aktualisiert via Build
 
@@ -77,7 +77,7 @@ _release/                       # Release-Versionen
 
 Bearbeite **nur** die Master-Datei:
 ```bash
-nano 20_CANON/data/co2_master.yaml
+nano canon/data/co2_master.yaml
 ```
 
 Beispiel:
@@ -163,7 +163,7 @@ Alle Platzhalter in allen Dokumenten werden automatisch aktualisiert:
 
 ### 1. Master-Datei erweitern
 
-`20_CANON/data/co2_master.yaml`:
+`canon/data/co2_master.yaml`:
 ```yaml
 domains:
   D_food_land:
@@ -224,7 +224,7 @@ emission_factors:
 
 ### Vollständige Dokumentation
 
-Siehe: `20_CANON/docs/METHODOLOGY_CO2_ASSESSMENT.md`
+Siehe: `canon/docs/METHODOLOGY_CO2_ASSESSMENT.md`
 
 ---
 
@@ -234,7 +234,7 @@ Siehe: `20_CANON/docs/METHODOLOGY_CO2_ASSESSMENT.md`
 
 ```bash
 # Suche nach -50.7 in allen Markdown-Dateien
-grep -r "\-50\.7" 06_CANON/*.md
+grep -r "\-50\.7" canon/de/*.md
 ```
 
 ### Schritt 2: Migrations-Script vorbereiten
@@ -339,7 +339,7 @@ Das Build-Script hat automatischen UTF-8 Fix integriert.
 **Checks:**
 1. Ist Platzhalter in `PLACEHOLDERS` dict definiert?
 2. Existiert der Pfad in `co2_master.yaml`?
-3. Liegt die Datei in 06_CANON, 10_ENGLISH oder _release?
+3. Liegt die Datei in canon/de, canon/en oder _release?
 
 ---
 
