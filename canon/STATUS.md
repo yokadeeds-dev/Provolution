@@ -19,7 +19,7 @@
 | J-Warnschwelle | `J < 0.80` (kein Veto, dokumentierte Implementierungs-Auflage) | `warning_threshold` |
 | **DEPRECATED** | SECJ_SPEC v1.0 (alte Formel `0.40·S + 0.25·E + 0.15·C + 0.20·J`) | `canon/de/SECJ_SPEC_v1.0.md` (Deprecation-Header) |
 
-Pre-v1.0-Manuskript-Formel (`0.5·S + 0.3·E + 0.1·C + 0.1·J`) ist ebenfalls überholt — siehe Corrigenda `canon/en/CORRIGENDUM_2026-04-27.md` + `CORRIGENDUM_2026-05-28.md` (Formel). Zahlen/Struktur-Drift des Submitted-Snapshots (n 40→49, 10→11 Domänen, SEC 0.914→SEC-J Ø 0.90, −58.0→−58.6) ist dokumentiert in `canon/en/CORRIGENDUM_2026-05-30.md`; die D18-Drift-Resolution (−58.6→−57.05, Netto −43.2→−42.2) in `canon/en/CORRIGENDUM_2026-10-14.md`.
+Pre-v1.0-Manuskript-Formel (`0.5·S + 0.3·E + 0.1·C + 0.1·J`) ist ebenfalls überholt — siehe Corrigenda `canon/en/CORRIGENDUM_2026-04-27.md` + `CORRIGENDUM_2026-05-28.md` (Formel). Außerdem nutzt das Manuskript v0.1 in §3.1 und Limitation 5 noch die 3-Achsen-Formel `SEC = 0.5·S + 0.3·E + 0.2·C` (ohne J, Vor-SEC-J); sie ist durch SEC-J STANDARD (Zeile oben) ersetzt, der eingefrorene Snapshot bleibt unverändert (ergänzt 2026-12-12). Zahlen/Struktur-Drift des Submitted-Snapshots (n 40→49, 10→11 Domänen, SEC 0.914→SEC-J Ø 0.90, −58.0→−58.6) ist dokumentiert in `canon/en/CORRIGENDUM_2026-05-30.md`; die D18-Drift-Resolution (−58.6→−57.05, Netto −43.2→−42.2) in `canon/en/CORRIGENDUM_2026-10-14.md`.
 
 **Entscheidung 2026-05-29 (User):** PS-U 2.0 STANDARD ist die kanonische Provolution-Gewichtung. Band 5 (`canon/de/05_Band5_*`, v3.1) trug noch die v1.0-Gewichte und wurde mit PR #18 auf STANDARD reconciled (Formel, Berechnungsbeispiele, Priorisierungs-Matrix; Legacy-3-Achsen-Tabellen als solche markiert). **J wirkt primär über das Veto (J<0,50), nicht über sein Komposit-Gewicht (0,15)** — geringes Gewicht ≠ Abwertung.
 
@@ -61,7 +61,7 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 | STUB | **1** | nur I34 (Kreislauf-LNF) |
 | Gesamt-Ø SEC-J | **0,90** | 25 individuell + 5 Domain-Batch |
 | J-Veto-Auslösungen | **0** | kein Hebel `J < 0.50` |
-| J-Warnschwellen (`J < 0.80`) | **4** | B09 (0,72) · B11 (0,78) · B12 (0,75) · C12 (0,82) — Auflagen in impact_master.yaml |
+| J-Warnschwellen (`J < 0.80`) | **3** | B09 (0,72) · B11 (0,78) · B12 (0,75) — Auflagen in impact_master.yaml. (C12 mit J = 0,82 liegt über der Schwelle; sein Lieferketten-Hinweis bleibt als Auflage erhalten, zählt aber nicht als Warnschwelle. Korrigiert 2026-12-12.) |
 
 > ⚠️ Veraltete Zählungen, die noch im Umlauf sind: **„43 levers / 10 domains"** (Vor-K/J-Stand) und **„30 Anwendungen"** (sehr alt). Aktuell gilt **49 / 11 / 38 band4-canonical**.
 
@@ -70,7 +70,7 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 ## 4. Peer-Review-Status (nüchtern)
 
 - **Charakter:** Preprint / living research repository. **Noch nicht extern peer-reviewed.**
-- **Eingereicht bei:** Earth System Governance (vormaliges Ziel Nature Climate Change ist **revidiert** — siehe `manuscript/JOURNAL_SUBMISSION_PACKAGE.md`).
+- **Einreichungsstatus:** Earth System Governance — **abgelehnt (Desk Rejection, 2026-06-22, Ms. Ref. ESG-D-26-00069)**, vor dem Peer Review; Begründung des Journals: unklare Ziele, Methodik und Beitrag. Das Manuskript ist derzeit bei keinem Journal eingereicht. Vormaliges Ziel Nature Climate Change ist **revidiert** — siehe `manuscript/JOURNAL_SUBMISSION_PACKAGE.md`.
 - **Interne Methodik-Audits (Probatio Familia, „PF"):** Selbst-administrierte Prüfläufe in separater KI-Umgebung (Gemini Gems). Das sind **strukturierte Selbst-Prüfungen, kein unabhängiges Peer Review.** Berichte: `studies/AI_AUDIT_2026-05-28/`.
 - **Reliabilitäts-Studie:** ⚠️ **Artefakt nicht auffindbar** (Prüfung 2026-10-14): Der früher hier genannte Ordner `studies/RELIABILITY_2026-04-20/` (Inter-Rater + Blind-Retest, N=10) existiert weder in diesem Repo noch in der Historie von Provolution-legacy noch in den Sicherungen. Die Aussage ist daher **zurückgezogen**, bis Daten vorliegen. Vorhanden ist nur eine Divergenz-Analyse zweier Prüf-Versionen an zwei Hebeln (`studies/GEM_AUDITS_2026-04-21/`). Ein unabhängiger SEC-J-Test ist Arbeitspaket 2 der Roadmap (`canon/decisions/DEC_2026-10-14_roadmap_external_validation.md`).
 - **Konsequenz:** Formulierungen wie „validated", „ready", „100 % gaps closed" beziehen sich auf **interne Checklisten**, nicht auf externe Begutachtung. Sie werden in den Manuskript-Paketen entsprechend nüchtern markiert (siehe §5).
@@ -102,6 +102,7 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 | `canon/de/05_Band5_*` (v3.1) | ✅ SEC-J-Gewichte 2026-05-29 auf PS-U 2.0 STANDARD reconciled (PR #18); enthält weiterhin −50,7-Snapshots als historische Werte (siehe §2); Anhang-A-Tabelle als Legacy-3-Achsen-SEC markiert |
 | `canon/docs/BAND5_INTEGRATION_H01.md` | ⚠️ Snapshot 2026-01-24 (−50,7 / −64,5 / 30 Apps), Banner gesetzt |
 | `manuscript/MANUSCRIPT_DRAFT_v0.1*` | ⚠️ Submitted-Snapshot — nur mit Corrigenda zitieren: Formel (`CORRIGENDUM_2026-04-27`+`2026-05-28`) + Zahlen/Struktur (`CORRIGENDUM_2026-05-30` → `CORRIGENDUM_2026-10-14`) |
+| `manuscript/MANUSCRIPT_CONSOLIDATED_v0.2.md` | 🛠️ Konsolidierter Entwurf (2026-12-12, nicht eingereicht): Headline-Werte nach STATUS v2.3, Formel SEC-J STANDARD; Tabellen 1/2 und Agentic-Zahlen als Legacy-Snapshot markiert |
 | `canon/en/CORRIGENDUM_2026-05-30.md` | ✅ gültig für v0.1 → v1.5 (n/Domänen/SEC-J-Ø); CO₂-Zahlen fortgeschrieben durch 2026-10-14 |
 | `canon/en/CORRIGENDUM_2026-10-14.md` | ✅ CURRENT — v1.5 → v2.3: D18-Drift-Resolution (−58,6 → −57,05; netto −43,2 → −42,2), GWP100 AR6, all-GHG-Werte |
 | `manuscript/JOURNAL_SUBMISSION_PACKAGE.md` | ⚠️ Ziel-Journal revidiert (Nature → ESG) |

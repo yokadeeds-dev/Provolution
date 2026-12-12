@@ -55,13 +55,13 @@ Keine der folgenden Eigenschaften ist für sich genommen neu. Neu ist ihre **Bü
 
 - **Keine ökonomische Optimierung:** kein sozialer CO₂-Preis, kein optimaler Emissionspfad, keine Wohlfahrtsmaximierung. Wer das braucht, nutzt ein IAM — PS-U und IAM sind komplementär.
 - **Keine Szenarienraum-Exploration im RDM-Sinn:** PS-U teilt RDMs Robustheits-Ethos (Stresstest, Monte-Carlo-Bänder), exploriert aber nicht systematisch den vollen Szenarienraum.
-- **Volle Gewichts-Sensitivitätsanalyse steht aus:** ein systematischer Abgleich mit AHP/SMART über plausible Gewichtungsbereiche fehlt noch (siehe [`LIMITATIONS.md`](LIMITATIONS.md) #12). Bekannt ist nur die grobe Robustheit (±20 % Parametervariation → <±15 % Gesamtwert).
+- **Gewichts-Sensitivität liegt vor, zwei Teile fehlen:** Die Variation der SEC-J-Gewichte über plausible Bereiche ist durchgeführt ([`studies/SENSITIVITY_2026-05-30/SENSITIVITY_REPORT.md`](../studies/SENSITIVITY_2026-05-30/SENSITIVITY_REPORT.md), 20.000 Monte-Carlo-Gewichtsvektoren, seed=42; siehe [`LIMITATIONS.md`](LIMITATIONS.md) #12). Offen bleiben (a) der formale Abgleich mit präferenzbasierten Verfahren (AHP/SMART-Elicitation) und (b) die Variation der S/E/C/J-Scores selbst (Input-Sensitivität der Bewertung, nicht der Gewichte). Die Sensitivität der CO₂-Eingangswerte ist separat untersucht (`studies/INPUT_SENSITIVITY_2026-10-14/`), ersetzt (b) aber nicht. Daneben bekannt: grobe Robustheit (±20 % Parametervariation → <±15 % Gesamtwert).
 
 ---
 
 ## 5. Anschluss an das Manuskript
 
-Diese Datei vertieft den Absatz **„Probatio Systemica vs. MCA/MCDA"** in `manuscript/MANUSCRIPT_DRAFT_v0.1.md` §6.2. Für die finale ESG-Response-to-Reviewers ist der Inhalt ins Englische zu übertragen (vgl. [`manuscript/RESPONSE_TO_REVIEWERS_PREP.md`](../manuscript/RESPONSE_TO_REVIEWERS_PREP.md) Q6).
+Diese Datei vertieft den Absatz **„Probatio Systemica vs. MCA/MCDA"** in `manuscript/MANUSCRIPT_DRAFT_v0.1.md` §6.2. Für eine künftige Einreichung bzw. eine Response-to-Reviewers ist der Inhalt ins Englische zu übertragen (vgl. [`manuscript/RESPONSE_TO_REVIEWERS_PREP.md`](../manuscript/RESPONSE_TO_REVIEWERS_PREP.md) Q6).
 
 ---
 

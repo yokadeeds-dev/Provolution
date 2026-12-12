@@ -24,7 +24,7 @@ Ein Kandidat wird als Hebel aufgenommen, wenn er **alle** folgenden Bedingungen 
 |---|---|---|
 | **K1** | **Technisch/systemisch realisierbar** | Belegbar durch Pilote, Forschung, Motorsport, industrielle Vorläufer **oder** historische Beispiele. **Großserien-/Status-quo-Reife ist *kein* Kriterium** (sonst würde das Framework nur den Ist-Zustand fortschreiben). |
 | **K2** | **SEC-J-tragfähig** | Verdict ≥ 0,80 (TRAGFÄHIG) im PS-U-2.0-Audit — oder bedingt tragfähig mit **dokumentierter Implementierungs-Auflage**. **Kein** ausgelöster J-Veto (J ≥ 0,50). |
-| **K3** | **Keine ungelösten Gerechtigkeits-/Konsistenz-Konflikte** | J < 0,80 ist als **Warnschwelle** mit Auflage zulässig (z. B. B09, B11, B12, C12); J < 0,50 sperrt hart (Antifragilitäts-Veto). C-Konflikte mit anderen Hebeln müssen benannt und auflösbar sein. |
+| **K3** | **Keine ungelösten Gerechtigkeits-/Konsistenz-Konflikte** | J < 0,80 ist als **Warnschwelle** mit Auflage zulässig (B09, B11, B12); J < 0,50 sperrt hart (Antifragilitäts-Veto). C-Konflikte mit anderen Hebeln müssen benannt und auflösbar sein. |
 | **K4** | **Systemwirkung benennbar** | Entweder quantifiziert (Gt CO₂eq/Jahr in `co2_master.yaml`) **oder** klar qualitativ als Enabler (Domains A/E/F/G/H — Governance, Bildung, Technologie, Monitoring, Meta). Eine reine „0-Wirkung ohne Funktion" wird nicht aufgenommen. |
 | **K5** | **Status-Klasse transparent** | Jeder Hebel trägt eine Reife-Klasse (§3), damit Vollkonzept, Stub und nur-quantifizierte Einträge unterscheidbar bleiben. |
 
@@ -76,7 +76,7 @@ Das belegt: die Menge ist **erweiterbar und revidierbar**, nicht willkürlich fi
 
 - **Systematisches kriteriengeleitetes Scoring der ausgeschlossenen Optionen** (eigene PS-U-Audits für Kernkraft, BECCS, SRM, statt qualitativer Begründung) steht aus. Bis dahin sind die Ausschlüsse in §4 **dokumentierte, challenge-bare Wertungen**, keine auditierten Verdikte.
 - **Vollständige deduktive Herleitung** der Hebel-Menge (statt historisch-konsolidiert + Kriterien-Filter) bleibt künftige Arbeit (vgl. [`LIMITATIONS.md`](LIMITATIONS.md) #15).
-- Für die finale ESG-Response ins Englische zu übertragen (vgl. [`manuscript/RESPONSE_TO_REVIEWERS_PREP.md`](../manuscript/RESPONSE_TO_REVIEWERS_PREP.md) Q7).
+- Für eine künftige Einreichung bzw. Response-to-Reviewers ins Englische zu übertragen (vgl. [`manuscript/RESPONSE_TO_REVIEWERS_PREP.md`](../manuscript/RESPONSE_TO_REVIEWERS_PREP.md) Q7).
 
 ---
 

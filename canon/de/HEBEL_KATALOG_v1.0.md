@@ -247,7 +247,7 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 | **G** Monitoring | 0,90 | 0,90 | |
 | **H** Meta-Framework | 0,90 | 0,90 | H31 Internalisierung Externalitäten |
 
-**Gesamt-Ø SEC-J: 0,90** (25 individuell + 5 batch) · **J-Veto-Auslösungen: 0** · **J-Warnschwellen <0,80: 4** (B09 J=0,72 · C12 J=0,82 · B11 J=0,78 · B12 J=0,75)
+**Gesamt-Ø SEC-J: 0,90** (25 individuell + 5 batch) · **J-Veto-Auslösungen: 0** · **J-Warnschwellen <0,80: 3** (B09 J=0,72 · B11 J=0,78 · B12 J=0,75)
 
 ### NEU PR #13: Domain I/J/K + Domain B vollständig (PS-U 2.0 STANDARD, 2026-05-29)
 

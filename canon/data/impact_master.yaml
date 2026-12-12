@@ -753,7 +753,7 @@ sec_j_scores:
   aggregate:
     gesamt_durchschnitt_sec_j: 0.90  # über 25 individuell + 5 batch
     j_veto_auslosungen: 0
-    j_warnung_schwelle_unter_0_80: 4  # B09 (0.72), C12 (0.82), B11 (0.78), B12 (0.75)
+    j_warnung_schwelle_unter_0_80: 3  # B09 (0.72), B11 (0.78), B12 (0.75). Korrigiert 2026-12-12: C12 (J=0.82) liegt >= 0.80, behaelt nur den Lieferketten-Hinweis, zaehlt nicht mit.
     domain_means_individual:
       B: 0.884  # (B07 0.93 + B08 0.90 + B09 0.85 + B10 0.91 + B11 0.86 + B12 0.83 + B13 0.91) / 7
       C: 0.90   # (C11 0.93 + C12 0.88 + C13 0.90 + C14 0.89) / 4

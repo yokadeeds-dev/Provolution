@@ -830,7 +830,7 @@ Multi-Technologie-Portfolio für Energie-Speicherung: Batterien, Pumpspeicher, W
 - **Efficient:** Battery-Cost €300→€50/kWh (2030), Pumpspeicher €20/kWh, effizient ✅
 - **Consistent:** Kompatibel mit C11 (Integration), C13 (Smart Dispatch), D16 (H₂) ✅
 - **Just:** ⚠️ J=0,82 — J3 (Verteilungswirkung) als Nadelöhr: Li-Ion-Rohstoffgewinnung birgt strukturelle Ausbeutungsrisiken im Globalen Süden. Tragfähigkeit nur durch harte C-Bindungen (Recycling-Compliance, EU Battery Regulation) + Diversifizierung (Pumpspeicher, Thermal) gesichert ⚠️
-- **SEC-J-Score: 0.88** (S:0.88, E:0.90, C:0.90, J:0.82 — PS-U 2.0 Nachrüstung 2026-05-28; **Warnschwelle**)
+- **SEC-J-Score: 0.88** (S:0.88, E:0.90, C:0.90, J:0.82 — PS-U 2.0 Nachrüstung 2026-05-28; J ≥ 0,80, **keine Warnschwelle**, aber Lieferketten-Hinweis Li/Co-Abbau)
 
 #### 3. WIRKUNG
 - **Primär:** Speicher 0.5→3 TWh (15 Jahre), Erneuerbare-Nutzung +30%
@@ -2812,7 +2812,7 @@ Die n kanonischen Hebel bilden ein **vernetztes System** mit drei Ebenen:
 | **Durchschnittlicher SEC-J-Score (PS-U 2.0)** | **0,90** (25 individuell + 5 batch; siehe SEC-J-Master-Übersicht in `canon/de/HEBEL_KATALOG_v1.0.md` v1.8) |
 | **Domain-Ø SEC-J (individuell kalkuliert, PR #13)** | B 0,884 · C 0,90 · D 0,894 · **I 0,913** · **J 0,93** · **K 0,913** |
 | **Domain-Ø SEC-J (Batch-bewertet, PR #11 ✅ TRAGFÄHIG)** | A 0,92 · E 0,93 (E21 unter JUSTICE J=0,95) · F 0,90 · G 0,90 · H 0,90 |
-| **SEC-J Warnschwellen (J < 0,80)** | **4 Hebel:** B09 J=0,72 (Algorithmisches-Management) · C12 J=0,82 (Li/Co-Abbau) · **B11 J=0,78** (H2-Just-Transition, PR #13) · **B12 J=0,75** (Tank-oder-Teller, PR #13) — Implementierungs-Auflagen in `impact_master.yaml` v2.4 `sec_j_scores.implementation_constraints` |
+| **SEC-J Warnschwellen (J < 0,80)** | **3 Hebel:** B09 J=0,72 (Algorithmisches-Management) · **B11 J=0,78** (H2-Just-Transition, PR #13) · **B12 J=0,75** (Tank-oder-Teller, PR #13) — Implementierungs-Auflagen in `impact_master.yaml` v2.4 `sec_j_scores.implementation_constraints` |
 | **J-Veto-Auslösungen (J < 0,50)** | 0 (keine) |
 | **CO₂-Potential Schicht 1 (direkt, Domain A–K + Communities)** | **−57,05 Gt/Jahr** (`co2_master.yaml` v1.7, nach D18-Drift-Resolution 2026-10-14; v1.4: −58,6; v1.2: −59,8) |
 | **CO₂-Potential netto Szenario B (Erwartungswert, Monte-Carlo)** | **Median −42,2 Gt/yr [90 %-KI: −51,6, −33,8]** (N=10 000, `monte_carlo.py`) |

@@ -112,8 +112,8 @@ E(M) = Resource optimality, calculated by one of two methods:
   Selection between E-I and E-II is determined per measure type and
   documented in the scoring template.
 
-C(M) = 1 if consistent       (Consistency: No contradictions)
-       0 otherwise
+C(M) ∈ [0, 1]  graded expert judgement (Consistency: freedom from contradiction)
+       1.0 = no contradictions identified; graded by documented conflicts and dependencies
 
 J(M) = ( equity_score(M) + 1 ) / 2           (Justice: Distributive justice)
      equity_score(M) ∈ [−1, +1] from Multi-Impact Dim. 3 (Social & Equity)
@@ -158,30 +158,30 @@ J(M) = ( equity_score(M) + 1 ) / 2           (Justice: Distributive justice)
 **Consistency (C):**
 - No systemic contradictions
 - Circular economy reinforces other measures
-- C(B07) = 1.0
+- C(B07) = 0.92 (legacy value from Band 4, carried over in the PS-U 2.0 retrofit of 2026-05-28)
 
 **Justice (J):**
 - equity_score(B07) = +0.68 (progressive: 42% of benefits to low-income)
 - J(B07) = (0.68 + 1) / 2 = **0.84** (no veto)
 
 **Total:**
-SEC-J(B07) = 0.30·0.95 + 0.25·0.90 + 0.30·1.0 + 0.15·0.84
-           = 0.285 + 0.225 + 0.300 + 0.126 = **0.936** (illustrative; canonical 0.93)
+SEC-J(B07) = 0.30·0.95 + 0.25·0.90 + 0.30·0.92 + 0.15·0.84
+           = 0.285 + 0.225 + 0.276 + 0.126 = **0.912** (illustrative; canonical 0.93 with E = 0.92, J = 0.90)
 
 **Example 2: C11 (Renewable Integration) — canonical SEC-J = 0.93**
 
 - S = 0.95 (15 Gt CO₂/year, W_min = 12 Gt)
 - E = 0.92 (very resource-efficient)
-- C = 1.0 (no contradictions)
+- C = 0.92 (legacy value from Band 4, retrofit 2026-05-28)
 - J = 0.90 (example value, equity_score = +0.80)
-- SEC-J = 0.30·0.95 + 0.25·0.92 + 0.30·1.0 + 0.15·0.90
-        = 0.285 + 0.230 + 0.300 + 0.135 = **0.950** (illustrative; canonical 0.93)
+- SEC-J = 0.30·0.95 + 0.25·0.92 + 0.30·0.92 + 0.15·0.90
+        = 0.285 + 0.230 + 0.276 + 0.135 = **0.926** (illustrative; canonical 0.93)
 
 **Example 3: A01 (SEC Prioritization) — illustrative ≈ 0.99 (domain A is batch-rated in impact_master, mean 0.92)**
 
 - S = 1.0 (enables all other measures)
 - E = 0.95 (minimal resource consumption)
-- C = 1.0 (consistent by definition)
+- C = 1.0 (illustrative ideal value; domain A is batch-rated in impact_master, no per-lever C)
 - J = 1.0 (maximum justice: universal access)
 - SEC-J = 0.30·1.0 + 0.25·0.95 + 0.30·1.0 + 0.15·1.0
         = 0.300 + 0.238 + 0.300 + 0.150 = **0.988 ≈ 0.99**
@@ -200,7 +200,7 @@ SEC-J(B07) = 0.30·0.95 + 0.25·0.90 + 0.30·1.0 + 0.15·0.84
 
 **Provolution status (49 levers across 11 domains A–K, as of v1.5):**
 - Overall mean SEC-J: **0.90** (25 individually calculated + 5 domain batch; source `canon/data/impact_master.yaml`)
-- J-veto triggers: 0 · J warning thresholds (J<0.80): 4 (B09/B11/B12/C12)
+- J-veto triggers: 0 · J warning thresholds (J<0.80): 3 (B09/B11/B12)
 - Value glossary and authoritative count: `canon/STATUS.md`
 
 #### 2.4 Dynamic Adjustment

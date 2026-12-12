@@ -5,6 +5,8 @@
 
 Antwort auf den Reviewer-Einwand „Operationalisieren Sie die Konsistenz-Relation (⊥) — eine auditierbare Hebel-zu-Hebel-Matrix fehlt" ([`LIMITATIONS.md`](../../canon/LIMITATIONS.md) #16, Reviewer-Q1/Q4). Macht die C-Achse aus einer Behauptung zu einem **prüfbaren Artefakt**: jede Hebel-Beziehung ist mit Quelle hinterlegt und einzeln widerlegbar.
 
+> **Abgrenzung (ergänzt 2026-12-12):** Die Matrix **prüft** die C-Werte, sie **ergibt** sie nicht. Die C-Werte in `impact_master.yaml` sind abgestufte Experten-Urteile (Legacy-Werte aus Band 4, übernommen in der Nachrüstung 2026-05-28) und werden nicht aus dieser Matrix berechnet. C\* unten ist nur eine strukturelle Annäherung.
+
 > **Note for external readers (EN):** Materializes the consistency (⊥) relation as an auditable 44×44 lever-interaction matrix. Edges are **extracted from the canon's own documented relations** (Band 4 "Consistent:"/"Synergien:" lines, co2_master overlaps, impact_master warning notes) — not invented; inferred edges are listed separately and excluded from the matrix. The synergy assertions are the authors' and now **checkable**, not externally proven (§5).
 
 ---
