@@ -341,6 +341,10 @@ def check_co2_aggregates(co2) -> int:
     if not _close(g["reduktion_hart"] + g["vermeidung_weich"], g["total_potenzial"]):
         issues += _fail(f"reduktion_hart + vermeidung_weich ≠ total_potenzial {g['total_potenzial']}")
     base = co2["validation"]["global_emissions_baseline"]
+    val = co2["validation"]
+    for k in ("global_emissions_baseline_jahr", "global_emissions_baseline_quelle", "global_emissions_baseline_url"):
+        if not val.get(k):
+            issues += _fail(f"validation.{k} fehlt (Baseline braucht Quelle, Jahr und URL; DEC_2026-12-12_baseline_global_emissions)")
     if not _close(abs(g["reduktion_hart"]) / base, g["anteil_global_emissions"], 0.005):
         issues += _fail(f"anteil_global_emissions {g['anteil_global_emissions']} ≠ |reduktion_hart|/{base}")
     if issues == 0:

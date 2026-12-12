@@ -51,7 +51,7 @@ class _QuietBuf(io.StringIO):
 with contextlib.redirect_stdout(_QuietBuf()):
     import monte_carlo as mc
 
-GLOBAL_EMISSIONS = getattr(mc, "GLOBAL_EMISSIONS", 55.0)
+GLOBAL_EMISSIONS = mc.GLOBAL_EMISSIONS
 
 # Schwellen (aus monte_carlo.py Status-Logik abgeleitet)
 NET_ZERO = -GLOBAL_EMISSIONS                 # 100% Baseline kompensiert
@@ -257,7 +257,7 @@ def figure4_exceedance():
 
     ax.axvline(NET_ZERO, color="#E31A1C", lw=1.6, ls="--")
     ax.axvline(CLIMATE_POS, color="#0072B2", lw=1.6, ls=":")
-    ax.text(NET_ZERO, 1.01, "Net-Zero\n(−55 Gt)", color="#E31A1C",
+    ax.text(NET_ZERO, 1.01, f"Net-Zero\n(−{GLOBAL_EMISSIONS:.1f} Gt)", color="#E31A1C",
             ha="center", va="bottom", fontsize=8.5, fontweight="bold")
     ax.text(CLIMATE_POS, 1.01, "Klima-positiv\n(−33 Gt)", color="#0072B2",
             ha="center", va="bottom", fontsize=8.5, fontweight="bold")

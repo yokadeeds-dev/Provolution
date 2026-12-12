@@ -123,13 +123,13 @@ methodology:
     internal: "SEC-Score correlation with CO₂ impact (r=0.94)"
     external: "Comparison with sectoral deep-dive studies (IEA, McKinsey, Project Drawdown)"
     sensitivity: "Key parameter variation ±20% changes total by <±15%"
-    plausibility: "Total -57.05 Gt/year = 103.7% of global emissions (55 Gt baseline) = Net Negative (screened potential, not a forecast); physically consistent via active sequestration (D16 Boden-CO2-Senken -5 Gt)"
+    plausibility: "Total -57.05 Gt/year = 98.9% of global emissions (57.7 Gt baseline, UNEP 2024; total potential -85.55 Gt = 148% of baseline) (screened potential, not a forecast); physically consistent via active sequestration (D16 Boden-CO2-Senken -5 Gt)"
 
 gesamt:
   reduktion_hart: -57.05  # v1.7 2026-10-14: -58.6 + D18-Drift-Resolution (+1.55) = -57.05. Historie: v1.3 -59.8 + B09/B10 (+1.5) + D19 (-0.3) = -58.6
   vermeidung_weich: -28.5  # Vermiedene/verhinderte Emissionen (Schicht 2 Kaskaden in Bilanz-Studie)
   total_potenzial: -85.55  # v1.7: -57.05 + -28.5 = -85.55 (v1.3: -87.1)
-  anteil_global_emissions: 1.037  # v1.7: 103.7% der globalen Emissionen (55 Gt Baseline); v1.3: 1.065
+  anteil_global_emissions: 0.989  # Baseline-Entscheidung 2026-12-12: 98,9 % der globalen Emissionen (57,7 Gt, UNEP 2024); v1.7: 1.037 (55 Gt); v1.3: 1.065
   korrelation_theorie_praxis: 0.94  # Mathematische Validierung (intern, Theorie↔Praxis r=0,94; keine externe Begutachtung — vgl. methodology.validation_approach.internal)
   
 # Domain-spezifische Bilanzen (A-K)
@@ -279,7 +279,10 @@ metrics:
   
 # Validierung
 validation:
-  global_emissions_baseline: 55.0  # Gt CO₂eq/Jahr (2023)
+  global_emissions_baseline: 57.7  # Gt CO₂eq/Jahr (2024); DEC_2026-12-12_baseline_global_emissions, Option A (vorher 55.0, ohne Quelle)
+  global_emissions_baseline_jahr: 2024
+  global_emissions_baseline_quelle: "UNEP, Emissions Gap Report 2025: Off Target (2025); Pressemitteilung 2025-11-04: 57,7 Gt CO2eq im Jahr 2024"
+  global_emissions_baseline_url: "https://wedocs.unep.org/handle/20.500.11822/48854"
   coverage_percentage: 92  # Prozent der globalen Emissionen adressiert
   konservative_schaetzung: true  # Niedrigere Potenziale angenommen
   peer_reviewed: false  # Status: In Vorbereitung

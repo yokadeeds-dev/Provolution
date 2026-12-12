@@ -16,11 +16,11 @@ Dies ist **kein** Versuch, die Komplexität für ein breites Publikum zu glätte
 
 **Antwort:** Eingeräumt und offen ausgewiesen — Preprint / living document, bei *Earth System Governance* abgelehnt (Desk Rejection, 2026-06-22) und derzeit nicht eingereicht, **nicht extern peer-reviewed** (STATUS.md §4). Die internen Prüfläufe („Probatio Familia") sind als **selbst-administriert** gekennzeichnet, nicht als unabhängiges Review (§4). Gegengewicht: das Framework ist **explizit falsifizierbar**, vollständig dokumentiert, CC0/OHL-lizenziert und **forkbar zur unabhängigen Replikation**. Eine früher genannte Reliabilitäts-Studie (Inter-Rater + Blind-Retest, N=10) ist **im Repo nicht auffindbar und daher zurückgezogen** (Prüfung 2026-10-14, STATUS.md §4); ein unabhängiger SEC-J-Test ist als Arbeitspaket 2 der Roadmap geplant (`canon/decisions/DEC_2026-10-14_roadmap_external_validation.md`). **Externe Replikation ist ausdrücklich erwünscht.**
 
-## 2. „−57,05 / −85,55 Gt / 103,7 % — mehr als die globalen Emissionen, das ist Überclaiming"
+## 2. „−57,05 / −85,55 Gt (98,9 % bzw. 148 % der globalen Emissionen) — so viel wie das ganze Problem, das ist Überclaiming"
 
-**Einwand:** Ein Potenzial über 100 % der globalen Emissionen klingt nach „wir lösen mehr als das ganze Problem".
+**Einwand:** Ein Potenzial von knapp 100 % (Schicht 1) bzw. 148 % (Gesamtpotenzial) der globalen Emissionen klingt nach „wir lösen das ganze Problem und mehr".
 
-**Antwort:** Diese Werte sind **gescreente technisch/systemische Potenziale unter definierten Annahmen — keine Prognosen** und keine sofort realisierbaren Jahres-Reduktionen (STATUS.md §2). Sie enthalten Overlaps, Constraints und Unsicherheitsbänder. Die **realistische Netto-Größe** sind die Monte-Carlo-Mediane: **−42,2 Gt CO₂/Jahr** (Szenario B) bzw. **−14,3 Gt/Jahr** im 50 %-Umsetzungs-Stresstest — beide deutlich unter dem Potenzial-Ceiling (alle Treibhausgase: −51,2 Gt CO₂eq/Jahr, Szenario B). Die 103,7 % bezeichnen ein Potenzial-Maximum (inkl. aktiver Sequestrierung), nicht eine erwartete Realisierung. Der Wert ist als Potenzial markiert, nicht als Vorhersage.
+**Antwort:** Diese Werte sind **gescreente technisch/systemische Potenziale unter definierten Annahmen — keine Prognosen** und keine sofort realisierbaren Jahres-Reduktionen (STATUS.md §2). Sie enthalten Overlaps, Constraints und Unsicherheitsbänder. Die **realistische Netto-Größe** sind die Monte-Carlo-Mediane: **−42,2 Gt CO₂/Jahr** (Szenario B) bzw. **−14,3 Gt/Jahr** im 50 %-Umsetzungs-Stresstest — beide deutlich unter dem Potenzial-Ceiling (alle Treibhausgase: −51,2 Gt CO₂eq/Jahr, Szenario B). Die 98,9 % (Baseline 57,7 Gt CO₂eq, 2024, UNEP) bezeichnen ein Potenzial-Maximum (inkl. aktiver Sequestrierung), nicht eine erwartete Realisierung. Der Wert ist als Potenzial markiert, nicht als Vorhersage.
 
 ## 3. „‚Scientific Framework' und ‚Mathematische Validierung' trotz fehlendem Peer Review = Selbstzertifizierung"
 

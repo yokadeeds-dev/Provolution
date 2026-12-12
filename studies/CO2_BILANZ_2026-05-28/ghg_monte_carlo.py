@@ -137,7 +137,7 @@ print("Sensitivität · Rebound auch auf Gas-Schicht:")
 for name, c50, g50, g5, g95, rb50 in rows:
     print(f"  {name:<46} GHG-Median {rb50:+.1f} (Δ {rb50 - g50:+.1f})")
 print()
-GLOBAL = 55.0
+GLOBAL = mc.GLOBAL_EMISSIONS  # live aus co2_master.yaml (UNEP 2024)
 print(f"Anteil an globaler Baseline ({GLOBAL} Gt CO₂eq/yr), GHG-Median:")
 for name, c50, g50, *_ in rows:
     print(f"  {name:<46} {-g50 / GLOBAL * 100:5.1f} %")

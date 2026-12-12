@@ -4,6 +4,7 @@
 **Version:** 1.5 (Monte-Carlo Re-Run nach Drift-Resolution B09/B10 + D19-Promotion + K01-K04 Vollintegration)
 **Verfasser:** Yoka mit Claude Opus 4.7 (1M-Kontext, Session 2026-05-28)
 **Status:** intern-wissenschaftlich, externe Methodik-Prüfung PF v1.0.1 TEILBESTANDEN, nicht peer-reviewed
+**Hinweis 2026-12-12:** Datierter Stand v1.5. Die Baseline (55 Gt) ist seither durch 57,7 Gt (UNEP 2024) ersetzt (`canon/decisions/DEC_2026-12-12_baseline_global_emissions.md`), aktuelle Werte stehen in `canon/STATUS.md` und `canon/data/*.yaml`. Die Prozentwerte unten gelten für 55 Gt.
 **Zweck:** ehrliche Gesamtbilanz aller Provolution-Hebel inkl. Effekte 2./3. Ordnung, mit klar dokumentierten Annahmen, Unsicherheiten und Quellen.
 
 > ⚠️ **Update 2026-10-14 (v2.3): Zahlen in diesem Dokument sind Stand v1.5.** Nach der D18-Drift-Resolution (`canon/decisions/DEC_2026-10-14_d18_band4_canonical.md`) gilt: Schicht 1 **−57,05** (statt −58,6) · Netto-Median Szenario B **−42,2 [−51,6 … −33,8]** (statt −43,2) · A −30,4 · C −59,9 · Stresstest S **−14,3** (statt −14,9) · alle Treibhausgase netto B **−51,2 Gt CO₂eq**. Methodik, Szenario-Parameter und Schichten 2–4 sind unverändert. Aktuelle Zahlen: `monte_carlo_results.txt`, `ghg_monte_carlo_results.txt`, `canon/STATUS.md` §2.
