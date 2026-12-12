@@ -318,8 +318,12 @@ Table 1 presents the levers with their current SEC-J scores and CO₂ impact. Ta
 | E19 | Awareness Building | Education | Ø 0.93 (batch) | — | −0.8 |
 | E20 | Participation | Education | Ø 0.93 (batch) | — | −0.6 |
 | E21 | Justice Mechanisms | Education | Ø 0.93 (batch) | — | −0.4 |
+| E22 | Cultural Transformation | Education | Ø 0.93 (batch) | — | n/q |
 | F22 | Open Innovation | Technology | Ø 0.90 (batch) | — | −1.2 |
 | F23 | Research Prioritization | Technology | Ø 0.90 (batch) | — | −0.9 |
+| F24 | Technology Transfer | Technology | Ø 0.90 (batch) | — | n/q |
+| F25 | Open-Source Infrastructure | Technology | Ø 0.90 (batch) | — | n/q |
+| F26 | Innovation Acceleration | Technology | Ø 0.90 (batch) | — | n/q |
 | G27 | MRV System | Monitoring | Ø 0.90 (batch) | — | −0.3 |
 | G28 | AI Monitoring | Monitoring | Ø 0.90 (batch) | — | −0.2 |
 | G29 | Blockchain Tracking | Monitoring | Ø 0.90 (batch) | — | −0.1 |
@@ -328,14 +332,23 @@ Table 1 presents the levers with their current SEC-J scores and CO₂ impact. Ta
 | H32 | Global Coordination | Meta-Framework | Ø 0.90 (batch) | — | 0 |
 | I33 | Circular Automotive | Mobility | 0.93 | 0.88 | −1 |
 | I34 | Circular LCV | Mobility | 0.92 | 0.85 | −0.3 |
-| I35 | Active Speed Regulation | Mobility | 0.90 | 0.82 | — |
-| I36 | Circular Heavy Commercial Vehicles | Mobility | 0.90 | 0.88 | — |
 | J01 | Circular Buildings | Construction | 0.93 | 0.85 | −3 |
 | K01 | Mangroves | Marine & Coastal | 0.93 | 0.92 | −0.75 |
 | K02 | Seagrass | Marine & Coastal | 0.92 | 0.90 | −0.35 |
 | K03 | Kelp | Marine & Coastal | 0.90 | 0.88 | −0.2 |
 | K04 | Salt Marshes | Marine & Coastal | 0.90 | 0.90 | −0.2 |
-| C-2026-008 | Community integration | Community | 1.00 (legacy 3-axis) | — | −3 |
+| C-2026-001 | PV water disinfection | Community | n/a | — | n/q |
+| C-2026-003 | Rainwater storage silos | Community | n/a | — | n/q |
+| C-2026-004 | Rainwater floats | Community | n/a | — | n/q |
+| C-2026-007 | Global energy efficiency | Community | n/a | — | n/q |
+| C-2026-008 | Precision fermentation + hemp cascade | Community | 1.00 (legacy 3-axis) | — | −3 |
+
+*Auto-integrate candidates with own SEC-J scores, not part of the canonical 49:*
+
+| ID | Lever | Domain | SEC-J | J | CO₂ (Gt/year) |
+|----|-------|--------|-------|---|---------------|
+| I35 | Active Speed Regulation | Mobility | 0.90 | 0.82 | n/q |
+| I36 | Circular Heavy Commercial Vehicles | Mobility | 0.90 | 0.88 | n/q |
 
 **Table 2 (current): Domain-level summary** *(same sources; SEC-J = mean of the individually scored levers of the domain, otherwise the batch rating; CO₂ = domain total from co2_master)*
 
@@ -345,17 +358,17 @@ Table 1 presents the levers with their current SEC-J scores and CO₂ impact. Ta
 | B Production | 7 | 0.88 (7 scored) | −14.6 |
 | C Energy | 4 | 0.90 (4 scored) | −12.3 |
 | D Food & Land | 5 | 0.89 (5 scored) | −8.15 |
-| E Education | 3 | 0.93 (batch) | −1.8 |
-| F Technology | 2 | 0.90 (batch) | −2.1 |
+| E Education | 4 | 0.93 (batch) | −1.8 |
+| F Technology | 5 | 0.90 (batch) | −2.1 |
 | G Monitoring | 3 | 0.90 (batch) | −0.6 |
 | H Meta-Framework | 3 | 0.90 (batch) | −0.5 |
-| I Mobility | 4 | 0.91 (4 scored) | −1.3 |
+| I Mobility | 2 | 0.93 (2 scored) | −1.3 |
 | J Construction | 1 | 0.93 (1 scored) | −3 |
 | K Marine & Coastal | 4 | 0.91 (4 scored) | −1.5 |
-| Community | 1 | — | −3 |
-| **Sum (layer 1)** | **43** | Ø 0.90 (25 scored + 5 batch) | **−57.05** |
+| Community | 5 | — | −3 |
+| **Sum (layer 1)** | **44 + 5 = 49** | Ø 0.90 (25 scored + 5 batch) | **−57.05** |
 
-*Scope note: the table covers the levers that have an entry in `co2_master.yaml` or an individual SEC-J score in `impact_master.yaml` (42 levers plus one community integration). The canonical lever count of 49 (`canon/STATUS.md` §3) additionally includes community integrations and entries that are not CO₂-quantified here; reconciling these counts is open. The sum row follows `co2_master.yaml` (layer 1); domain totals already net out overlaps.*
+*Count: 44 levers (domains A–K) + 5 community integrations = 49, as in `canon/STATUS.md` §3. n/q = not CO₂-quantified in `co2_master.yaml` (band-4 levers E22, F24, F25, F26 and four of the five community integrations); they carry no CO₂ value and are not part of the −57.05 Gt/year sum. I35 and I36 are auto-integrate candidates with their own SEC-J values and are not among the 49. Domain totals already net out overlaps; lever values therefore do not add up to them.*
 
 <!-- CURRENT-TABLES-END -->
 
