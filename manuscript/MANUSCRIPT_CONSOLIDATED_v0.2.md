@@ -493,13 +493,13 @@ Climate transformation from this perspective is not primarily a technological pr
 
 7. Hawken, P. (ed.) *Drawdown: The Most Comprehensive Plan Ever Proposed to Reverse Global Warming* (Penguin Books, 2017). ISBN 978-0143130444.
 
-8. Project Drawdown. *The Drawdown Review: Climate Solutions for a New Decade* (Project Drawdown, 2020). https://drawdown.org/drawdown-framework/drawdown-review
+8. Project Drawdown. *The Drawdown Review: Climate Solutions for a New Decade* (Project Drawdown, 2020). https://drawdown.org/publications/the-drawdown-review
 
 9. World Resources Institute & WBCSD. *The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard* (WRI/WBCSD, 2004). https://ghgprotocol.org/corporate-standard
 
 10. Ellen MacArthur Foundation. *Completing the Picture: How the Circular Economy Tackles Climate Change* (Ellen MacArthur Foundation, 2019). https://www.ellenmacarthurfoundation.org/completing-the-picture
 
-11. Science Based Targets initiative. *SBTi Corporate Manual v2.0* (SBTi, 2023). https://sciencebasedtargets.org/resources/files/SBTi-manual.pdf
+11. Science Based Targets initiative. *SBTi Corporate Manual, Version 2.1 (TVT-INF-002)* (SBTi, 2023). https://files.sciencebasedtargets.org/production/files/SBTi-Corporate-Manual-v2.1.pdf
 
 12. IRENA. *Renewable Power Generation Costs in 2022* (International Renewable Energy Agency, 2023). https://www.irena.org/publications/2023/Aug/Renewable-Power-Generation-Costs-in-2022
 
