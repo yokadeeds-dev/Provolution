@@ -1,6 +1,6 @@
 # Provolution — Autoritativer Status & Werte-Glossar
 
-**Stand:** 2026-12-12 (v2.3 + Baseline-Entscheidung 57,7 Gt; Werte-YAMLs co2 v1.8 / impact v2.11) · **Charakter:** eingefrorener Status-Snapshot (living document)
+**Stand:** 2026-12-12 (Release v2.4: Baseline-Entscheidung 57,7 Gt, PTc-Korrekturen; Werte-YAMLs co2 v1.8 / impact v2.11) · **Charakter:** eingefrorener Status-Snapshot (living document)
 **Zweck:** Eine einzige autoritative Quelle dafür, *welche* Methode, *welche* Kennzahlen und *welche* Dokumente aktuell gültig sind — und welche historisch/überholt sind.
 
 > **Note for external readers (EN):** This file is the single authoritative status snapshot. Headline totals appearing elsewhere in this repository may be historical. Whenever a number conflicts, **this file and the CANON data files (`canon/data/*.yaml`) take precedence.** All mitigation totals are *screened technical/systemic potential under stated assumptions* — **not forecasts** and **not immediately realizable annual reductions.**
