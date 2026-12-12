@@ -102,10 +102,11 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 | `canon/data/README_MULTI_IMPACT.md` | ⚠️ SNAPSHOT 2026-01-24 — Metrik-Beschreibung gültig, Werte/Pfade historisch; −64,5 ist DEPRECATED (siehe §2) |
 | `canon/de/05_Band5_*` (v3.1) | ✅ SEC-J-Gewichte 2026-05-29 auf PS-U 2.0 STANDARD reconciled (PR #18); enthält weiterhin −50,7-Snapshots als historische Werte (siehe §2); Anhang-A-Tabelle als Legacy-3-Achsen-SEC markiert |
 | `canon/docs/BAND5_INTEGRATION_H01.md` | ⚠️ Snapshot 2026-01-24 (−50,7 / −64,5 / 30 Apps), Banner gesetzt |
-| `manuscript/MANUSCRIPT_DRAFT_v0.1*` | ⚠️ Submitted-Snapshot — nur mit Corrigenda zitieren: Formel (`CORRIGENDUM_2026-04-27`+`2026-05-28`) + Zahlen/Struktur (`CORRIGENDUM_2026-05-30` → `CORRIGENDUM_2026-10-14`) |
+| `manuscript/MANUSCRIPT_DRAFT_v0.1*` | ⚠️ Submitted-Snapshot — nur mit Corrigenda zitieren: Formel (`CORRIGENDUM_2026-04-27`+`2026-05-28`) + Zahlen/Struktur (`CORRIGENDUM_2026-05-30` → `CORRIGENDUM_2026-10-14` → `CORRIGENDUM_2026-12-12`) |
 | `manuscript/MANUSCRIPT_CONSOLIDATED_v0.2.md` | 🛠️ Konsolidierter Entwurf (2026-12-12, nicht eingereicht): Headline-Werte nach STATUS v2.3, Formel SEC-J STANDARD; Tabellen 1/2 und Agentic-Zahlen als Legacy-Snapshot markiert |
 | `canon/en/CORRIGENDUM_2026-05-30.md` | ✅ gültig für v0.1 → v1.5 (n/Domänen/SEC-J-Ø); CO₂-Zahlen fortgeschrieben durch 2026-10-14 |
-| `canon/en/CORRIGENDUM_2026-10-14.md` | ✅ CURRENT — v1.5 → v2.3: D18-Drift-Resolution (−58,6 → −57,05; netto −43,2 → −42,2), GWP100 AR6, all-GHG-Werte |
+| `canon/en/CORRIGENDUM_2026-12-12.md` | ✅ CURRENT — Baseline 55 → 57,7 Gt (nur Prozentwerte; Schicht 1 = 98,9 %, Gesamtpotenzial 148,3 %) |
+| `canon/en/CORRIGENDUM_2026-10-14.md` | ✅ gültig für Werte; Prozentwerte durch 2026-12-12 fortgeschrieben; v1.5 → v2.3: D18-Drift-Resolution (−58,6 → −57,05; netto −43,2 → −42,2), GWP100 AR6, all-GHG-Werte |
 | `manuscript/JOURNAL_SUBMISSION_PACKAGE.md` | ⚠️ Ziel-Journal revidiert (Nature → ESG) |
 | `manuscript/RESPONSE_TO_REVIEWERS_PREP.md` | 🛠️ INTERN — Vorbereitungs-Doku (nicht Teil der Einreichung); konsolidiert wahrscheinliche Reviewer-Einwände + Antworten |
 
