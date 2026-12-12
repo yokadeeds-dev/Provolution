@@ -31,7 +31,7 @@ Current climate mitigation strategies suffer from fragmentation, inconsistency, 
 
 ### 1.1 The Problem: Fragmented Climate Action
 
-The global climate challenge is characterized by urgency, complexity, and coordination failure. As of 2025, global CO₂-equivalent emissions stand at approximately 55 Gt/year [1], while current nationally determined contributions (NDCs) under the Paris Agreement [5] are projected to result in approximately 2.5–2.9°C of warming by 2100 — well above the 1.5°C threshold at which major Earth system tipping points are activated [3,4].
+The global climate challenge is characterized by urgency, complexity, and coordination failure. As of 2025, global CO₂-equivalent emissions stand at approximately 55 Gt/year [1], while current nationally determined contributions (NDCs) under the Paris Agreement [5] are projected by UNEP to result in approximately 2.3–2.5°C of warming over this century if fully implemented, and up to 2.8°C under current policies [14] — well above the 1.5°C threshold at which major Earth system tipping points are activated [3,4].
 
 The dominant characteristic of current climate action is fragmentation. Thousands of individual policies, technologies, and initiatives operate in parallel without a shared verification standard, without systematic cross-domain coordination, and without a unified framework for evaluating trade-offs under resource constraints. The result is allocation inefficiency: resources flow to politically salient or commercially attractive measures rather than to those with the highest verifiable impact per resource unit.
 
@@ -577,7 +577,9 @@ Climate transformation from this perspective is not primarily a technological pr
 
 13. Lazard. *Lazard's Levelized Cost of Energy Analysis — Version 16.0* (Lazard, 2023). https://www.lazard.com/research-insights/2023-levelized-cost-of-energyplus/
 
-*Sector-specific references [13] and additional per-application citations are provided in Supplementary Material (Band 4 Application Documentation).*
+14. UNEP. *Emissions Gap Report 2025: Off Target — Continued Collective Inaction Puts Global Temperature Goal at Risk* (United Nations Environment Programme, 2025). https://wedocs.unep.org/handle/20.500.11822/48854
+
+*Sector-specific references and additional per-application citations are provided in Supplementary Material (Band 4 Application Documentation).*
 
 ---
 
