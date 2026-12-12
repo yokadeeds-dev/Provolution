@@ -2,7 +2,7 @@
 
 **Version:** 1.0 (Entwurf zur Vorab-Registrierung) · **Datum:** 2026-10-14 · **Status:** ⏳ geplant, noch keine Datenerhebung
 **Entscheidung:** [`canon/decisions/DEC_2026-10-14_secj_independent_test.md`](../../canon/decisions/DEC_2026-10-14_secj_independent_test.md)
-**Dateien:** `build_case_packets.py` (Fallauswahl + Fallmappen) · `case_packets/` · `RUBRIC.md` · `score_sheet_template.csv` · `analyze.py` · `author_scores.csv` (versiegelt bis zur Auswertung) · `RECRUITMENT_TEMPLATE.md`
+**Dateien:** `build_case_packets.py` (Fallauswahl + Fallmappen) · `case_packets/` · `RUBRIC.md` · `score_sheet_template.csv` · `analyze.py` · `author_scores.csv` (versiegelt bis zur Auswertung; Hinweis 2026-12-12: die Werte stammen aus `canon/data/impact_master.yaml` und sind im öffentlichen Repo einsehbar, die Verblindung gilt daher nur für die Rater-Unterlagen, nicht für die Autoren-Werte) · `RECRUITMENT_TEMPLATE.md`
 
 > **Note for external readers (EN):** Pre-registration draft for an independent inter-rater test of the SEC-J scores. External raters score 12 blinded lever descriptions with an anchored rubric; reliability (Krippendorff's α, ICC) and agreement with the authors' scores (MAE) are evaluated by a pre-specified script with pre-specified decision thresholds. No data have been collected yet.
 

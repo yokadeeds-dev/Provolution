@@ -6,7 +6,7 @@
 
 ## Befunde bei der Planung
 
-1. **Die SEC-J-Scores sind Experten-Urteile, keine Formel-Ergebnisse.** Band 5 definiert C binär (0/1) und S, E, J als Formeln, die Daten enthalten aber abgestufte Werte (z. B. C = 0,82). Für einen Test durch Dritte war deshalb zuerst eine **Bewertungsskala mit festen Ankerpunkten** nötig (`RUBRIC.md`).
+1. **Die SEC-J-Scores sind Experten-Urteile, keine Formel-Ergebnisse.** Band 5 definierte C ursprünglich binär (0/1) und S, E, J als Formeln, die Daten enthalten aber abgestufte Werte (z. B. C = 0,82). *(Nachtrag 2026-12-12: Band 5 §2.1 führt C seitdem als abgestuftes Experten-Urteil in [0, 1], siehe LIMITATIONS #6.)* Für einen Test durch Dritte war deshalb zuerst eine **Bewertungsskala mit festen Ankerpunkten** nötig (`RUBRIC.md`).
 2. **Eingeschränkte Spannweite.** Die 12 Testfälle haben Autoren-SEC-J von 0,85 bis 0,93 (SD 0,024). Eine Simulation zeigt: Krippendorff-α fällt dann selbst bei fast perfekter Reproduktion niedrig aus (σ = 0,08 → α = 0,31 bei MAE 0,016). Die Entscheidungsregel stützt sich deshalb auf absolute Übereinstimmung und Streuung, α wird nur bei ausreichender Spannweite gewertet.
 3. **Die illustrativen Fälle taugen nicht als Anker:** Ihr Ausgang ist bekannt, eine Verblindung damit unmöglich, und es sind keine Klima-Fälle.
 4. **Verblindung über den Versand, nicht über das Repo:** Das Repo ist öffentlich und enthält die Autoren-Scores. Die Bewerter:innen erhalten nur das Fallmappen-Paket.
