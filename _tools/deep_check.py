@@ -6,8 +6,8 @@ print("="*70)
 print("DEEP CONSISTENCY CHECKS")
 print("="*70 + "\n")
 
-co2 = yaml.safe_load(open("20_CANON/data/co2_master.yaml", encoding='utf-8'))
-impact = yaml.safe_load(open("20_CANON/data/impact_master.yaml", encoding='utf-8'))
+co2 = yaml.safe_load(open("canon/data/co2_master.yaml", encoding='utf-8'))
+impact = yaml.safe_load(open("canon/data/impact_master.yaml", encoding='utf-8'))
 
 issues = []
 

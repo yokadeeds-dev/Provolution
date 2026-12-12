@@ -101,7 +101,7 @@ Das Manuskript wurde bei **Earth System Governance** (Elsevier) als Solo-Submiss
 
 ## Studien
 
-- GEM-Audits (PS 3.0 vs PSU 1.1, Reliability-Untersuchung): [`studies/GEM_AUDITS_2026-04-21/`](studies/GEM_AUDITS_2026-04-21/)
+- GEM-Audits (PS 3.0 vs PSU 1.1, Divergenz-Analyse zweier Prüf-Versionen; keine Reliabilitätsaussage): [`studies/GEM_AUDITS_2026-04-21/`](studies/GEM_AUDITS_2026-04-21/)
 
 ---
 

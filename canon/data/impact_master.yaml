@@ -229,7 +229,7 @@ ghg_accounting:
 # TEIL 1.5: COMMUNITY INTEGRATIONS (außerhalb A-J Hebel-Domains)
 # ============================================================================
 # Eigene strukturelle Schicht parallel zu A-J Domains
-# Variant C laut PHASE_6D_PLAN.md + 99_META/CODE_HANDOFF_2026-05-08.md
+# Variant C (historisch: PHASE_6D_PLAN.md + 99_META/CODE_HANDOFF_2026-05-08.md, nicht mehr im Repo)
 # Quelle: canon/de/04_Band4_Community_Integrations.md
 
 community_integrations:

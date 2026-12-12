@@ -48,6 +48,9 @@ PLACEHOLDERS = {
     '{{CO2_DOMAIN_F}}': ('co2', 'domains.F_technology.total'),
     '{{CO2_DOMAIN_G}}': ('co2', 'domains.G_monitoring.total'),
     '{{CO2_DOMAIN_H}}': ('co2', 'domains.H_meta.total'),
+    '{{CO2_DOMAIN_I}}': ('co2', 'domains.I_mobilitaet.total'),
+    '{{CO2_DOMAIN_J}}': ('co2', 'domains.J_konstruktion.total'),
+    '{{CO2_DOMAIN_K}}': ('co2', 'domains.K_marine.total'),
     
     # Einzelanwendungen
     '{{CO2_B07}}': ('co2', 'domains.B_production.apps.B07_kreislaufwirtschaft'),

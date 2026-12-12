@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# LEGACY (PTc 2026-12-12): Pfade auf canon/ umgestellt, aber 03_PILOTEN u. a. existieren nicht mehr. Maßgeblich ist _tools/spec_consistency_audit.py.
 """
 Vollständigkeitsprüfung Provolution Multi-Impact Framework
 Prüft: Konsistenz, Vollständigkeit, Referenz-Integrität, Peer-Review-Readiness
@@ -12,8 +13,8 @@ def check_yaml_consistency():
     """Prüft co2_master.yaml und impact_master.yaml auf Konsistenz"""
     issues = []
     
-    co2_file = Path("20_CANON/data/co2_master.yaml")
-    impact_file = Path("20_CANON/data/impact_master.yaml")
+    co2_file = Path("canon/data/co2_master.yaml")
+    impact_file = Path("canon/data/impact_master.yaml")
     
     # Lade beide Files
     with open(co2_file, 'r', encoding='utf-8') as f:
@@ -50,7 +51,7 @@ def check_schema_completeness():
     """Prüft ob PROJECT_IMPACT_SCHEMA alle erforderlichen Felder hat"""
     issues = []
     
-    schema_file = Path("20_CANON/templates/PROJECT_IMPACT_SCHEMA.json")
+    schema_file = Path("canon/templates/PROJECT_IMPACT_SCHEMA.json")
     with open(schema_file, 'r', encoding='utf-8') as f:
         schema = json.load(f)
     
@@ -103,7 +104,7 @@ def check_documentation_links():
     issues = []
     
     # Prüfe ob METHODOLOGY in Band 3 erwähnt wird
-    band3_integration = Path("20_CANON/docs/BAND3_INTEGRATION_MULTI_IMPACT.md")
+    band3_integration = Path("canon/docs/BAND3_INTEGRATION_MULTI_IMPACT.md")
     
     if band3_integration.exists():
         with open(band3_integration, 'r', encoding='utf-8') as f:

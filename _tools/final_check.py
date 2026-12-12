@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# LEGACY (PTc 2026-12-12): Pfade auf canon/ umgestellt, aber 03_PILOTEN u. a. existieren nicht mehr. Maßgeblich ist _tools/spec_consistency_audit.py.
 """Finale Konsistenz-Pruefung vor Peer-Review"""
 import yaml, json
 from pathlib import Path
@@ -13,7 +14,7 @@ print("="*70 + "\n")
 print("[1] Cross-Reference Checks...")
 
 # H01 in impact_master erwähnt?
-impact = yaml.safe_load(open("20_CANON/data/impact_master.yaml", encoding='utf-8'))
+impact = yaml.safe_load(open("canon/data/impact_master.yaml", encoding='utf-8'))
 h01_mentioned = False
 for section in str(impact).lower().split():
     if 'h01' in section or 'hanf' in section or 'hemp' in section:
@@ -28,7 +29,7 @@ else:
 # 2. Alle Bände referenzieren neue Methodik?
 print("\n[2] Band-Integration Checks...")
 
-band3_files = list(Path("06_CANON").glob("*Band3*.md"))
+band3_files = list(Path("canon/de").glob("*Band3*.md"))
 if band3_files:
     band3 = open(band3_files[0], encoding='utf-8').read()
     if 'METHODOLOGY' not in band3 and 'Methodik' not in band3:
@@ -69,7 +70,7 @@ for link, name in critical_links:
 # 5. Figures vorhanden und referenziert?
 print("\n[5] Figures Check...")
 
-figures_dir = Path("20_CANON/docs/figures")
+figures_dir = Path("canon/docs/figures")
 if not figures_dir.exists():
     issues.append("ERROR: figures/ Verzeichnis fehlt")
 else:
@@ -77,7 +78,7 @@ else:
     print(f"  OK: {len(figures)} Figuren gefunden")
     
     # Werden sie irgendwo referenziert?
-    all_docs = list(Path("20_CANON/docs").glob("*.md"))
+    all_docs = list(Path("canon/docs").glob("*.md"))
     referenced = False
     for doc in all_docs:
         if 'systemgrenzen' in open(doc, encoding='utf-8').read().lower():
@@ -102,7 +103,7 @@ else:
 # 7. Alle JSONs valide?
 print("\n[7] JSON Validation...")
 
-json_files = list(Path("20_CANON/templates").glob("*.json"))
+json_files = list(Path("canon/templates").glob("*.json"))
 for jf in json_files:
     try:
         json.load(open(jf, encoding='utf-8'))
@@ -113,7 +114,7 @@ for jf in json_files:
 # 8. YAMLs valide?
 print("\n[8] YAML Validation...")
 
-yaml_files = list(Path("20_CANON/data").glob("*.yaml"))
+yaml_files = list(Path("canon/data").glob("*.yaml"))
 for yf in yaml_files:
     try:
         yaml.safe_load(open(yf, encoding='utf-8'))
@@ -125,7 +126,7 @@ for yf in yaml_files:
 print("\n[9] TODO/FIXME Check...")
 
 todos_found = []
-for md_file in Path("20_CANON").rglob("*.md"):
+for md_file in Path("canon").rglob("*.md"):
     content = open(md_file, encoding='utf-8').read().upper()
     if 'TODO' in content or 'FIXME' in content or 'XXX' in content:
         todos_found.append(md_file.name)

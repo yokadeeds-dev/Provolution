@@ -641,7 +641,7 @@ def check_input_sensitivity(repo: Path, co2) -> int:
 SECJ_LEAK = re.compile(r"SEC-|NACHWEIS|AGENTIC|\bS:\s*0[.,]\d|\bJ:\s*0[.,]\d|Score|✅|PS-U|Probatio|\bPR #", re.I)
 
 
-def check_secj_test_packets(repo: Path) -> int:
+def check_secj_test_packets(repo: Path, imp=None) -> int:
     banner("CHECK 13: SEC-J-Unabhängigkeitstest — Fallmappen verblindet")
     import csv
     issues = 0
@@ -657,12 +657,25 @@ def check_secj_test_packets(repo: Path) -> int:
         if m:
             issues += _fail(f"{d.name}/case_packets/{pth.name}: Autoren-Bewertung sichtbar („{m.group(0)}“)")
     with open(d / "author_scores.csv", encoding="utf-8") as f:
-        sealed = {r["code"] for r in csv.DictReader(f)}
+        author_rows = list(csv.DictReader(f))
+    sealed = {r["code"] for r in author_rows}
+    # Wertabgleich (PTc 2026-12-12, L3): versiegelte Autoren-Scores = impact_master.yaml
+    if imp is not None:
+        ref = imp["sec_j_scores"]["individual_calculated"]
+        for r in author_rows:
+            e = ref.get(r["hebel"])
+            if e is None:
+                issues += _fail(f"{d.name}/author_scores.csv {r['code']}: Hebel {r['hebel']} nicht in sec_j_scores.individual_calculated")
+                continue
+            for k in ("s", "e", "c", "j", "sec_j"):
+                if not _close(float(r[k]), e[k], 0.005):
+                    issues += _fail(f"{d.name}/author_scores.csv {r['code']} {r['hebel']}.{k} {r[k]} ≠ impact_master {e[k]}"
+                                    " (nach Einfrieren: Versions-Update dokumentieren, nicht stillschweigend ändern)")
     test_codes = {p.stem for p in packets if p.stem.startswith("F")}
     if sealed != test_codes:
         issues += _fail(f"{d.name}: Testfälle {sorted(test_codes)} ≠ versiegelte Autoren-Scores {sorted(sealed)}")
     if issues == 0:
-        print(f"  ✅ {d.name}: {len(packets)} Fallmappen ohne Autoren-Bewertungen; {len(sealed)} Testfälle versiegelt")
+        print(f"  ✅ {d.name}: {len(packets)} Fallmappen ohne Autoren-Bewertungen; {len(sealed)} Testfälle versiegelt; Scores = impact_master")
     return issues
 
 
@@ -691,7 +704,7 @@ def main() -> int:
     total += check_sources(REPO_ROOT, co2, imp)
     total += check_overlap_matrix(co2, imp, _load_overlap(REPO_ROOT))
     total += check_input_sensitivity(REPO_ROOT, co2)
-    total += check_secj_test_packets(REPO_ROOT)
+    total += check_secj_test_packets(REPO_ROOT, imp)
 
     if ci:
         if advisory:

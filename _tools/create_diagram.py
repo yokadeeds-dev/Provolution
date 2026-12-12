@@ -76,5 +76,5 @@ ax.text(5, 0.5, 'Standards: GHG Protocol Corporate Standard, ISO 14064-1, IPCC A
         ha='center', fontsize=8, style='italic', color='#555')
 
 plt.tight_layout()
-plt.savefig('20_CANON/docs/figures/systemgrenzen_provolution.png', dpi=300, bbox_inches='tight')
-print("OK: Systemgrenzen-Diagramm erstellt: 20_CANON/docs/figures/systemgrenzen_provolution.png")
+plt.savefig('canon/docs/figures/systemgrenzen_provolution.png', dpi=300, bbox_inches='tight')
+print("OK: Systemgrenzen-Diagramm erstellt: canon/docs/figures/systemgrenzen_provolution.png")
