@@ -1,6 +1,6 @@
 # Provolution — Autoritativer Status & Werte-Glossar
 
-**Stand:** 2026-10-14 (v2.3: Datenhygiene + D18-Drift-Resolution) · **Charakter:** eingefrorener Status-Snapshot (living document)
+**Stand:** 2026-12-12 (v2.3 + Baseline-Entscheidung 57,7 Gt; Werte-YAMLs co2 v1.8 / impact v2.11) · **Charakter:** eingefrorener Status-Snapshot (living document)
 **Zweck:** Eine einzige autoritative Quelle dafür, *welche* Methode, *welche* Kennzahlen und *welche* Dokumente aktuell gültig sind — und welche historisch/überholt sind.
 
 > **Note for external readers (EN):** This file is the single authoritative status snapshot. Headline totals appearing elsewhere in this repository may be historical. Whenever a number conflicts, **this file and the CANON data files (`canon/data/*.yaml`) take precedence.** All mitigation totals are *screened technical/systemic potential under stated assumptions* — **not forecasts** and **not immediately realizable annual reductions.**
@@ -33,7 +33,7 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 
 | Wert | Bedeutung | Status | Quelle |
 |---:|---|---|---|
-| **−57,05 Gt/a** | CO₂-Schicht 1 (direkt, „reduktion_hart“), gescreentes Brutto-Potenzial vor Rebound | ✅ **CURRENT** (v1.7, 2026-10-14) | `canon/data/co2_master.yaml` v1.7 `gesamt.reduktion_hart` |
+| **−57,05 Gt/a** | CO₂-Schicht 1 (direkt, „reduktion_hart“), gescreentes Brutto-Potenzial vor Rebound | ✅ **CURRENT** (v1.8, 2026-12-12; Wert seit v1.7 unverändert) | `canon/data/co2_master.yaml` v1.8 `gesamt.reduktion_hart` |
 | **−85,55 Gt/a** | CO₂-Gesamtpotenzial (hart −57,05 + weich/vermieden −28,5) | ✅ **CURRENT** | co2_master.yaml `gesamt.total_potenzial` |
 | **0,989 (98,9 %)** | Anteil von Schicht 1 an der globalen Baseline (57,7 Gt CO₂eq, 2024, UNEP EGR 2025); das Gesamtpotenzial (−85,55) entspricht 148 %. Potenzial, keine Prognose. Seit 2026-12-12 (vorher 1,037 bei 55 Gt, ohne Quelle; `DEC_2026-12-12_baseline_global_emissions`) | ✅ **CURRENT** | co2_master.yaml `gesamt.anteil_global_emissions` |
 | **−42,2 Gt/a** | Realistischer **CO₂-Netto-Erwartungswert** (Monte-Carlo Szenario B, Median) [90 %-KI −51,6…−33,8] | ✅ **CURRENT** (realistische Lesart) | `studies/CO2_BILANZ_2026-05-28/monte_carlo.py` |
@@ -82,9 +82,9 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 
 | Dokument | Status |
 |---|---|
-| `canon/data/co2_master.yaml` v1.7 | ✅ CURRENT — CO₂-SSoT (v1.7 = D18-Drift-Resolution, −58,6 → −57,05) |
+| `canon/data/co2_master.yaml` v1.8 | ✅ CURRENT — CO₂-SSoT (v1.7 = D18-Drift-Resolution, −58,6 → −57,05; v1.8 = Baseline 57,7 Gt) |
 | `canon/data/overlap_matrix.yaml` v1.1 | ✅ CURRENT — maschinenlesbare Doppelzählungs-Bereinigung (Hebel-Gruppen B/C/D + CO₂eq-↔-Gas-Schicht); geprüft durch Check 11 |
-| `canon/data/impact_master.yaml` v2.10 | ✅ CURRENT — Multi-Impact-SSoT (inkl. SEC-J-Scores); v2.7: GWP100 auf IPCC AR6 korrigiert (CH₄ −7,38 · N₂O −5,77 Gt CO₂eq/a) |
+| `canon/data/impact_master.yaml` v2.11 | ✅ CURRENT — Multi-Impact-SSoT (inkl. SEC-J-Scores); v2.7: GWP100 auf IPCC AR6 korrigiert (CH₄ −7,38 · N₂O −5,77 Gt CO₂eq/a) |
 | `canon/de/04_Band4_Anwendungen_v4.2.md` | ✅ CURRENT — Anwendungs-Kanon |
 | `canon/de/HEBEL_KATALOG_v1.0.md` (v1.10) | ✅ CURRENT — Hebel-Index |
 | `canon/de/06_framework_extensions_v2.0_SECJ.md` | ✅ CURRENT — autoritative SEC-J-Spec |
@@ -113,8 +113,8 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 
 ## 6. Drift-Kontrolle
 
-- **Probatio Consistentia v0.2** (`_tools/spec_consistency_audit.py`) prüft Cross-File-Konsistenz (SEC-J-Formel-Varianten, reduktion_hart-Sync, DEPRECATED-Marker, Band 4 ↔ YAML) und seit 2026-10-14 YAML-geparst: CO₂-Aggregate, abgeleitete Zähler, co2 ↔ impact-Sync, GWP100 = IPCC AR6, SEC-J-Formel/Veto/Warnschwelle, Quellpfade + SHA-256.
-- **CI:** `.github/workflows/data-consistency.yml` führt `spec_consistency_audit.py --ci` bei jedem Push auf `main` und jedem PR aus. Blockierend sind die deterministischen Daten-Checks (2, 5–10); die heuristischen Checks 1/3/4 erscheinen nur als Hinweis.
+- **Probatio Consistentia v0.5** (13 Checks) (`_tools/spec_consistency_audit.py`) prüft Cross-File-Konsistenz (SEC-J-Formel-Varianten, reduktion_hart-Sync, DEPRECATED-Marker, Band 4 ↔ YAML) und seit 2026-10-14 YAML-geparst: CO₂-Aggregate, abgeleitete Zähler, co2 ↔ impact-Sync, GWP100 = IPCC AR6, SEC-J-Formel/Veto/Warnschwelle, Quellpfade + SHA-256.
+- **CI:** `.github/workflows/data-consistency.yml` führt `spec_consistency_audit.py --ci` bei jedem Push auf `main` und jedem PR aus. Blockierend sind die deterministischen Daten-Checks (2, 5–13); die heuristischen Checks 1/3/4 erscheinen nur als Hinweis.
 - Diese STATUS-Datei ist bei jeder Headline-Wert- oder Methoden-Änderung **mit-zupflegen** (Anti-Drift-Konvention).
 
 ---

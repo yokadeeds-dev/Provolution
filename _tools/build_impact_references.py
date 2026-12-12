@@ -328,6 +328,11 @@ def main():
         print()
     
     if validate_only:
+        # Warnungen (⚠️) und Fehler (❌) lassen den CI-Schritt scheitern (PTc 2026-12-12, L1).
+        problems = [l for l in validation_logs if l.lstrip().startswith(("⚠", "❌"))]
+        if problems:
+            print(f"❌ Validierung fehlgeschlagen: {len(problems)} Warnung(en)/Fehler.")
+            sys.exit(1)
         print("✅ Validierung abgeschlossen.")
         return
 

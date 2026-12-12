@@ -602,6 +602,15 @@ def check_overlap_matrix(co2, imp, ovl) -> int:
             issues += _fail("monte_carlo_net.B_ci90 ≠ CSV p5/p95")
         if imp["energy_system"]["rebound_effects"].get("ghg_total_rebound") != mcn["B_median"]:
             issues += _fail("rebound_effects.ghg_total_rebound ≠ monte_carlo_net.B_median")
+        # Teil 4: CO₂-Monte-Carlo-Mediane (Szenario B und S) = percentiles.csv (PTc 2026-12-12, L2)
+        import csv as _csv
+        pct_path = (REPO_ROOT / mcn["source"]).parent / "percentiles.csv"
+        with open(pct_path, encoding="utf-8") as f:
+            pct = {r["scenario"][0]: float(r["p50_median"]) for r in _csv.DictReader(f)}
+        rep = imp["energy_system"]["rebound_effects"]["reporting"]
+        for key, sc in (("nach_rebound_median_B", "B"), ("nach_rebound_median_S", "S")):
+            if not _close(rep.get(key), pct[sc], 0.05):
+                issues += _fail(f"rebound_effects.reporting.{key} {rep.get(key)} ≠ percentiles.csv {pct[sc]}")
     if issues == 0:
         print(f"  ✅ Gruppen B/C/D arithmetisch konsistent; Gas-Overlap {tot:.1f} Gt "
               f"(belegt {belegt:.1f}); all-GHG {naive + tot:.2f}"

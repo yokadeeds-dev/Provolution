@@ -278,7 +278,7 @@ def figure4():
     ax.axvline(CLIMATE_POS, color="#0072B2", lw=1.6, ls=":")
     ax.text(NET_ZERO, 1.01, f"net-zero\n(−{GLOBAL_EMISSIONS:.1f} Gt)", color="#E31A1C",
             ha="center", va="bottom", fontsize=8.5, fontweight="bold")
-    ax.text(CLIMATE_POS, 1.01, "climate-positive\n(−33 Gt)", color="#0072B2",
+    ax.text(CLIMATE_POS, 1.01, f"climate-positive\n(−{-CLIMATE_POS:.1f} Gt)", color="#0072B2",
             ha="center", va="bottom", fontsize=8.5, fontweight="bold")
     tbl = "P(target reached)     clim-pos.   net-zero\n" + "─" * 44 + "\n"
     for sname, pc, pz in rows:
