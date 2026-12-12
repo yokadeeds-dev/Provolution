@@ -246,7 +246,7 @@ The failed case study requirement is a deliberate methodological choice: it forc
 
 ### 4.2 Domain Classification
 
-The 40 canonical applications are organized into 10 functional domains:
+The table lists the 40 applications of domains A–J. Domain K (Marine & Coastal) and the community integrations bring the canonical set to 49 levers across 11 domains (see §4.3):
 
 | Domain | Label | Applications | Primary Function |
 |--------|-------|-------------|-----------------|

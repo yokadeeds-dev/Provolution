@@ -9,13 +9,15 @@
 # mit quantifizierten Werten.
 
 meta:
-  version: "2.10"
-  last_updated: "2026-10-14"
+  version: "2.11"
+  last_updated: "2026-12-12"
   description: "Zentrale Impact-Datenbank aller Provolution-Hebel + Community-Integrations"
   source: "Band 5, Kapitel 5.5 + ProjectImpactSchema v0.1"
   schema_version: "0.1"
 
   changelog:
+    v2_11_2026-12-12:
+      - "Baseline-Entscheidung (DEC_2026-12-12_baseline_global_emissions, Option A): globale Emissionen 55 → 57,7 Gt (UNEP 2024); Sync mit co2_master v1.8 — anteil 1.037 → 0.989; Monte-Carlo-Mediane unverändert (CO2 B -42.2, S -14.3). Neuer Audit-Check 11 Teil 4 prüft die CO₂-Mediane gegen percentiles.csv."
     v2_10_2026-10-14:
       - "D18-Drift-Resolution (DEC_2026-10-14_d18_band4_canonical, User-Entscheidung A): Sync mit co2_master v1.7 — reduktion_hart -58.6 → -57.05, total_potenzial -87.1 → -85.55, anteil 1.065 → 1.037, D_food_land -9.7 → -8.15"
       - "ghg_total: co2 -57.05; naive Summe -70.90; CH4-D-Overlap mit D18 entfällt (overlap_matrix v1.1) → total -68.90 (= total_evidence_only, keine Annahme mehr); Spanne -57.05 … -70.90"

@@ -259,7 +259,7 @@ def figure4_exceedance():
     ax.axvline(CLIMATE_POS, color="#0072B2", lw=1.6, ls=":")
     ax.text(NET_ZERO, 1.01, f"Net-Zero\n(−{GLOBAL_EMISSIONS:.1f} Gt)", color="#E31A1C",
             ha="center", va="bottom", fontsize=8.5, fontweight="bold")
-    ax.text(CLIMATE_POS, 1.01, "Klima-positiv\n(−33 Gt)", color="#0072B2",
+    ax.text(CLIMATE_POS, 1.01, f"Klima-positiv\n(−{-CLIMATE_POS:.1f} Gt)", color="#0072B2",
             ha="center", va="bottom", fontsize=8.5, fontweight="bold")
 
     # Wahrscheinlichkeits-Tabelle im Plot

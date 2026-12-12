@@ -62,7 +62,7 @@ large share of the direct reduction.
 
 Empirical cumulative distribution functions P(X ≤ x) of the net budget by
 scenario. Thresholds mark net-zero (−57.7 Gt, red dashed) and the climate-positive
-path (−33 Gt = 60% baseline, blue dotted). The embedded table reports the
+path (−34.6 Gt = 60% of the 57.7 Gt baseline, blue dotted). The embedded table reports the
 target-attainment probabilities:
 
 | Scenario | P(climate-positive) | P(net-zero) |

@@ -65,7 +65,7 @@ direkten Reduktion zunichtemacht.
 
 Empirische kumulierte Verteilungsfunktionen P(X ≤ x) der Netto-Bilanz je
 Szenario. Die Schwellen markieren Net-Zero (−57,7 Gt, rot gestrichelt) und den
-Klima-positiv-Pfad (−33 Gt = 60 % Baseline, blau gepunktet). Die eingebettete
+Klima-positiv-Pfad (−34,6 Gt = 60 % der Baseline von 57,7 Gt, blau gepunktet). Die eingebettete
 Tabelle gibt die Zielerreichungs-Wahrscheinlichkeiten an:
 
 | Szenario | P(klima-positiv) | P(Net-Zero) |

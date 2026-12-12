@@ -1,4 +1,4 @@
-# DEC 2026-12-12: Globale Emissions-Baseline (55 Gt) — ENTWURF, nicht entschieden
+# DEC 2026-12-12: Globale Emissions-Baseline (57,7 Gt) — ENTSCHIEDEN (Option A)
 
 **Status:** ENTSCHIEDEN 2026-12-12: **Option A** (Yoka: „A“). Umsetzung im selben Tag, siehe Abschnitt „Umsetzung“. Die Außenwirkung (Headline „über 100 % der globalen Emissionen“) ändert sich damit: Schicht 1 = 98,9 %, Gesamtpotenzial = 148 %.
 
