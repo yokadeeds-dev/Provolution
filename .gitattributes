@@ -1,0 +1,2 @@
+# Persoenliches Werkzeug, kein Teil des Rahmenwerks: nicht in Release-Archive (git archive, GitHub-Zipball)
+/_viva export-ignore

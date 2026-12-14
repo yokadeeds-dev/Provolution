@@ -1,0 +1,22 @@
+{
+  "nina_ars": "059150000000",
+  "quellen": [
+    { "kurz": "ts_start", "name": "Tagesschau", "art": "feed", "bereich": "Welt und Deutschland", "url": "https://www.tagesschau.de/index~rss2.xml" },
+    { "kurz": "ts_alle", "name": "Tagesschau", "art": "feed", "bereich": "Welt und Deutschland", "url": "https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml" },
+    { "kurz": "ts_wissen", "name": "Tagesschau Wissen", "art": "feed", "bereich": "Welt und Deutschland", "url": "https://www.tagesschau.de/wissen/index~rss2.xml" },
+    { "kurz": "ts_wirtschaft", "name": "Tagesschau Wirtschaft", "art": "feed", "bereich": "Welt und Deutschland", "url": "https://www.tagesschau.de/wirtschaft/index~rss2.xml" },
+    { "kurz": "wdr_start", "name": "WDR", "art": "feed", "bereich": "NRW", "url": "https://www1.wdr.de/uebersicht-100.feed" },
+    { "kurz": "wdr_nachr", "name": "WDR Nachrichten", "art": "feed", "bereich": "NRW", "url": "https://www1.wdr.de/nachrichten/uebersicht-nachrichten-100.feed" },
+    { "kurz": "wdr_westf", "name": "WDR Westfalen-Lippe", "art": "feed", "bereich": "Region", "url": "https://www1.wdr.de/nachrichten/westfalen-lippe/uebersicht-westfalen-lippe-100.feed" },
+    { "kurz": "wdr_ruhr", "name": "WDR Ruhrgebiet", "art": "feed", "bereich": "Region", "url": "https://www1.wdr.de/nachrichten/ruhrgebiet/uebersicht-ruhrgebiet-100.feed" },
+    { "kurz": "wdr_hamm", "name": "WDR Hamm", "art": "feed", "bereich": "Hamm", "url": "https://www1.wdr.de/nrw/ruhrgebiet/hamm/uebersicht-hamm-100.feed" },
+    { "kurz": "wa_hamm", "name": "WA", "art": "feed", "bereich": "Hamm", "url": "https://www.wa.de/hamm/rssfeed.rdf", "hinweis": "Artikel verlangt Registrierung" },
+    { "kurz": "lippewelle", "name": "Radio Lippewelle", "art": "lippewelle", "bereich": "Hamm", "url": "https://www.lippewelle.de/nachrichten" },
+    { "kurz": "squirrel", "name": "Squirrel News", "art": "squirrel", "bereich": "Sammlung", "url": "https://squirrel-news.net/de/feed/" },
+    { "kurz": "goodnews", "name": "Good News", "art": "feed", "bereich": "Sammlung", "url": "https://goodnews.eu/feed/" },
+    { "kurz": "perspective", "name": "Perspective Daily", "art": "feed", "bereich": "Sammlung", "url": "https://perspective-daily.de/article/feed/rss/public/", "hinweis": "Mitgliedermodell" },
+    { "kurz": "wdr5_morgenecho", "name": "WDR 5 Morgenecho", "art": "audiothek", "bereich": "Hören", "id": "55477056" },
+    { "kurz": "wdr5_westblick", "name": "WDR 5 Westblick", "art": "audiothek", "bereich": "Hören", "id": "14091665" },
+    { "kurz": "wdr5_mittagsecho", "name": "WDR 5 Mittagsecho", "art": "audiothek", "bereich": "Hören", "id": "10395647" }
+  ]
+}
