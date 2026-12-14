@@ -19,3 +19,6 @@ build/
 
 .claude/
 manuscript/_blind_out/
+
+# Laufdaten des taeglichen Nachrichten-Abrufs (_viva/abruf.ps1): bleiben lokal
+_viva/zustand/
