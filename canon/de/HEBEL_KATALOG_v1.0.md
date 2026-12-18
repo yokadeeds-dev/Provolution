@@ -293,6 +293,10 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 
 ## Versions-History
 
+**v1.14 (2026-12-18, Querschnitts-Auflage Just Transition):**
+- Neue hebelübergreifende Auflage in `impact_master.yaml` v2.12 (`implementation_constraints.QUERSCHNITT_just_transition`) und Band 4 E21 Sektion 9 (DE und EN): vier Pflichtbausteine, sieben Sektoren, unabhängig vom J-Wert. Entscheidung: `canon/decisions/DEC_2026-12-18_just_transition_querschnitt.md`.
+- E21-Fallbeispiele mit Quellen versehen und entschärft; Job-Bilanz belegt (IEA 2022), 10x ROI gestrichen, Zielwert Wiederbeschäftigung über 60 % nach 18 Monaten. Hebel-Anzahl (49), CO₂-Werte und SEC-J-Werte unverändert.
+
 **v1.13 (2026-10-14, D18-Drift-Resolution):**
 - D18-Zeile: Tag `ernaehrung` → `urbane_landwirtschaft`, YAML-Wert −1.6 → −0.05 (band4-canonical); Drift-Item #4 ergänzt.
 - Aggregate: reduktion_hart −58.6 → −57.05; n_yaml_quantified 36 → 41 (abgeleitet). Hebel-Anzahl (49) unverändert.

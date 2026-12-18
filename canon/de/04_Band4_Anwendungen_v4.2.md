@@ -777,7 +777,7 @@ Systematische Integration erneuerbarer Energien (Solar, Wind, Wasser) in bestehe
 
 #### 4. RESSOURCEN
 - **Finanziell:** €2 Billionen Initial, €200 Mrd/Jahr laufend, Break-Even 8 Jahre
-- **Personal:** 10M FTE (Installation/Wartung), 100k FTE (Grid-Management); Just-Transition-Komponente: ~40 Mio neue Arbeitsplätze global vs. ~15 Mio Jobs in fossiler Industrie verloren (siehe E21)
+- **Personal:** 10M FTE (Installation/Wartung), 100k FTE (Grid-Management); Just-Transition-Komponente: ~40 Mio neue Arbeitsplätze global vs. rechnerisch ~15 Mio weniger in fossil geprägten Bereichen bis 2030 (IEA 2022; Herleitung siehe E21)
 - **Material:** 30 TW Solar/Wind, Smart-Meter, Grid-Upgrades; **Material-Bottleneck-Risiko:** Kupfer (~50 % Mehrbedarf), Lithium und Kobalt (Batterien), seltene Erden (Wind-Turbinen) — Recycling-Infrastruktur kritisch, Diversifikation via Natrium-Batterien / eisenbasierte Alternativen
 - **Zeit:** 10 Jahre Infrastruktur, 20 Jahre bis 80%
 - **Land-Nutzung:** ~0,5–1 % der globalen Landfläche (Solar/Wind), Doppelnutzung möglich (Agri-PV, Offshore-Wind); **Trade-off:** Konflikt mit Landwirtschaft / Naturschutz bei naiver Standortwahl, naturverträgliche Planung erforderlich
@@ -1502,18 +1502,18 @@ Systematische Mechanismen zur gerechten Verteilung von Klima-Lasten und -Nutzen.
 
 #### 2. SEC-NACHWEIS
 - **Sufficient:** Gerechtigkeits-Index +50% (40%→90%), Soziale-Akzeptanz +60%, W_min 30% ✅
-- **Efficient:** €100 Mrd Just-Transition-Fund vermeidet €1 Billion soziale Kosten, 10x ROI ✅
+- **Efficient:** Hypothese, nicht belegt: Ein Just-Transition-Fund (Szenario-Annahme €100 Mrd) vermeidet soziale Kosten, die ihn übersteigen. Ein Faktor ist nicht bestimmt.
 - **Consistent:** Kompatibel mit E20 (Partizipation), H30 (Finanzierung), alle Hebel ✅
 - **SEC-Score: 0.86** (S:0.85, E:0.90, C:0.83)
 
 #### 3. WIRKUNG
 - **Primär:** Gerechtigkeits-Index +50%, Soziale-Akzeptanz +60%, Widerstands-Kosten -70%
-- **Sekundär:** Just-Transition (Jobs protected), Loss-and-Damage kompensiert, Inequality -30%
-- **Globale Job-Bilanz Energie-Wende (IPCC AR6 / IEA Net-Zero-Roadmap):** ca. **+40 Mio neue Arbeitsplätze** (Solar/Wind-Installation, Wartung, Grid-Engineering) vs. ca. **−15 Mio Arbeitsplätze** in fossiler Energie-Industrie → **netto +25 Mio Jobs**, aber regional konzentrierte Verluste erfordern aktive Just-Transition-Programme (siehe C11 Cross-Ref)
-- **Indikatoren:** Just-Transition-Fund €100 Mrd, Loss-and-Damage €50 Mrd/Jahr, Gini -0.05
+- **Sekundär:** Just-Transition (Ziel: Beschäftigung gesichert), Loss-and-Damage kompensiert, Inequality -30%
+- **Globale Job-Bilanz Energie-Wende bis 2030 ([IEA World Energy Outlook 2022](https://www.iea.org/reports/world-energy-outlook-2022/an-updated-roadmap-to-net-zero-emissions-by-2050), Net-Zero-Szenario):** **+40 Mio neue Arbeitsplätze** in sauberen Energien; Energiesektor insgesamt von gut 65 auf 90 Mio, also **netto rund +25 Mio**. Daraus folgen rechnerisch **rund −15 Mio** in fossil geprägten Bereichen (eigene Ableitung; die IEA nennt dort nur −7 Mio für die fossile Energieversorgung). Regional konzentrierte Verluste erfordern aktive Just-Transition-Programme (siehe C11 Cross-Ref)
+- **Indikatoren:** Just-Transition-Fund €100 Mrd (Szenario-Annahme), Loss-and-Damage €50 Mrd/Jahr, Gini -0.05
 
 #### 4. RESSOURCEN
-- **Finanziell:** €100 Mrd Initial (Just-Transition), €50 Mrd/Jahr (Loss-and-Damage)
+- **Finanziell:** €100 Mrd Initial (Just-Transition, Szenario-Annahme), €50 Mrd/Jahr (Loss-and-Damage). Zum Vergleich: EU Just Transition Fund €19,3 Mrd für 2021–2027 ([EU-Kommission](https://commission.europa.eu/funding-tenders/find-funding/eu-funding-programmes/just-transition-fund_en)), deutsche Kohleregionen bis zu €40 Mrd bis 2038 ([Bundesregierung](https://www.bundesregierung.de/breg-de/aktuelles/kohleausstieg-1664496))
 - **Personal:** 50k FTE (Fund-Management, Community-Support)
 - **Material:** Transfer-Mechanismen, Compensation-Schemes
 - **Zeit:** 5 Jahre Fund-Setup, 10 Jahre bis Full-Impact
@@ -1524,9 +1524,9 @@ Systematische Mechanismen zur gerechten Verteilung von Klima-Lasten und -Nutzen.
 - **Global:** Paris Agreement Integration, 15 Jahre
 
 #### 6. FALLBEISPIELE
-**Erfolg - Germany Coal-Regions:** €40 Mrd Just-Transition-Fund (2019), Jobs protected
-**Erfolg - Scotland Just-Transition:** Oil-Workers Retraining für Offshore-Wind, 80% Erfolg
-**Fehler - USA Coal-Collapse:** Keine Just-Transition, Regionen verarmt, Backlash (Trump)
+**Teilweise belegt - Deutschland, Kohleregionen:** Bis zu €40 Mrd bis 2038 für Braunkohleregionen und Steinkohle-Standorte ([Bundesregierung](https://www.bundesregierung.de/breg-de/aktuelles/kohleausstieg-1664496)). Dazu Anpassungsgeld für Beschäftigte ab 58 Jahren, längstens fünf Jahre bis zur Rente ([§ 57 KVBG](https://www.gesetze-im-internet.de/kvbg/__57.html)). Die Quellen belegen Mittel und Anspruch, nicht die Zahl erhaltener Arbeitsplätze.
+**Gemischtes Ergebnis - Schottland, Oil and Gas Transition Training Fund (2016–2019):** 4.272 Geförderte; je nach Erhebung 68 % bzw. 89 % in Arbeit, davon rund die Hälfte weiter in Öl und Gas. Rücklauf der Nachbefragung nur 36 %; ein Anteil für Offshore-Wind ist nicht ausgewiesen ([WRI 2021](https://www.wri.org/snapshots/scotland-re-skilling-through-oil-and-gas-transition-training-fund)).
+**Fehler - USA, Kohleregionen der Appalachen:** Der Rückgang der Kohlebeschäftigung 2007–2017 ging mit weniger Bevölkerung, Beschäftigung und Einkommen und mit mehr Transferbezug einher ([Krause 2023, Belfer Center](https://www.belfercenter.org/publication/persistent-consequences-energy-transition-appalachias-coal-country)).
 
 #### 7. AGENTIC POTENZIAL
 
@@ -1546,6 +1546,34 @@ Community-Selbstbestimmung absolute Priorität. Kulturelle Sensitivität human-�
 - **Synergien:** E20 (Partizipation), H30 (Carbon-Pricing finanziert), alle Hebel (gerecht)
 - **CANON:** Band 4 (Justice-Kapitel), Band 5 (Verteilungs-Mechanismen)
 - **Archiv:** Chat 694ff4ba-5054 (Provolution Definition)
+
+#### 9. QUERSCHNITTS-AUFLAGE JUST TRANSITION
+
+**Geltung:** Für alle Hebel, deren Umsetzung in einem Sektor Arbeitsplätze abbaut, unabhängig vom J-Wert. Die Auflage ändert keinen Score und löst kein Veto aus. Sie beschreibt, was zur Umsetzung dazugehört.
+
+**Vier Pflichtbausteine:**
+1. **Umschulung mit Einkommenssicherung** während des gesamten Übergangs
+2. **Ersatzarbeitsplätze oder Standortbindung** in derselben Region
+3. **Mitsprache** der Belegschaften und der übrigen Betroffenen bei der Übergangsplanung
+4. **Reintegration** in Arbeit als Ziel, mit Monitoring über die Wiederbeschäftigungsquote
+
+**Sektoren (Hebel als Beispiele, nicht abschließend):**
+
+| Sektor | Hebel |
+|---|---|
+| Stahl | B11 (für den H₂-Pfad zusätzlich die eigene B11-Auflage) |
+| Zement, Beton, Bau | J01 |
+| Automobil | I33 |
+| Chemie | B08 |
+| Fossile Energie | C11 |
+| Häfen und Schifffahrt | B13 |
+| Rüstung (Beschäftigte bei Konversion) | kein eigener Hebel |
+
+**Fachlicher Bezug:** Die [ILO-Leitlinien für einen gerechten Übergang (2015)](https://www.ilo.org/publications/guidelines-just-transition-towards-environmentally-sustainable-economies) nennen Qualifizierung, soziale Sicherung, aktive Arbeitsmarktpolitik und sozialen Dialog als Politikfelder. Die verbindliche Fassung als vier Bausteine ist eine Setzung der Provolution.
+
+**Messung und Zielwert:** Wiederbeschäftigungsquote 6 und 18 Monate nach Ende der Förderung, dazu das Einkommen im Vergleich zu vorher. Zielwert: **über 60 % nach 18 Monaten**. Vergleichswert ist der Europäische Globalisierungsfonds 2014–2020 mit 60 % ([SWD(2021) 381](https://edz.bib.uni-mannheim.de/www-edz/pdf/swd/2021/swd-2021-0381-en.pdf)); Abschlussberichte aus 2023/2024 nennen 81 % ([EU-Kommission 2025](https://employment-social-affairs.ec.europa.eu/news/eight-ten-workers-find-job-after-receiving-support-european-globalisation-adjustment-fund-2025-11-12_en)). Die Quoten sind kein Wirkungsnachweis, denn der Vergleich mit einer Kontrollgruppe war überwiegend nicht eindeutig. Der Zielwert ist eine Setzung und wird nach den Pilotregionen überprüft.
+
+**Querverweise:** B09 (Arbeitnehmervertretung bei Tracking-Systemen), B11, C11, E20 (Partizipation), I33 · Daten: `canon/data/impact_master.yaml` `sec_j_scores.implementation_constraints.QUERSCHNITT_just_transition` · Entscheidung: `canon/decisions/DEC_2026-12-18_just_transition_querschnitt.md`
 
 ---
 
@@ -2870,10 +2898,13 @@ Die n kanonischen Hebel bilden ein **vernetztes System** mit drei Ebenen:
 - **Material:** Philips Light-as-Service (B07), BMW i3 Hanf-Faser (B08), San Francisco Zero Waste (B10)
 - **Energie:** Dänemark 90% Wind (C11), Tesla Hornsdale Battery (C12), Italy Smart Grid (C13)
 - **Ernährung:** Gabe Brown Regenerative Farm (D15), 4 per 1000 Initiative (D16), Canada Hemp (D17)
-- **Bildung:** Fridays-for-Future (E19), Irish Citizens Assembly (E20), Germany Just-Transition (E21)
+- **Bildung:** Fridays-for-Future (E19), Irish Citizens Assembly (E20)
 - **Tech:** ARPA-E Moonshots (F23), LED-Tech-Transfer (F24), Tesla Patents Open (F25)
 - **Monitoring:** Climate-Trace Coalition (G27)
 - **Meta:** EU-ETS Carbon-Pricing (H30), EU GDPR Standards (H31), Paris Agreement (H32)
+
+**Teilweise belegt oder gemischt:**
+- **Bildung:** Deutschland Kohleregionen, Schottland Transition Training Fund (E21)
 
 **Fehlgeschlagene Versuche (Lerneffekte):**
 - **Governance:** Detroit Infrastructure 2018 (A01 ohne Tool), Kodak Digital (A04)
