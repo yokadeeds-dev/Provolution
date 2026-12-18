@@ -1,6 +1,6 @@
 # Impact Master Data - Single Source of Truth (Multi-Impact)
 # Provolution Framework - Multi-Dimensional Impact Assessment
-# Version: 2.12 (Stand 2026-12-18; v2.0 erweiterte CO2-only → Multi-Impact)
+# Version: 2.13 (Stand 2026-12-18; v2.0 erweiterte CO2-only → Multi-Impact)
 # Datum: 2026-12-18 (Erstanlage 2026-01-24)
 # Alle Werte quantifiziert mit Quellen und Unsicherheitsbändern
 #
@@ -9,13 +9,17 @@
 # mit quantifizierten Werten.
 
 meta:
-  version: "2.12"
+  version: "2.13"
   last_updated: "2026-12-18"
   description: "Zentrale Impact-Datenbank aller Provolution-Hebel + Community-Integrations"
   source: "Band 5, Kapitel 5.5 + ProjectImpactSchema v0.1"
   schema_version: "0.1"
 
   changelog:
+    v2_13_2026-12-18:
+      - "E-Wert bei E20, E21, F23, F24, F25, G27, H31, H32 nicht belegt (DEC_2026-12-18_roi_belege_e_werte, Entscheidung Yoka): neuer Block sec_j_scores.e_nicht_belegt, e und sec = null"
+      - "domain_batch.mean_sec_j für E, F, G, H = null (vorher 0.93 / 0.90 / 0.90 / 0.90); mean_j unverändert. Gesamt-Ø SEC-J bleibt 0.90, Basis jetzt 25 individuell + 1 Batch (A)"
+      - "Keine Änderung an CO2-Werten, S, C, J, Warnschwellen oder individuell kalkulierten SEC-J"
     v2_12_2026-12-18:
       - "Querschnitts-Auflage Just Transition (DEC_2026-12-18_just_transition_querschnitt): neuer Eintrag sec_j_scores.implementation_constraints.QUERSCHNITT_just_transition mit vier Pflichtbausteinen und sieben Sektoren; gilt unabhängig vom J-Wert; Zielwert Wiederbeschäftigung > 60 % nach 18 Monaten (Vergleichswert EGF 2014-2020)"
       - "Keine Änderung an CO2-Werten, S/E/C/J, SEC-J, Warnschwellen oder Aggregaten; B09- und B11-Auflage bleiben wörtlich bestehen"
@@ -711,25 +715,39 @@ sec_j_scores:
       note: "A01 SEC-Priorisierung + A02 Entscheidungskarte objektivieren politische Prozesse → demokratisiert J2 Partizipation"
     E_bildung:
       mean_j: 0.93
-      mean_sec_j: 0.93
+      mean_sec_j: null  # bis v2.12: 0.93; siehe e_nicht_belegt
       note: "E21 GERECHTIGKEITS-MECHANISMEN unter PS-U:JUSTICE-Modus J=0.95 als systemischer J-Anker für alle physischen Maßnahmen"
     F_technology:
       mean_j: 0.90
-      mean_sec_j: 0.90
+      mean_sec_j: null  # bis v2.12: 0.90; siehe e_nicht_belegt
       note: "F25 Open-Source-Infrastruktur bricht Patentmonopole des Globalen Nordens (J1 Zugang)"
     G_monitoring:
       mean_j: 0.90
-      mean_sec_j: 0.90
+      mean_sec_j: null  # bis v2.12: 0.90; siehe e_nicht_belegt
     H_meta:
       mean_j: 0.90
-      mean_sec_j: 0.90
+      mean_sec_j: null  # bis v2.12: 0.90; siehe e_nicht_belegt
       note: "H31 Regulierungs-Framework erzwingt Internalisierung von Externalitäten (Verursacher trägt Kosten, nicht Vulnerable)"
+
+  # E-Wert nicht belegt: null heißt "nicht belegt", nicht "ineffizient"
+  e_nicht_belegt:
+    regel: "Einzelwerte brauchen einen Beleg, sonst '?' (DEC_2026-12-01_pf_canon_klarstellungen Nr. 1)"
+    entscheidung: "canon/decisions/DEC_2026-12-18_roi_belege_e_werte.md"
+    hebel:
+      E20: { s: 0.85, e: null, c: 0.82, sec: null, e_bis_v2_12: 0.88, sec_bis_v2_12: 0.85 }
+      E21: { s: 0.85, e: null, c: 0.83, sec: null, e_bis_v2_12: 0.90, sec_bis_v2_12: 0.86 }
+      F23: { s: 0.90, e: null, c: 0.88, sec: null, e_bis_v2_12: 0.92, sec_bis_v2_12: 0.90 }
+      F24: { s: 0.87, e: null, c: 0.87, sec: null, e_bis_v2_12: 0.90, sec_bis_v2_12: 0.88 }
+      F25: { s: 0.92, e: null, c: 0.88, sec: null, e_bis_v2_12: 0.93, sec_bis_v2_12: 0.91 }
+      G27: { s: 0.93, e: null, c: 0.91, sec: null, e_bis_v2_12: 0.92, sec_bis_v2_12: 0.92 }
+      H31: { s: 0.90, e: null, c: 0.88, sec: null, e_bis_v2_12: 0.95, sec_bis_v2_12: 0.91 }
+      H32: { s: 0.90, e: null, c: 0.88, sec: null, e_bis_v2_12: 0.92, sec_bis_v2_12: 0.90 }
 
   # Noch nicht kalkuliert (eigene Folge-Sub-Phasen)
   # PR #13 (2026-05-29) hat alle I/J/K/B-Hebel zu individual_calculated promoviert
   pending:
     batch_individual_breakdown:
-      note: "Domain-Ø in domain_batch ist tragfähig (PR #11 BESTANDEN); Einzelhebel-Berechnung optional zur Vertiefung"
+      note: "Domain-Ø A in domain_batch ist tragfähig (PR #11 BESTANDEN); für E, F, G, H fehlen belegte E-Werte (e_nicht_belegt)"
       hebel:
         - A01_a06  # Domain A Einzelwerte
         - E19_e22  # Domain E Einzelwerte
@@ -756,7 +774,7 @@ sec_j_scores:
 
   # Aggregat (PR #13 Update 2026-05-29)
   aggregate:
-    gesamt_durchschnitt_sec_j: 0.90  # über 25 individuell + 5 batch
+    gesamt_durchschnitt_sec_j: 0.90  # über 25 individuell + 1 batch (A); ungerundet 0.9004
     j_veto_auslosungen: 0
     j_warnung_schwelle_unter_0_80: 3  # B09 (0.72), B11 (0.78), B12 (0.75). Korrigiert 2026-12-12: C12 (J=0.82) liegt >= 0.80, behaelt nur den Lieferketten-Hinweis, zaehlt nicht mit.
     domain_means_individual:
@@ -766,7 +784,7 @@ sec_j_scores:
       I: 0.913  # (I33 0.93 + I34 0.92 + I35 0.90 + I36 0.90) / 4
       J: 0.93   # nur J01
       K: 0.913  # (K01 0.93 + K02 0.92 + K03 0.90 + K04 0.90) / 4
-    note: "Gesamt-Ø SEC-J über 25 individuell-kalkulierte (PR #6/#13) + 5 Batch-Domain-Ø (PR #6); A/E/F/G/H Einzelhebel-Werte als optionale Vertiefung"
+    note: "Gesamt-Ø SEC-J über 25 individuell-kalkulierte (PR #6/#13) + 1 Batch-Domain-Ø (A, PR #6); E/F/G/H ohne SEC-J, weil E bei 8 Hebeln nicht belegt ist"
 
   # Verbindlichkeit für Folge-Aktionen
   implementation_constraints:
