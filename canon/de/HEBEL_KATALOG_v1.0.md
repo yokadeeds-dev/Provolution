@@ -293,6 +293,9 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 
 ## Versions-History
 
+**v1.15 (2026-12-18, ROI-Angaben):**
+- Unbelegte ROI-Faktoren in Band 4 §2 (DE und EN) gestrichen und als Hypothesen formuliert: E20, F23, F24, G27, H32 (je 10x), F25 (50x), H31 (100x). Vergleichswerte mit Quelle, wo vorhanden. Scores unverändert; Vorschlag zum E-Wert: `canon/decisions/DEC_2026-12-18_roi_belege_e_werte.md`.
+
 **v1.14 (2026-12-18, Querschnitts-Auflage Just Transition):**
 - Neue hebelübergreifende Auflage in `impact_master.yaml` v2.12 (`implementation_constraints.QUERSCHNITT_just_transition`) und Band 4 E21 Sektion 9 (DE und EN): vier Pflichtbausteine, sieben Sektoren, unabhängig vom J-Wert. Entscheidung: `canon/decisions/DEC_2026-12-18_just_transition_querschnitt.md`.
 - E21-Fallbeispiele mit Quellen versehen und entschärft; Job-Bilanz belegt (IEA 2022), 10x ROI gestrichen, Zielwert Wiederbeschäftigung über 60 % nach 18 Monaten. Hebel-Anzahl (49), CO₂-Werte und SEC-J-Werte unverändert.

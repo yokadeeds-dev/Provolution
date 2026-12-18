@@ -1443,7 +1443,7 @@ Strukturierte Einbindung von Bürgern in Klima-Entscheidungen: Bürger-Räte, Pa
 
 #### 2. SEC-NACHWEIS
 - **Sufficient:** Policy-Akzeptanz +50% (60%→90%), Implementation-Erfolg +40%, W_min 30% ✅
-- **Efficient:** €5 Mrd für Bürger-Räte vs. €50 Mrd Widerstands-Kosten, 10x ROI ✅
+- **Efficient:** Hypothese, nicht belegt: Bürger-Räte (Szenario-Annahme €5 Mrd) vermeiden Widerstands-Kosten, die sie übersteigen. Ein Faktor ist nicht bestimmt; systematische Verfahren zur Wirkungsmessung von Klima-Räten sind noch selten ([Skarzauskiene et al. 2025](https://www.frontiersin.org/articles/10.3389/fclim.2025.1680125)).
 - **Consistent:** Kompatibel mit A02 (Transparenz), E19 (Bewusstsein), E21 (Gerechtigkeit) ✅
 - **SEC-Score: 0.85** (S:0.85, E:0.88, C:0.82)
 
@@ -1657,7 +1657,7 @@ SEC-basierte Priorisierung von Klima-Forschungs-Projekten. Maximiert Wirkung pro
 
 #### 2. SEC-NACHWEIS
 - **Sufficient:** Impact/€ +60%, Breakthrough-Wahrscheinlichkeit +40%, W_min 40% ✅
-- **Efficient:** €1 Mrd Reallokation spart €10 Mrd ineffiziente Forschung, 10x ROI ✅
+- **Efficient:** Hypothese für die Priorisierung selbst, kein Faktor bestimmt (Szenario-Annahme €1 Mrd Reallokation). Belegt ist nur der Nutzen evaluierter Energieforschung: Sechs Studien zu US-Programmen ergeben zusammen ein Nutzen-Kosten-Verhältnis von 11:1 bei 7 % Diskontierung ([US DOE 2017](https://www.energy.gov/sites/prod/files/2017/11/f46/Aggregate%20ROI%20impact%20for%20EERE%20RD%20-%2010-31-17%20%28002%29%20-%2011-17%20%28optimized%29.pdf)). Das misst ausgewählte Programme, nicht die Umverteilung nach SEC.
 - **Consistent:** Basiert auf A01 (SEC-Priorisierung), kompatibel mit F24-F26 ✅
 - **SEC-Score: 0.90** (S:0.90, E:0.92, C:0.88)
 
@@ -1716,7 +1716,7 @@ Systematischer Transfer von Klima-Technologien von Entwicklung zu Markt und von 
 
 #### 2. SEC-NACHWEIS
 - **Sufficient:** Kommerzialisierungs-Rate +50% (10%→60%), Global-Access +40%, W_min 30% ✅
-- **Efficient:** €5 Mrd Programme sparen €50 Mrd Re-Invention, 10x ROI ✅
+- **Efficient:** Hypothese, nicht belegt: Transfer-Programme (Szenario-Annahme €5 Mrd) vermeiden Doppelentwicklung, die mehr kostet als sie. Ein Faktor ist nicht bestimmt.
 - **Consistent:** Kompatibel mit F23 (Forschung), F25 (Open-Source), F26 (Acceleration) ✅
 - **SEC-Score: 0.88** (S:0.87, E:0.90, C:0.87)
 
@@ -1775,7 +1775,7 @@ Systematischer Aufbau von Open-Source-Klima-Technologien und -Daten-Infrastruktu
 
 #### 2. SEC-NACHWEIS
 - **Sufficient:** Innovation-Speed +70%, Global-Access +80%, Costs -50%, W_min 50% ✅
-- **Efficient:** €2 Mrd Open-Source-Funding spart €100 Mrd Licensing, 50x ROI ✅
+- **Efficient:** Hypothese für Klima-Technologien, kein Faktor bestimmt (Szenario-Annahme €2 Mrd). Vergleich aus der Software: Rund €1 Mrd Investitionen von Unternehmen in der EU (2018) stehen €65–95 Mrd geschätzter Wirkung auf die europäische Wirtschaft gegenüber ([EU-Kommission 2021](https://digital-strategy.ec.europa.eu/en/news/commission-publishes-study-impact-open-source-european-economy)). Eingesparte Lizenzkosten sind das nicht.
 - **Consistent:** Kompatibel mit F23 (Forschung), F24 (Transfer), F26 (Acceleration) ✅
 - **SEC-Score: 0.91** (S:0.92, E:0.93, C:0.88)
 
@@ -1901,7 +1901,7 @@ Umfassendes Monitoring-System für alle Provolution-Hebel: Real-Time-CO₂-Track
 
 #### 2. SEC-NACHWEIS
 - **Sufficient:** Monitoring-Granularität +95% (Länder→Projekte), Data-Latency 1 Jahr→Real-Time, W_min 80% ✅
-- **Efficient:** €50 Mrd System spart €500 Mrd Fehl-Allokation, 10x ROI ✅
+- **Efficient:** Hypothese für CO₂-Monitoring, kein Faktor bestimmt (Szenario-Annahme €50 Mrd). Vergleich aus der Wetterbeobachtung: Nutzen-Kosten-Verhältnis über 25 für bessere Messnetze in ärmsten Ländern und kleinen Inselstaaten ([WMO 2021](https://wmo.int/node/13697)). Auf Emissionsmessung ist das nicht übertragbar, ohne es zu prüfen.
 - **Consistent:** Fundamental für alle übrigen kanonischen Hebel (Measurement = Steuerung), A01-F26 ✅
 - **SEC-Score: 0.92** (S:0.93, E:0.92, C:0.91)
 
@@ -2027,7 +2027,7 @@ Kohärentes Regulierungs-Framework für alle Provolution-Hebel: Standards, Manda
 
 #### 2. SEC-NACHWEIS
 - **Sufficient:** Regulation-Coherence +70%, Compliance-Rate +50%, Loopholes -80%, W_min 50% ✅
-- **Efficient:** €10 Mrd Regulatory-Reform spart €1 Billion Compliance-Costs, 100x ROI ✅
+- **Efficient:** Hypothese, nicht belegt: Ein einheitliches Regelwerk (Szenario-Annahme €10 Mrd) spart Befolgungskosten, die es übersteigen. Ein Faktor ist nicht bestimmt.
 - **Consistent:** Enables alle übrigen kanonischen Hebel, H30 (Carbon-Pricing = Regulation), H32 (Global-Coordination) ✅
 - **SEC-Score: 0.91** (S:0.90, E:0.95, C:0.88)
 
@@ -2086,7 +2086,7 @@ Globales Koordinations-System für Provolution-Implementation: UN-Koordination, 
 
 #### 2. SEC-NACHWEIS
 - **Sufficient:** Global-Coordination-Index +60%, Free-Riding -70%, Synergies +80%, W_min 50% ✅
-- **Efficient:** €20 Mrd UN-Coordination spart €200 Mrd Duplications/Conflicts, 10x ROI ✅
+- **Efficient:** Hypothese für die UN-Koordination, kein Faktor bestimmt (Szenario-Annahme €20 Mrd). Modellrechnung zum Vergleich: Kooperation nach Artikel 6 des Pariser Abkommens könnte die Kosten der nationalen Klimaziele 2030 um rund $250 Mrd pro Jahr senken ([IETA/CPLC 2019](https://www.ieta.org/initiatives/modelling-the-economic-benefits-of-article-6/), Modell GCAM, von Unternehmen und Staaten mitfinanziert). Das ist ein Potenzial, kein beobachteter Effekt.
 - **Consistent:** Koordiniert alle übrigen kanonischen Hebel global, H30 (Finance), H31 (Regulation) ✅
 - **SEC-Score: 0.90** (S:0.90, E:0.92, C:0.88)
 
