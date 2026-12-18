@@ -1,6 +1,6 @@
 # Provolution — Autoritativer Status & Werte-Glossar
 
-**Stand:** 2026-12-18 (nach Release v2.4: Querschnitts-Auflage Just Transition, keine Wertänderung; Werte-YAMLs co2 v1.8 / impact v2.12) · **Charakter:** eingefrorener Status-Snapshot (living document)
+**Stand:** 2026-12-18 (nach Release v2.4: Querschnitts-Auflage Just Transition; E-Wert bei 8 Hebeln nicht belegt; Werte-YAMLs co2 v1.8 / impact v2.13) · **Charakter:** eingefrorener Status-Snapshot (living document)
 **Zweck:** Eine einzige autoritative Quelle dafür, *welche* Methode, *welche* Kennzahlen und *welche* Dokumente aktuell gültig sind — und welche historisch/überholt sind.
 
 > **Note for external readers (EN):** This file is the single authoritative status snapshot. Headline totals appearing elsewhere in this repository may be historical. Whenever a number conflicts, **this file and the CANON data files (`canon/data/*.yaml`) take precedence.** All mitigation totals are *screened technical/systemic potential under stated assumptions* — **not forecasts** and **not immediately realizable annual reductions.**
@@ -59,7 +59,8 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 | Hebel im Kanon gesamt | **49** | inkl. Communities, STUB, yaml-only |
 | band4-canonical | **38** | Vollkonzept in Band 4 v4.2 |
 | STUB | **1** | nur I34 (Kreislauf-LNF) |
-| Gesamt-Ø SEC-J | **0,90** | 25 individuell + 5 Domain-Batch |
+| Gesamt-Ø SEC-J | **0,90** | 25 individuell + 1 Domain-Batch (A). Domänen E, F, G, H nicht berechenbar (vorher 5 Batch-Werte) |
+| Hebel ohne belegten E-Wert | **8** | E20, E21, F23, F24, F25, G27, H31, H32: E = `?`, kein SEC-Score. Heißt „nicht belegt“, nicht „ineffizient“. `canon/decisions/DEC_2026-12-18_roi_belege_e_werte.md` |
 | J-Veto-Auslösungen | **0** | kein Hebel `J < 0.50` |
 | J-Warnschwellen (`J < 0.80`) | **3** | B09 (0,72) · B11 (0,78) · B12 (0,75) — Auflagen in impact_master.yaml. (C12 mit J = 0,82 liegt über der Schwelle; sein Lieferketten-Hinweis bleibt als Auflage erhalten, zählt aber nicht als Warnschwelle. Korrigiert 2026-12-12.) |
 | Querschnitts-Auflage Just Transition | **1** | gilt für alle Hebel mit Arbeitsplatzabbau in einem Sektor, unabhängig vom J-Wert; keine Score-Wirkung. Band 4 E21 Sektion 9 · `canon/decisions/DEC_2026-12-18_just_transition_querschnitt.md` |
@@ -85,9 +86,9 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 |---|---|
 | `canon/data/co2_master.yaml` v1.8 | ✅ CURRENT — CO₂-SSoT (v1.7 = D18-Drift-Resolution, −58,6 → −57,05; v1.8 = Baseline 57,7 Gt) |
 | `canon/data/overlap_matrix.yaml` v1.1 | ✅ CURRENT — maschinenlesbare Doppelzählungs-Bereinigung (Hebel-Gruppen B/C/D + CO₂eq-↔-Gas-Schicht); geprüft durch Check 11 |
-| `canon/data/impact_master.yaml` v2.12 | ✅ CURRENT — Multi-Impact-SSoT (inkl. SEC-J-Scores); v2.7: GWP100 auf IPCC AR6 korrigiert (CH₄ −7,38 · N₂O −5,77 Gt CO₂eq/a); v2.12: Querschnitts-Auflage Just Transition (keine Wertänderung) |
+| `canon/data/impact_master.yaml` v2.13 | ✅ CURRENT — Multi-Impact-SSoT (inkl. SEC-J-Scores); v2.7: GWP100 auf IPCC AR6 korrigiert (CH₄ −7,38 · N₂O −5,77 Gt CO₂eq/a); v2.12: Querschnitts-Auflage Just Transition (keine Wertänderung) |
 | `canon/de/04_Band4_Anwendungen_v4.2.md` | ✅ CURRENT — Anwendungs-Kanon |
-| `canon/de/HEBEL_KATALOG_v1.0.md` (v1.15) | ✅ CURRENT — Hebel-Index |
+| `canon/de/HEBEL_KATALOG_v1.0.md` (v1.16) | ✅ CURRENT — Hebel-Index |
 | `canon/de/06_framework_extensions_v2.0_SECJ.md` | ✅ CURRENT — autoritative SEC-J-Spec |
 | `canon/METHOD_POSITIONING.md` | ✅ CURRENT (Entwurf) — Reviewer-Supplement: Einordnung ggü. MCDA/IAM/RDM (LIMITATIONS #14) |
 | `canon/LEVER_SELECTION.md` | ✅ CURRENT (Entwurf) — Reviewer-Supplement: Hebel-Aufnahme-/Ausschluss-Kriterien (LIMITATIONS #15) |

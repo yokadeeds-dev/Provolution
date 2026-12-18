@@ -200,7 +200,7 @@ SEC-J(B07) = 0.30·0.95 + 0.25·0.90 + 0.30·0.92 + 0.15·0.84
 > *PS-U-Konvention: keine wertenden Adjektive oder Bewertungs-Sterne — die formalen Verdicts (BESTANDEN/TEILBESTANDEN/FALSIFIZIERT) und Zahlenwerte sprechen für sich.*
 
 **Provolution-Status (49 Hebel über 11 Domänen A–K, Stand v1.5):**
-- Gesamt-Ø SEC-J: **0,90** (25 individuell kalkuliert + 5 Domain-Batch; Quelle `canon/data/impact_master.yaml`)
+- Gesamt-Ø SEC-J: **0,90** (25 individuell kalkuliert + 1 Domain-Batch; E, F, G und H nicht berechenbar, weil E bei 8 Hebeln nicht belegt ist; Quelle `canon/data/impact_master.yaml`)
 - J-Veto-Auslösungen: 0 · J-Warnschwellen (J<0,80): 3 (B09/B11/B12)
 - Werte-Glossar und autoritative Zählung: `canon/STATUS.md`
 
@@ -280,7 +280,7 @@ Restliche Hebel
 | 10 | D15 | Regenerative Landwirt. | — | — | - | 2 |
 | ... | ... | ... | ... | ... | ... | ... |
 
-*J = — bedeutet: Einzelwert in dieser Matrix nicht ausgewiesen. **Autoritative Per-Hebel-SEC-J-Werte: `canon/data/impact_master.yaml` / `HEBEL_KATALOG_v1.0.md`** (alle 25 individuell kalkulierten + 5 Domain-Batch). Diese Matrix zeigt nur die Phasen-/Abhängigkeits-Logik.*
+*J = — bedeutet: Einzelwert in dieser Matrix nicht ausgewiesen. **Autoritative Per-Hebel-SEC-J-Werte: `canon/data/impact_master.yaml` / `HEBEL_KATALOG_v1.0.md`** (25 individuell kalkuliert + 1 Domain-Batch). Diese Matrix zeigt nur die Phasen-/Abhängigkeits-Logik.*
 
 #### 3.4 Phasenmodell
 

@@ -78,6 +78,8 @@ def sec_cell(i):
             return f"{v['sec_j']:.2f}", v["j"]
     b = batch.get(BATCH_KEY.get(i[0], ""), None)
     if b:
+        if b["mean_sec_j"] is None:
+            return "n/c", None
         return f"Ø {b['mean_sec_j']:.2f} (batch)", None
     return "n/a", None
 
@@ -121,6 +123,8 @@ for L in "ABCDEFGHIJK":
     if vals:
         mean = f"{sum(vals)/len(vals):.2f}"
         basis = f"{len(vals)} scored"
+    elif BATCH_KEY.get(L) in batch and batch[BATCH_KEY[L]]["mean_sec_j"] is None:
+        mean, basis = "n/c", "E not evidenced"
     elif BATCH_KEY.get(L) in batch:
         mean = f"{batch[BATCH_KEY[L]]['mean_sec_j']:.2f}"
         basis = "batch"
@@ -129,14 +133,15 @@ for L in "ABCDEFGHIJK":
     tot_n += len(members)
     rows2.append(f"| {L} {DOM_NAME[L]} | {len(members)} | {mean} ({basis}) | {fmt(dom['total'])} |")
 rows2.append(f"| Community | {len(comm_ids)} | — | {fmt(com['total'])} |")
-rows2.append(f"| **Sum (layer 1)** | **{tot_n} + {len(comm_ids)} = {tot_n + len(comm_ids)}** | Ø {sj['aggregate']['gesamt_durchschnitt_sec_j']:.2f} (25 scored + 5 batch) | **{fmt(co2['gesamt']['reduktion_hart'])}** |")
+rows2.append(f"| **Sum (layer 1)** | **{tot_n} + {len(comm_ids)} = {tot_n + len(comm_ids)}** | Ø {sj['aggregate']['gesamt_durchschnitt_sec_j']:.2f} (25 scored + {sum(b['mean_sec_j'] is not None for b in batch.values())} batch) | **{fmt(co2['gesamt']['reduktion_hart'])}** |")
 t2 = ["**Table 2 (current): Domain-level summary** *(same sources; SEC-J = mean of the individually scored levers of the domain, otherwise the batch rating; CO₂ = domain total from co2_master)*",
       "", "| Domain | n | Mean SEC-J | CO₂ (Gt/year) |", "|--------|---|------------|---------------|"] + rows2
 
 NOTE = ("*Count: 44 levers (domains A–K) + 5 community integrations = 49, as in `canon/STATUS.md` §3. n/q = not CO₂-quantified in `co2_master.yaml` "
         "(band-4 levers E22, F24, F25, F26 and four of the five community integrations); they carry no CO₂ value and are not part of the −57.05 Gt/year sum. "
         "I35 and I36 are auto-integrate candidates with their own SEC-J values and are not among the 49. Domain totals already net out overlaps; "
-        "lever values therefore do not add up to them.*")
+        "lever values therefore do not add up to them. n/c = SEC-J not calculable: in domains E-H the efficiency value is not evidenced for "
+        + ", ".join(sj["e_nicht_belegt"]["hebel"]) + "; this is not a finding of inefficiency.*")
 block = START + "\n\n" + "\n".join(t1) + "\n\n" + "\n".join(t2) + "\n\n" + NOTE + "\n\n" + END
 if "--apply" in sys.argv:
     if START in text:

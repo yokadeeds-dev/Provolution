@@ -12,7 +12,7 @@ Band 4 dokumentiert **n kanonische Provolution-Hebel** (aktuell **49 Hebel im Ka
 
 **Kernaussage:** Die n kanonischen Hebel bilden ein vollständiges, konsistentes System zur systematischen Klimatransformation. Bei voller Implementation reduzieren sie CO₂-Emissionen um **-57.05 Gt/Jahr** (98,9 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; gescreentes Potenzial, keine Prognose — realistischer Netto-Median −42,2 Gt/Jahr, siehe canon/STATUS.md §2).
 
-**Basis:** Alle Hebel folgen dem **SEC-Prinzip** (Band 1) mit durchschnittlichem Score **0.895** (Exzellent).
+**Basis:** Alle Hebel folgen dem **SEC-Prinzip** (Band 1) mit durchschnittlichem 3-Achsen-Score **0.90** über 22 der 30 Hebel der Domänen A–H. Bei 8 Hebeln ist E nicht belegt und kein Score berechenbar (`canon/decisions/DEC_2026-12-18_roi_belege_e_werte.md`).
 
 ---
 
@@ -1367,7 +1367,7 @@ HACCP-Standards bei Lebensmittel-/Futter-Output menschlich überwacht. Bio-Siche
 
 **Zweck:** Bewusstsein, Partizipation, Gerechtigkeit, Kultur
 **Hebel:** 4
-**Durchschnittlicher SEC-Score:** 0.86
+**Durchschnittlicher SEC-Score:** nicht berechenbar (E fehlt bei 2 von 4 Hebeln)
 
 ---
 
@@ -1432,7 +1432,7 @@ Pädagogische Überprüfung neuer Module obligatorisch. Menschliche Betreuung be
 
 ### E20: PARTIZIPATION
 
-**SEC-Score:** 0.85 | **Band:** 4
+**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4
 
 #### 1. DEFINITION
 Strukturierte Einbindung von Bürgern in Klima-Entscheidungen: Bürger-Räte, Participatory-Budgeting, Co-Design von Policies. Demokratisiert Klima-Governance.
@@ -1445,7 +1445,7 @@ Strukturierte Einbindung von Bürgern in Klima-Entscheidungen: Bürger-Räte, Pa
 - **Sufficient:** Policy-Akzeptanz +50% (60%→90%), Implementation-Erfolg +40%, W_min 30% ✅
 - **Efficient:** Hypothese, nicht belegt: Bürger-Räte (Szenario-Annahme €5 Mrd) vermeiden Widerstands-Kosten, die sie übersteigen. Ein Faktor ist nicht bestimmt; systematische Verfahren zur Wirkungsmessung von Klima-Räten sind noch selten ([Skarzauskiene et al. 2025](https://www.frontiersin.org/articles/10.3389/fclim.2025.1680125)).
 - **Consistent:** Kompatibel mit A02 (Transparenz), E19 (Bewusstsein), E21 (Gerechtigkeit) ✅
-- **SEC-Score: 0.85** (S:0.85, E:0.88, C:0.82)
+- **SEC-Score: nicht berechenbar** (S:0.85, E:?, C:0.82)
 
 #### 3. WIRKUNG
 - **Primär:** Policy-Akzeptanz +50%, Implementation-Erfolg +40%, Citizen-Trust +45%
@@ -1477,7 +1477,7 @@ Kategorisierung von Bürgerfeedback mit NLP (α₁=0.78): Clustering großer Inp
 S: Partizipations-Qualität von 85% auf 90% durch systematische Auswertung aller Beiträge (+5.9%). E: Feedback-Kapazität 30%→70%, Moderations-Kosten -50%. C: Einheitliche Auswertungs-Standards über Bürger-Räte und digitale Plattformen.
 
 **SEC-Score-Impact:**
-Current 0.85 → Agentic 0.90 (+5.9% Verbesserung)
+SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-18: 0.85 → 0.90)
 
 **Kritische Constraints:**
 Menschliche Moderation öffentlicher Kommentare obligatorisch. DSGVO-Compliance bei allen Verarbeitungen. Expertinnen-Verifikation bei komplexen Sachverhalten.
@@ -1491,7 +1491,7 @@ Menschliche Moderation öffentlicher Kommentare obligatorisch. DSGVO-Compliance 
 
 ### E21: GERECHTIGKEITS-MECHANISMEN
 
-**SEC-Score:** 0.86 | **Band:** 4
+**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4
 
 #### 1. DEFINITION
 Systematische Mechanismen zur gerechten Verteilung von Klima-Lasten und -Nutzen. Adressiert Climate-Justice, Just-Transition, Loss-and-Damage. Prinzip: Verursacher zahlen, Vulnerable werden geschützt.
@@ -1504,7 +1504,7 @@ Systematische Mechanismen zur gerechten Verteilung von Klima-Lasten und -Nutzen.
 - **Sufficient:** Gerechtigkeits-Index +50% (40%→90%), Soziale-Akzeptanz +60%, W_min 30% ✅
 - **Efficient:** Hypothese, nicht belegt: Ein Just-Transition-Fund (Szenario-Annahme €100 Mrd) vermeidet soziale Kosten, die ihn übersteigen. Ein Faktor ist nicht bestimmt.
 - **Consistent:** Kompatibel mit E20 (Partizipation), H30 (Finanzierung), alle Hebel ✅
-- **SEC-Score: 0.86** (S:0.85, E:0.90, C:0.83)
+- **SEC-Score: nicht berechenbar** (S:0.85, E:?, C:0.83)
 
 #### 3. WIRKUNG
 - **Primär:** Gerechtigkeits-Index +50%, Soziale-Akzeptanz +60%, Widerstands-Kosten -70%
@@ -1537,7 +1537,7 @@ Vulnerability-Mapping durch Satellite-Data (α₁=0.77): Identifikation betroffe
 S: Gerechtigkeits-Index von 86% auf 91% durch datengetriebene Bedarfs-Erkennung (+5.8%). E: Programm-Effizienz +40% durch zielgenauere Allokation. C: Einheitliche Gerechtigkeits-Kriterien über Regionen und Sektoren.
 
 **SEC-Score-Impact:**
-Current 0.86 → Agentic 0.91 (+5.8% Verbesserung)
+SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-18: 0.86 → 0.91)
 
 **Kritische Constraints:**
 Community-Selbstbestimmung absolute Priorität. Kulturelle Sensitivität human-überwacht. Anti-Diskriminierungs-Safeguards bei allen Allokations-Algorithmen.
@@ -1640,13 +1640,13 @@ Kulturelle Autonomie von Künstler:innen strikt respektiert. Keine Manipulation 
 
 **Zweck:** Forschungs-Priorisierung, Tech-Transfer, Innovation-Beschleunigung
 **Hebel:** 4
-**Durchschnittlicher SEC-Score:** 0.90
+**Durchschnittlicher SEC-Score:** nicht berechenbar (E fehlt bei 3 von 4 Hebeln)
 
 ---
 
 ### F23: FORSCHUNGS-PRIORISIERUNG
 
-**SEC-Score:** 0.90 | **Band:** 5
+**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 5
 
 #### 1. DEFINITION
 SEC-basierte Priorisierung von Klima-Forschungs-Projekten. Maximiert Wirkung pro €-Forschung durch systematische Bewertung. Fokus auf High-Impact, High-Feasibility-Technologien.
@@ -1659,7 +1659,7 @@ SEC-basierte Priorisierung von Klima-Forschungs-Projekten. Maximiert Wirkung pro
 - **Sufficient:** Impact/€ +60%, Breakthrough-Wahrscheinlichkeit +40%, W_min 40% ✅
 - **Efficient:** Hypothese für die Priorisierung selbst, kein Faktor bestimmt (Szenario-Annahme €1 Mrd Reallokation). Belegt ist nur der Nutzen evaluierter Energieforschung: Sechs Studien zu US-Programmen ergeben zusammen ein Nutzen-Kosten-Verhältnis von 11:1 bei 7 % Diskontierung ([US DOE 2017](https://www.energy.gov/sites/prod/files/2017/11/f46/Aggregate%20ROI%20impact%20for%20EERE%20RD%20-%2010-31-17%20%28002%29%20-%2011-17%20%28optimized%29.pdf)). Das misst ausgewählte Programme, nicht die Umverteilung nach SEC.
 - **Consistent:** Basiert auf A01 (SEC-Priorisierung), kompatibel mit F24-F26 ✅
-- **SEC-Score: 0.90** (S:0.90, E:0.92, C:0.88)
+- **SEC-Score: nicht berechenbar** (S:0.90, E:?, C:0.88)
 
 #### 3. WIRKUNG
 - **Primär:** Impact/€ +60%, Breakthrough-Rate +40%, Time-to-Market -30%
@@ -1691,7 +1691,7 @@ Impact-Forecasting (α₁=0.83): ML-Schätzung des CO₂-/SEC-Impacts geplanter 
 S: Impact/€ von 90% auf 95% durch bessere Priorisierung (+5.6%). E: Review-Zeit -60% bei Funding-Entscheidungen, Duplicate-Vermeidung spart €-Mrd. C: Einheitliche Bewertungs-Methodik über Förderer und Länder.
 
 **SEC-Score-Impact:**
-Current 0.90 → Agentic 0.95 (+5.6% Verbesserung)
+SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-18: 0.90 → 0.95)
 
 **Kritische Constraints:**
 Peer-Review als Gold-Standard human-geleitet. Grundlagenforschung darf nicht durch kurzfristige Impact-Metriken verdrängt werden. Diversität (Geografie, Career-Stage) als Neben-Bedingung.
@@ -1705,7 +1705,7 @@ Peer-Review als Gold-Standard human-geleitet. Grundlagenforschung darf nicht dur
 
 ### F24: TECH-TRANSFER
 
-**SEC-Score:** 0.88 | **Band:** 4
+**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4
 
 #### 1. DEFINITION
 Systematischer Transfer von Klima-Technologien von Entwicklung zu Markt und von reichen zu armen Ländern. Adressiert Valley-of-Death (Lab→Market), Nord-Süd-Gap.
@@ -1718,7 +1718,7 @@ Systematischer Transfer von Klima-Technologien von Entwicklung zu Markt und von 
 - **Sufficient:** Kommerzialisierungs-Rate +50% (10%→60%), Global-Access +40%, W_min 30% ✅
 - **Efficient:** Hypothese, nicht belegt: Transfer-Programme (Szenario-Annahme €5 Mrd) vermeiden Doppelentwicklung, die mehr kostet als sie. Ein Faktor ist nicht bestimmt.
 - **Consistent:** Kompatibel mit F23 (Forschung), F25 (Open-Source), F26 (Acceleration) ✅
-- **SEC-Score: 0.88** (S:0.87, E:0.90, C:0.87)
+- **SEC-Score: nicht berechenbar** (S:0.87, E:?, C:0.87)
 
 #### 3. WIRKUNG
 - **Primär:** Kommerzialisierungs-Rate +50%, Tech-Diffusion-Speed +60%, Global-Access +40%
@@ -1750,7 +1750,7 @@ Technology-Readiness-Assessment (α₁=0.82): TRL-Bewertung durch ML-Analyse von
 S: Kommerzialisierungs-Rate von 88% auf 94% durch präzises Market-Matching (+6.8%). E: Time-to-Market -40%, Transfer-Kosten -30% durch automatisierte IP-Due-Diligence. C: Einheitliche TRL-Bewertung über Technologie-Felder und Länder.
 
 **SEC-Score-Impact:**
-Current 0.88 → Agentic 0.94 (+6.8% Verbesserung)
+SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-18: 0.88 → 0.94)
 
 **Kritische Constraints:**
 IP-Verhandlungen durch Legal-Experten final entschieden. Nord-Süd-Gerechtigkeit: Transfer-Bedingungen nicht ausbeuterisch. Menschliche Prüfung bei Dual-Use-Technologien.
@@ -1764,7 +1764,7 @@ IP-Verhandlungen durch Legal-Experten final entschieden. Nord-Süd-Gerechtigkeit
 
 ### F25: OPEN-SOURCE-INFRASTRUKTUR
 
-**SEC-Score:** 0.91 | **Band:** 4
+**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4
 
 #### 1. DEFINITION
 Systematischer Aufbau von Open-Source-Klima-Technologien und -Daten-Infrastrukturen. Vermeidet Patent-Monopole, beschleunigt Innovation, ermöglicht globalen Zugang.
@@ -1777,7 +1777,7 @@ Systematischer Aufbau von Open-Source-Klima-Technologien und -Daten-Infrastruktu
 - **Sufficient:** Innovation-Speed +70%, Global-Access +80%, Costs -50%, W_min 50% ✅
 - **Efficient:** Hypothese für Klima-Technologien, kein Faktor bestimmt (Szenario-Annahme €2 Mrd). Vergleich aus der Software: Rund €1 Mrd Investitionen von Unternehmen in der EU (2018) stehen €65–95 Mrd geschätzter Wirkung auf die europäische Wirtschaft gegenüber ([EU-Kommission 2021](https://digital-strategy.ec.europa.eu/en/news/commission-publishes-study-impact-open-source-european-economy)). Eingesparte Lizenzkosten sind das nicht.
 - **Consistent:** Kompatibel mit F23 (Forschung), F24 (Transfer), F26 (Acceleration) ✅
-- **SEC-Score: 0.91** (S:0.92, E:0.93, C:0.88)
+- **SEC-Score: nicht berechenbar** (S:0.92, E:?, C:0.88)
 
 #### 3. WIRKUNG
 - **Primär:** Innovation-Speed +70%, Global-Access +80%, Tech-Costs -50%
@@ -1809,7 +1809,7 @@ Code-Review und Vulnerability-Scanning (α₁=0.85): AI-Analyse von Pull-Request
 S: Innovation-Speed von 91% auf 98% durch parallele Code-Review und automatisierte Qualitäts-Gates (+7.7%). E: Licensing-Kosten -100% (Open-Source), Entwickler-Produktivität +50%. C: Einheitliche Standards über Repos, Sprachen und Communities.
 
 **SEC-Score-Impact:**
-Current 0.91 → Agentic 0.98 (+7.7% Verbesserung)
+SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-18: 0.91 → 0.98)
 
 **Kritische Constraints:**
 Security-Audit vor jedem Major-Release human-geprüft. Lizenz-Compliance durch Legal-Review. Community-Governance und Code-of-Conduct human-moderiert.
@@ -1884,13 +1884,13 @@ Investitions-Entscheidungen human-geprüft (Fiduciary Duty). Risk-Selection-Bias
 
 **Zweck:** Real-Time-Steuerung aller Provolution-Hebel
 **Hebel:** 1
-**SEC-Score:** 0.92
+**SEC-Score:** nicht berechenbar (E fehlt bei 1 von 1 Hebeln)
 
 ---
 
 ### G27: MESS-INFRASTRUKTUR
 
-**SEC-Score:** 0.92 | **Band:** 5
+**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 5
 
 #### 1. DEFINITION
 Umfassendes Monitoring-System für alle Provolution-Hebel: Real-Time-CO₂-Tracking, Ressourcen-Nutzung, Wirkung-vs-Ziel. Ermöglicht adaptive Steuerung, frühzeitige Korrekturen.
@@ -1903,7 +1903,7 @@ Umfassendes Monitoring-System für alle Provolution-Hebel: Real-Time-CO₂-Track
 - **Sufficient:** Monitoring-Granularität +95% (Länder→Projekte), Data-Latency 1 Jahr→Real-Time, W_min 80% ✅
 - **Efficient:** Hypothese für CO₂-Monitoring, kein Faktor bestimmt (Szenario-Annahme €50 Mrd). Vergleich aus der Wetterbeobachtung: Nutzen-Kosten-Verhältnis über 25 für bessere Messnetze in ärmsten Ländern und kleinen Inselstaaten ([WMO 2021](https://wmo.int/node/13697)). Auf Emissionsmessung ist das nicht übertragbar, ohne es zu prüfen.
 - **Consistent:** Fundamental für alle übrigen kanonischen Hebel (Measurement = Steuerung), A01-F26 ✅
-- **SEC-Score: 0.92** (S:0.93, E:0.92, C:0.91)
+- **SEC-Score: nicht berechenbar** (S:0.93, E:?, C:0.91)
 
 #### 3. WIRKUNG
 - **Primär:** Monitoring-Coverage 20%→95%, Data-Latency 12 Monate→Real-Time, Granularität +95%
@@ -1935,7 +1935,7 @@ Satellite/IoT-Integration (α₁=0.89): Fusion von Satelliten-, Sensor- und Meld
 S: Monitoring-Genauigkeit von 92% auf 97% durch Multi-Source-Fusion (+5.4%). E: Monitoring-Kosten -60% durch Automatisierung der Datenverarbeitung. C: Einheitliche Metrik über alle übrigen kanonischen Hebel und Länder.
 
 **SEC-Score-Impact:**
-Current 0.92 → Agentic 0.97 (+5.4% Verbesserung)
+SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-18: 0.92 → 0.97)
 
 **Kritische Constraints:**
 Daten-Souveränität und Privacy-Schutz (nationale Regelwerke). Wissenschaftliche Peer-Review für neue Indikatoren. Open-Data-Standard wo rechtlich möglich.
@@ -1951,7 +1951,7 @@ Daten-Souveränität und Privacy-Schutz (nationale Regelwerke). Wissenschaftlich
 
 **Zweck:** Finanzierung, Regulation, Globale Koordination
 **Hebel:** 3
-**Durchschnittlicher SEC-Score:** 0.91
+**Durchschnittlicher SEC-Score:** nicht berechenbar (E fehlt bei 2 von 3 Hebeln)
 
 ---
 
@@ -2016,7 +2016,7 @@ Audit kritischer Investitionen durch Finanzexperten. Manuelle Verifikation bei E
 
 ### H31: REGULIERUNGS-FRAMEWORK
 
-**SEC-Score:** 0.91 | **Band:** 5
+**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 5
 
 #### 1. DEFINITION
 Kohärentes Regulierungs-Framework für alle Provolution-Hebel: Standards, Mandates, Bans, Incentives. Schafft Level-Playing-Field, erzwingt Internalisierung von Externalitäten.
@@ -2029,7 +2029,7 @@ Kohärentes Regulierungs-Framework für alle Provolution-Hebel: Standards, Manda
 - **Sufficient:** Regulation-Coherence +70%, Compliance-Rate +50%, Loopholes -80%, W_min 50% ✅
 - **Efficient:** Hypothese, nicht belegt: Ein einheitliches Regelwerk (Szenario-Annahme €10 Mrd) spart Befolgungskosten, die es übersteigen. Ein Faktor ist nicht bestimmt.
 - **Consistent:** Enables alle übrigen kanonischen Hebel, H30 (Carbon-Pricing = Regulation), H32 (Global-Coordination) ✅
-- **SEC-Score: 0.91** (S:0.90, E:0.95, C:0.88)
+- **SEC-Score: nicht berechenbar** (S:0.90, E:?, C:0.88)
 
 #### 3. WIRKUNG
 - **Primär:** Regulation-Coherence +70%, Compliance-Rate +50%, Innovation-Barriers -60%
@@ -2061,7 +2061,7 @@ Regulatory-Impact-Assessment (α₁=0.81): ML-Analyse vorgeschlagener Standards 
 S: Regulation-Coherence von 91% auf 96% durch systematische Arbitrage-Erkennung (+5.5%). E: Compliance-Kosten -45%, Regulatory-Review-Zeit -60% durch automatisiertes Standards-Matching. C: Einheitliche Regelwerke über Sektoren, ISO-/IEC-Standards harmonisiert.
 
 **SEC-Score-Impact:**
-Current 0.91 → Agentic 0.96 (+5.5% Verbesserung)
+SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-18: 0.91 → 0.96)
 
 **Kritische Constraints:**
 Regulatorische Oberhoheit bei Behörden. Marktmanipulations-Schutz und Anti-Money-Laundering-Compliance. Menschliche Letzt-Entscheidung bei Sanktions- und Enforcement-Fragen.
@@ -2075,7 +2075,7 @@ Regulatorische Oberhoheit bei Behörden. Marktmanipulations-Schutz und Anti-Mone
 
 ### H32: GLOBALE KOORDINATION
 
-**SEC-Score:** 0.90 | **Band:** 5
+**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 5
 
 #### 1. DEFINITION
 Globales Koordinations-System für Provolution-Implementation: UN-Koordination, Multi-Lateral-Agreements, Knowledge-Sharing-Platforms, Dispute-Resolution. Verhindert Trittbrettfahrer, ermöglicht Synergien.
@@ -2088,7 +2088,7 @@ Globales Koordinations-System für Provolution-Implementation: UN-Koordination, 
 - **Sufficient:** Global-Coordination-Index +60%, Free-Riding -70%, Synergies +80%, W_min 50% ✅
 - **Efficient:** Hypothese für die UN-Koordination, kein Faktor bestimmt (Szenario-Annahme €20 Mrd). Modellrechnung zum Vergleich: Kooperation nach Artikel 6 des Pariser Abkommens könnte die Kosten der nationalen Klimaziele 2030 um rund $250 Mrd pro Jahr senken ([IETA/CPLC 2019](https://www.ieta.org/initiatives/modelling-the-economic-benefits-of-article-6/), Modell GCAM, von Unternehmen und Staaten mitfinanziert). Das ist ein Potenzial, kein beobachteter Effekt.
 - **Consistent:** Koordiniert alle übrigen kanonischen Hebel global, H30 (Finance), H31 (Regulation) ✅
-- **SEC-Score: 0.90** (S:0.90, E:0.92, C:0.88)
+- **SEC-Score: nicht berechenbar** (S:0.90, E:?, C:0.88)
 
 #### 3. WIRKUNG
 - **Primär:** Global-Coordination +60%, Free-Riding -70%, Knowledge-Sharing +80%
@@ -2120,7 +2120,7 @@ Diplomatic-Support-Analytics (α₁=0.72): Analyse nationaler Klima-Positionen, 
 S: Koordinations-Effektivität von 90% auf 95% durch datengetriebene Verhandlungs-Vorbereitung (+5.6%). E: Implementation-Geschwindigkeit +50% durch automatisierten Knowledge-Transfer. C: Einheitliche Coordination-Standards über alle 195 Vertragsstaaten.
 
 **SEC-Score-Impact:**
-Current 0.90 → Agentic 0.95 (+5.6% Verbesserung)
+SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-18: 0.90 → 0.95)
 
 **Kritische Constraints:**
 Diplomatische Entscheidungen ausschließlich human. Nationale Souveränität strikt respektiert. Vertraulichkeit bei Verhandlungs-Positionen top-prioritär.
@@ -2791,11 +2791,11 @@ Die n kanonischen Hebel bilden ein **vernetztes System** mit drei Ebenen:
 5. H30 Finanzierung - 0.93
 6. A02 Entscheidungskarte - 0.92
 7. D15 Regen-Landwirtschaft - 0.92
-8. G27 Monitoring - 0.92
-9. A05 Pilotprojekt-Framework - 0.91
-10. B10 Abfall-Ressource - 0.91
+8. A05 Pilotprojekt-Framework - 0.91
+9. B10 Abfall-Ressource - 0.91
+10. C13 Smart Grid - 0.91
 
-**Durchschnittlicher SEC-Score:** 0.895 (EXZELLENT)
+**Durchschnittlicher SEC-Score:** 0.90 (22 von 30 Hebeln; bei 8 Hebeln nicht berechenbar, weil E nicht belegt ist. Vorher 0.895 über alle 30, nicht direkt vergleichbar)
 
 ---
 
@@ -2837,9 +2837,9 @@ Die n kanonischen Hebel bilden ein **vernetztes System** mit drei Ebenen:
 | **Hebel gesamt (Band 4 band4-canonical)** | 38 (Stand 2026-05-29 v1.5: +D19 + K01–K04 + J01 promoviert; vorher 32) |
 | **Hebel im Kanon insgesamt** | 49 (Domain A–K + Communities; inkl. D19, K01–K04, J01 band4-canonical, I34 STUB, yaml-only, community-integrated) |
 | **Domänen** | 11 (A–I band4-canonical, J band4-canonical Konstruktion v1.5, K band4-canonical Marine & Küste v1.5) |
-| **Durchschnittlicher SEC-J-Score (PS-U 2.0)** | **0,90** (25 individuell + 5 batch; siehe SEC-J-Master-Übersicht in `canon/de/HEBEL_KATALOG_v1.0.md` v1.8) |
+| **Durchschnittlicher SEC-J-Score (PS-U 2.0)** | **0,90** (25 individuell + 1 Domain-Batch; E, F, G und H nicht berechenbar; siehe SEC-J-Master-Übersicht in `canon/de/HEBEL_KATALOG_v1.0.md` v1.16) |
 | **Domain-Ø SEC-J (individuell kalkuliert, PR #13)** | B 0,884 · C 0,90 · D 0,894 · **I 0,913** · **J 0,93** · **K 0,913** |
-| **Domain-Ø SEC-J (Batch-bewertet, PR #11 ✅ TRAGFÄHIG)** | A 0,92 · E 0,93 (E21 unter JUSTICE J=0,95) · F 0,90 · G 0,90 · H 0,90 |
+| **Domain-Ø SEC-J (Batch-bewertet, PR #11 ✅ TRAGFÄHIG)** | A 0,92 · E, F, G, H nicht berechenbar (E-Wert bei 8 Hebeln nicht belegt; bis 2026-12-18: E 0,93 · F 0,90 · G 0,90 · H 0,90) |
 | **SEC-J Warnschwellen (J < 0,80)** | **3 Hebel:** B09 J=0,72 (Algorithmisches-Management) · **B11 J=0,78** (H2-Just-Transition, PR #13) · **B12 J=0,75** (Tank-oder-Teller, PR #13) — Implementierungs-Auflagen in `impact_master.yaml` v2.4 `sec_j_scores.implementation_constraints` |
 | **J-Veto-Auslösungen (J < 0,50)** | 0 (keine) |
 | **CO₂-Potential Schicht 1 (direkt, Domain A–K + Communities)** | **−57,05 Gt/Jahr** (`co2_master.yaml` v1.7, nach D18-Drift-Resolution 2026-10-14; v1.4: −58,6; v1.2: −59,8) |
@@ -2977,7 +2977,7 @@ Ohne Just-Transition → politischer Backlash → Scheitern.
 
 - 32 band4-canonical Hebel vollständig dokumentiert (44 im Kanon insgesamt, inkl. STUBs/YAML-only/Communities)
 - 9 Domänen ausgeschrieben (A–I band4-canonical) + Domain J als STUB
-- Durchschnittlicher SEC-Score: ~0.90 (Exzellent)
+- Durchschnittlicher SEC-Score: 0.90 (22 von 30 Hebeln der Domänen A–H)
 - CO₂-Potential: ~-52 Gt/Jahr (band4-canonical) bis -58 Gt/Jahr (inkl. STUBs/yaml-only)
 - 200+ Fallbeispiele (inkl. Motorsport-Pilote für I33)
 - Vollständig cross-referenziert

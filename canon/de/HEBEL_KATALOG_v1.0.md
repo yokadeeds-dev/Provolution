@@ -242,12 +242,14 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 | Domäne | Ø J | Ø SEC-J | Note |
 |---|:---:|:---:|---|
 | **A** Governance | 0,92 | 0,92 | A01/A02 demokratisieren Entscheidungs-Zugang |
-| **E** Bildung & Soziales | 0,93 | 0,93 | E21 PS-U:JUSTICE J=0,95 als Justice-Anker |
-| **F** Technologie | 0,90 | 0,90 | F25 bricht Patentmonopole |
-| **G** Monitoring | 0,90 | 0,90 | |
-| **H** Meta-Framework | 0,90 | 0,90 | H31 Internalisierung Externalitäten |
+| **E** Bildung & Soziales | 0,93 | ? | E21 PS-U:JUSTICE J=0,95 als Justice-Anker |
+| **F** Technologie | 0,90 | ? | F25 bricht Patentmonopole |
+| **G** Monitoring | 0,90 | ? | |
+| **H** Meta-Framework | 0,90 | ? | H31 Internalisierung Externalitäten |
 
-**Gesamt-Ø SEC-J: 0,90** (25 individuell + 5 batch) · **J-Veto-Auslösungen: 0** · **J-Warnschwellen <0,80: 3** (B09 J=0,72 · B11 J=0,78 · B12 J=0,75)
+`?` = nicht berechenbar: Bei E20, E21, F23, F24, F25, G27, H31 und H32 ist der E-Wert nicht belegt (`canon/decisions/DEC_2026-12-18_roi_belege_e_werte.md`). Das ist kein Urteil über ihre Effizienz.
+
+**Gesamt-Ø SEC-J: 0,90** (25 individuell + 1 batch) · **J-Veto-Auslösungen: 0** · **J-Warnschwellen <0,80: 3** (B09 J=0,72 · B11 J=0,78 · B12 J=0,75)
 
 ### NEU PR #13: Domain I/J/K + Domain B vollständig (PS-U 2.0 STANDARD, 2026-05-29)
 
@@ -268,7 +270,7 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 
 **Domain-Ø SEC-J (individuell):** B 0,884 (vollständig 7 Hebel) · C 0,90 · D 0,894 · I 0,913 · J 0,93 · K 0,913
 
-**Pending:** Einzelhebel-Werte innerhalb A/E/F/G/H (Batch tragfähig laut PR #11), F22/F27/G25/G26/G30/H33/E23 (AUTO_INTEGRATE Kategorien A/B), Communities C-2026-001/003/004/007/008
+**Pending:** Einzelhebel-Werte innerhalb A/E/F/G/H (Batch A tragfähig laut PR #11; E/F/G/H brauchen zuerst belegte E-Werte), F22/F27/G25/G26/G30/H33/E23 (AUTO_INTEGRATE Kategorien A/B), Communities C-2026-001/003/004/007/008
 
 **Formel STANDARD:** `SEC-J(m) = 0,30·S + 0,25·E + 0,30·C + 0,15·J` (PS-U 2.0, für normale Maßnahmen-Audits)
 **Formel JUSTICE:** `SEC-J(m, justice) = 0,25·S + 0,15·E + 0,20·C + 0,40·J` (PS-U 2.0, für Gerechtigkeits-fokussierte Audits, z.B. E21)
@@ -292,6 +294,9 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 ---
 
 ## Versions-History
+
+**v1.16 (2026-12-18, E-Werte ohne Beleg):**
+- E-Wert von E20, E21, F23, F24, F25, G27, H31 und H32 auf `?` gesetzt. Domain-Ø SEC-J für E, F, G und H nicht berechenbar. Gesamt-Ø SEC-J bleibt 0,90, Basis jetzt 25 individuell + 1 Batch. Entscheidung: `canon/decisions/DEC_2026-12-18_roi_belege_e_werte.md`.
 
 **v1.15 (2026-12-18, ROI-Angaben):**
 - Unbelegte ROI-Faktoren in Band 4 §2 (DE und EN) gestrichen und als Hypothesen formuliert: E20, F23, F24, G27, H32 (je 10x), F25 (50x), H31 (100x). Vergleichswerte mit Quelle, wo vorhanden. Scores unverändert; Vorschlag zum E-Wert: `canon/decisions/DEC_2026-12-18_roi_belege_e_werte.md`.

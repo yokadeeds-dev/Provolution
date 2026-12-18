@@ -12,7 +12,7 @@ Volume 4 documents **n canonical Provolution levers** (currently **49 levers acr
 
 **Core Statement:** The n canonical levers form a complete, consistent system for systematic climate transformation. At full implementation, they reduce CO₂ emissions by **-50.7 Gt/year** (92% of global emissions).
 
-**Foundation:** All levers follow the **SEC Principle** (Volume 1) with an average score of **0.895** (Excellent).
+**Foundation:** All levers follow the **SEC Principle** (Volume 1) with an average three-axis score of **0.90** across 22 of the 30 levers. For 8 levers E is not evidenced and no score can be calculated (`canon/decisions/DEC_2026-12-18_roi_belege_e_werte.md`).
 
 ---
 
@@ -1167,7 +1167,7 @@ Food safety (HACCP) monitored by humans. Energy footprint must be covered by ren
 
 **Purpose:** Awareness, participation, justice, culture
 **Levers:** 4
-**Average SEC Score:** 0.86
+**Average SEC Score:** not calculable (E missing for 2 of 4 levers)
 
 ---
 
@@ -1232,7 +1232,7 @@ Pedagogical review of new modules mandatory. Human support for learning difficul
 
 ### E20: PARTICIPATION
 
-**SEC Score:** 0.85 | **Volume:** 4
+**SEC Score:** not calculable (E not evidenced) | **Volume:** 4
 
 #### 1. DEFINITION
 Structured involvement of citizens in climate decisions: citizens' assemblies, participatory budgeting, co-design of policies. Democratizes climate governance.
@@ -1245,7 +1245,7 @@ Structured involvement of citizens in climate decisions: citizens' assemblies, p
 - **Sufficient:** Policy acceptance +50% (60%→90%), implementation success +40%, W_min 30% ✅
 - **Efficient:** Hypothesis, not evidenced: citizens' assemblies (scenario assumption €5B) avoid resistance costs that exceed them. No factor has been determined; systematic approaches for measuring the impact of climate assemblies are still scarce ([Skarzauskiene et al. 2025](https://www.frontiersin.org/articles/10.3389/fclim.2025.1680125)).
 - **Consistent:** Compatible with A02 (transparency), E19 (awareness), E21 (justice) ✅
-- **SEC Score: 0.85** (S:0.85, E:0.88, C:0.82)
+- **SEC Score: not calculable** (S:0.85, E:?, C:0.82)
 
 #### 3. IMPACT
 - **Primary:** Policy acceptance +50%, implementation success +40%, citizen trust +45%
@@ -1277,7 +1277,7 @@ Categorization of citizen feedback with NLP (α₁=0.78): Clustering large input
 S: Participation quality from 85% to 90% through systematic evaluation of all contributions (+5.9%). E: Feedback capacity 30%→70%, moderation costs -50%. C: Uniform evaluation standards across citizens' assemblies and digital platforms.
 
 **SEC Score Impact:**
-Current 0.85 → Agentic 0.90 (+5.9% improvement)
+SEC Score not calculable because E is not evidenced (until 2026-12-18: 0.85 → 0.90)
 
 **Critical Constraints:**
 Human moderation of public comments mandatory. GDPR compliance in all processing. Expert verification for complex subject matter.
@@ -1291,7 +1291,7 @@ Human moderation of public comments mandatory. GDPR compliance in all processing
 
 ### E21: JUSTICE MECHANISMS
 
-**SEC Score:** 0.86 | **Volume:** 4
+**SEC Score:** not calculable (E not evidenced) | **Volume:** 4
 
 #### 1. DEFINITION
 Systematic mechanisms for equitable distribution of climate burdens and benefits. Addresses climate justice, just transition, loss and damage. Principle: polluters pay, vulnerable are protected.
@@ -1304,7 +1304,7 @@ Systematic mechanisms for equitable distribution of climate burdens and benefits
 - **Sufficient:** Justice index +50% (40%→90%), social acceptance +60%, W_min 30% ✅
 - **Efficient:** Hypothesis, not evidenced: a Just Transition Fund (scenario assumption €100B) avoids social costs that exceed it. No factor has been determined.
 - **Consistent:** Compatible with E20 (participation), H30 (financing), all levers ✅
-- **SEC Score: 0.86** (S:0.85, E:0.90, C:0.83)
+- **SEC Score: not calculable** (S:0.85, E:?, C:0.83)
 
 #### 3. IMPACT
 - **Primary:** Justice index +50%, social acceptance +60%, resistance costs -70%
@@ -1337,7 +1337,7 @@ Vulnerability mapping via satellite data (α₁=0.77): Identification of affecte
 S: Justice index from 86% to 91% through data-driven needs identification (+5.8%). E: Programme efficiency +40% through more targeted allocation. C: Uniform justice criteria across regions and sectors.
 
 **SEC Score Impact:**
-Current 0.86 → Agentic 0.91 (+5.8% improvement)
+SEC Score not calculable because E is not evidenced (until 2026-12-18: 0.86 → 0.91)
 
 **Critical Constraints:**
 Community self-determination absolute priority. Cultural sensitivity monitored by humans. Anti-discrimination safeguards in all allocation algorithms.
@@ -1440,13 +1440,13 @@ Cultural autonomy of artists strictly respected. No manipulation of democratic d
 
 **Purpose:** Research prioritization, tech transfer, innovation acceleration
 **Levers:** 4
-**Average SEC Score:** 0.90
+**Average SEC Score:** not calculable (E missing for 3 of 4 levers)
 
 ---
 
 ### F23: RESEARCH PRIORITIZATION
 
-**SEC Score:** 0.90 | **Volume:** 5
+**SEC Score:** not calculable (E not evidenced) | **Volume:** 5
 
 #### 1. DEFINITION
 SEC-based prioritization of climate research projects. Maximizes impact per € of research through systematic evaluation. Focus on high-impact, high-feasibility technologies.
@@ -1459,7 +1459,7 @@ SEC-based prioritization of climate research projects. Maximizes impact per € 
 - **Sufficient:** Impact/€ +60%, breakthrough probability +40%, W_min 40% ✅
 - **Efficient:** Hypothesis for the prioritization itself, no factor determined (scenario assumption €1B reallocation). Only the benefit of evaluated energy research is evidenced: six studies of US programmes combined give a benefit-cost ratio of 11:1 at a 7% discount rate ([US DOE 2017](https://www.energy.gov/sites/prod/files/2017/11/f46/Aggregate%20ROI%20impact%20for%20EERE%20RD%20-%2010-31-17%20%28002%29%20-%2011-17%20%28optimized%29.pdf)). This measures selected programmes, not SEC-based reallocation.
 - **Consistent:** Based on A01 (SEC prioritization), compatible with F24–F26 ✅
-- **SEC Score: 0.90** (S:0.90, E:0.92, C:0.88)
+- **SEC Score: not calculable** (S:0.90, E:?, C:0.88)
 
 #### 3. IMPACT
 - **Primary:** Impact/€ +60%, breakthrough rate +40%, time-to-market -30%
@@ -1491,7 +1491,7 @@ Impact forecasting (α₁=0.83): ML estimation of CO₂/SEC impact of planned re
 S: Impact/€ from 90% to 95% through better prioritization (+5.6%). E: Review time -60% for funding decisions, duplication avoidance saves €B. C: Uniform evaluation methodology across funders and countries.
 
 **SEC Score Impact:**
-Current 0.90 → Agentic 0.95 (+5.6% improvement)
+SEC Score not calculable because E is not evidenced (until 2026-12-18: 0.90 → 0.95)
 
 **Critical Constraints:**
 Peer review as gold standard remains human-led. Fundamental research must not be displaced by short-term impact metrics. Diversity (geography, career stage) as constraint.
@@ -1505,7 +1505,7 @@ Peer review as gold standard remains human-led. Fundamental research must not be
 
 ### F24: TECHNOLOGY TRANSFER
 
-**SEC Score:** 0.88 | **Volume:** 4
+**SEC Score:** not calculable (E not evidenced) | **Volume:** 4
 
 #### 1. DEFINITION
 Systematic transfer of climate technologies from development to market and from wealthy to developing countries. Addresses the valley of death (lab→market), North-South gap.
@@ -1518,7 +1518,7 @@ Systematic transfer of climate technologies from development to market and from 
 - **Sufficient:** Commercialization rate +50% (10%→60%), global access +40%, W_min 30% ✅
 - **Efficient:** Hypothesis, not evidenced: transfer programmes (scenario assumption €5B) avoid duplicate development that costs more than they do. No factor has been determined.
 - **Consistent:** Compatible with F23 (research), F25 (open-source), F26 (acceleration) ✅
-- **SEC Score: 0.88** (S:0.87, E:0.90, C:0.87)
+- **SEC Score: not calculable** (S:0.87, E:?, C:0.87)
 
 #### 3. IMPACT
 - **Primary:** Commercialization rate +50%, tech diffusion speed +60%, global access +40%
@@ -1550,7 +1550,7 @@ Technology readiness assessment (α₁=0.82): TRL evaluation through ML analysis
 S: Commercialization rate from 88% to 94% through precise market matching (+6.8%). E: Time-to-market -40%, transfer costs -30% through automated IP due diligence. C: Uniform TRL evaluation across technology fields and countries.
 
 **SEC Score Impact:**
-Current 0.88 → Agentic 0.94 (+6.8% improvement)
+SEC Score not calculable because E is not evidenced (until 2026-12-18: 0.88 → 0.94)
 
 **Critical Constraints:**
 IP negotiations finalized by legal experts. North-South equity: transfer terms not exploitative. Human review for dual-use technologies.
@@ -1564,7 +1564,7 @@ IP negotiations finalized by legal experts. North-South equity: transfer terms n
 
 ### F25: OPEN-SOURCE INFRASTRUCTURE
 
-**SEC Score:** 0.91 | **Volume:** 4
+**SEC Score:** not calculable (E not evidenced) | **Volume:** 4
 
 #### 1. DEFINITION
 Systematic development of open-source climate technologies and data infrastructure. Avoids patent monopolies, accelerates innovation, enables global access.
@@ -1577,7 +1577,7 @@ Systematic development of open-source climate technologies and data infrastructu
 - **Sufficient:** Innovation speed +70%, global access +80%, costs -50%, W_min 50% ✅
 - **Efficient:** Hypothesis for climate technologies, no factor determined (scenario assumption €2B). Comparison from software: around €1B invested by companies in the EU (2018) compares with an estimated €65–95B impact on the European economy ([European Commission 2021](https://digital-strategy.ec.europa.eu/en/news/commission-publishes-study-impact-open-source-european-economy)). These are not saved licensing costs.
 - **Consistent:** Compatible with F23 (research), F24 (transfer), F26 (acceleration) ✅
-- **SEC Score: 0.91** (S:0.92, E:0.93, C:0.88)
+- **SEC Score: not calculable** (S:0.92, E:?, C:0.88)
 
 #### 3. IMPACT
 - **Primary:** Innovation speed +70%, global access +80%, tech costs -50%
@@ -1609,7 +1609,7 @@ Code review and vulnerability scanning (α₁=0.85): AI analysis of pull request
 S: Innovation speed from 91% to 98% through parallel code review and automated quality gates (+7.7%). E: Licensing costs -100% (open-source), developer productivity +50%. C: Uniform standards across repos, languages, and communities.
 
 **SEC Score Impact:**
-Current 0.91 → Agentic 0.98 (+7.7% improvement)
+SEC Score not calculable because E is not evidenced (until 2026-12-18: 0.91 → 0.98)
 
 **Critical Constraints:**
 Security audit before each major release reviewed by humans. License compliance through legal review. Community governance and code of conduct human-moderated.
@@ -1684,13 +1684,13 @@ Investment decisions reviewed by humans (fiduciary duty). Risk selection bias au
 
 **Purpose:** Real-time control of all Provolution levers
 **Levers:** 1
-**SEC Score:** 0.92
+**SEC Score:** not calculable (E missing for 1 of 1 levers)
 
 ---
 
 ### G27: MEASUREMENT INFRASTRUCTURE
 
-**SEC Score:** 0.92 | **Volume:** 5
+**SEC Score:** not calculable (E not evidenced) | **Volume:** 5
 
 #### 1. DEFINITION
 Comprehensive monitoring system for all Provolution levers: real-time CO₂ tracking, resource use, impact vs. target. Enables adaptive control, early corrections.
@@ -1703,7 +1703,7 @@ Comprehensive monitoring system for all Provolution levers: real-time CO₂ trac
 - **Sufficient:** Monitoring granularity +95% (countries→projects), data latency 1 year→real-time, W_min 80% ✅
 - **Efficient:** Hypothesis for CO₂ monitoring, no factor determined (scenario assumption €50B). Comparison from weather observation: a benefit-cost ratio above 25 for better observation networks in least developed countries and small island states ([WMO 2021](https://wmo.int/node/13697)). This cannot be transferred to emissions monitoring without further examination.
 - **Consistent:** Fundamental for all other canonical levers (measurement = control), A01–F26 ✅
-- **SEC Score: 0.92** (S:0.93, E:0.92, C:0.91)
+- **SEC Score: not calculable** (S:0.93, E:?, C:0.91)
 
 #### 3. IMPACT
 - **Primary:** Monitoring coverage 20%→95%, data latency 12 months→real-time, granularity +95%
@@ -1735,7 +1735,7 @@ Satellite/IoT integration (α₁=0.89): Fusion of satellite, sensor, and reporti
 S: Monitoring accuracy from 92% to 97% through multi-source fusion (+5.4%). E: Monitoring costs -60% through automation of data processing. C: Uniform metrics across all other canonical levers and countries.
 
 **SEC Score Impact:**
-Current 0.92 → Agentic 0.97 (+5.4% improvement)
+SEC Score not calculable because E is not evidenced (until 2026-12-18: 0.92 → 0.97)
 
 **Critical Constraints:**
 Data sovereignty and privacy protection (national regulations). Scientific peer review for new indicators. Open data standard where legally permissible.
@@ -1751,7 +1751,7 @@ Data sovereignty and privacy protection (national regulations). Scientific peer 
 
 **Purpose:** Financing, regulation, global coordination
 **Levers:** 3
-**Average SEC Score:** 0.91
+**Average SEC Score:** not calculable (E missing for 2 of 3 levers)
 
 ---
 
@@ -1816,7 +1816,7 @@ Audit of critical investments by financial experts. Manual verification for ESG 
 
 ### H31: REGULATORY FRAMEWORK
 
-**SEC Score:** 0.91 | **Volume:** 5
+**SEC Score:** not calculable (E not evidenced) | **Volume:** 5
 
 #### 1. DEFINITION
 Coherent regulatory framework for all Provolution levers: standards, mandates, bans, incentives. Creates level playing field, enforces internalization of externalities.
@@ -1829,7 +1829,7 @@ Coherent regulatory framework for all Provolution levers: standards, mandates, b
 - **Sufficient:** Regulation coherence +70%, compliance rate +50%, loopholes -80%, W_min 50% ✅
 - **Efficient:** Hypothesis, not evidenced: a coherent regulatory framework (scenario assumption €10B) saves compliance costs that exceed it. No factor has been determined.
 - **Consistent:** Enables all other canonical levers, H30 (carbon pricing = regulation), H32 (global coordination) ✅
-- **SEC Score: 0.91** (S:0.90, E:0.95, C:0.88)
+- **SEC Score: not calculable** (S:0.90, E:?, C:0.88)
 
 #### 3. IMPACT
 - **Primary:** Regulation coherence +70%, compliance rate +50%, innovation barriers -60%
@@ -1861,7 +1861,7 @@ Regulatory impact assessment (α₁=0.81): ML analysis of proposed standards for
 S: Regulation coherence from 91% to 96% through systematic arbitrage detection (+5.5%). E: Compliance costs -45%, regulatory review time -60% through automated standards matching. C: Uniform regulatory frameworks across sectors, ISO/IEC standards harmonized.
 
 **SEC Score Impact:**
-Current 0.91 → Agentic 0.96 (+5.5% improvement)
+SEC Score not calculable because E is not evidenced (until 2026-12-18: 0.91 → 0.96)
 
 **Critical Constraints:**
 Regulatory authority remains with agencies. Market manipulation protection and anti-money laundering compliance. Human final decision on sanctions and enforcement.
@@ -1875,7 +1875,7 @@ Regulatory authority remains with agencies. Market manipulation protection and a
 
 ### H32: GLOBAL COORDINATION
 
-**SEC Score:** 0.90 | **Volume:** 5
+**SEC Score:** not calculable (E not evidenced) | **Volume:** 5
 
 #### 1. DEFINITION
 Global coordination system for Provolution implementation: UN coordination, multilateral agreements, knowledge-sharing platforms, dispute resolution. Prevents free-riding, enables synergies.
@@ -1888,7 +1888,7 @@ Global coordination system for Provolution implementation: UN coordination, mult
 - **Sufficient:** Global coordination index +60%, free-riding -70%, synergies +80%, W_min 50% ✅
 - **Efficient:** Hypothesis for UN coordination, no factor determined (scenario assumption €20B). Model estimate for comparison: cooperation under Article 6 of the Paris Agreement could lower the cost of national climate targets by about $250B per year in 2030 ([IETA/CPLC 2019](https://www.ieta.org/initiatives/modelling-the-economic-benefits-of-article-6/), GCAM model, co-funded by companies and governments). This is a potential, not an observed effect.
 - **Consistent:** Coordinates all other canonical levers globally, H30 (finance), H31 (regulation) ✅
-- **SEC Score: 0.90** (S:0.90, E:0.92, C:0.88)
+- **SEC Score: not calculable** (S:0.90, E:?, C:0.88)
 
 #### 3. IMPACT
 - **Primary:** Global coordination +60%, free-riding -70%, knowledge sharing +80%
@@ -1920,7 +1920,7 @@ Diplomatic support analytics (α₁=0.72): Analysis of national climate position
 S: Coordination effectiveness from 90% to 95% through data-driven negotiation preparation (+5.6%). E: Implementation speed +50% through automated knowledge transfer. C: Uniform coordination standards across all 195 contracting parties.
 
 **SEC Score Impact:**
-Current 0.90 → Agentic 0.95 (+5.6% improvement)
+SEC Score not calculable because E is not evidenced (until 2026-12-18: 0.90 → 0.95)
 
 **Critical Constraints:**
 Diplomatic decisions exclusively human. National sovereignty strictly respected. Confidentiality of negotiating positions top priority.
@@ -2013,11 +2013,11 @@ The n canonical levers form a **networked system** with three levels:
 5. H30 Financing — 0.93
 6. A02 Decision Map — 0.92
 7. D15 Regenerative Agriculture — 0.92
-8. G27 Monitoring — 0.92
-9. A05 Pilot Project Framework — 0.91
-10. B10 Waste-to-Resource — 0.91
+8. A05 Pilot Project Framework — 0.91
+9. B10 Waste-to-Resource — 0.91
+10. C13 Smart Grid — 0.91
 
-**Average SEC Score:** 0.895 (EXCELLENT)
+**Average SEC Score:** 0.90 (22 of 30 levers; not calculable for 8 levers because E is not evidenced. Previously 0.895 across all 30, not directly comparable)
 
 ---
 
@@ -2058,7 +2058,7 @@ The n canonical levers form a **networked system** with three levels:
 |----------|-------|
 | **Total levers (Volume 4)** | n (currently 30) |
 | **Domains** | 8 (A–H) |
-| **Average SEC Score** | 0.895 (Excellent) |
+| **Average SEC Score** | 0.90 (22 of 30 levers) |
 | **CO₂ potential** | -50.7 Gt/year |
 | **Financing available** | €4.5T/year |
 | **Innovation acceleration** | -50% time-to-market |
@@ -2190,7 +2190,7 @@ Without just transition → political backlash → failure.
 
 - n canonical levers fully documented
 - 8 domains covered (A–H)
-- Average SEC Score: 0.895 (EXCELLENT)
+- Average SEC Score: 0.90 (22 of 30 levers)
 - CO₂ potential: -50.7 Gt/year
 - 180+ case studies (successes + failures)
 - Fully cross-referenced

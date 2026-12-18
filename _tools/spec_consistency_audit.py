@@ -487,8 +487,21 @@ def check_secj(imp) -> int:
             issues += _fail(f"{key}: SEC-J {v['sec_j']} ≠ STANDARD-Formel {calc:.3f}")
         if j is not None and j < warn and "warning" not in v and key.split("_")[0] not in constraints:
             issues += _fail(f"{key}: J={j} < {warn} ohne warning/implementation_constraint")
+    # E nicht belegt → kein Hebel-Score, kein Domain-Ø; Gesamt-Ø aus den verbleibenden Werten
+    missing = (s.get("e_nicht_belegt") or {}).get("hebel") or {}
+    for lid, v in missing.items():
+        if v["e"] is not None or v["sec"] is not None:
+            issues += _fail(f"{lid}: in e_nicht_belegt, aber e/sec nicht null")
+        for key, b in s["domain_batch"].items():
+            if key.startswith(lid[0] + "_") and b["mean_sec_j"] is not None:
+                issues += _fail(f"{key}: mean_sec_j trotz nicht belegtem E bei {lid}")
+    vals = [v["sec_j"] for v in s["individual_calculated"].values() if isinstance(v, dict) and v.get("sec_j") is not None]
+    vals += [b["mean_sec_j"] for b in s["domain_batch"].values() if b["mean_sec_j"] is not None]
+    agg = s["aggregate"]["gesamt_durchschnitt_sec_j"]
+    if abs(sum(vals) / len(vals) - agg) > 0.0051:
+        issues += _fail(f"gesamt_durchschnitt_sec_j {agg} ≠ {sum(vals) / len(vals):.4f}")
     if issues == 0:
-        print(f"  ✅ {n} individuell berechnete Hebel: Formel, Veto und Warnschwelle konsistent")
+        print(f"  ✅ {n} individuell berechnete Hebel: Formel, Veto und Warnschwelle konsistent; {len(missing)} Hebel ohne belegtes E")
     return issues
 
 

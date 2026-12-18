@@ -199,7 +199,7 @@ SEC-J(B07) = 0.30·0.95 + 0.25·0.90 + 0.30·0.92 + 0.15·0.84
 > *PS-U convention: no evaluative adjectives or rating stars — the formal verdicts (PASSED/PARTIALLY PASSED/FALSIFIED) and numeric values speak for themselves.*
 
 **Provolution status (49 levers across 11 domains A–K, as of v1.5):**
-- Overall mean SEC-J: **0.90** (25 individually calculated + 5 domain batch; source `canon/data/impact_master.yaml`)
+- Overall mean SEC-J: **0.90** (25 individually calculated + 1 domain batch; E, F, G and H not calculable because E is not evidenced for 8 levers; source `canon/data/impact_master.yaml`)
 - J-veto triggers: 0 · J warning thresholds (J<0.80): 3 (B09/B11/B12)
 - Value glossary and authoritative count: `canon/STATUS.md`
 
@@ -268,7 +268,7 @@ Remaining 24 levers
 |------|----|-----------------------|------|-------------|-------|
 | 1 | A01 | SEC Prioritization | 0.95 | - | 1 |
 | 2 | H30 | Financing | 0.93 | A01 | 1 |
-| 3 | G27 | Monitoring | 0.92 | A01 | 1 |
+| 3 | G27 | Monitoring | n/c (E not evidenced) | A01 | 1 |
 | 4 | B07 | Circular Economy | 0.93 | H30, G27 | 2 |
 | 5 | C11 | Renewables | 0.94 | H30, G27 | 2 |
 | 6 | D17 | Hemp Ecosystem | 0.93 | H30, G27 | 2 |

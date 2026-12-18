@@ -21,7 +21,7 @@ Contact: yokadeeds-dev@provolution.org
 
 ## Abstract
 
-Current climate mitigation strategies suffer from fragmentation, inconsistency, and a lack of systematic, cross-domain verification. We present **Probatio Systemica**, a mathematically grounded framework for the systemic verification of climate measures, and its normative application **Provolution**, comprising n = 49 climate transformation levers across eleven domains (A–K). The framework is built on the **SEC Principle** — every measure must be Sufficient (W(M) ≥ W_min), Efficient (min R(M) subject to W(M) ≥ W_min), and Consistent (¬∃ M_i ⊥ M_j) — extended by a Justice dimension (J) that acts primarily as a veto (J < 0.50 excludes a measure). It is operationalized through the composite score SEC-J(M) = 0.30·S(M) + 0.25·E(M) + 0.30·C(M) + 0.15·J(M). The levers span governance, circular economy, energy, food and land, social enablement, innovation, monitoring, meta-framework, mobility, construction, and marine and coastal domains. Across the 25 individually scored levers and five domain-batch ratings the mean SEC-J is 0.90; no lever triggers the J-veto, and three levers (B09, B11, B12) carry a justice warning (J < 0.80). The screened gross CO₂ mitigation potential is −57.05 Gt/year (98.9% of the 57.7 Gt CO₂eq/year baseline of 2024 [14]). This is a potential under stated assumptions, not a forecast. A Monte-Carlo simulation gives a realistic net CO₂ expectation of −42.2 Gt/year (scenario B median, 90% interval −51.6 to −33.8) and −14.3 Gt/year under a 50% implementation stress test. For all greenhouse gases (GWP100, IPCC AR6) the screened gross potential is −68.90 Gt CO₂eq/year and the simulated net median −51.2 Gt CO₂eq/year. The scores are graded expert judgements, not computed quantities, and have not yet been tested by independent raters. An optional agentic layer is described; its enhancement estimates were computed under the earlier three-axis score and have not been recomputed under SEC-J. The framework is explicitly falsifiable, fully documented, and available as open source. It offers a unified, domain-spanning methodology for prioritizing, validating, and scaling climate measures under resource constraints. This version has not been externally peer-reviewed.
+Current climate mitigation strategies suffer from fragmentation, inconsistency, and a lack of systematic, cross-domain verification. We present **Probatio Systemica**, a mathematically grounded framework for the systemic verification of climate measures, and its normative application **Provolution**, comprising n = 49 climate transformation levers across eleven domains (A–K). The framework is built on the **SEC Principle** — every measure must be Sufficient (W(M) ≥ W_min), Efficient (min R(M) subject to W(M) ≥ W_min), and Consistent (¬∃ M_i ⊥ M_j) — extended by a Justice dimension (J) that acts primarily as a veto (J < 0.50 excludes a measure). It is operationalized through the composite score SEC-J(M) = 0.30·S(M) + 0.25·E(M) + 0.30·C(M) + 0.15·J(M). The levers span governance, circular economy, energy, food and land, social enablement, innovation, monitoring, meta-framework, mobility, construction, and marine and coastal domains. Across the 25 individually scored levers and one domain-batch rating the mean SEC-J is 0.90; no SEC-J is reported for domains E–H, where the efficiency value is not evidenced for eight levers; no lever triggers the J-veto, and three levers (B09, B11, B12) carry a justice warning (J < 0.80). The screened gross CO₂ mitigation potential is −57.05 Gt/year (98.9% of the 57.7 Gt CO₂eq/year baseline of 2024 [14]). This is a potential under stated assumptions, not a forecast. A Monte-Carlo simulation gives a realistic net CO₂ expectation of −42.2 Gt/year (scenario B median, 90% interval −51.6 to −33.8) and −14.3 Gt/year under a 50% implementation stress test. For all greenhouse gases (GWP100, IPCC AR6) the screened gross potential is −68.90 Gt CO₂eq/year and the simulated net median −51.2 Gt CO₂eq/year. The scores are graded expert judgements, not computed quantities, and have not yet been tested by independent raters. An optional agentic layer is described; its enhancement estimates were computed under the earlier three-axis score and have not been recomputed under SEC-J. The framework is explicitly falsifiable, fully documented, and available as open source. It offers a unified, domain-spanning methodology for prioritizing, validating, and scaling climate measures under resource constraints. This version has not been externally peer-reviewed.
 
 **Keywords:** climate transformation, SEC principle, systems framework, climate policy, decision support, circular economy, renewable energy, agentic AI, quantified climate action
 
@@ -315,21 +315,21 @@ Table 1 presents the levers with their current SEC-J scores and CO₂ impact. Ta
 | D17 | Hemp Cultivation | Food & Land | 0.93 | 0.92 | −2.8 |
 | D18 | Urban Agriculture | Food & Land | 0.88 | 0.94 | −0.05 |
 | D19 | Algae Biorefinery | Food & Land | 0.84 | 0.85 | −0.3 |
-| E19 | Awareness Building | Education | Ø 0.93 (batch) | — | −0.8 |
-| E20 | Participation | Education | Ø 0.93 (batch) | — | −0.6 |
-| E21 | Justice Mechanisms | Education | Ø 0.93 (batch) | — | −0.4 |
-| E22 | Cultural Transformation | Education | Ø 0.93 (batch) | — | n/q |
-| F22 | Open Innovation | Technology | Ø 0.90 (batch) | — | −1.2 |
-| F23 | Research Prioritization | Technology | Ø 0.90 (batch) | — | −0.9 |
-| F24 | Technology Transfer | Technology | Ø 0.90 (batch) | — | n/q |
-| F25 | Open-Source Infrastructure | Technology | Ø 0.90 (batch) | — | n/q |
-| F26 | Innovation Acceleration | Technology | Ø 0.90 (batch) | — | n/q |
-| G27 | MRV System | Monitoring | Ø 0.90 (batch) | — | −0.3 |
-| G28 | AI Monitoring | Monitoring | Ø 0.90 (batch) | — | −0.2 |
-| G29 | Blockchain Tracking | Monitoring | Ø 0.90 (batch) | — | −0.1 |
-| H30 | Financing Mechanisms | Meta-Framework | Ø 0.90 (batch) | — | −0.3 |
-| H31 | Regulatory Framework | Meta-Framework | Ø 0.90 (batch) | — | −0.2 |
-| H32 | Global Coordination | Meta-Framework | Ø 0.90 (batch) | — | 0 |
+| E19 | Awareness Building | Education | n/c | — | −0.8 |
+| E20 | Participation | Education | n/c | — | −0.6 |
+| E21 | Justice Mechanisms | Education | n/c | — | −0.4 |
+| E22 | Cultural Transformation | Education | n/c | — | n/q |
+| F22 | Open Innovation | Technology | n/c | — | −1.2 |
+| F23 | Research Prioritization | Technology | n/c | — | −0.9 |
+| F24 | Technology Transfer | Technology | n/c | — | n/q |
+| F25 | Open-Source Infrastructure | Technology | n/c | — | n/q |
+| F26 | Innovation Acceleration | Technology | n/c | — | n/q |
+| G27 | MRV System | Monitoring | n/c | — | −0.3 |
+| G28 | AI Monitoring | Monitoring | n/c | — | −0.2 |
+| G29 | Blockchain Tracking | Monitoring | n/c | — | −0.1 |
+| H30 | Financing Mechanisms | Meta-Framework | n/c | — | −0.3 |
+| H31 | Regulatory Framework | Meta-Framework | n/c | — | −0.2 |
+| H32 | Global Coordination | Meta-Framework | n/c | — | 0 |
 | I33 | Circular Automotive | Mobility | 0.93 | 0.88 | −1 |
 | I34 | Circular LCV | Mobility | 0.92 | 0.85 | −0.3 |
 | J01 | Circular Buildings | Construction | 0.93 | 0.85 | −3 |
@@ -358,17 +358,17 @@ Table 1 presents the levers with their current SEC-J scores and CO₂ impact. Ta
 | B Production | 7 | 0.88 (7 scored) | −14.6 |
 | C Energy | 4 | 0.90 (4 scored) | −12.3 |
 | D Food & Land | 5 | 0.89 (5 scored) | −8.15 |
-| E Education | 4 | 0.93 (batch) | −1.8 |
-| F Technology | 5 | 0.90 (batch) | −2.1 |
-| G Monitoring | 3 | 0.90 (batch) | −0.6 |
-| H Meta-Framework | 3 | 0.90 (batch) | −0.5 |
+| E Education | 4 | n/c (E not evidenced) | −1.8 |
+| F Technology | 5 | n/c (E not evidenced) | −2.1 |
+| G Monitoring | 3 | n/c (E not evidenced) | −0.6 |
+| H Meta-Framework | 3 | n/c (E not evidenced) | −0.5 |
 | I Mobility | 2 | 0.93 (2 scored) | −1.3 |
 | J Construction | 1 | 0.93 (1 scored) | −3 |
 | K Marine & Coastal | 4 | 0.91 (4 scored) | −1.5 |
 | Community | 5 | — | −3 |
-| **Sum (layer 1)** | **44 + 5 = 49** | Ø 0.90 (25 scored + 5 batch) | **−57.05** |
+| **Sum (layer 1)** | **44 + 5 = 49** | Ø 0.90 (25 scored + 1 batch) | **−57.05** |
 
-*Count: 44 levers (domains A–K) + 5 community integrations = 49, as in `canon/STATUS.md` §3. n/q = not CO₂-quantified in `co2_master.yaml` (band-4 levers E22, F24, F25, F26 and four of the five community integrations); they carry no CO₂ value and are not part of the −57.05 Gt/year sum. I35 and I36 are auto-integrate candidates with their own SEC-J values and are not among the 49. Domain totals already net out overlaps; lever values therefore do not add up to them.*
+*Count: 44 levers (domains A–K) + 5 community integrations = 49, as in `canon/STATUS.md` §3. n/q = not CO₂-quantified in `co2_master.yaml` (band-4 levers E22, F24, F25, F26 and four of the five community integrations); they carry no CO₂ value and are not part of the −57.05 Gt/year sum. I35 and I36 are auto-integrate candidates with their own SEC-J values and are not among the 49. Domain totals already net out overlaps; lever values therefore do not add up to them. n/c = SEC-J not calculable: in domains E-H the efficiency value is not evidenced for E20, E21, F23, F24, F25, G27, H31, H32; this is not a finding of inefficiency.*
 
 <!-- CURRENT-TABLES-END -->
 
@@ -417,7 +417,7 @@ Table 1 presents the levers with their current SEC-J scores and CO₂ impact. Ta
 
 **Aggregate statistics:**
 - Legacy snapshot of Table 1 (Draft v0.1, three-axis SEC): mean 0.914 (SD = 0.028), range 0.88–1.00, 29 of 40 applications ≥ 0.90. These values are historical.
-- Current (SEC-J, n = 49): mean SEC-J **0.90** (25 individually scored levers and 5 domain-batch ratings); J-veto triggers: 0; J warnings (J < 0.80): 3 (B09, B11, B12).
+- Current (SEC-J, n = 49): mean SEC-J **0.90** (25 individually scored levers and 1 domain-batch rating; domains E–H not calculable, because efficiency is not evidenced for eight levers); J-veto triggers: 0; J warnings (J < 0.80): 3 (B09, B11, B12).
 - Screened gross CO₂ mitigation potential (layer 1): **−57.05 Gt/year** (98.9% of the 57.7 Gt CO₂eq baseline of 2024 [14]; total potential including soft effects −85.55 Gt/year, 148% of the baseline). A potential under stated assumptions, not a forecast.
 - Realistic net CO₂ (Monte-Carlo, scenario B median): **−42.2 Gt/year** (90% interval −51.6 to −33.8); under a 50% implementation stress test −14.3 Gt/year (−19.8 to −9.4).
 - All greenhouse gases (GWP100, IPCC AR6): −68.90 Gt CO₂eq/year gross (overlap-adjusted for documented overlaps; bounds −57.05 to −70.90), −51.2 Gt CO₂eq/year net (scenario B median, 90% interval −60.9 to −42.7).
@@ -550,7 +550,7 @@ The key findings are:
 
 1. A unified verification standard — the SEC Principle and its composite score — enables cross-domain comparison and ranking of climate measures in a reproducible, falsifiable manner.
 
-2. The 49 Provolution levers yield a screened gross CO₂ potential of −57.05 Gt/year (98.9% of the 57.7 Gt CO₂eq/year baseline of 2024 [14]; a potential, not a forecast) with a mean SEC-J of 0.90. The realistic net expectation from Monte-Carlo simulation is −42.2 Gt CO₂/year (scenario B median) and −14.3 Gt CO₂/year under a 50% implementation stress test.
+2. The 49 Provolution levers yield a screened gross CO₂ potential of −57.05 Gt/year (98.9% of the 57.7 Gt CO₂eq/year baseline of 2024 [14]; a potential, not a forecast) with a mean SEC-J of 0.90 across the scored levers (domains E–H without SEC-J). The realistic net expectation from Monte-Carlo simulation is −42.2 Gt CO₂/year (scenario B median) and −14.3 Gt CO₂/year under a 50% implementation stress test.
 
 3. The system architecture — with governance, monitoring, and financing as enabling layers for implementation applications — implies a sequenced implementation priority that substantially differs from politically driven, sector-by-sector approaches.
 

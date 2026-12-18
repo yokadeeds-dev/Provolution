@@ -1,7 +1,7 @@
 # DEC 2026-12-18: ROI-Angaben in Band 4 und E-Wert von E21
 
-**Status:** Teil 1 (Texte) gilt mit dem Merge durch Yoka. Teil 2 (E-Werte) ist ein **VORSCHLAG, nicht entschieden**. Kein Score ist geändert.
-**Betroffen:** `canon/de/04_Band4_Anwendungen_v4.2.md`, `canon/en/04_Band4_Applications_EN.md` (jeweils §2 der genannten Hebel)
+**Status:** Teil 1 (Texte) gilt mit dem Merge durch Yoka. Teil 2 (E-Werte) ist **entschieden**: Yoka hat am 2026-12-18 Option A für alle acht Hebel gewählt. Umsetzung in Teil 3, gültig mit dem Merge durch Yoka.
+**Betroffen:** `canon/de/04_Band4_Anwendungen_v4.2.md`, `canon/en/04_Band4_Applications_EN.md`, `canon/data/impact_master.yaml` v2.13, `canon/de/HEBEL_KATALOG_v1.0.md` v1.16, `canon/STATUS.md`, Band 5 (DE und EN), `manuscript/MANUSCRIPT_CONSOLIDATED_v0.2.md`
 
 ## Teil 1: ROI-Angaben
 
@@ -17,7 +17,7 @@ Nach E21 (`DEC_2026-12-18_just_transition_querschnitt.md`) wurden die übrigen A
 | H31 | €1 Billion Compliance-Costs, 100x | keiner gefunden | – |
 | H32 | €200 Mrd Duplications, 10x | [IETA/CPLC 2019](https://www.ieta.org/initiatives/modelling-the-economic-benefits-of-article-6/): rund $250 Mrd pro Jahr in 2030 | Modell-Potenzial; Markt-Kooperation, nicht UN-Koordination |
 
-## Teil 2: Vorschlag zum E-Wert von E21 (heute 0,90)
+## Teil 2: Vorschlag zum E-Wert von E21 (damals 0,90)
 
 **Problem:** Der Wert stützte sich auf den gestrichenen 10x ROI. E fragt, ob eine Maßnahme bei gleicher Wirkung weniger Ressourcen braucht als Alternativen (Band 1, 2.2).
 
@@ -35,8 +35,42 @@ SEC ist in Band 4 der Mittelwert aus S, E und C. SEC-J JUSTICE ist 0,25·S + 0,1
 
 **Folgen von A:** E20, F23, F24, F25, G27, H31 und H32 haben dasselbe Problem (E zwischen 0,88 und 0,95). Nur E21 zu ändern, würde die Hebel ungleich behandeln. Betroffen wären auch der Durchschnitt 0,895 in Band 4 und die Domain-Durchschnitte E, F, G und H in `impact_master.yaml`. Eine Umsetzung gehört deshalb in einen eigenen PR für alle acht Hebel.
 
+## Teil 3: Umsetzung von Option A
+
+`?` heißt „nicht belegt“. S, C und J sind unverändert.
+
+| Hebel | E alt → neu | SEC-Score alt → neu |
+|---|---|---|
+| E20 | 0,88 → `?` | 0,85 → nicht berechenbar |
+| E21 | 0,90 → `?` | 0,86 → nicht berechenbar |
+| F23 | 0,92 → `?` | 0,90 → nicht berechenbar |
+| F24 | 0,90 → `?` | 0,88 → nicht berechenbar |
+| F25 | 0,93 → `?` | 0,91 → nicht berechenbar |
+| G27 | 0,92 → `?` | 0,92 → nicht berechenbar |
+| H31 | 0,95 → `?` | 0,91 → nicht berechenbar |
+| H32 | 0,92 → `?` | 0,90 → nicht berechenbar |
+
+| Kennzahl | Alt | Neu |
+|---|---|---|
+| Ø SEC Domäne E / F / G / H (Band 4) | 0,86 / 0,90 / 0,92 / 0,91 | nicht berechenbar |
+| Ø SEC-J Domäne E / F / G / H (Batch) | 0,93 / 0,90 / 0,90 / 0,90 | nicht berechenbar |
+| Ø SEC Band 4 | 0,895 (30 Hebel) | 0,90 (22 Hebel; ungerundet 0.899) |
+| Gesamt-Ø SEC-J | 0,90 (25 + 5 Batch) | 0,90 (25 + 1 Batch; ungerundet 0,9004) |
+| Top 10 nach SEC | G27 auf Platz 8 | G27 entfällt, C13 (0,91) rückt auf Platz 10 |
+
+**Vorgehen:**
+- **Domain-Durchschnitte:** Fehlt einem Hebel der Domäne E, wird kein Durchschnitt ausgewiesen. Sonst stünde in F oder H ein einzelner Hebel für die ganze Domäne.
+- **Batch-Werte SEC-J:** Sie wurden nie aus Einzelwerten berechnet, enthalten laut Formel aber E. Ohne belegtes E sind sie nicht haltbar. Die J-Durchschnitte bleiben.
+- **Ø SEC Band 4:** 3-Achsen-Mittel der 22 Hebel mit E-Wert. Für B, C und D aus S, E und C in `impact_master.yaml` gerechnet, weil Band 4 dort nur noch SEC-J ausweist. So nachgerechnet ergeben die alten 30 Werte 0,897; die bisher genannten 0,895 sind damit nicht exakt reproduzierbar.
+- **Der neue Durchschnitt ist kein besseres Ergebnis.** Er beruht auf weniger Hebeln und ist mit 0,895 nicht direkt vergleichbar.
+
+**Nicht geändert:** CO₂-Werte, J-Veto, Warnschwellen, die als historisch markierten Tabellen in Band 5 Anhang A, das eingereichte Manuskript v0.1 und datierte Corrigenda.
+
+**Was ein `?` wieder ersetzt:** ein Vergleich der Kosten mit realistischen Alternativen bei gleicher Wirkung, mit Quelle.
+
 ## Weiter offen
 
+- E-Werte der übrigen Hebel (etwa E19, E22, F26, H30) wurden hier nicht auf Belege geprüft. Nach derselben Regel steht das noch aus.
 - F26: „10x Leverage“ ohne Quelle (Hebelung von Kapital, kein ROI)
 - F25 §3: „Licensing-Costs -€100 Mrd“ als Indikator ohne Quelle
 - Break-Even-Zeiten und Prozentwerte in §2 bis §4 dieser Hebel ohne Einzelquelle

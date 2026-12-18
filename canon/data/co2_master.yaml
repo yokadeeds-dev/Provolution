@@ -269,7 +269,7 @@ community_integrations:
 
 # Zusätzliche Metriken für Analyse
 metrics:
-  durchschnitt_sec_score: 0.90  # SEC-J Ø (PS-U 2.0 STANDARD, 25 individuell + 5 Batch; autoritativ STATUS.md §3); alter 3-Achsen-SEC-Ø war 0.914 (historisch). Key-Name aus Kompat-Gründen beibehalten (gelesen von _tools/build_impact_references.py → {{SEC_SCORE_AVG}})
+  durchschnitt_sec_score: 0.90  # SEC-J Ø (PS-U 2.0 STANDARD, 25 individuell + 1 Batch; autoritativ STATUS.md §3); alter 3-Achsen-SEC-Ø war 0.914 (historisch). Key-Name aus Kompat-Gründen beibehalten (gelesen von _tools/build_impact_references.py → {{SEC_SCORE_AVG}})
   anzahl_anwendungen: 41  # ABGELEITET (v1.6): Summe domains.*.apps (40) + community_integrations (1) = CO₂-quantifiziertes Subset; Kanon-Gesamtzahl 49 siehe canon/STATUS.md §3. Wird von _tools/spec_consistency_audit.py gegen die Struktur geprüft.
   anzahl_domains: 11  # ABGELEITET (v1.6): Anzahl Einträge unter domains (A–K)
   hoechste_einzelanwendung: 
