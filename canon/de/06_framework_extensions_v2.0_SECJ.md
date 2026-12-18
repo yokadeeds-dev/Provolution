@@ -300,6 +300,71 @@ Revisionen werden in der Versionierung dokumentiert.
 |---|---|---|
 | 1.x | bis 2026-05-09 | PS-U mit J=0,15, keine J-Veto-Flag, kein JUSTICE-Modus |
 | **2.0** | **2026-05-10 *(Draft)*** | STANDARD-Modus mit J<0,40-Flag SOZIALE INKONSISTENZ; neuer JUSTICE-Modus mit J=0,40 + J<0,50-Hard-Stop; VFP-V4 Achsen-Erkennung |
+| 2.0, Ergänzung | 2026-12-18 | §12 Natur-Tor (J-Nature) als eigenes Veto der Provolution-Anwendung; Engine, Formeln, Gewichte und Werte unverändert |
+
+---
+
+## §12 · Natur-Tor *(J-Nature, 2026-12-18)*
+
+> **Anwendungsebene:** Wie der universelle J<0,50-Veto ist das Natur-Tor eine Regel der Provolution-**Anwendung**, kein Engine-Default von PS-U. Entscheidung: `canon/decisions/DEC_2026-12-18_natur_tor.md`.
+
+J misst Gerechtigkeit zwischen Menschen. Das Natur-Tor prüft daneben, ob eine Maßnahme der Mitwelt Unrecht tut. Es ändert weder J noch den SEC-J-Score. Es lässt eine Maßnahme zu oder stoppt sie.
+
+### Schritt 1 · Eingangsfrage
+
+Greift die Maßnahme schädigend in einen Lebensraum ein, oder nutzt, verletzt oder tötet sie empfindungsfähige Tiere?
+
+- **Nein** → Tor nicht berührt, weiter mit SEC-J. Maßnahmen, die Natur schützen oder wiederherstellen, lösen das Tor nicht aus, solange sie nicht selbst an anderer Stelle schaden.
+- **Ja** → Schritt 2.
+
+### Schritt 2 · Schutzbedarf
+
+```
+J_Natur = max(Pfad_A, Pfad_B)
+Pfad_A  = max(V, K, U)
+Pfad_B  = L · max(S_excess, T_deprivation) · Ve
+```
+
+| Größe | Bedeutung (jeweils 0 bis 1) |
+|---|---|
+| V | Bedrohung, Anker IUCN-Rotliste |
+| K | Bedeutung für das Ökosystem, etwa Schlüsselarten |
+| U | Ungewissheit als Vorsorge: Unwissen zählt nicht als „kein Schaden“ |
+| L | Leidensfähigkeit, nach Evidenz gestuft |
+| S_excess | Leid über dem Maß, das in der Natur vorkommt |
+| T_deprivation | genommenes Zukunfts-Leben bei Tötung, sonst 0 |
+| Ve | Vermeidbarkeit: 0 = unvermeidbar, 1 = nur Bequemlichkeit |
+
+Skalen und Rechenbeispiele: [Probatio-Familia, `j-nature/J_NATURE.md`](https://github.com/yokadeeds-dev/Probatio-Familia/blob/main/j-nature/J_NATURE.md).
+
+J_Natur ≤ 0,50 → Tor bestanden. J_Natur > 0,50 → Schritt 3.
+
+### Schritt 3 · Veto-Kaskade
+
+Die Beweislast liegt beim Planer.
+
+1. **Vermeiden:** Gibt es einen Standort oder eine Technik mit geringerem J_Natur, ist diese Alternative Pflicht.
+2. **Ersetzen, entkoppeln, zurückziehen:** andere Technik, Zufuhr von außen (zum Beispiel eine Stromleitung) oder der Mensch verlegt seinen Standort. „Zu teuer“ ist kein Beleg für Unmöglichkeit.
+3. **Lokales Veto:** J_Natur wird nach Stufe 1 und 2 neu bestimmt. Bleibt es über 0,50, ist die Maßnahme gestoppt.
+4. **Ausnahme mit zwei Schlüsseln, nur wenn beide zutreffen:** (A) Das Ökosystem kommt weltweit massenhaft vor **und** (B) es geht um das nackte Überleben der Menschheit, nicht um Komfort oder Wirtschaft.
+5. **Absolutes Veto:** Ist das Ökosystem weltweit selten oder einzigartig, zum Beispiel ein Hochmoor oder ein altes Korallenriff, gibt es keine Ausnahme.
+
+Klimaschutz und Energiewende sind nicht automatisch ausgenommen.
+
+### Ergebnis
+
+| Ergebnis | Folge |
+|---|---|
+| NICHT BERÜHRT · BESTANDEN | SEC-J-Verdict gilt unverändert |
+| BESTANDEN MIT AUFLAGE | gilt nur für die in Stufe 1 oder 2 gewählte Alternative |
+| NATUR-VETO | Maßnahme nicht zulässig, unabhängig von SEC-J; Verdict = NATUR-VETO; J und Score werden weiter ausgewiesen |
+| NICHT GEPRÜFT | weder bestanden noch Veto; im Bericht ausweisen |
+
+J-Veto und Natur-Tor gelten nebeneinander. Das Natur-Tor rechtfertigt keine Maßnahme, die das J-Veto auslöst.
+
+**Normative Setzung, keine Messung:** Verknüpfungen, Skalen und die Schwelle 0,50 sind Wertentscheidungen. Jeder Bericht mit einem J_Natur-Wert nennt das.
+
+**Stand:** Die 49 Hebel sind noch nicht gegen das Natur-Tor geprüft.
 
 ---
 
