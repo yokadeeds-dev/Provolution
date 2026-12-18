@@ -1,7 +1,7 @@
 # Impact Master Data - Single Source of Truth (Multi-Impact)
 # Provolution Framework - Multi-Dimensional Impact Assessment
-# Version: 2.10 (Stand 2026-10-14; v2.0 erweiterte CO2-only → Multi-Impact)
-# Datum: 2026-10-14 (Erstanlage 2026-01-24)
+# Version: 2.12 (Stand 2026-12-18; v2.0 erweiterte CO2-only → Multi-Impact)
+# Datum: 2026-12-18 (Erstanlage 2026-01-24)
 # Alle Werte quantifiziert mit Quellen und Unsicherheitsbändern
 #
 # Kanonische Hebel-Liste: canon/de/HEBEL_KATALOG_v1.0.md
@@ -9,13 +9,16 @@
 # mit quantifizierten Werten.
 
 meta:
-  version: "2.11"
-  last_updated: "2026-12-12"
+  version: "2.12"
+  last_updated: "2026-12-18"
   description: "Zentrale Impact-Datenbank aller Provolution-Hebel + Community-Integrations"
   source: "Band 5, Kapitel 5.5 + ProjectImpactSchema v0.1"
   schema_version: "0.1"
 
   changelog:
+    v2_12_2026-12-18:
+      - "Querschnitts-Auflage Just Transition (DEC_2026-12-18_just_transition_querschnitt): neuer Eintrag sec_j_scores.implementation_constraints.QUERSCHNITT_just_transition mit vier Pflichtbausteinen und sieben Sektoren; gilt unabhängig vom J-Wert"
+      - "Keine Änderung an CO2-Werten, S/E/C/J, SEC-J, Warnschwellen oder Aggregaten; B09- und B11-Auflage bleiben wörtlich bestehen"
     v2_11_2026-12-12:
       - "Baseline-Entscheidung (DEC_2026-12-12_baseline_global_emissions, Option A): globale Emissionen 55 → 57,7 Gt (UNEP 2024); Sync mit co2_master v1.8 — anteil 1.037 → 0.989; Monte-Carlo-Mediane unverändert (CO2 B -42.2, S -14.3). Neuer Audit-Check 11 Teil 4 prüft die CO₂-Mediane gegen percentiles.csv."
     v2_10_2026-10-14:
@@ -773,6 +776,25 @@ sec_j_scores:
     B12: "Strikter regulatorischer Ausschluss von essenziellen Nahrungsmittel-Anbauflächen. Zwingende FPIC-Zertifizierung (Free, Prior and Informed Consent) bei globalen Biomasse-Importen (PR #13)"
     C12: "Internationale Regulierungen (H31) + Lieferketten-Transparenz (B09) zwingend für Li/Co-Abbau; sonst Veto-Risiko (J<0.50)"
     D16: "Carbon-Payments (€100 Mrd/Jahr) erfordern G27-Governance-Monitoring; sonst landen Gelder bei Agrarkonzernen statt lokalen Farmen"
+    # Hebelübergreifend (v2.12, 2026-12-18). Ergänzt die Einzel-Auflagen oben, ersetzt sie nicht.
+    QUERSCHNITT_just_transition:
+      decision: "canon/decisions/DEC_2026-12-18_just_transition_querschnitt.md"
+      geltung: "Alle Hebel, deren Umsetzung in einem Sektor Arbeitsplätze abbaut, unabhängig vom J-Wert (auch bei J >= 0.80)"
+      wirkung_auf_score: "keine — Auflage für die Umsetzung; ändert weder J noch SEC-J und löst kein Veto aus"
+      pflichtbausteine:
+        umschulung_mit_einkommenssicherung: "Umschulung mit Einkommenssicherung während des gesamten Übergangs"
+        regionale_ersatzarbeit: "Ersatzarbeitsplätze oder Standortbindung in derselben Region"
+        mitsprache: "Mitsprache der Belegschaften und der übrigen Betroffenen bei der Übergangsplanung"
+        reintegration_mit_monitoring: "Reintegration in Arbeit als Ziel; Monitoring über die Wiederbeschäftigungsquote"
+      sektoren:  # hebel = Beispiele im Kanon, nicht abschließend
+        stahl: { hebel: ["B11"], note: "Beide Pfade, sobald Stellen wegfallen; für den H2-Pfad gilt zusätzlich die B11-Auflage" }
+        zement_beton_bau: { hebel: ["J01"] }
+        automobil: { hebel: ["I33"] }
+        chemie: { hebel: ["B08"] }
+        fossile_energie: { hebel: ["C11"] }
+        haefen_schifffahrt: { hebel: ["B13"], note: "Offene Frage aus studies/AUTO_INTEGRATE_AUDIT_2026-05-28/PS_3.0_ROUTING_D17a_B13.md" }
+        ruestung_konversion: { hebel: [], note: "Beschäftigte bei Konversion; nur Sektor der Auflage, kein eigener Hebel" }
+      offen: "Zielwert für die Wiederbeschäftigungsquote nicht festgelegt (keine belegte Grundlage)"
 
 # ============================================================================
 # TEIL 7: METADATA & VALIDATION

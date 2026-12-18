@@ -1324,9 +1324,9 @@ Systematic mechanisms for equitable distribution of climate burdens and benefits
 - **Global:** Paris Agreement integration, 15 years
 
 #### 6. CASE EXAMPLES
-**Success — Germany Coal Regions:** €40B Just Transition Fund (2019), jobs protected
-**Success — Scotland Just Transition:** Oil workers retraining for offshore wind, 80% success
-**Failure — USA Coal Collapse:** No just transition, regions impoverished, backlash (Trump)
+**Partly evidenced — Germany, coal regions:** Up to €40B until 2038 for lignite regions and hard-coal plant sites ([Federal Government, in German](https://www.bundesregierung.de/breg-de/aktuelles/kohleausstieg-1664496)). In addition, adjustment payments for employees aged 58 and over, for at most five years until retirement ([Section 57 KVBG, in German](https://www.gesetze-im-internet.de/kvbg/__57.html)). The sources document funding and entitlement, not the number of jobs preserved.
+**Mixed result — Scotland, Oil and Gas Transition Training Fund (2016–2019):** 4,272 people supported; 68% or 89% in work depending on the survey, about half of them still in oil and gas. The follow-up survey had a response rate of only 36%; no share for offshore wind is reported ([WRI 2021](https://www.wri.org/snapshots/scotland-re-skilling-through-oil-and-gas-transition-training-fund)).
+**Failure — USA, Appalachian coal regions:** The decline in coal employment from 2007 to 2017 was associated with lower population, employment and earnings and with higher transfer receipt ([Krause 2023, Belfer Center](https://www.belfercenter.org/publication/persistent-consequences-energy-transition-appalachias-coal-country)).
 
 #### 7. AGENTIC POTENTIAL
 
@@ -1346,6 +1346,34 @@ Community self-determination absolute priority. Cultural sensitivity monitored b
 - **Synergies:** E20 (participation), H30 (carbon pricing funds this), all levers (equitably)
 - **CANON:** Volume 4 (Justice Chapter), Volume 5 (Distribution Mechanisms)
 - **Archive:** Chat 694ff4ba-5054 (Provolution Definition)
+
+#### 9. CROSS-CUTTING JUST TRANSITION REQUIREMENT
+
+**Scope:** Applies to every lever whose implementation reduces jobs in a sector, regardless of its J value. The requirement changes no score and triggers no veto. It states what implementation has to include.
+
+**Four mandatory components:**
+1. **Retraining with income security** throughout the transition
+2. **Replacement jobs or site commitments** in the same region
+3. **Participation** of the workforce and other affected people in transition planning
+4. **Reintegration** into work as the goal, monitored through the re-employment rate
+
+**Sectors (levers are examples, not exhaustive):**
+
+| Sector | Levers |
+|---|---|
+| Steel | B11 (the H₂ pathway is also subject to the separate B11 requirement) |
+| Cement, concrete, construction | J01 |
+| Automotive | I33 |
+| Chemicals | B08 |
+| Fossil energy | C11 |
+| Ports and shipping | B13 |
+| Defence industry (employees affected by conversion) | no separate lever |
+
+**Reference framework:** The [ILO guidelines for a just transition (2015)](https://www.ilo.org/publications/guidelines-just-transition-towards-environmentally-sustainable-economies) list skills development, social protection, active labour market policies and social dialogue as policy areas. Making these four components mandatory is a normative choice of Provolution.
+
+**Open:** No target value for the re-employment rate has been set.
+
+**Cross-references:** B09 (employee representation in tracking systems), B11, C11, E20 (participation), I33 · Data: `canon/data/impact_master.yaml` `sec_j_scores.implementation_constraints.QUERSCHNITT_just_transition` · Decision: `canon/decisions/DEC_2026-12-18_just_transition_querschnitt.md`
 
 ---
 

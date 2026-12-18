@@ -1524,9 +1524,9 @@ Systematische Mechanismen zur gerechten Verteilung von Klima-Lasten und -Nutzen.
 - **Global:** Paris Agreement Integration, 15 Jahre
 
 #### 6. FALLBEISPIELE
-**Erfolg - Germany Coal-Regions:** €40 Mrd Just-Transition-Fund (2019), Jobs protected
-**Erfolg - Scotland Just-Transition:** Oil-Workers Retraining für Offshore-Wind, 80% Erfolg
-**Fehler - USA Coal-Collapse:** Keine Just-Transition, Regionen verarmt, Backlash (Trump)
+**Teilweise belegt - Deutschland, Kohleregionen:** Bis zu €40 Mrd bis 2038 für Braunkohleregionen und Steinkohle-Standorte ([Bundesregierung](https://www.bundesregierung.de/breg-de/aktuelles/kohleausstieg-1664496)). Dazu Anpassungsgeld für Beschäftigte ab 58 Jahren, längstens fünf Jahre bis zur Rente ([§ 57 KVBG](https://www.gesetze-im-internet.de/kvbg/__57.html)). Die Quellen belegen Mittel und Anspruch, nicht die Zahl erhaltener Arbeitsplätze.
+**Gemischtes Ergebnis - Schottland, Oil and Gas Transition Training Fund (2016–2019):** 4.272 Geförderte; je nach Erhebung 68 % bzw. 89 % in Arbeit, davon rund die Hälfte weiter in Öl und Gas. Rücklauf der Nachbefragung nur 36 %; ein Anteil für Offshore-Wind ist nicht ausgewiesen ([WRI 2021](https://www.wri.org/snapshots/scotland-re-skilling-through-oil-and-gas-transition-training-fund)).
+**Fehler - USA, Kohleregionen der Appalachen:** Der Rückgang der Kohlebeschäftigung 2007–2017 ging mit weniger Bevölkerung, Beschäftigung und Einkommen und mit mehr Transferbezug einher ([Krause 2023, Belfer Center](https://www.belfercenter.org/publication/persistent-consequences-energy-transition-appalachias-coal-country)).
 
 #### 7. AGENTIC POTENZIAL
 
@@ -1546,6 +1546,34 @@ Community-Selbstbestimmung absolute Priorität. Kulturelle Sensitivität human-�
 - **Synergien:** E20 (Partizipation), H30 (Carbon-Pricing finanziert), alle Hebel (gerecht)
 - **CANON:** Band 4 (Justice-Kapitel), Band 5 (Verteilungs-Mechanismen)
 - **Archiv:** Chat 694ff4ba-5054 (Provolution Definition)
+
+#### 9. QUERSCHNITTS-AUFLAGE JUST TRANSITION
+
+**Geltung:** Für alle Hebel, deren Umsetzung in einem Sektor Arbeitsplätze abbaut, unabhängig vom J-Wert. Die Auflage ändert keinen Score und löst kein Veto aus. Sie beschreibt, was zur Umsetzung dazugehört.
+
+**Vier Pflichtbausteine:**
+1. **Umschulung mit Einkommenssicherung** während des gesamten Übergangs
+2. **Ersatzarbeitsplätze oder Standortbindung** in derselben Region
+3. **Mitsprache** der Belegschaften und der übrigen Betroffenen bei der Übergangsplanung
+4. **Reintegration** in Arbeit als Ziel, mit Monitoring über die Wiederbeschäftigungsquote
+
+**Sektoren (Hebel als Beispiele, nicht abschließend):**
+
+| Sektor | Hebel |
+|---|---|
+| Stahl | B11 (für den H₂-Pfad zusätzlich die eigene B11-Auflage) |
+| Zement, Beton, Bau | J01 |
+| Automobil | I33 |
+| Chemie | B08 |
+| Fossile Energie | C11 |
+| Häfen und Schifffahrt | B13 |
+| Rüstung (Beschäftigte bei Konversion) | kein eigener Hebel |
+
+**Fachlicher Bezug:** Die [ILO-Leitlinien für einen gerechten Übergang (2015)](https://www.ilo.org/publications/guidelines-just-transition-towards-environmentally-sustainable-economies) nennen Qualifizierung, soziale Sicherung, aktive Arbeitsmarktpolitik und sozialen Dialog als Politikfelder. Die verbindliche Fassung als vier Bausteine ist eine Setzung der Provolution.
+
+**Offen:** Ein Zielwert für die Wiederbeschäftigungsquote ist nicht festgelegt.
+
+**Querverweise:** B09 (Arbeitnehmervertretung bei Tracking-Systemen), B11, C11, E20 (Partizipation), I33 · Daten: `canon/data/impact_master.yaml` `sec_j_scores.implementation_constraints.QUERSCHNITT_just_transition` · Entscheidung: `canon/decisions/DEC_2026-12-18_just_transition_querschnitt.md`
 
 ---
 
