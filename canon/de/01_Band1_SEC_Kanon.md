@@ -3,8 +3,8 @@
 ## Band 1 – SEC-J-Kanon
 ### Framework-Ebene (neutral, mathematisch, deskriptiv)
 
-**Version:** 2.2
-**Datum:** 2026-05-09
+**Version:** 2.3
+**Datum:** 2026-12-18
 **Status:** Kanonisch
 
 ---
@@ -172,6 +172,12 @@ Mess-Methode siehe `20_CANON/data/README_MULTI_IMPACT.md`.
 J_min wird vom Anwender festgelegt.
 Provolution setzt J_min = 0.50 (J-Veto-Regel).
 Siehe: `06_CANON/SECJ_SPEC_v1.0.md`
+
+**Natur-Tor (Provolution, seit 2026-12-18):**
+J misst Gerechtigkeit zwischen Menschen. Provolution prüft zusätzlich, ob eine Maßnahme
+der Mitwelt schadet: Bleibt der Schutzbedarf J_Natur nach der Veto-Kaskade über 0.50,
+ist die Maßnahme nicht zulässig. J und SEC-J bleiben davon unverändert.
+Siehe: `canon/de/06_framework_extensions_v2.0_SECJ.md` §12
 
 ---
 
@@ -403,6 +409,10 @@ Provolution ist EINE Anwendung. Probatio Systemica könnte auch für andere Kont
 ---
 
 ## 10. VERSIONSGESCHICHTE
+
+**v2.3 (2026-12-18):**
+- Abschnitt 2.4: Verweis auf das Natur-Tor der Provolution-Anwendung
+  (`canon/decisions/DEC_2026-12-18_natur_tor.md`); Framework-Formeln unverändert
 
 **v2.2 (2026-05-09):**
 - Notation `J(M)` / `J_min` konsolidiert mit SEC-J-Spec

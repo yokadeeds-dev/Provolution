@@ -857,6 +857,7 @@ Impact(M) = CO₂-Potential / Max CO₂-Potential
   - C-Wert: Systemische Konsistenz
   - J-Wert: Gerechtigkeit — equity_score aus Multi-Impact Dim. 3 → J = (equity_score + 1) / 2
   - J-Veto prüfen: J < 0.50 → Maßnahme nicht zulässig (unabhängig von S/E/C)
+  - Natur-Tor prüfen: Eingriff in Natur oder Nutzung von Tieren? → Veto-Kaskade (`06_framework_extensions_v2.0_SECJ.md` §12)
 
 ☐ **Dependencies identifizieren**
   - Welche Hebel müssen vorher?
@@ -887,6 +888,7 @@ Impact(M) = CO₂-Potential / Max CO₂-Potential
 
 ☐ **Go/No-Go Entscheidung**
   - J-Veto geprüft? (J ≥ 0.50 Pflicht)
+  - Natur-Tor geprüft? (nicht berührt oder bestanden, Pflicht)
   - SEC-J-Score ≥ 0.70?
   - Budget verfügbar?
   - Stakeholder Support?

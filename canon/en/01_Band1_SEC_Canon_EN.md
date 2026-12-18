@@ -3,8 +3,8 @@
 ## Volume 1 – SEC-J Canon
 ### Framework Level (neutral, mathematical, descriptive)
 
-**Version:** 2.2
-**Date:** 2026-05-09
+**Version:** 2.3
+**Date:** 2026-12-18
 **Status:** Canonical
 
 ---
@@ -172,6 +172,12 @@ measurement method see `20_CANON/data/README_MULTI_IMPACT.md`.
 J_min is set by the application user.
 Provolution sets J_min = 0.50 (J-Veto rule).
 See: `06_CANON/SECJ_SPEC_v1.0.md`
+
+**Nature gate (Provolution, since 2026-12-18):**
+J measures justice between humans. Provolution additionally checks whether a measure harms
+the non-human world: if the protection need J_Natur remains above 0.50 after the veto
+cascade, the measure is not admissible. J and SEC-J are not changed by this.
+See: `canon/de/06_framework_extensions_v2.0_SECJ.md` §12 (German)
 
 ---
 
@@ -403,6 +409,10 @@ Provolution is ONE application. Probatio Systemica could also be used for other 
 ---
 
 ## 10. VERSION HISTORY
+
+**v2.3 (2026-12-18):**
+- Section 2.4: reference to the nature gate of the Provolution application
+  (`canon/decisions/DEC_2026-12-18_natur_tor.md`); framework formulas unchanged
 
 **v2.2 (2026-05-09):**
 - Notation `J(M)` / `J_min` consolidated with SEC-J Spec
