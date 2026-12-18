@@ -48,11 +48,26 @@ Sektoren: Stahl, Zement/Beton/Bau, Automobil, Chemie, fossile Energie, Häfen/Sc
 - Kein eigener Hebel für Rüstungs-Konversion; das wäre eine eigene Entscheidung
 - Manuskript v0.1 (eingefroren)
 
+## Nachtrag 2026-12-18: offene Punkte
+
+**Status:** von Claude ausgearbeitet, gilt mit dem Merge durch Yoka.
+
+| Punkt | Lösung | Quelle |
+|---|---|---|
+| Zielwert Wiederbeschäftigung | Über 60 % nach 18 Monaten; Messung nach 6 und 18 Monaten plus Einkommen. Setzung oberhalb des Vergleichswerts, kein Wirkungsnachweis | [SWD(2021) 381](https://edz.bib.uni-mannheim.de/www-edz/pdf/swd/2021/swd-2021-0381-en.pdf): 60 % nach 18 Monaten, Spanne der Fälle kurzfristig 33 bis 88 %, Kontrollgruppen-Analyse überwiegend nicht eindeutig. [EU-Kommission 2025](https://employment-social-affairs.ec.europa.eu/news/eight-ten-workers-find-job-after-receiving-support-european-globalisation-adjustment-fund-2025-11-12_en): 81 % |
+| Job-Bilanz +40/−15 Mio | Zahlen bleiben, Quelle korrigiert: IEA WEO 2022, Zieljahr 2030. −15 Mio ist abgeleitet (gut 65 + 40 − 90), die IEA-Seite nennt nur −7 Mio für die fossile Versorgung. Verweis auf IPCC AR6 gestrichen | [IEA 2022](https://www.iea.org/reports/world-energy-outlook-2022/an-updated-roadmap-to-net-zero-emissions-by-2050) |
+| €100 Mrd Fonds | als Szenario-Annahme gekennzeichnet, mit Vergleichsgrößen | [EU JTF](https://commission.europa.eu/funding-tenders/find-funding/eu-funding-programmes/just-transition-fund_en), [Bundesregierung](https://www.bundesregierung.de/breg-de/aktuelles/kohleausstieg-1664496) |
+| €1 Billion vermiedene Kosten, 10x ROI | gestrichen, als unbelegte Hypothese formuliert | keine gefunden |
+| Band 4 Fallbeispiele-Index | Deutschland von „Erfolgreich“ nach „Teilweise belegt oder gemischt“, Schottland ergänzt | E21 Sektion 6 |
+
+Hinweis: Andere IEA-Ausgaben nennen andere Werte, etwa +30 Mio und rund 13 Mio gefährdete Stellen (2023). IRENA war nicht abrufbar und ist nicht geprüft.
+
 ## Offen
 
-- Zielwert für die Wiederbeschäftigungsquote
+- E-Wert von E21 (0,90): Seine Begründung war der gestrichene 10x ROI. Der Wert ist unverändert und braucht eine Neubewertung.
+- „10x ROI“ steht ohne Quelle auch bei E20 und vier weiteren Hebeln in Band 4
+- Gerechtigkeits-Index, soziale Akzeptanz, Widerstands-Kosten und Gini in E21 ohne Einzelquelle
 - Eigener Hebel für Rüstungs-Konversion: ja oder nein
-- Übrige Zahlen in E21 ohne Einzelquelle (unter anderem €100 Mrd Fonds, 10x ROI, Gerechtigkeits-Index) und die Job-Bilanz +40/−15 Mio, die nur pauschal auf IPCC/IEA verweist
 
 ## Prüfung
 

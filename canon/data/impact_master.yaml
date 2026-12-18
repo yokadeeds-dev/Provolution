@@ -17,7 +17,7 @@ meta:
 
   changelog:
     v2_12_2026-12-18:
-      - "Querschnitts-Auflage Just Transition (DEC_2026-12-18_just_transition_querschnitt): neuer Eintrag sec_j_scores.implementation_constraints.QUERSCHNITT_just_transition mit vier Pflichtbausteinen und sieben Sektoren; gilt unabhängig vom J-Wert"
+      - "Querschnitts-Auflage Just Transition (DEC_2026-12-18_just_transition_querschnitt): neuer Eintrag sec_j_scores.implementation_constraints.QUERSCHNITT_just_transition mit vier Pflichtbausteinen und sieben Sektoren; gilt unabhängig vom J-Wert; Zielwert Wiederbeschäftigung > 60 % nach 18 Monaten (Vergleichswert EGF 2014-2020)"
       - "Keine Änderung an CO2-Werten, S/E/C/J, SEC-J, Warnschwellen oder Aggregaten; B09- und B11-Auflage bleiben wörtlich bestehen"
     v2_11_2026-12-12:
       - "Baseline-Entscheidung (DEC_2026-12-12_baseline_global_emissions, Option A): globale Emissionen 55 → 57,7 Gt (UNEP 2024); Sync mit co2_master v1.8 — anteil 1.037 → 0.989; Monte-Carlo-Mediane unverändert (CO2 B -42.2, S -14.3). Neuer Audit-Check 11 Teil 4 prüft die CO₂-Mediane gegen percentiles.csv."
@@ -794,7 +794,14 @@ sec_j_scores:
         fossile_energie: { hebel: ["C11"] }
         haefen_schifffahrt: { hebel: ["B13"], note: "Offene Frage aus studies/AUTO_INTEGRATE_AUDIT_2026-05-28/PS_3.0_ROUTING_D17a_B13.md" }
         ruestung_konversion: { hebel: [], note: "Beschäftigte bei Konversion; nur Sektor der Auflage, kein eigener Hebel" }
-      offen: "Zielwert für die Wiederbeschäftigungsquote nicht festgelegt (keine belegte Grundlage)"
+      wiederbeschaeftigungsquote:
+        messung: "6 und 18 Monate nach Ende der Förderung; zusätzlich Einkommen im Vergleich zu vorher"
+        zielwert: "> 0.60 nach 18 Monaten"
+        zielwert_art: "Setzung der Provolution oberhalb des Vergleichswerts; nach Pilotregionen überprüfen"
+        vergleichswert: 0.60  # EGF 2014-2020, 18 Monate nach Ende der Umsetzung
+        vergleich_quelle: "SWD(2021) 381 final, Ex-post-Evaluation EGF 2014-2020, https://edz.bib.uni-mannheim.de/www-edz/pdf/swd/2021/swd-2021-0381-en.pdf"
+        vergleich_neuer: "0.81 binnen 18 Monaten (Abschlussberichte 2023/2024, ueber 5 300 Beschäftigte), https://employment-social-affairs.ec.europa.eu/news/eight-ten-workers-find-job-after-receiving-support-european-globalisation-adjustment-fund-2025-11-12_en"
+        vorbehalt: "Vergleichswert ist kein Wirkungsnachweis: die Kontrollgruppen-Analyse der Evaluation war überwiegend nicht eindeutig"
 
 # ============================================================================
 # TEIL 7: METADATA & VALIDATION

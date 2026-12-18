@@ -704,7 +704,7 @@ Systematic integration of renewable energies (solar, wind, hydro) into existing 
 
 #### 4. RESOURCES
 - **Financial:** €2 trillion initial, €200B/year ongoing, break-even 8 years
-- **Personnel:** 10M FTE (installation/maintenance), 100k FTE (grid management); Just-Transition component: ~40M new jobs globally vs. ~15M jobs lost in fossil fuel industry (see E21)
+- **Personnel:** 10M FTE (installation/maintenance), 100k FTE (grid management); Just-Transition component: ~40M new jobs globally vs. an implied ~15M fewer in fossil-related areas by 2030 (IEA 2022; derivation in E21)
 - **Material:** 30 TW solar/wind, smart meters, grid upgrades; **Material bottleneck risk:** copper (~50% additional demand), lithium and cobalt (batteries), rare earths (wind turbines) — recycling infrastructure critical, diversification via sodium batteries / iron-based alternatives
 - **Time:** 10 years infrastructure, 20 years to 80%
 - **Land use:** ~0.5–1% of global land area (solar/wind), dual use possible (agri-PV, offshore wind); **Trade-off:** conflict with agriculture / nature conservation when sited naively, nature-compatible planning required
@@ -1302,18 +1302,18 @@ Systematic mechanisms for equitable distribution of climate burdens and benefits
 
 #### 2. SEC PROOF
 - **Sufficient:** Justice index +50% (40%→90%), social acceptance +60%, W_min 30% ✅
-- **Efficient:** €100B Just Transition Fund avoids €1T social costs, 10× ROI ✅
+- **Efficient:** Hypothesis, not evidenced: a Just Transition Fund (scenario assumption €100B) avoids social costs that exceed it. No factor has been determined.
 - **Consistent:** Compatible with E20 (participation), H30 (financing), all levers ✅
 - **SEC Score: 0.86** (S:0.85, E:0.90, C:0.83)
 
 #### 3. IMPACT
 - **Primary:** Justice index +50%, social acceptance +60%, resistance costs -70%
-- **Secondary:** Just transition (jobs protected), loss and damage compensated, inequality -30%
-- **Global job balance of the energy transition (IPCC AR6 / IEA Net-Zero Roadmap):** approx. **+40M new jobs** (solar/wind installation, maintenance, grid engineering) vs. approx. **-15M jobs** in the fossil fuel energy industry → **net +25M jobs**, but regionally concentrated losses require active Just Transition programmes (see C11 cross-reference)
-- **Indicators:** Just Transition Fund €100B, loss and damage €50B/year, Gini -0.05
+- **Secondary:** Just transition (goal: employment secured), loss and damage compensated, inequality -30%
+- **Global job balance of the energy transition to 2030 ([IEA World Energy Outlook 2022](https://www.iea.org/reports/world-energy-outlook-2022/an-updated-roadmap-to-net-zero-emissions-by-2050), Net Zero scenario):** **+40M new jobs** in clean energy; the energy sector as a whole grows from just over 65M to 90M, i.e. **net approx. +25M**. This implies **approx. -15M** in fossil-related areas (our own derivation; the IEA page states only -7M for fossil fuel supply). Regionally concentrated losses require active Just Transition programmes (see C11 cross-reference)
+- **Indicators:** Just Transition Fund €100B (scenario assumption), loss and damage €50B/year, Gini -0.05
 
 #### 4. RESOURCES
-- **Financial:** €100B initial (just transition), €50B/year (loss and damage)
+- **Financial:** €100B initial (just transition, scenario assumption), €50B/year (loss and damage). For comparison: EU Just Transition Fund €19.3B for 2021–2027 ([European Commission](https://commission.europa.eu/funding-tenders/find-funding/eu-funding-programmes/just-transition-fund_en)), German coal regions up to €40B until 2038 ([Federal Government, in German](https://www.bundesregierung.de/breg-de/aktuelles/kohleausstieg-1664496))
 - **Personnel:** 50k FTE (fund management, community support)
 - **Material:** Transfer mechanisms, compensation schemes
 - **Time:** 5 years fund setup, 10 years to full impact
@@ -1371,7 +1371,7 @@ Community self-determination absolute priority. Cultural sensitivity monitored b
 
 **Reference framework:** The [ILO guidelines for a just transition (2015)](https://www.ilo.org/publications/guidelines-just-transition-towards-environmentally-sustainable-economies) list skills development, social protection, active labour market policies and social dialogue as policy areas. Making these four components mandatory is a normative choice of Provolution.
 
-**Open:** No target value for the re-employment rate has been set.
+**Measurement and target:** Re-employment rate 6 and 18 months after the end of support, plus income compared with before. Target: **above 60% after 18 months**. The benchmark is the European Globalisation Adjustment Fund 2014–2020 at 60% ([SWD(2021) 381](https://edz.bib.uni-mannheim.de/www-edz/pdf/swd/2021/swd-2021-0381-en.pdf)); final reports from 2023/2024 state 81% ([European Commission 2025](https://employment-social-affairs.ec.europa.eu/news/eight-ten-workers-find-job-after-receiving-support-european-globalisation-adjustment-fund-2025-11-12_en)). These rates do not prove impact, because the comparison with a control group was mostly inconclusive. The target is a normative choice and will be reviewed after the pilot regions.
 
 **Cross-references:** B09 (employee representation in tracking systems), B11, C11, E20 (participation), I33 · Data: `canon/data/impact_master.yaml` `sec_j_scores.implementation_constraints.QUERSCHNITT_just_transition` · Decision: `canon/decisions/DEC_2026-12-18_just_transition_querschnitt.md`
 
@@ -2111,10 +2111,13 @@ The n canonical levers form a **networked system** with three levels:
 - **Materials:** Philips Light as a Service (B07), BMW i3 Hemp Fiber (B08), San Francisco Zero Waste (B10)
 - **Energy:** Denmark 90% Wind (C11), Tesla Hornsdale Battery (C12), Italy Smart Grid (C13)
 - **Food:** Gabe Brown Regenerative Farm (D15), 4 per 1000 Initiative (D16), Canada Hemp (D17)
-- **Education:** Fridays for Future (E19), Irish Citizens Assembly (E20), Germany Just Transition (E21)
+- **Education:** Fridays for Future (E19), Irish Citizens Assembly (E20)
 - **Tech:** ARPA-E Moonshots (F23), LED Tech Transfer (F24), Tesla Patents Open (F25)
 - **Monitoring:** Climate TRACE Coalition (G27)
 - **Meta:** EU ETS Carbon Pricing (H30), EU GDPR Standards (H31), Paris Agreement (H32)
+
+**Partly evidenced or mixed:**
+- **Education:** Germany coal regions, Scotland Transition Training Fund (E21)
 
 **Failed Attempts (learning effects):**
 - **Governance:** Detroit Infrastructure 2018 (A01 without tool), Kodak Digital (A04)
