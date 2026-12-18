@@ -1243,7 +1243,7 @@ Structured involvement of citizens in climate decisions: citizens' assemblies, p
 
 #### 2. SEC PROOF
 - **Sufficient:** Policy acceptance +50% (60%→90%), implementation success +40%, W_min 30% ✅
-- **Efficient:** €5B for citizens' assemblies vs. €50B resistance costs, 10× ROI ✅
+- **Efficient:** Hypothesis, not evidenced: citizens' assemblies (scenario assumption €5B) avoid resistance costs that exceed them. No factor has been determined; systematic approaches for measuring the impact of climate assemblies are still scarce ([Skarzauskiene et al. 2025](https://www.frontiersin.org/articles/10.3389/fclim.2025.1680125)).
 - **Consistent:** Compatible with A02 (transparency), E19 (awareness), E21 (justice) ✅
 - **SEC Score: 0.85** (S:0.85, E:0.88, C:0.82)
 
@@ -1457,7 +1457,7 @@ SEC-based prioritization of climate research projects. Maximizes impact per € 
 
 #### 2. SEC PROOF
 - **Sufficient:** Impact/€ +60%, breakthrough probability +40%, W_min 40% ✅
-- **Efficient:** €1B reallocation saves €10B in inefficient research, 10× ROI ✅
+- **Efficient:** Hypothesis for the prioritization itself, no factor determined (scenario assumption €1B reallocation). Only the benefit of evaluated energy research is evidenced: six studies of US programmes combined give a benefit-cost ratio of 11:1 at a 7% discount rate ([US DOE 2017](https://www.energy.gov/sites/prod/files/2017/11/f46/Aggregate%20ROI%20impact%20for%20EERE%20RD%20-%2010-31-17%20%28002%29%20-%2011-17%20%28optimized%29.pdf)). This measures selected programmes, not SEC-based reallocation.
 - **Consistent:** Based on A01 (SEC prioritization), compatible with F24–F26 ✅
 - **SEC Score: 0.90** (S:0.90, E:0.92, C:0.88)
 
@@ -1516,7 +1516,7 @@ Systematic transfer of climate technologies from development to market and from 
 
 #### 2. SEC PROOF
 - **Sufficient:** Commercialization rate +50% (10%→60%), global access +40%, W_min 30% ✅
-- **Efficient:** €5B programmes save €50B re-invention, 10× ROI ✅
+- **Efficient:** Hypothesis, not evidenced: transfer programmes (scenario assumption €5B) avoid duplicate development that costs more than they do. No factor has been determined.
 - **Consistent:** Compatible with F23 (research), F25 (open-source), F26 (acceleration) ✅
 - **SEC Score: 0.88** (S:0.87, E:0.90, C:0.87)
 
@@ -1575,7 +1575,7 @@ Systematic development of open-source climate technologies and data infrastructu
 
 #### 2. SEC PROOF
 - **Sufficient:** Innovation speed +70%, global access +80%, costs -50%, W_min 50% ✅
-- **Efficient:** €2B open-source funding saves €100B licensing, 50× ROI ✅
+- **Efficient:** Hypothesis for climate technologies, no factor determined (scenario assumption €2B). Comparison from software: around €1B invested by companies in the EU (2018) compares with an estimated €65–95B impact on the European economy ([European Commission 2021](https://digital-strategy.ec.europa.eu/en/news/commission-publishes-study-impact-open-source-european-economy)). These are not saved licensing costs.
 - **Consistent:** Compatible with F23 (research), F24 (transfer), F26 (acceleration) ✅
 - **SEC Score: 0.91** (S:0.92, E:0.93, C:0.88)
 
@@ -1701,7 +1701,7 @@ Comprehensive monitoring system for all Provolution levers: real-time CO₂ trac
 
 #### 2. SEC PROOF
 - **Sufficient:** Monitoring granularity +95% (countries→projects), data latency 1 year→real-time, W_min 80% ✅
-- **Efficient:** €50B system saves €500B misallocation, 10× ROI ✅
+- **Efficient:** Hypothesis for CO₂ monitoring, no factor determined (scenario assumption €50B). Comparison from weather observation: a benefit-cost ratio above 25 for better observation networks in least developed countries and small island states ([WMO 2021](https://wmo.int/node/13697)). This cannot be transferred to emissions monitoring without further examination.
 - **Consistent:** Fundamental for all other canonical levers (measurement = control), A01–F26 ✅
 - **SEC Score: 0.92** (S:0.93, E:0.92, C:0.91)
 
@@ -1827,7 +1827,7 @@ Coherent regulatory framework for all Provolution levers: standards, mandates, b
 
 #### 2. SEC PROOF
 - **Sufficient:** Regulation coherence +70%, compliance rate +50%, loopholes -80%, W_min 50% ✅
-- **Efficient:** €10B regulatory reform saves €1T compliance costs, 100× ROI ✅
+- **Efficient:** Hypothesis, not evidenced: a coherent regulatory framework (scenario assumption €10B) saves compliance costs that exceed it. No factor has been determined.
 - **Consistent:** Enables all other canonical levers, H30 (carbon pricing = regulation), H32 (global coordination) ✅
 - **SEC Score: 0.91** (S:0.90, E:0.95, C:0.88)
 
@@ -1886,7 +1886,7 @@ Global coordination system for Provolution implementation: UN coordination, mult
 
 #### 2. SEC PROOF
 - **Sufficient:** Global coordination index +60%, free-riding -70%, synergies +80%, W_min 50% ✅
-- **Efficient:** €20B UN coordination saves €200B duplications/conflicts, 10× ROI ✅
+- **Efficient:** Hypothesis for UN coordination, no factor determined (scenario assumption €20B). Model estimate for comparison: cooperation under Article 6 of the Paris Agreement could lower the cost of national climate targets by about $250B per year in 2030 ([IETA/CPLC 2019](https://www.ieta.org/initiatives/modelling-the-economic-benefits-of-article-6/), GCAM model, co-funded by companies and governments). This is a potential, not an observed effect.
 - **Consistent:** Coordinates all other canonical levers globally, H30 (finance), H31 (regulation) ✅
 - **SEC Score: 0.90** (S:0.90, E:0.92, C:0.88)
 
