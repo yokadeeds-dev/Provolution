@@ -4,6 +4,8 @@
 **Entscheidung:** [`canon/decisions/DEC_2026-10-14_secj_independent_test.md`](../../canon/decisions/DEC_2026-10-14_secj_independent_test.md)
 **Dateien:** `build_case_packets.py` (Fallauswahl + Fallmappen) · `case_packets/` · `RUBRIC.md` · `score_sheet_template.csv` · `analyze.py` · `author_scores.csv` (versiegelt bis zur Auswertung; Hinweis 2026-12-12: die Werte stammen aus `canon/data/impact_master.yaml` und sind im öffentlichen Repo einsehbar, die Verblindung gilt daher nur für die Rater-Unterlagen, nicht für die Autoren-Werte) · `RECRUITMENT_TEMPLATE.md`
 
+> **Hinweis 2026-12-19, vor der Vorab-Registrierung zu klären:** Nach der E-Methode (`canon/decisions/DEC_2026-12-19_E_methode.md`) hat im Test-Set nur noch D16 und K02 einen aktuellen E-Wert. `author_scores.csv` enthält weiter die Autoren-Werte vom Stand impact v2.14. Damit prüft F2 für E und SEC-J die früheren, nicht die geltenden Werte. Offen ist, ob F2 auf S, C und J beschränkt wird, ob neue Fälle gewählt werden und ob Bewerter:innen `?` vergeben dürfen. Fragen F1 und F4 sind nicht betroffen.
+
 > **Note for external readers (EN):** Pre-registration draft for an independent inter-rater test of the SEC-J scores. External raters score 12 blinded lever descriptions with an anchored rubric; reliability (Krippendorff's α, ICC) and agreement with the authors' scores (MAE) are evaluated by a pre-specified script with pre-specified decision thresholds. No data have been collected yet.
 
 ---

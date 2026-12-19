@@ -94,23 +94,9 @@ J-Veto: If J(M) < 0.50 → SEC-J-Score(M) = null  (measure not admissible)
 Where:
 S(M) = min( W(M) / W_min , 1.0 )    (Sufficiency: Impact vs. Minimum)
 
-E(M) = Resource optimality, calculated by one of two methods:
-
-  (E-I)  Budget utilization — when measure has a budget limit:
-           E(M) = 1 − R(M) / R_max(M)
-         with R(M) = resource consumption, R_max(M) = allocated maximum.
-         Valid for: A-, H-domain (governance levers with budget cap).
-
-  (E-II) Portfolio normalization — for impact measures (CO₂ reduction):
-           cost_rate(M)       = R(M) / W(M)                          [€/Gt CO₂eq]
-           cost_rate_benchmark = Median( cost_rate(M_i) ) over portfolio
-           E(M) = max( 0, min( 1, 1 − cost_rate(M) / cost_rate_benchmark ) )
-         → Measures **cheaper than portfolio median** receive E > 0.
-         → Extreme-value clipping [0,1] prevents overshoot for best performers.
-         Valid for: B-, C-, D-, I-, J-domain (impact levers).
-
-  Selection between E-I and E-II is determined per measure type and
-  documented in the scoring template.
+E(M) ∈ {0.00, 0.25, 0.50, 0.75, 1.00} or "?"   (Efficiency: expert judgement on a fixed scale)
+       relative to realistic alternatives for the same goal, only with evidence;
+       "?" = not evidenced → SEC-J not calculable
 
 C(M) ∈ [0, 1]  graded expert judgement (Consistency: freedom from contradiction)
        1.0 = no contradictions identified; graded by documented conflicts and dependencies
@@ -123,6 +109,10 @@ J(M) = ( equity_score(M) + 1 ) / 2           (Justice: Distributive justice)
 
 **Weights (PS-U 2.0 STANDARD):** S=0.30, E=0.25, C=0.30, J=0.15  ·  *v1.0 (0.40/0.25/0.15/0.20) DEPRECATED since 2026-05-10*
 **Spec:** `canon/de/06_framework_extensions_v2.0_SECJ.md` (authoritative) · value glossary `canon/STATUS.md`
+
+> **E value, authoritative since 2026-12-19:** E is not computed. It is an expert judgement on a fixed scale (0.00 to 1.00 in five anchor steps, relative to realistic alternatives for the same goal), given only with evidence, otherwise `?`. Rule: `canon/decisions/DEC_2026-12-19_E_methode.md`, scale: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`.
+
+**Historical, not authoritative since 2026-12-19:** the two cost formulas (E-I) budget utilization `1 − R(M)/R_max(M)` and (E-II) portfolio normalization `max(0, min(1, 1 − cost_rate(M)/cost_rate_benchmark))`. E-II gives 0 to every lever at or above the median, and the canonical E values were never computed with it. Parameters, worked examples 1 to 3 and the benchmark of 26.0 €/t are kept for traceability only.
 
 **Parameters:**
 - **W(M):** Actual impact of measure M (Gt CO₂eq/year)
@@ -138,9 +128,9 @@ J(M) = ( equity_score(M) + 1 ) / 2           (Justice: Distributive justice)
 
 #### 2.2 Calculation Examples
 
-> *Illustrative examples of the formula (PS-U 2.0 STANDARD). Input values are didactic; the **canonical per-lever SEC-J values** live in `canon/data/impact_master.yaml` / `HEBEL_KATALOG_v1.0.md` (B07 = 0.93, C11 = 0.93) and may differ slightly due to refined inputs.*
+> *Historical examples of the calculation with the E values used until 2026-12-19. Since then B07 and A01 have no evidenced E value and their SEC-J is not calculable; C11 has E = 0.75 and SEC-J = 0.88. Canonical values: `canon/data/impact_master.yaml` / `HEBEL_KATALOG_v1.0.md`.*
 
-**Example 1: B07 (Circular Economy) — canonical SEC-J = 0.93**
+**Example 1: B07 (Circular Economy) — historical SEC-J = 0.93**
 
 **Impact (S):**
 - CO₂ reduction: 23 Gt/year (actual)
@@ -166,18 +156,18 @@ J(M) = ( equity_score(M) + 1 ) / 2           (Justice: Distributive justice)
 
 **Total:**
 SEC-J(B07) = 0.30·0.95 + 0.25·0.90 + 0.30·0.92 + 0.15·0.84
-           = 0.285 + 0.225 + 0.276 + 0.126 = **0.912** (illustrative; canonical 0.93 with E = 0.92, J = 0.90)
+           = 0.285 + 0.225 + 0.276 + 0.126 = **0.912** (illustrative; canonical until 2026-12-19: 0.93 with E = 0.92, J = 0.90)
 
-**Example 2: C11 (Renewable Integration) — canonical SEC-J = 0.93**
+**Example 2: C11 (Renewable Integration) — historical SEC-J = 0.93**
 
 - S = 0.95 (15 Gt CO₂/year, W_min = 12 Gt)
 - E = 0.92 (very resource-efficient)
 - C = 0.92 (legacy value from Band 4, retrofit 2026-05-28)
 - J = 0.90 (example value, equity_score = +0.80)
 - SEC-J = 0.30·0.95 + 0.25·0.92 + 0.30·0.92 + 0.15·0.90
-        = 0.285 + 0.230 + 0.276 + 0.135 = **0.926** (illustrative; canonical 0.93)
+        = 0.285 + 0.230 + 0.276 + 0.135 = **0.926** (illustrative; canonical until 2026-12-19: 0.93)
 
-**Example 3: A01 (SEC Prioritization) — illustrative ≈ 0.99 (domain A is batch-rated in impact_master, mean 0.92)**
+**Example 3: A01 (SEC Prioritization) — illustrative ≈ 0.99 (domain A was batch-rated until 2026-12-19, mean 0.92)**
 
 - S = 1.0 (enables all other measures)
 - E = 0.95 (minimal resource consumption)
@@ -199,7 +189,7 @@ SEC-J(B07) = 0.30·0.95 + 0.25·0.90 + 0.30·0.92 + 0.15·0.84
 > *PS-U convention: no evaluative adjectives or rating stars — the formal verdicts (PASSED/PARTIALLY PASSED/FALSIFIED) and numeric values speak for themselves.*
 
 **Provolution status (49 levers across 11 domains A–K, as of v1.5):**
-- Overall mean SEC-J: **0.90** (25 individually calculated + 1 domain batch; E, F, G and H not calculable because E is not evidenced for 8 levers; source `canon/data/impact_master.yaml`)
+- Overall mean SEC-J: not calculable, because E is evidenced for only 5 levers (C11, D16, K01, K02, K04; until 2026-12-19: 0.90; source `canon/data/impact_master.yaml`)
 - J-veto triggers: 0 · J warning thresholds (J<0.80): 3 (B09/B11/B12)
 - Value glossary and authoritative count: `canon/STATUS.md`
 
@@ -262,20 +252,20 @@ Remaining 24 levers
 
 #### 3.3 Priority Matrix
 
-> *The "SEC" column shows illustrative ranking values (3-axis scheme). **Authoritative per-lever SEC-J values: `canon/data/impact_master.yaml` / `HEBEL_KATALOG_v1.0.md`.** This matrix conveys phase/dependency logic, not canonical scores.*
+> *The "SEC" column shows the three-axis score; n/c = not calculable because E is not evidenced (since 2026-12-19). The rank order is kept from the earlier version. **Authoritative per-lever SEC-J values: `canon/data/impact_master.yaml` / `HEBEL_KATALOG_v1.0.md`.** This matrix conveys phase/dependency logic, not canonical scores.*
 
 | Rank | ID | Name | SEC | Dependencies | Phase |
 |------|----|-----------------------|------|-------------|-------|
-| 1 | A01 | SEC Prioritization | 0.95 | - | 1 |
-| 2 | H30 | Financing | 0.93 | A01 | 1 |
-| 3 | G27 | Monitoring | n/c (E not evidenced) | A01 | 1 |
-| 4 | B07 | Circular Economy | 0.93 | H30, G27 | 2 |
-| 5 | C11 | Renewables | 0.94 | H30, G27 | 2 |
-| 6 | D17 | Hemp Ecosystem | 0.93 | H30, G27 | 2 |
-| 7 | B08 | Biopolymers | 0.91 | B07, D17 | 2 |
-| 8 | A02 | Decision Map | 0.90 | A01 | 2 |
-| 9 | C12 | Energy Storage | 0.89 | C11 | 2 |
-| 10 | D15 | Regenerative Farming | 0.88 | - | 2 |
+| 1 | A01 | SEC Prioritization | n/c | - | 1 |
+| 2 | H30 | Financing | n/c | A01 | 1 |
+| 3 | G27 | Monitoring | n/c | A01 | 1 |
+| 4 | B07 | Circular Economy | n/c | H30, G27 | 2 |
+| 5 | C11 | Renewables | 0.87 | H30, G27 | 2 |
+| 6 | D17 | Hemp Ecosystem | n/c | H30, G27 | 2 |
+| 7 | B08 | Biopolymers | n/c | B07, D17 | 2 |
+| 8 | A02 | Decision Map | n/c | A01 | 2 |
+| 9 | C12 | Energy Storage | n/c | C11 | 2 |
+| 10 | D15 | Regenerative Farming | n/c | - | 2 |
 | ... | ... | ... | ... | ... | ... |
 
 #### 3.4 Phase Model

@@ -46,6 +46,8 @@ SEC-J(m) = (0,30 · S) + (0,25 · E) + (0,30 · C) + (0,15 · J)
 | C | 0,30 | Consistent — kohärent mit anderen Maßnahmen + Skalen-invariant? |
 | J | 0,15 | Just — gerechtigkeits-konform? |
 
+> **E-Wert, maßgeblich seit 2026-12-19:** E wird nicht berechnet, sondern als Experten-Urteil auf einer festen Skala vergeben (0,00 bis 1,00 in fünf Ankerstufen, verglichen mit realistischen Alternativen für dasselbe Ziel) und nur mit Beleg, sonst `?`. Regel: `canon/decisions/DEC_2026-12-19_E_methode.md`, Skala: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`. Fehlt E, ist SEC-J nicht berechenbar; ein Durchschnitt entfällt, sobald einem Hebel der Gruppe E fehlt.
+
 ### Veto- und Flag-Logik
 
 ```

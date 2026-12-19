@@ -502,6 +502,8 @@ Probatio(M) requires: S(M) = 1.0
 
 ## CHAPTER 5: EFFICIENT (ECONOMIC) - COMPLETE FORMALIZATION
 
+> **E value, authoritative since 2026-12-19:** E is not computed. It is an expert judgement on a fixed scale (0.00 to 1.00 in five anchor steps, relative to realistic alternatives for the same goal), given only with evidence, otherwise `?`. Rule: `canon/decisions/DEC_2026-12-19_E_methode.md`, scale: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`. The formulas below are historical and describe the underlying idea; they do not determine E values.
+
 ### 5.0 Introduction
 
 **Efficient** is the second condition of Probatio Systemica.
@@ -772,6 +774,8 @@ Solution: Combination with S-Test (must reach W_min)
 ```
 
 ### 5.9 Summary EFFICIENT
+
+> Historical formula, see the note at the beginning of Chapter 5.
 
 **Mathematical essence:**
 ```
@@ -2127,7 +2131,7 @@ The following appendices supplement Volume 3 with practical reference materials:
 
 ## E
 
-**Efficient (E):** Second SEC component. Measures economic efficiency (NPV, ROI) or CO₂-cost ratio. Value: 0-1. Normalized relative to best available option.
+**Efficient (E):** Second SEC component. Expert judgement on cost and effort relative to realistic alternatives. Value: 0-1 on a fixed scale, only with evidence, otherwise `?` (`canon/decisions/DEC_2026-12-19_E_methode.md`).
 
 **Emission Factor:** CO₂ amount per activity unit. Examples: 2.68 kg CO₂/liter diesel, 0.45 kg CO₂/kWh electricity (Germany 2023).
 
@@ -2344,6 +2348,8 @@ S(M) = { 1.0  if Actual_Impact ≥ Required_Impact
 ---
 
 ## B.3 EFFICIENT (ECONOMIC)
+
+> **E value, authoritative since 2026-12-19:** E is not computed. It is an expert judgement on a fixed scale (0.00 to 1.00 in five anchor steps, relative to realistic alternatives for the same goal), given only with evidence, otherwise `?`. Rule: `canon/decisions/DEC_2026-12-19_E_methode.md`, scale: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`. The formulas below are historical and describe the underlying idea; they do not determine E values.
 
 ### E1: NPV-based Efficiency
 

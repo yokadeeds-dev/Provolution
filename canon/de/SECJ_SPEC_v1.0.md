@@ -51,7 +51,7 @@ Multi-Impact (siehe `20_CANON/data/README_MULTI_IMPACT.md`) ist die operationale
 | SEC-J | Träger-Indikator(en) | Multi-Impact Dim. |
 |-------|---------------------|-------------------|
 | Sufficient | Reduktion ggü. Baseline | D1 + D2 |
-| Efficient | CO₂-Wirkungspfad pro €/kWh | D1 |
+| Efficient | historisch: CO₂-Wirkungspfad pro €/kWh; seit 2026-12-19 feste Skala mit Beleg (`canon/decisions/DEC_2026-12-19_E_methode.md`) | D1 |
 | Consistent | Lock-in-Risiko + Rebound | D6 (+ D4 optional) |
 | Justice | equity_score | D3 |
 

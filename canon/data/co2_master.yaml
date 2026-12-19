@@ -234,7 +234,7 @@ domains:
     total: -3.0  # Gt CO₂eq/Jahr (band4-canonical Schätzung; Gebäudesektor 38% globaler Emissionen)
     beschreibung: "Systemische Bautransformation — Gebäude als Kohlenstoffspeicher (Hempcrete, Hanfbast-Bewehrung, Hanffaser-Dämmung, CLT, Passivhaus)"
     apps:
-      J01_kreislauf_gebaeude: -3.0  # band4-canonical (PR #15, 2026-05-29): Embodied-Carbon-Limit + 4 Hanf-Bausteine + Material-Pässe; SEC-J 0.93
+      J01_kreislauf_gebaeude: -3.0  # band4-canonical (PR #15, 2026-05-29): Embodied-Carbon-Limit + 4 Hanf-Bausteine + Material-Pässe
     hinweis: "J01 v1.5 2026-05-29 STUB → band4-canonical: Vollkonzept in Band 4 v4.2 KAPITEL 10c mit 13-Sektionen-Format. Fünf modulare Bausteine: Embodied-Carbon-Limit/Passivhaus + Hempcrete (netto-negativ ~110 kg CO₂/m³) + Hanfbast-Bewehrung (BasEcoCrete: Beton-CO₂ ~64 % runter) + Hanffaser-Dämmung (U-Wert ~0,038, -1,6 kg CO₂/kg) + Material-Pässe/Urban-Mining. CO₂-Wert -3.0 Gt unverändert (konservative Schätzung, alternative Schätzungen bis -5 Gt). Regulatorischer Anker: EU EPBD-Recast 2024 + FR RE2020. Hanf-Recherche-Quelle: studies/SOURCES_2026-05-29/B11_HANF_STAHL_RECHERCHE.md (gemeinsame Quelle mit B11)."
 
   K_marine:
@@ -270,7 +270,7 @@ community_integrations:
 
 # Zusätzliche Metriken für Analyse
 metrics:
-  durchschnitt_sec_score: 0.90  # SEC-J Ø (PS-U 2.0 STANDARD, 25 individuell + 1 Batch; autoritativ STATUS.md §3); alter 3-Achsen-SEC-Ø war 0.914 (historisch). Key-Name aus Kompat-Gründen beibehalten (gelesen von _tools/build_impact_references.py → {{SEC_SCORE_AVG}})
+  durchschnitt_sec_score: null  # nicht berechenbar seit 2026-12-19: E ist bei 38 Hebeln nicht belegt (DEC_2026-12-19_E_methode; autoritativ STATUS.md §3). Bis dahin 0.90 (SEC-J), davor 0.914 (3-Achsen). Key-Name aus Kompat-Gründen beibehalten (gelesen von _tools/build_impact_references.py → {{SEC_SCORE_AVG}})
   anzahl_anwendungen: 41  # ABGELEITET (v1.6): Summe domains.*.apps (40) + community_integrations (1) = CO₂-quantifiziertes Subset; Kanon-Gesamtzahl 49 siehe canon/STATUS.md §3. Wird von _tools/spec_consistency_audit.py gegen die Struktur geprüft.
   anzahl_domains: 11  # ABGELEITET (v1.6): Anzahl Einträge unter domains (A–K)
   hoechste_einzelanwendung: 

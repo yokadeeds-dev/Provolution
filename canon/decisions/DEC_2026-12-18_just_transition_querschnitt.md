@@ -67,7 +67,7 @@ Hinweis: Andere IEA-Ausgaben nennen andere Werte, etwa +30 Mio und rund 13 Mio g
 - E-Wert von E21: erledigt. Er steht seit 2026-12-18 auf `?` (nicht belegt), siehe `canon/decisions/DEC_2026-12-18_roi_belege_e_werte.md`.
 - „10x ROI“ steht ohne Quelle auch bei E20 und vier weiteren Hebeln in Band 4
 - Gerechtigkeits-Index, soziale Akzeptanz, Widerstands-Kosten und Gini in E21 ohne Einzelquelle
-- Eigener Hebel für Rüstungs-Konversion: ja oder nein
+- Eigener Hebel für Rüstungs-Konversion: entschieden (Yoka, 2026-12-18). Nein, bleibt Sektor der Auflage.
 
 ## Prüfung
 

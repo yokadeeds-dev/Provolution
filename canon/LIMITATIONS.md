@@ -96,6 +96,8 @@ Die folgenden Lücken sind durch adversariale Review-Pässe (siehe `studies/AI_A
 
 18. **D19 und K03: CO₂-Werte auf die Flächenrechnung korrigiert (2026-12-19, teilweise offen).** Beide Werte standen ohne Herleitung im YAML und passten nicht zu Fläche und Ertrag in Band 4: D19 −0,3 → −0,0003 Gt, K03 −0,20 → −0,01 Gt ([`DEC_2026-12-19_d19_k03_flaechenrechnung`](decisions/DEC_2026-12-19_d19_k03_flaechenrechnung.md)). Offen bleibt: (a) Eiweiß- und Biodiesel-Mengen von D19 passen weiter nicht zu 5.000 ha; (b) die S-Werte beider Hebel wurden mit den alten Mengen vergeben; (c) K01 und K02 lassen sich aus den Flächenraten in Band 4 allein ebenfalls nicht herleiten, auch K04 nennt keine Rechnung. Zusammen (−1,30 Gt) liegen sie aber in der Größenordnung der Literatur (Macreadie et al. 2021: rund 1,15 Gt, Spanne 0,76 bis 1,53). Es fehlt die Herleitung je Hebel.
 
+19. **E-Wert: bei 38 Hebeln nicht belegt (2026-12-19, offen).** Die E-Werte bis impact v2.14 waren gesetzt, nicht berechnet, und der Kanon enthielt mehrere verschiedene E-Definitionen. Seit der E-Methode ([`DEC_2026-12-19_E_methode`](decisions/DEC_2026-12-19_E_methode.md)) zählt E nur noch als Experten-Urteil auf fester Skala mit Beleg. Das tragen bisher C11, D16, K01, K02 und K04. Für alle anderen gibt es keinen SEC-J, und es gibt keinen Durchschnitt mehr. Offen: (a) vergleichende Kostenbelege für die 38 Hebel; (b) die fünf Werte sind Selbstbewertung und nicht unabhängig geprüft; (c) S und C sind nicht auf Belege geprüft; (d) bei K01, K02 und K04 fehlen Küstenschutz und Fischerei im Vergleich.
+
 ---
 
 ## Wie mit neuen Kritiken umgehen

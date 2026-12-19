@@ -504,6 +504,8 @@ Probatio(M) requires: S(M) = 1.0
 
 ## KAPITEL 5: EFFICIENT (EFFIZIENT) - VOLLSTÄNDIGE FORMALISIERUNG
 
+> **E-Wert, maßgeblich seit 2026-12-19:** E wird nicht berechnet, sondern als Experten-Urteil auf einer festen Skala vergeben (0,00 bis 1,00 in fünf Ankerstufen, verglichen mit realistischen Alternativen für dasselbe Ziel) und nur mit Beleg, sonst `?`. Regel: `canon/decisions/DEC_2026-12-19_E_methode.md`, Skala: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`. Die folgenden Formeln sind historisch und beschreiben die Grundidee, sie legen keine E-Werte fest.
+
 ### 5.0 Einleitung
 
 **Efficient** ist die zweite Bedingung von Probatio Systemica.
@@ -775,6 +777,8 @@ Lösung: Kombination mit S-Test (muss W_min erreichen)
 ```
 
 ### 5.9 Zusammenfassung EFFICIENT
+
+> Historische Formel, siehe Hinweis am Anfang von Kapitel 5.
 
 **Mathematische Essenz:**
 ```
@@ -2277,7 +2281,7 @@ Die folgenden Anhänge ergänzen Band 3 mit praktischen Referenzmaterialien:
 
 ## E
 
-**Efficient (E):** Zweite SEC-Komponente. Misst wirtschaftliche Effizienz (NPV, ROI) oder CO₂-Kosten-Verhältnis. Wert: 0-1. Normalisiert relativ zur besten verfügbaren Option.
+**Efficient (E):** Zweite SEC-Komponente. Experten-Urteil über Kosten und Aufwand im Vergleich mit realistischen Alternativen. Wert: 0-1 auf fester Skala, nur mit Beleg, sonst `?` (`canon/decisions/DEC_2026-12-19_E_methode.md`).
 
 **Emissionsfaktor:** CO₂-Menge pro Aktivitätseinheit. Beispiele: 2.68 kg CO₂/Liter Diesel, 0.45 kg CO₂/kWh Strom (Deutschland 2023).
 
@@ -2527,6 +2531,8 @@ S(M) = { 1.0  wenn Actual_Impact ≥ Required_Impact
 ---
 
 ## B.3 EFFICIENT (EFFIZIENT)
+
+> **E-Wert, maßgeblich seit 2026-12-19:** E wird nicht berechnet, sondern als Experten-Urteil auf einer festen Skala vergeben (0,00 bis 1,00 in fünf Ankerstufen, verglichen mit realistischen Alternativen für dasselbe Ziel) und nur mit Beleg, sonst `?`. Regel: `canon/decisions/DEC_2026-12-19_E_methode.md`, Skala: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`. Die folgenden Formeln sind historisch und beschreiben die Grundidee, sie legen keine E-Werte fest.
 
 ### E1: NPV-basierte Effizienz
 
