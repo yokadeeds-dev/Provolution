@@ -1,17 +1,17 @@
 # Provolution CO₂ Budget — Figure Captions (submission-ready, EN)
 
 Monte-Carlo uncertainty study, n = 10,000 iterations per scenario, seed = 42.
-Data basis: `co2_master.yaml` v1.7 (layer 1 = −57.05 Gt, read live) + balance study §6. As of 2026-10-14 (D18 drift resolution).
+Data basis: `co2_master.yaml` v1.9 (layer 1 = −56.56 Gt, read live) + balance study §6. As of 2026-12-19 (D19/K03 area calculation).
 Global baseline: UNEP Emissions Gap Report 2025 (year 2024) = 57.7 Gt CO₂eq/yr; read live from `canon/data/co2_master.yaml`.
 
 Scenarios:
 
 | Code | Scenario | impl | rebound | Median (Gt CO₂eq/yr) | 90% CI | % baseline |
 |---|---|---|---|---|---|---|
-| **S** | stress test, 50% deployment | 50% | 30% | −14.3 | [−19.8, −9.4] | 24.8% |
-| **A** | conservative-realistic | 70% | 20% | −30.4 | [−38.1, −23.5] | 52.7% |
-| **B** | expected value (mid-realistic) | 75% | 15% | −42.2 | [−51.6, −33.8] | 73.1% |
-| **C** | optimistic-realistic | 85% | 8% | −59.9 | [−71.7, −49.2] | 103.8% |
+| **S** | stress test, 50% deployment | 50% | 30% | −14.2 | [−19.6, −9.2] | 24.5% |
+| **A** | conservative-realistic | 70% | 20% | −30.2 | [−37.7, −23.3] | 52.3% |
+| **B** | expected value (mid-realistic) | 75% | 15% | −41.9 | [−51.2, −33.5] | 72.6% |
+| **C** | optimistic-realistic | 85% | 8% | −59.5 | [−71.2, −48.8] | 103.1% |
 
 Negative values denote net reduction. All figures are reproducible from
 `monte_carlo.py` (single source of truth); the figure scripts import that module
@@ -27,7 +27,7 @@ scenarios S/A/B/C. Overlaid per scenario: median (white dot), 50% interquartile
 range (thick bar, p25–p75), and 90% confidence interval (thin whisker, p5–p95).
 The red dashed line marks net-zero (−57.7 Gt CO₂eq/yr, full compensation of the
 global baseline). Median labels give the share of the baseline. Only scenario C
-(optimistic-realistic) crosses the net-zero threshold at the median (104% of
+(optimistic-realistic) crosses the net-zero threshold at the median (103% of
 baseline); scenario B sits on the climate-positive path at 73%.
 
 ## Figure 2 — Sensitivity analysis
@@ -38,7 +38,7 @@ by scenario. Computed as a first-order covariance decomposition
 Var(net) = Σᵢ Cov(Xᵢ, net), valid because the net budget is the exact sum of its
 components; contributions sum to 100% per scenario (`sum_check` column). Layer 1
 (direct leverage, coupled to the deployment rate) dominates the uncertainty in
-all scenarios (66–117%). The **negative** rebound contribution (−28% to 0%) is
+all scenarios (66–116%). The **negative** rebound contribution (−28% to 0%) is
 not an artefact: rebound is anti-correlated with net reduction and therefore
 **dampens** the variance; its magnitude declines from scenario S (high rebound
 rate) to C (low rate). Material bottlenecks and climate deterioration each
@@ -68,14 +68,14 @@ target-attainment probabilities:
 | Scenario | P(climate-positive) | P(net-zero) |
 |---|---|---|
 | S · stress test 50% | 0.0% | 0.0% |
-| A · conservative | 28.1% | 0.0% |
-| B · expected value | 96.3% | 1.4% |
-| C · optimistic | 100.0% | 76.8% |
+| A · conservative | 16.2% | 0.0% |
+| B · expected value | 92.5% | 0.3% |
+| C · optimistic | 100.0% | 60.4% |
 
 Translating the distribution into decision probabilities directly addresses
 robustness: even in the expected-value scenario B the climate-positive path is
-near-certain (96.3%), while full net-zero becomes likely only under optimistic
-assumptions (C: 76.8%).
+very likely (92.5%), while full net-zero becomes likely only under optimistic
+assumptions (C: 60.4%).
 
 ## Figure 5 — Convergence diagnostic
 **File:** `Figure5_Convergence.png` / `.svg`

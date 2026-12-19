@@ -7,6 +7,8 @@
 **Hinweis 2026-12-12:** Datierter Stand v1.5. Die Baseline (55 Gt) ist seither durch 57,7 Gt (UNEP 2024) ersetzt (`canon/decisions/DEC_2026-12-12_baseline_global_emissions.md`), aktuelle Werte stehen in `canon/STATUS.md` und `canon/data/*.yaml`. Die Prozentwerte unten gelten für 55 Gt.
 **Zweck:** ehrliche Gesamtbilanz aller Provolution-Hebel inkl. Effekte 2./3. Ordnung, mit klar dokumentierten Annahmen, Unsicherheiten und Quellen.
 
+> ⚠️ **Update 2026-12-19:** D19 und K03 sind auf die Flächenrechnung korrigiert (`canon/decisions/DEC_2026-12-19_d19_k03_flaechenrechnung.md`). Aktuell: Schicht 1 −56,56 Gt, netto Szenario B −41,9 Gt. Diese Werte ersetzen auch die im folgenden Hinweis genannten.
+>
 > ⚠️ **Update 2026-10-14 (v2.3): Zahlen in diesem Dokument sind Stand v1.5.** Nach der D18-Drift-Resolution (`canon/decisions/DEC_2026-10-14_d18_band4_canonical.md`) gilt: Schicht 1 **−57,05** (statt −58,6) · Netto-Median Szenario B **−42,2 [−51,6 … −33,8]** (statt −43,2) · A −30,4 · C −59,9 · Stresstest S **−14,3** (statt −14,9) · alle Treibhausgase netto B **−51,2 Gt CO₂eq**. Methodik, Szenario-Parameter und Schichten 2–4 sind unverändert. Aktuelle Zahlen: `monte_carlo_results.txt`, `ghg_monte_carlo_results.txt`, `canon/STATUS.md` §2.
 
 **v1.5 Anlass:** User-Entscheidungen 2026-05-28 zu drei nach v1.4 offenen Drift-Punkten umgesetzt: (1) B09/B10 YAML-Tag-Drift aufgelöst (wasserstoff/ccs → materialfluss-steuerung/abfall-zu-ressource mit band4-konformen Werten); (2) D19 Algen-Bioraffinerie Kategorie B → A promoviert, in D-Domain belassen; (3) K01–K04 Vollkonzepte stub → band4-canonical (KAPITEL 10b in Band 4 v4.2). Netto-Effekt: gesamt.reduktion_hart −59,8 → −58,6 Gt (B09/B10 +1,5; D19 −0,3). Monte-Carlo neu gerechnet mit angepasstem S1_BRUTTO_MEAN.

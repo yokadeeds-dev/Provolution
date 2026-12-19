@@ -1,7 +1,7 @@
 # Impact Master Data - Single Source of Truth (Multi-Impact)
 # Provolution Framework - Multi-Dimensional Impact Assessment
-# Version: 2.13 (Stand 2026-12-18; v2.0 erweiterte CO2-only → Multi-Impact)
-# Datum: 2026-12-18 (Erstanlage 2026-01-24)
+# Version: 2.14 (Stand 2026-12-19; v2.0 erweiterte CO2-only → Multi-Impact)
+# Datum: 2026-12-19 (Erstanlage 2026-01-24)
 # Alle Werte quantifiziert mit Quellen und Unsicherheitsbändern
 #
 # Kanonische Hebel-Liste: canon/de/HEBEL_KATALOG_v1.0.md
@@ -9,13 +9,17 @@
 # mit quantifizierten Werten.
 
 meta:
-  version: "2.13"
-  last_updated: "2026-12-18"
+  version: "2.14"
+  last_updated: "2026-12-19"
   description: "Zentrale Impact-Datenbank aller Provolution-Hebel + Community-Integrations"
   source: "Band 5, Kapitel 5.5 + ProjectImpactSchema v0.1"
   schema_version: "0.1"
 
   changelog:
+    v2_14_2026-12-19:
+      - "D19/K03-Flächenrechnung (DEC_2026-12-19_d19_k03_flaechenrechnung): Sync mit co2_master v1.9 — D_food_land -8.15 → -7.85, K_marine -1.5 → -1.31, reduktion_hart -57.05 → -56.56, total_potenzial -85.55 → -85.06, anteil 0.989 → 0.980"
+      - "ghg_total: -68.90 → -68.41 (Spanne -56.56 … -70.41); Monte-Carlo neu: CO2 B -41.9 [-51.2 … -33.5], S -14.2; all-GHG B -50.9 [-60.5 … -42.4], A -38.6, C -69.8, S -20.2"
+      - "Keine Änderung an SEC-J, J oder Gas-Schichten"
     v2_13_2026-12-18:
       - "E-Wert bei E20, E21, F23, F24, F25, G27, H31, H32 nicht belegt (DEC_2026-12-18_roi_belege_e_werte, Entscheidung Yoka): neuer Block sec_j_scores.e_nicht_belegt, e und sec = null"
       - "domain_batch.mean_sec_j für E, F, G, H = null (vorher 0.93 / 0.90 / 0.90 / 0.90); mean_j unverändert. Gesamt-Ø SEC-J bleibt 0.90, Basis jetzt 25 individuell + 1 Batch (A)"
@@ -119,10 +123,10 @@ ghg_accounting:
   # CO2-Bilanz (synchron mit co2_master.yaml v1.6, Stand 2026-10-14; CO2-Werte unverändert seit v1.5)
   co2:
     gesamt:
-      reduktion_hart: -57.05  # v2.10 (D18-Drift-Resolution, vorher -58.6). Gt CO₂eq/Jahr v2.1 — n=49 (v2.0 hatte -58.0 vor B09/B10-Drift-Resolution + D19-Promotion); n=49 = 38 band4-canonical + 5 yaml-only + 5 community + 1 STUB (nach J01-Promotion PR #15)
+      reduktion_hart: -56.56  # v2.14 (D19/K03-Flächenrechnung, vorher -57.05). v2.10 (D18-Drift-Resolution, vorher -58.6). Gt CO₂eq/Jahr v2.1 — n=49 (v2.0 hatte -58.0 vor B09/B10-Drift-Resolution + D19-Promotion); n=49 = 38 band4-canonical + 5 yaml-only + 5 community + 1 STUB (nach J01-Promotion PR #15)
       vermeidung_weich: -28.5
-      total_potenzial: -85.55  # v2.10: -57.05 + -28.5 (v2.1: -87.1)
-      anteil_global_emissions: 0.989  # 2026-12-12: 98,9 % von 57,7 Gt (UNEP 2024); v2.10: 1.037 (55 Gt); v2.1: 1.065
+      total_potenzial: -85.06  # v2.14: -56.56 + -28.5; v2.10: -57.05 + -28.5 (v2.1: -87.1)
+      anteil_global_emissions: 0.980  # v2.14: 98,0 % von 57,7 Gt; 2026-12-12: 98,9 % von 57,7 Gt (UNEP 2024); v2.10: 1.037 (55 Gt); v2.1: 1.065
       korrelation_theorie_praxis: 0.94
 
     # Domain-Totals (A-K) — synchron zu co2_master.yaml v1.6
@@ -130,14 +134,14 @@ ghg_accounting:
       A_governance: -8.2
       B_production: -14.6  # v2.1: -15.8 → -14.6 nach B09/B10-Drift-Resolution (wasserstoff/ccs → materialfluss-steuerung/abfall-zu-ressource)
       C_energy: -12.3
-      D_food_land: -8.15  # v2.10: -9.7 → -8.15 (D18 band4-canonical); v2.1: -9.4 → -9.7 (D19)
+      D_food_land: -7.85  # v2.14: -8.15 → -7.85 (D19 -0.0003); v2.10: -9.7 → -8.15 (D18 band4-canonical); v2.1: -9.4 → -9.7 (D19)
       E_education: -1.8
       F_technology: -2.1
       G_monitoring: -0.6
       H_meta: -0.5
       I_mobilitaet: -1.3
       J_konstruktion: -3.0
-      K_marine: -1.5  # v2.1 NEU: Domain K Blue-Carbon (Mangroven K01 -0.75 + Seegras K02 -0.35 + Kelp K03 -0.20 + Salzmarschen K04 -0.20)
+      K_marine: -1.31  # v2.14: K03 -0.20 → -0.01; v2.1 NEU: Domain K Blue-Carbon (Mangroven K01 -0.75 + Seegras K02 -0.35 + Kelp K03 -0.20 + Salzmarschen K04 -0.20)
 
   # Weitere Treibhausgase (NEU)
   methane_ch4:
@@ -210,26 +214,26 @@ ghg_accounting:
   
   # Gesamt-GHG-Bilanz (ALLE Treibhausgase)
   ghg_total:
-    co2: -57.05  # v2.10 sync mit gesamt.reduktion_hart (vorher -58.6)
+    co2: -56.56  # v2.14 sync; v2.10 sync mit gesamt.reduktion_hart (vorher -58.6)
     ch4_co2eq: -7.38  # v2.7 AR6
     n2o_co2eq: -5.77  # v2.7 AR6
     f_gases_co2eq: -0.7
     # v2.8 (DEC_2026-10-14_overlap_matrix_ghg_point): Punktwert aus quellenweiser Zuordnung
     # (canon/data/overlap_matrix.yaml gas_layer_overlaps): total = naive Summe + Σ overlap_with_co2_layer.
-    total: -68.90  # Gt CO₂eq/Jahr = naive -70.90 + belegter Overlap 2.0 (B10-Deponie-CH4); v2.10 ohne Annahmen (v2.8: -68.85 mit D18-Annahme)
+    total: -68.41  # Gt CO₂eq/Jahr = naive -70.41 + belegter Overlap 2.0 (B10-Deponie-CH4); v2.10 ohne Annahmen (v2.8: -68.85 mit D18-Annahme)
     total_status: "CURRENT"
-    total_evidence_only: -68.90  # = total (seit v2.10 keine angenommenen Overlaps mehr)
+    total_evidence_only: -68.41  # = total (seit v2.10 keine angenommenen Overlaps mehr)
     monte_carlo_net:  # v2.9: all-GHG nach Umsetzung, Verlusten und Rebound (CO2-Schicht) — studies/CO2_BILANZ_2026-05-28/ghg_monte_carlo.py, seed 42
       source: "studies/CO2_BILANZ_2026-05-28/ghg_percentiles.csv"
-      A_median: -38.9
-      B_median: -51.2   # Erwartungswert; 90 % KI siehe B_ci90
-      B_ci90: [-60.9, -42.7]
-      C_median: -70.2
-      S_median: -20.4
-      B_median_rebound_on_gases: -49.9  # Sensitivität: Rebound auch auf Gas-Schicht
+      A_median: -38.6
+      B_median: -50.9   # Erwartungswert; 90 % KI siehe B_ci90
+      B_ci90: [-60.5, -42.4]
+      C_median: -69.8
+      S_median: -20.2
+      B_median_rebound_on_gases: -49.6  # Sensitivität: Rebound auch auf Gas-Schicht
     overlap_source: "canon/data/overlap_matrix.yaml"
-    range_lower_full_overlap: -57.05  # = co2: CH4/N2O vollständig schon in CO2eq-Werten enthalten (Grenzfall)
-    range_upper_no_overlap: -70.90    # = naive Summe co2 + ch4 + n2o + f_gases (keine Überlappung)
+    range_lower_full_overlap: -56.56  # = co2: CH4/N2O vollständig schon in CO2eq-Werten enthalten (Grenzfall)
+    range_upper_no_overlap: -70.41    # = naive Summe co2 + ch4 + n2o + f_gases (keine Überlappung)
     unsicherheit: null  # keine eigene all-GHG-Simulation; Monte-Carlo existiert nur für die CO2-Schicht (vorher pauschal [-81.2, -48.6])
     deprecated_total: -64.5  # NICHT ZITIEREN: war nie overlap-bereinigt, sondern die naive Summe auf CO2-Basis v2.0 (-50.7 + -7.5 + -5.6 + -0.7 = -64.5, Commit 1b683b2, 2026-01-24). Der spätere Kommentar 'enthält Overlap-Bereinigung' (2026-05-28) war unzutreffend.
     note: "Zuordnung pro Quelle in overlap_matrix.yaml: B10 (Band 4: CO2-Wert = Deponie-Methan) belegt; C11/D15/D16 reines CO2 (Verbrennung/Sequestrierung) → Gase zusätzlich; D18 seit v2.10 band4-canonical (Urbane Landwirtschaft) → Tierhaltungs-CH4 voll zusätzlich. Brutto-Potenzial vor Umsetzung/Rebound — keine Prognose."
@@ -243,7 +247,7 @@ ghg_accounting:
 
 community_integrations:
   beschreibung: "Externe Community-Beiträge (AGENTIC_INTEGRATE-Pipeline) ohne Zuordnung zu A-K Hebel-Domains"
-  total: -3.0  # Gt CO₂eq/Jahr — erklärt Differenz Domain-Summe (-54.05) vs. reduktion_hart (-57.05)
+  total: -3.0  # Gt CO₂eq/Jahr — erklärt Differenz Domain-Summe (-53.56) vs. reduktion_hart (-56.56)
   integrations:
     C-2026-008:
       id: "C-2026-008"
@@ -492,10 +496,10 @@ energy_system:
       C_optimistisch: 0.08
       S_stresstest: 0.30
     reporting:
-      vor_rebound: -57.05  # = co2.gesamt.reduktion_hart (gescreentes Brutto-Potenzial, enthält KEINEN Rebound-Abzug)
-      nach_rebound_median_B: -42.2  # Monte-Carlo Szenario B (inkl. Umsetzungsrate, Rebound, Engpässe, Klima); canon/STATUS.md §2
-      nach_rebound_median_S: -14.3  # Stresstest
-    ghg_total_rebound: -51.2  # v2.9: all-GHG nach Rebound = Monte-Carlo Szenario B Median (ghg_monte_carlo.py, gleiche Logik wie CO2, kein eigener Faktor); Rebound nur auf CO2-Schicht, siehe ghg_total.monte_carlo_net
+      vor_rebound: -56.56  # = co2.gesamt.reduktion_hart (gescreentes Brutto-Potenzial, enthält KEINEN Rebound-Abzug)
+      nach_rebound_median_B: -41.9  # Monte-Carlo Szenario B (inkl. Umsetzungsrate, Rebound, Engpässe, Klima); canon/STATUS.md §2
+      nach_rebound_median_S: -14.2  # Stresstest
+    ghg_total_rebound: -50.9  # v2.9: all-GHG nach Rebound = Monte-Carlo Szenario B Median (ghg_monte_carlo.py, gleiche Logik wie CO2, kein eigener Faktor); Rebound nur auf CO2-Schicht, siehe ghg_total.monte_carlo_net
     # ENTFERNT v2.7: net_rebound_factor 0.50 + adjusted_impact -32.3 (Pauschalfaktor auf nie bereinigten Wert -64.5,
     # widersprach Monte-Carlo-Methodik). ENTFERNT: Hinweis "bereits in -58.6 teilweise integriert" (falsch: -58.6 ist Brutto).
 
@@ -837,9 +841,9 @@ validation:
   uncertainty_overall:
     method: "Monte Carlo Simulation (10,000 iterations)"
     ghg_total:  # v2.7: mean -64.5 / p05 -81.2 / p95 -48.6 entfernt — war pauschal ±25 % um einen nie bereinigten Wert, keine Simulation (DEC_2026-10-14_ghg_total_range)
-      point: -68.90  # Brutto, quellenweise Zuordnung (overlap_matrix.yaml)
-      monte_carlo_B: [-60.9, -51.2, -42.7]  # p5, Median, p95 netto (ghg_monte_carlo.py)
-      range: [-70.90, -57.05]  # Grenzfälle keine/volle Überlappung
+      point: -68.41  # Brutto, quellenweise Zuordnung (overlap_matrix.yaml)
+      monte_carlo_B: [-60.5, -50.9, -42.4]  # p5, Median, p95 netto (ghg_monte_carlo.py)
+      range: [-70.41, -56.56]  # Grenzfälle keine/volle Überlappung
       co2_only_monte_carlo: "studies/CO2_BILANZ_2026-05-28/monte_carlo.py"  # einzige echte Simulation (CO2-Schicht)
     
     environmental:
@@ -858,7 +862,7 @@ validation:
       - source: "IEA Net Zero 2050"
         alignment: "95% overlap in key technologies"
       - source: "Project Drawdown"
-        comparison: "Unser CO2-Potenzial -57.05 Gt (all-GHG -68.90, Spanne -57.05 … -70.90) vs. deren -58 Gt; vorher '-64.5', nie bereinigt"
+        comparison: "Unser CO2-Potenzial -56.56 Gt (all-GHG -68.41, Spanne -56.56 … -70.41) vs. deren -58 Gt; vorher '-64.5', nie bereinigt"
   
   peer_review_status:
     methodology: "Ready for submission"
