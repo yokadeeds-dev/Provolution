@@ -1,3 +1,59 @@
+# DEC 2026-12-19: Methode für den E-Wert
+
+**Status:** Methode ENTSCHIEDEN (Yoka, 2026-12-19, Entscheidungskarte: „Experten-Urteil, Skala, Beleg“). Neubewertung unten ist der Vorschlag dazu. **Umsetzung im Kanon steht noch aus:** `impact_master.yaml`, Band 1/3/4/5, STATUS, HEBEL_KATALOG und Manuskript v0.2 tragen bis dahin die bisherigen E-Werte.
+
+## Regel
+
+E ist ein Experten-Urteil auf der festen Skala aus `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`, für alle Domänen gleich. Verglichen wird mit realistischen Alternativen für dasselbe Ziel: 0,00 deutlich teurer als jede vernünftige Alternative · 0,25 teurer als die meisten · 0,50 durchschnittlich · 0,75 günstiger als die meisten · 1,00 unter den günstigsten bekannten Wegen.
+
+Ein Wert wird nur vergeben, wenn alle vier Punkte erfüllt sind:
+1. Die Quelle vergleicht Kosten oder Aufwand, oder erlaubt den Vergleich, mit mindestens einer realistischen Alternative für dasselbe Ziel.
+2. Sie deckt den Hauptteil des Hebels ab, wie Band 4 ihn definiert.
+3. Die Zahl wurde in der Quelle selbst gelesen.
+4. Es gibt keine gleich starke Gegenquelle.
+
+Sonst `?`. Das heißt „nicht belegt“, nicht „ineffizient“. Vergeben werden nur die fünf Ankerwerte, um keine Scheingenauigkeit zu erzeugen. Die Werte sind ein KI-gestützter Vorschlag für das Urteil des Autors und gelten als Selbstbewertung, bis unabhängige Rater sie geprüft haben. Alte Werte waren kein Ausgangspunkt.
+
+## Neubewertung: Hebel mit Beleg
+
+| Hebel | E alt | E neu | SEC-J alt | SEC-J neu | Vergleich und Quelle |
+|---|---:|---:|---:|---:|---|
+| C11 | 0,95 | 0,75 | 0,93 | 0,88 | Wind an Land 0,034 und Solar 0,043 USD/kWh, 53 % bzw. 41 % unter fossil (IRENA 2025, Kosten 2024). Integrationskosten nicht enthalten, deshalb nicht 1,00 |
+| D16 | 0,92 | 0,75 | 0,90 | 0,85 | USD/t CO₂: Aufforstung 5 bis 50, Boden 0 bis 100, Biokohle 30 bis 120 gegen BECCS 100 bis 200 und DACCS 100 bis 300 (Fuss et al. 2018, doi 10.1088/1748-9326/aabf9f). Sättigung und Umkehrbarkeit der Senken bleiben |
+| K01 | 0,90 | 0,50 | 0,93 | 0,83 | Schutz 12, Wiederherstellung 270 USD/t (Blue Carbon Cost Tool 2025) gegen die Alternativen aus Fuss et al. |
+| K02 | 0,88 | 0,00 | 0,92 | 0,70 | Schutz 2.370, Wiederherstellung 2.430 USD/t (ebd.), weit über DACCS |
+| K04 | 0,85 | 0,00 | 0,90 | 0,69 | Schutz 400, Wiederherstellung 1.300 USD/t (ebd.), über der DACCS-Schätzung von 100 bis 300, der Schutz aber innerhalb der Literaturspanne bis 1.000 |
+
+Bei K01, K02 und K04 zählt nur das Ziel CO₂. Küstenschutz und Fischerei sind in USD/t nicht enthalten.
+
+## Neubewertung: `?`
+
+| Hebel | Grund |
+|---|---|
+| A01 bis A06, B09, E19, E22, F26, I34, K03 | kein Beleg gefunden |
+| B07, B10, C12, C13, D15, D17, I33, I36, J01 | Quelle deckt nur einen Teil ab oder vergleicht nicht mit Alternativen |
+| B08, B11, B12, B13, D18, D19 | Belege nicht hebelspezifisch oder nur für Teilpfade (B11: Hanf-Reduktionsmittel ohne Kostendaten) |
+| C14 | Kostenvergleich nur für ein Land (Nigeria) |
+| H30 | belegt ist nur die CO₂-Bepreisung, der Hebel ist ein Finanzierungsportfolio. Revidiert die frühere Einstufung „belegt“ |
+| I35 | Nutzen-Kosten-Werte gelten für andere ISA-Varianten und die Verkehrssicherheit, nicht für CO₂ |
+| E20, E21, F23, F24, F25, G27, H31, H32 | unverändert `?` (`DEC_2026-12-18_roi_belege_e_werte.md`) |
+
+## Folge
+
+Nach der Regel vom 2026-12-18 entfällt ein Durchschnitt, sobald einem Hebel E fehlt. Damit werden alle Domain-Ø SEC-J (A 0,92 · B 0,884 · C 0,90 · D 0,894 · I 0,913 · J 0,93 · K 0,913) und der Gesamt-Ø (0,90) nicht berechenbar. S, C, J, J-Veto, Warnschwellen und CO₂-Werte bleiben unverändert.
+
+## Offene Umsetzung
+
+- `impact_master.yaml` v2.14, Band 4 DE/EN, STATUS, HEBEL_KATALOG v1.18, Band 5, Executive Summary EN, `co2_master.yaml`, Manuskript v0.2 samt Tabellen.
+- E-Definitionen in Band 1, 3, 5, SECJ_SPEC und Extension v2.0 auf die Skala verweisen, Kostenformel in Band 5 und RUNBOOK als historisch kennzeichnen.
+- `_tools/spec_consistency_audit.py` (Checks 4, 9, 13) und `_tools/build_manuscript_tables.py` auf leere E-Werte umstellen.
+- `author_scores.csv` des unabhängigen Tests und die Gewichts-Sensitivität beruhen auf den alten E-Werten: Umgang festlegen und dokumentieren.
+- Schwellen für AUTO-INTEGRATE (SEC, E) und Community-Einträge mit eigenem E prüfen.
+
+---
+
+# Anhang: Entwurf, der zur Entscheidung vorlag
+
 # DEC 2026-12-19: Nach welcher Methode wird E vergeben?
 
 **Status:** ENTWURF, **nicht entschieden**. Kein Score ist geändert.
