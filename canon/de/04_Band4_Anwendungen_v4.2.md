@@ -769,6 +769,7 @@ Systematische Integration erneuerbarer Energien (Solar, Wind, Wasser) in bestehe
 - **Consistent:** Kompatibel mit C12 (Speicherung), C13 (Smart Grids), C14 (Dezentral) ✅
 - **Just:** Schaffung von ~40 Mio. neuen EE-Arbeitsplätzen wird durch Just-Transition-Komponenten an Schutz der ~15 Mio. fossilen Sektor-Jobs gekoppelt (J3 Verteilung); lokale Luftverschmutzung -60% kommt überproportional marginalisierten Gruppen zugute (J4 Vulnerabilität) ✅
 - **SEC-J-Score: 0.93** (S:0.95, E:0.95, C:0.92, J:0.85 — PS-U 2.0 Nachrüstung 2026-05-28)
+- **Natur-Tor:** bestanden mit Auflage (Ersteinschätzung 2026-12-19). Keine neuen Anlagen in Schutzgebieten, Key Biodiversity Areas oder Wildnis; keine neuen Staudämme an frei fließenden Flüssen; Standortprüfung und Abschaltregeln bei Windkraft; keine Rohstoffe aus Tiefseebergbau. Bericht: `studies/NATUR_TOR_2026-12-19/REPORT.md`
 
 #### 3. WIRKUNG
 - **Primär:** CO₂-Reduktion 15 Gt/Jahr, Erneuerbare 20%→80%
@@ -831,6 +832,7 @@ Multi-Technologie-Portfolio für Energie-Speicherung: Batterien, Pumpspeicher, W
 - **Consistent:** Kompatibel mit C11 (Integration), C13 (Smart Dispatch), D16 (H₂) ✅
 - **Just:** ⚠️ J=0,82 — J3 (Verteilungswirkung) als Nadelöhr: Li-Ion-Rohstoffgewinnung birgt strukturelle Ausbeutungsrisiken im Globalen Süden. Tragfähigkeit nur durch harte C-Bindungen (Recycling-Compliance, EU Battery Regulation) + Diversifizierung (Pumpspeicher, Thermal) gesichert ⚠️
 - **SEC-J-Score: 0.88** (S:0.88, E:0.90, C:0.90, J:0.82 — PS-U 2.0 Nachrüstung 2026-05-28; J ≥ 0,80, **keine Warnschwelle**, aber Lieferketten-Hinweis Li/Co-Abbau)
+- **Natur-Tor:** bestanden mit Auflage (Ersteinschätzung 2026-12-19). Kein Lithium aus Salzseen mit bedrohten Arten ohne nachgewiesene Wasserbilanz; Pumpspeicher nur im geschlossenen Kreislauf und außerhalb von Schutzgebieten. Bericht: `studies/NATUR_TOR_2026-12-19/REPORT.md`
 
 #### 3. WIRKUNG
 - **Primär:** Speicher 0.5→3 TWh (15 Jahre), Erneuerbare-Nutzung +30%
@@ -1316,6 +1318,7 @@ Industrielle CO₂-Fixierung und Biomasse-Produktion durch Mikroalgen in Photobi
 - **Consistent:** Komplementär zu D17 (Hanf-Acker → Faser) und D18 (Stadt-Garten → Frische), B07 (Industrie-Abgase als Input statt Abfall), B12 (alternative Biomasse), C11 (PBR-Beleuchtung mit EE) ✅
 - **Just:** Erzeugt +50 Mio t/Jahr hochwertiges Eiweiß ohne Flächenkonkurrenz zum Lebensmittel-Ackerbau (verhindert "Food vs Fuel"-Preistreiberei auf dem Weltmarkt); bindet sich an Industrieabgase und schützt potenziell Industriestandorte/Jobs im Strukturwandel ✅
 - **SEC-J-Score: 0.84** (S:0.85, E:0.78, C:0.86, J:0.85 — PS-U 2.0 Nachrüstung 2026-05-28)
+- **Natur-Tor:** nicht berührt (Ersteinschätzung 2026-12-19), gilt für geschlossene Anlagen auf Industrieflächen im beschriebenen Umfang. Bericht: `studies/NATUR_TOR_2026-12-19/REPORT.md`
 
 #### 3. WIRKUNG
 - **Primär:** CO₂-Fixierung -0,3 Gt/Jahr global (konservativ, durch PBR-Kapazität limitiert; -0,5 Gt im günstigen Pfad)
@@ -2421,6 +2424,7 @@ Wiederherstellung temperater Kelp-Wälder (Macrocystis pyrifera, Laminaria sp., 
 - **Consistent:** Komplementär zu K01/K02/K04 (Verbund-Restoration temperate Küsten), D17 (Naturfaser-Quelle erweitert um Algen-Faser), B07 (Kelp als Biokunststoff-Vorstufe), I33 (Kelp-Bio-Verbund als Karosserie-Material erforscht) ✅
 - **Just:** Schafft dezentrale Aquakultur-Einkommen (GreenWave-Modell, Seeigel- und Kelp-Co-Produkte) für Küstengemeinden statt industrieller Konzentration ✅
 - **SEC-J-Score: 0.90** (S:0.90, E:0.92, C:0.90, J:0.88 — PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
+- **Natur-Tor:** bestanden mit Auflage (Ersteinschätzung 2026-12-19). Seeigel nur bis zum historischen Bestand entnehmen und Fressfeinde mit fördern; Kulturen nur mit heimischem Material, stufenweise und mit Monitoring. Bericht: `studies/NATUR_TOR_2026-12-19/REPORT.md`
 
 #### 3. WIRKUNG
 - **Primär:** CO₂-Bindung -0,20 Gt/Jahr bei 5–8 Mio ha Restoration + Tiefsee-C-Export

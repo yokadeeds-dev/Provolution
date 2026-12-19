@@ -364,7 +364,7 @@ J-Veto und Natur-Tor gelten nebeneinander. Das Natur-Tor rechtfertigt keine Maß
 
 **Normative Setzung, keine Messung:** Verknüpfungen, Skalen und die Schwelle 0,50 sind Wertentscheidungen. Jeder Bericht mit einem J_Natur-Wert nennt das.
 
-**Stand:** Die 49 Hebel sind noch nicht gegen das Natur-Tor geprüft.
+**Stand der Hebel-Prüfung:** siehe `canon/STATUS.md` §3.
 
 ---
 

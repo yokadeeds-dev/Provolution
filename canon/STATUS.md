@@ -63,7 +63,7 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 | Gesamt-Ø SEC-J | **0,90** | 25 individuell + 1 Domain-Batch (A). Domänen E, F, G, H nicht berechenbar (vorher 5 Batch-Werte) |
 | Hebel ohne belegten E-Wert | **8** | E20, E21, F23, F24, F25, G27, H31, H32: E = `?`, kein SEC-Score. Heißt „nicht belegt“, nicht „ineffizient“. `canon/decisions/DEC_2026-12-18_roi_belege_e_werte.md` |
 | J-Veto-Auslösungen | **0** | kein Hebel `J < 0.50` |
-| Natur-Tor, geprüfte Hebel | **0 von 49** | Prüfung steht aus; bis dahin keine Aussage, ob ein Hebel das Tor besteht |
+| Natur-Tor, geprüfte Hebel | **4 von 49** | KI-Ersteinschätzung 2026-12-19: C11, C12, K03 bestanden mit Auflage, D19 nicht berührt. B12 nicht bestimmbar (Herkunft der Biomasse fehlt). Für die übrigen 44 keine Aussage. `studies/NATUR_TOR_2026-12-19/REPORT.md` |
 | J-Warnschwellen (`J < 0.80`) | **3** | B09 (0,72) · B11 (0,78) · B12 (0,75) — Auflagen in impact_master.yaml. (C12 mit J = 0,82 liegt über der Schwelle; sein Lieferketten-Hinweis bleibt als Auflage erhalten, zählt aber nicht als Warnschwelle. Korrigiert 2026-12-12.) |
 | Querschnitts-Auflage Just Transition | **1** | gilt für alle Hebel mit Arbeitsplatzabbau in einem Sektor, unabhängig vom J-Wert; keine Score-Wirkung. Band 4 E21 Sektion 9 · `canon/decisions/DEC_2026-12-18_just_transition_querschnitt.md` |
 
@@ -97,6 +97,7 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 | `studies/SENSITIVITY_2026-05-30/` | ✅ CURRENT — Gewichts-Sensitivitätsanalyse (reproduzierbar, seed=42); adressiert LIMITATIONS #5/#12 |
 | `studies/INPUT_SENSITIVITY_2026-10-14/` | ✅ CURRENT — Input-Sensitivität pro Hebel (Tornado + Varianz-Zerlegung, seed 42, identische Draws wie Headline): Treiber Umsetzungsrate > Schicht 3 > Rebound > Overlap B > B07 > C11; B07+C11 = 75 % der Hebel-Unsicherheit. Roadmap Paket 1 |
 | `studies/SECJ_INDEPENDENT_TEST_2026-10-14/` | ⏳ GEPLANT — Protokoll für einen unabhängigen SEC-J-Test (12 verblindete Hebel, Bewertungsskala mit Ankerpunkten, vorab festgelegte Auswertung und Entscheidungsregel). **Noch keine Daten.** Roadmap Paket 2 |
+| `studies/NATUR_TOR_2026-12-19/` | ✅ CURRENT (KI-Ersteinschätzung, kein unabhängiges Review) — Natur-Tor für C11, C12, B12, D19, K03; nennt als Nebenbefund offene Rechenfragen zu den CO₂-Werten von D19 und K03 |
 | `studies/ILLUSTRATIVE_CASES_2026-05-30/` | ✅ CURRENT (**Proof-of-Concept, KEINE Validierung**; N=7, Skala 0,085–0,94) — illustrative retrospektive Konkordanz-Probe + Failure-Mode-Lokalisierung (Großer Sprung · PKW-Maut · Open-House-Masken · ASFINAG · Apollo · Währungsreform); nicht verblindet/nicht powered, Validierungs-Roadmap im Report §7; adressiert LIMITATIONS #13 |
 | `studies/CONSISTENCY_MATRIX_2026-05-30/` | ✅ CURRENT (Erst-Entwurf) — 44×44 Hebel-Konsistenz-/Konflikt-Matrix (121 Kanten, C-Achse auditierbar); adressiert LIMITATIONS #16 |
 | `studies/CARBON_FLOW_2026-05-30/` | ✅ CURRENT — Carbon-Flow-Sankey (Brutto −85,55/−57,05 → Netto-Median −42,2, Overlaps bereinigt; aktualisiert 2026-10-14); adressiert LIMITATIONS #2/#16, Q4 |
