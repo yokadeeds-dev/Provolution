@@ -2,6 +2,7 @@
 
 **Status:** ENTWURF, **nicht entschieden**. Kein E-Wert und kein Score ist geändert.
 **Auftrag:** Yoka, 2026-12-19 („ja“ zu den offenen Punkten aus `DEC_2026-12-18_roi_belege_e_werte.md`)
+**Zwischenstand:** Yoka, 2026-12-19: „Erst E-Methode klären“. Die Optionen unten ruhen bis dahin, siehe `DEC_2026-12-19_E_methode_ENTWURF.md`.
 **Maßstab:** Einzelwerte brauchen Beleg, sonst `?` (`DEC_2026-12-01_pf_canon_klarstellungen.md`, Nr. 1). Als Beleg zählt eine Quelle, die den Aufwand mit realistischen Alternativen für dasselbe Ziel vergleicht (`RUBRIC.md`, Achse E).
 
 ## Ergebnis
