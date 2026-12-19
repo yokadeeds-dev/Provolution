@@ -10,7 +10,7 @@
 
 Band 4 dokumentiert **n kanonische Provolution-Hebel** (aktuell **49 Hebel im Kanon über 11 Domänen A–K**, davon **38 band4-canonical** mit Vollkonzept; Stand v1.5 2026-05-29). n wächst dynamisch via AUTO-INTEGRATE. Autoritative Zählung und Werte-Glossar: [`canon/STATUS.md`](../STATUS.md).
 
-**Kernaussage:** Die n kanonischen Hebel bilden ein vollständiges, konsistentes System zur systematischen Klimatransformation. Bei voller Implementation reduzieren sie CO₂-Emissionen um **-57.05 Gt/Jahr** (98,9 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; gescreentes Potenzial, keine Prognose — realistischer Netto-Median −42,2 Gt/Jahr, siehe canon/STATUS.md §2).
+**Kernaussage:** Die n kanonischen Hebel bilden ein vollständiges, konsistentes System zur systematischen Klimatransformation. Bei voller Implementation reduzieren sie CO₂-Emissionen um **-56.56 Gt/Jahr** (98,0 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; gescreentes Potenzial, keine Prognose — realistischer Netto-Median −41,9 Gt/Jahr, siehe canon/STATUS.md §2).
 
 **Basis:** Alle Hebel folgen dem **SEC-Prinzip** (Band 1) mit durchschnittlichem 3-Achsen-Score **0.90** über 22 der 30 Hebel der Domänen A–H. Bei 8 Hebeln ist E nicht belegt und kein Score berechenbar (`canon/decisions/DEC_2026-12-18_roi_belege_e_werte.md`).
 
@@ -769,6 +769,7 @@ Systematische Integration erneuerbarer Energien (Solar, Wind, Wasser) in bestehe
 - **Consistent:** Kompatibel mit C12 (Speicherung), C13 (Smart Grids), C14 (Dezentral) ✅
 - **Just:** Schaffung von ~40 Mio. neuen EE-Arbeitsplätzen wird durch Just-Transition-Komponenten an Schutz der ~15 Mio. fossilen Sektor-Jobs gekoppelt (J3 Verteilung); lokale Luftverschmutzung -60% kommt überproportional marginalisierten Gruppen zugute (J4 Vulnerabilität) ✅
 - **SEC-J-Score: 0.93** (S:0.95, E:0.95, C:0.92, J:0.85 — PS-U 2.0 Nachrüstung 2026-05-28)
+- **Natur-Tor:** bestanden mit Auflage (Ersteinschätzung 2026-12-19). Keine neuen Anlagen in Schutzgebieten, Key Biodiversity Areas oder Wildnis; keine neuen Staudämme an frei fließenden Flüssen; Standortprüfung und Abschaltregeln bei Windkraft; keine Rohstoffe aus Tiefseebergbau. Bericht: `studies/NATUR_TOR_2026-12-19/REPORT.md`
 
 #### 3. WIRKUNG
 - **Primär:** CO₂-Reduktion 15 Gt/Jahr, Erneuerbare 20%→80%
@@ -831,6 +832,7 @@ Multi-Technologie-Portfolio für Energie-Speicherung: Batterien, Pumpspeicher, W
 - **Consistent:** Kompatibel mit C11 (Integration), C13 (Smart Dispatch), D16 (H₂) ✅
 - **Just:** ⚠️ J=0,82 — J3 (Verteilungswirkung) als Nadelöhr: Li-Ion-Rohstoffgewinnung birgt strukturelle Ausbeutungsrisiken im Globalen Süden. Tragfähigkeit nur durch harte C-Bindungen (Recycling-Compliance, EU Battery Regulation) + Diversifizierung (Pumpspeicher, Thermal) gesichert ⚠️
 - **SEC-J-Score: 0.88** (S:0.88, E:0.90, C:0.90, J:0.82 — PS-U 2.0 Nachrüstung 2026-05-28; J ≥ 0,80, **keine Warnschwelle**, aber Lieferketten-Hinweis Li/Co-Abbau)
+- **Natur-Tor:** bestanden mit Auflage (Ersteinschätzung 2026-12-19). Kein Lithium aus Salzseen mit bedrohten Arten ohne nachgewiesene Wasserbilanz; Pumpspeicher nur im geschlossenen Kreislauf und außerhalb von Schutzgebieten. Bericht: `studies/NATUR_TOR_2026-12-19/REPORT.md`
 
 #### 3. WIRKUNG
 - **Primär:** Speicher 0.5→3 TWh (15 Jahre), Erneuerbare-Nutzung +30%
@@ -1301,7 +1303,7 @@ Lebensmittel-Sicherheit (HACCP) menschlich überwacht. Energie-Footprint muss du
 
 ### D19: ALGEN-BIORAFFINERIE
 
-**SEC-J-Score:** 0.84 | **Band:** 4 | **CO₂:** -0.3 Gt CO₂eq/Jahr (konservativ; -0.5 Gt im günstigen Skalierungs-Pfad)
+**SEC-J-Score:** 0.84 | **Band:** 4 | **CO₂:** -0,0003 Gt CO₂eq/Jahr (0,27 Mt; 5.000 ha × 30 t/ha × 1,8 t CO₂/t; bis 2026-12-19: -0,3 Gt ohne Herleitung)
 
 #### 1. DEFINITION
 Industrielle CO₂-Fixierung und Biomasse-Produktion durch Mikroalgen in Photobioreaktoren (PBR). Algen werden mit CO₂-haltigen Industrie-Abgasen begast und produzieren Biomasse für Eiweiß (Spirulina/Chlorella als Nahrungs-/Futter-Zusatz), Lipide (Biodiesel-Vorstufe) und Hochwert-Wirkstoffe (Carotinoide, Omega-3, Pigmente).
@@ -1316,10 +1318,11 @@ Industrielle CO₂-Fixierung und Biomasse-Produktion durch Mikroalgen in Photobi
 - **Consistent:** Komplementär zu D17 (Hanf-Acker → Faser) und D18 (Stadt-Garten → Frische), B07 (Industrie-Abgase als Input statt Abfall), B12 (alternative Biomasse), C11 (PBR-Beleuchtung mit EE) ✅
 - **Just:** Erzeugt +50 Mio t/Jahr hochwertiges Eiweiß ohne Flächenkonkurrenz zum Lebensmittel-Ackerbau (verhindert "Food vs Fuel"-Preistreiberei auf dem Weltmarkt); bindet sich an Industrieabgase und schützt potenziell Industriestandorte/Jobs im Strukturwandel ✅
 - **SEC-J-Score: 0.84** (S:0.85, E:0.78, C:0.86, J:0.85 — PS-U 2.0 Nachrüstung 2026-05-28)
+- **Natur-Tor:** nicht berührt (Ersteinschätzung 2026-12-19), gilt für geschlossene Anlagen auf Industrieflächen im beschriebenen Umfang. Bericht: `studies/NATUR_TOR_2026-12-19/REPORT.md`
 
 #### 3. WIRKUNG
-- **Primär:** CO₂-Fixierung -0,3 Gt/Jahr global (konservativ, durch PBR-Kapazität limitiert; -0,5 Gt im günstigen Pfad)
-- **Sekundär:** Eiweiß-Produktion +50 Mio t/Jahr ohne Acker-Konkurrenz, Biodiesel-Vorstufen +5 Mrd L/Jahr, Industrie-CO₂-Recycling für 1000+ Standorte
+- **Primär:** CO₂-Fixierung rund -0,27 Mt/Jahr (-0,0003 Gt) bei 5.000 ha, 30 t/ha/Jahr und 1,8 t CO₂/t Biomasse. Brutto-Fixierung: wie viel dauerhaft gebunden bleibt, ist nicht belegt (Futter, Nahrung und Biodiesel geben CO₂ wieder frei). Entscheidung: `canon/decisions/DEC_2026-12-19_d19_k03_flaechenrechnung.md`
+- **Sekundär:** Eiweiß-Produktion +50 Mio t/Jahr ohne Acker-Konkurrenz, Biodiesel-Vorstufen +5 Mrd L/Jahr, Industrie-CO₂-Recycling für 1000+ Standorte. **Offen:** Die Eiweiß- und Biodiesel-Mengen und die Recycling-Quote unten passen nicht zu 0,15 Mio t Biomasse/Jahr auf 5.000 ha (LIMITATIONS #18)
 - **Indikatoren:** PBR-Hektar global 50 → 5000 (15 Jahre), CO₂-Recycling-Quote bei Großemittenten 0% → 15%
 
 #### 4. RESSOURCEN
@@ -2406,7 +2409,7 @@ Wiederherstellung von Seegrasflächen in temperaten und tropischen Küstenmeeren
 
 ### K03: KELP-WÄLDER-WIEDERAUFBAU
 
-**SEC-J-Score:** 0.90 | **Band:** 4 | **CO₂:** -0,20 Gt CO₂eq/Jahr (Mittelwert; Bandbreite -0,1 bis -0,3) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29; K03 Kelp)
+**SEC-J-Score:** 0.90 | **Band:** 4 | **CO₂:** -0,01 Gt CO₂eq/Jahr (rund 10 Mt; Bandbreite -0,005 bis -0,016; bis 2026-12-19: -0,20 ohne Herleitung) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29; K03 Kelp)
 
 #### 1. DEFINITION
 Wiederherstellung temperater Kelp-Wälder (Macrocystis pyrifera, Laminaria sp., Ecklonia sp.) in Küstenmeeren. Kelp wächst sehr schnell (bis 50 cm/Tag in der Hauptwachstumsphase), bindet 1–2 t CO₂/ha/yr und exportiert große Mengen Detritus in die Tiefsee (biologische Pumpe).
@@ -2421,9 +2424,10 @@ Wiederherstellung temperater Kelp-Wälder (Macrocystis pyrifera, Laminaria sp., 
 - **Consistent:** Komplementär zu K01/K02/K04 (Verbund-Restoration temperate Küsten), D17 (Naturfaser-Quelle erweitert um Algen-Faser), B07 (Kelp als Biokunststoff-Vorstufe), I33 (Kelp-Bio-Verbund als Karosserie-Material erforscht) ✅
 - **Just:** Schafft dezentrale Aquakultur-Einkommen (GreenWave-Modell, Seeigel- und Kelp-Co-Produkte) für Küstengemeinden statt industrieller Konzentration ✅
 - **SEC-J-Score: 0.90** (S:0.90, E:0.92, C:0.90, J:0.88 — PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
+- **Natur-Tor:** bestanden mit Auflage (Ersteinschätzung 2026-12-19). Seeigel nur bis zum historischen Bestand entnehmen und Fressfeinde mit fördern; Kulturen nur mit heimischem Material, stufenweise und mit Monitoring. Bericht: `studies/NATUR_TOR_2026-12-19/REPORT.md`
 
 #### 3. WIRKUNG
-- **Primär:** CO₂-Bindung -0,20 Gt/Jahr bei 5–8 Mio ha Restoration + Tiefsee-C-Export
+- **Primär:** CO₂-Bindung rund -0,01 Gt/Jahr (5–8 Mio ha × 1–2 t CO₂/ha = 5–16 Mt). Tiefsee-C-Export kommt möglicherweise hinzu, hier ohne belegte Zahl. Zum Vergleich: Alle Algenwälder der Welt legen so geschätzt 15 bis 161 Mt CO₂/Jahr für 100 Jahre fest ([Filbee-Dexter et al. 2024](https://doi.org/10.1038/s41561-024-01449-7)). Entscheidung: `canon/decisions/DEC_2026-12-19_d19_k03_flaechenrechnung.md`
 - **Sekundär:** Fischbestände-Restoration (Kelp-Wälder als Kinderstuben), Aquakultur-Einkommen, neue Biopolymer-Rohstoffe, Reduktion Mikroplastik-Last in Küstenmeeren
 - **Indikatoren:** Kelp-Fläche restoriert 5–8 Mio ha über 30 Jahre, Seeigel-Population in betroffenen Regionen auf historischen Stand reduziert
 
@@ -2777,7 +2781,7 @@ Die n kanonischen Hebel bilden ein **vernetztes System** mit drei Ebenen:
 - B07, C11, D16 auf voller Kapazität
 - **Net-Zero bis 2040-2050 erreicht**
 
-**Impact:** -57.05 Gt CO₂/Jahr (Potenzial), System vollständig implementiert, Star Trek-Moment
+**Impact:** -56.56 Gt CO₂/Jahr (Potenzial), System vollständig implementiert, Star Trek-Moment
 
 ---
 
@@ -2807,7 +2811,7 @@ Die n kanonischen Hebel bilden ein **vernetztes System** mit drei Ebenen:
 5. B10 Abfall-Ressource - -2 Gt CO₂eq/Jahr
 6. B08 Biopolymere Hanf - -1.5 Gt/Jahr
 
-**Total CO₂-Impact:** -57.05 Gt/Jahr (98,9 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; Potenzial, keine Prognose)
+**Total CO₂-Impact:** -56.56 Gt/Jahr (98,0 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; Potenzial, keine Prognose)
 
 ---
 
@@ -2842,10 +2846,10 @@ Die n kanonischen Hebel bilden ein **vernetztes System** mit drei Ebenen:
 | **Domain-Ø SEC-J (Batch-bewertet, PR #11 ✅ TRAGFÄHIG)** | A 0,92 · E, F, G, H nicht berechenbar (E-Wert bei 8 Hebeln nicht belegt; bis 2026-12-18: E 0,93 · F 0,90 · G 0,90 · H 0,90) |
 | **SEC-J Warnschwellen (J < 0,80)** | **3 Hebel:** B09 J=0,72 (Algorithmisches-Management) · **B11 J=0,78** (H2-Just-Transition, PR #13) · **B12 J=0,75** (Tank-oder-Teller, PR #13) — Implementierungs-Auflagen in `impact_master.yaml` v2.4 `sec_j_scores.implementation_constraints` |
 | **J-Veto-Auslösungen (J < 0,50)** | 0 (keine) |
-| **CO₂-Potential Schicht 1 (direkt, Domain A–K + Communities)** | **−57,05 Gt/Jahr** (`co2_master.yaml` v1.7, nach D18-Drift-Resolution 2026-10-14; v1.4: −58,6; v1.2: −59,8) |
-| **CO₂-Potential netto Szenario B (Erwartungswert, Monte-Carlo)** | **Median −42,2 Gt/yr [90 %-KI: −51,6, −33,8]** (N=10 000, `monte_carlo.py`) |
-| **alle Treibhausgase netto Szenario B** | **Median −51,2 Gt CO₂eq/yr [90 %-KI: −60,9, −42,7]** (`ghg_monte_carlo.py`) |
-| **CO₂-Potential netto Szenario S (50 %-Stresstest, PF-E7)** | Median −14,3 Gt/yr [90 %-KI: −19,8, −9,4] |
+| **CO₂-Potential Schicht 1 (direkt, Domain A–K + Communities)** | **−56,56 Gt/Jahr** (`co2_master.yaml` v1.9, nach D19/K03-Flächenrechnung 2026-12-19; v1.8: −57,05; v1.4: −58,6; v1.2: −59,8) |
+| **CO₂-Potential netto Szenario B (Erwartungswert, Monte-Carlo)** | **Median −41,9 Gt/yr [90 %-KI: −51,2, −33,5]** (N=10 000, `monte_carlo.py`) |
+| **alle Treibhausgase netto Szenario B** | **Median −50,9 Gt CO₂eq/yr [90 %-KI: −60,5, −42,4]** (`ghg_monte_carlo.py`) |
+| **CO₂-Potential netto Szenario S (50 %-Stresstest, PF-E7)** | Median −14,2 Gt/yr [90 %-KI: −19,6, −9,2] |
 | **Finanzierung verfügbar** | €4.5 Billion/Jahr |
 | **Innovation-Beschleunigung** | -50% Time-to-Market |
 | **Fallbeispiele** | 200+ (inkl. Motorsport-Pilote I33; Pilot-Projekt-Register K01–K04 in KAPITEL 10b dokumentiert) |
@@ -2955,7 +2959,7 @@ Siehe `40_WORK/TEMPLATE_ANWENDUNG.md` für vollständiges Template und `40_WORK/
 ### Kernaussagen
 
 **1. Mathematischer Nachweis:**
-Provolution kann Klimakrise lösen. **-57.05 Gt CO₂/Jahr** Potenzial bei voller Implementation = 98,9 % der globalen Emissionen (Baseline 57,7 Gt CO₂eq 2024; realistischer Netto-Median −42,2 Gt CO₂ bzw. −51,2 Gt CO₂eq für alle Treibhausgase).
+Provolution kann Klimakrise lösen. **-56.56 Gt CO₂/Jahr** Potenzial bei voller Implementation = 98,0 % der globalen Emissionen (Baseline 57,7 Gt CO₂eq 2024; realistischer Netto-Median −41,9 Gt CO₂ bzw. −50,9 Gt CO₂eq für alle Treibhausgase).
 
 **2. System-Ansatz ist essentiell:**
 Einzelne Hebel reichen nicht. Die n kanonischen Hebel bilden ein vollständiges, konsistentes System.

@@ -1,11 +1,11 @@
 hebel,varianz_anteil_pct
-B07_kreislaufwirtschaft,42.58
-C11_erneuerbare,32.49
-J01_kreislauf_gebaeude,3.47
-C-2026-008,3.47
-D17_hanf_oekosystem,3.02
+B07_kreislaufwirtschaft,42.64
+C11_erneuerbare,32.54
+J01_kreislauf_gebaeude,3.48
+C-2026-008,3.48
+D17_hanf_oekosystem,3.03
 D16_co2_senken_boden,2.98
-D15_regen_landwirtschaft,1.90
+D15_regen_landwirtschaft,1.91
 A01_sec_priorisierung,1.54
 A03_risikoabschaetzung,1.25
 A02_entscheidungskarte,0.87
@@ -27,8 +27,6 @@ B08_bio_polymere,0.18
 B13_lokale_on_demand_fertigung,0.14
 E20_partizipation,0.14
 K02_seegras,0.14
-D19_algen_bioraffinerie,0.08
-K03_kelp,0.06
 K04_salzmarschen,0.06
 E21_gerechtigkeits_mechanismen,0.06
 G27_mrv_system,0.03
@@ -39,4 +37,6 @@ G28_ki_monitoring,0.02
 H31_regulierung,0.02
 G29_blockchain_tracking,0.00
 D18_urbane_landwirtschaft,0.00
+K03_kelp,0.00
+D19_algen_bioraffinerie,0.00
 H32_koordination,0.00

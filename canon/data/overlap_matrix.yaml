@@ -56,7 +56,7 @@ lever_overlaps:
     rule: "Boden-Senken (D16) sind primär Mechanismus der Regenerativen Landwirtschaft (D15); D17a/D17b sind Multiplikatoren innerhalb D17 (kein eigener Wert)"
     source: "studies/CO2_BILANZ_2026-05-28/CO2_BILANZ_KOMPLETT.md §2"
     pair_coefficients: {D15_regen_landwirtschaft__D16_co2_senken_boden: 4.0}  # Gruppe = genau ein Paar → Koeffizient belegt
-    history: "D19 (−0.3) am 2026-05-28 additiv ergänzt (−9.4 → −9.7); D18 −1.6 → −0.05 am 2026-10-14 (−9.7 → −8.15)"
+    history: "D19 (−0.3) am 2026-05-28 additiv ergänzt (−9.4 → −9.7); D18 −1.6 → −0.05 am 2026-10-14 (−9.7 → −8.15); D19 −0.3 → −0.0003 am 2026-12-19 (−8.15 → −7.85)"
 
 # ─────────────────────────────────────────────────────────────────────────────
 # TEIL 2: CO₂eq-Schicht ↔ CH₄/N₂O/F-Gas-Schicht (für den all-GHG-Punktwert)
