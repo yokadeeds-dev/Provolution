@@ -1,7 +1,7 @@
 # CO₂-Bilanz Master Data - Single Source of Truth (CO2-spezifisch)
 # Provolution Framework - Hebel-Katalog (A-K) + Community-Integrations
-# Version: 1.9 (Erstanlage 1.0 am 2026-01-24)
-# Datum: 2026-12-19
+# Version: 1.10 (Erstanlage 1.0 am 2026-01-24)
+# Datum: 2026-12-20
 # Alle Werte in Gt CO₂eq/Jahr (negativ = Reduktion/Senke)
 #
 # Kanonische Hebel-Liste (aktuell 49 Hebel über 11 Domänen A–K inkl. Stubs + Communities):
@@ -9,8 +9,8 @@
 # Diese YAML-Datei ist das CO2-quantifizierte Subset davon.
 
 meta:
-  version: "1.9"
-  last_updated: "2026-12-19"
+  version: "1.10"
+  last_updated: "2026-12-20"
   description: "Zentrale CO₂-Bilanz aller Provolution-Hebel + Community-Integrations"
   source: "Band 5, Kapitel 5.5 - Gesamtbilanz"
   changelog_v1_2: "PF-Report-Adressierung (E4 Datenlage): A03-A06/E20/E21/F23 Tag-Drifts korrigiert; B13 -0.3 ergänzt; Domain K Marine & Küste mit 4 Stub-Hebeln K01-K04 angelegt (-1.5 Gt); Gesamt-Werte aktualisiert: reduktion_hart -58.0 → -59.8; B09/B10 inhaltliche Drift bleibt als offener Punkt"
@@ -20,6 +20,7 @@ meta:
   changelog_v1_7: "D18-Drift-Resolution 2026-10-14 (DEC_2026-10-14_d18_band4_canonical, User-Entscheidung A; Präzedenz B09/B10 v1.3): D18_ernaehrung -1.6 → D18_urbane_landwirtschaft -0.05 (band4-canonical: Band 4 v4.2 D18 = URBANE LANDWIRTSCHAFT, Transport-CO₂ -50 Mt/Jahr). Der Wert -1.6 hatte keine Herleitung (erstmals v1.1, Commit 6bc312e; nicht in Band 4/5, nicht im ChatGPT-Archiv). Domain D total -9.7 → -8.15; reduktion_hart -58.6 → -57.05; total_potenzial -87.1 → -85.55; anteil_global_emissions 1.065 → 1.037. all-GHG-Brutto praktisch unverändert (-68.85 → -68.90), weil der Ernährungs-/Tierhaltungseffekt in der CH4-Schicht steht."
   changelog_v1_8: "Baseline-Entscheidung 2026-12-12 (DEC_2026-12-12_baseline_global_emissions, Option A): globale Emissionen 55 → 57,7 Gt (UNEP 2024); anteil_global_emissions 1.037 → 0.989; keine CO₂-Wert-Änderung (reduktion_hart -57.05, total_potenzial -85.55 unverändert)."
   changelog_v1_9: "D19/K03-Flächenrechnung 2026-12-19 (DEC_2026-12-19_d19_k03_flaechenrechnung): D19 -0.3 → -0.0003 und K03 -0.20 → -0.01, jeweils aus Fläche x Ertrag in Band 4. Beide alten Werte standen seit Commit 12ba394 (2026-05-28) ohne Herleitung im YAML. Domain D -8.15 → -7.85; Domain K -1.5 → -1.31; reduktion_hart -57.05 → -56.56; total_potenzial -85.55 → -85.06; Anteil 0.989 → 0.980"
+  changelog_v1_10: "K01/K02/K04 hergeleitet 2026-12-20 (DEC_2026-12-20_k01_k02_k04_herleitung): Schutz + Wiederherstellung, Raten aus Griscom et al. 2017 (SI Table S1), Flächen aus Band 4. K01 -0.75 → -0.60, K02 -0.35 → -0.26, K04 -0.20 → -0.08; Domain K -1.31 → -0.95; reduktion_hart -56.56 → -56.20; total_potenzial -85.06 → -84.70; Anteil 0.980 → 0.974"
   changelog_v1_6: "Datenhygiene 2026-10-14 (externes YAML-Review): keine CO₂-Wert-Änderung. metrics.anzahl_anwendungen 36 → 41 und anzahl_domains 10 → 11 (jetzt aus der YAML-Struktur abgeleitet und per _tools/spec_consistency_audit.py geprüft; 41 = CO₂-quantifiziertes Subset, Kanon-Gesamtzahl 49 laut canon/STATUS.md §3); veraltete Kommentarwerte korrigiert (B-Domain -15.8 → -14.6, Domain-Summe -55.0/-58.0 → -55.6/-58.6); C-2026-008 hash PENDING → SHA-256 der Quelldatei, toter Dossier-Pfad (nie generiert) durch source_ref ersetzt."
 
 # Hinweis zur SEC-J-Integration (v1.4):
@@ -125,13 +126,13 @@ methodology:
     internal: "SEC-Score correlation with CO₂ impact (r=0.94)"
     external: "Comparison with sectoral deep-dive studies (IEA, McKinsey, Project Drawdown)"
     sensitivity: "Key parameter variation ±20% changes total by <±15%"
-    plausibility: "Total -56.56 Gt/year = 98.0% of global emissions (57.7 Gt baseline, UNEP 2024; total potential -85.06 Gt = 147% of baseline) (screened potential, not a forecast); physically consistent via active sequestration (D16 Boden-CO2-Senken -5 Gt)"
+    plausibility: "Total -56.20 Gt/year = 97.4% of global emissions (57.7 Gt baseline, UNEP 2024; total potential -84.70 Gt = 147% of baseline) (screened potential, not a forecast); physically consistent via active sequestration (D16 Boden-CO2-Senken -5 Gt)"
 
 gesamt:
-  reduktion_hart: -56.56  # v1.9 2026-12-19: -57.05 + D19 (+0.30) + K03 (+0.19) = -56.56 (DEC_2026-12-19_d19_k03_flaechenrechnung). v1.7 2026-10-14: -58.6 + D18-Drift-Resolution (+1.55) = -57.05. Historie: v1.3 -59.8 + B09/B10 (+1.5) + D19 (-0.3) = -58.6
+  reduktion_hart: -56.20  # v1.10 2026-12-20: -56.56 + 0.36 (K01/K02/K04 hergeleitet, DEC_2026-12-20_k01_k02_k04_herleitung). v1.9 2026-12-19: -57.05 + D19 (+0.30) + K03 (+0.19) = -56.56 (DEC_2026-12-19_d19_k03_flaechenrechnung). v1.7 2026-10-14: -58.6 + D18-Drift-Resolution (+1.55) = -57.05. Historie: v1.3 -59.8 + B09/B10 (+1.5) + D19 (-0.3) = -58.6
   vermeidung_weich: -28.5  # Vermiedene/verhinderte Emissionen (Schicht 2 Kaskaden in Bilanz-Studie)
-  total_potenzial: -85.06  # v1.9: -56.56 + -28.5 = -85.06; v1.7: -57.05 + -28.5 = -85.55 (v1.3: -87.1)
-  anteil_global_emissions: 0.980  # v1.9: 56,56 / 57,7 = 98,0 %. Baseline-Entscheidung 2026-12-12: 98,9 % der globalen Emissionen (57,7 Gt, UNEP 2024); v1.7: 1.037 (55 Gt); v1.3: 1.065
+  total_potenzial: -84.70  # v1.10: -56.20 + -28.5; v1.9: -56.56 + -28.5 = -85.06; v1.7: -57.05 + -28.5 = -85.55 (v1.3: -87.1)
+  anteil_global_emissions: 0.974  # v1.10: 56,20 / 57,7 = 97,4 %; v1.9: 56,56 / 57,7 = 98,0 %. Baseline-Entscheidung 2026-12-12: 98,9 % der globalen Emissionen (57,7 Gt, UNEP 2024); v1.7: 1.037 (55 Gt); v1.3: 1.065
   korrelation_theorie_praxis: 0.94  # Mathematische Validierung (intern, Theorie↔Praxis r=0,94; keine externe Begutachtung — vgl. methodology.validation_approach.internal)
   
 # Domain-spezifische Bilanzen (A-K)
@@ -239,14 +240,14 @@ domains:
 
   K_marine:
     name: "Marine & Küste"
-    total: -1.31  # v1.9 2026-12-19: -1.5 + 0.19 (K03-Flächenrechnung). Gt CO₂eq/Jahr (Mittelwert; Spanne -0.8 bis -1.8, vorher -0.9 bis -2.1); neu 2026-05-28
+    total: -0.95  # v1.10 2026-12-20: K01 -0.60, K02 -0.26, K03 -0.01, K04 -0.08 (Spanne -0.5 bis -1.5); v1.9: -1.31; v1.8: -1.5. Gt CO₂eq/Jahr; neu 2026-05-28
     beschreibung: "Blue-Carbon-Ökosysteme — Mangroven, Seegras, Kelp, Salzmarschen als aktive CO₂-Senken plus Versauerungs-Stopp"
     apps:
-      K01_mangroven: -0.75       # STUB Mittelwert (Bandbreite -0.5 bis -1.0); 5-10 t CO2/ha/yr; ~14 Mio ha global heute, 30-50% Verlust seit 1950
-      K02_seegras: -0.35         # STUB Mittelwert (Bandbreite -0.2 bis -0.5); 2-3 t CO2/ha/yr; ~30 Mio ha global im Rückgang
+      K01_mangroven: -0.60       # v1.10 2026-12-20: Schutz 0,13 + Wiederherstellung 8,5 Mio ha x 55,7 t CO₂/ha/yr = 0,47 (Bandbreite -0.36 bis -0.88); Raten: Griscom et al. 2017, SI Table S1; vorher -0.75 (STUB-Mittelwert)
+      K02_seegras: -0.26         # v1.10 2026-12-20: Schutz 0,13 + Wiederherstellung 10 Mio ha x 12,5 t CO₂/ha/yr = 0,12 (Bandbreite -0.10 bis -0.41); Raten: Griscom et al. 2017, SI Table S1; vorher -0.35 (STUB-Mittelwert)
       K03_kelp: -0.01            # v1.9 2026-12-19: 6,5 Mio ha x 1,5 t CO₂/ha/yr = ~10 Mt/Jahr (Bandbreite -0.005 bis -0.016 aus 5-8 Mio ha x 1-2 t); vorher -0.20 (STUB-Mittelwert ohne Herleitung); Tiefsee-Export ohne belegte Zahl
-      K04_salzmarschen: -0.20    # STUB Mittelwert (Bandbreite -0.1 bis -0.3); 6-8 t CO2/ha/yr (höchste Effizienz pro ha)
-    hinweis: "K01-K04 v1.3 2026-05-28 STUB → band4-canonical: Vollkonzepte in Band 4 v4.2 KAPITEL 10b (Mangroven/Seegras/Kelp/Salzmarschen) mit 8-Sektionen-Format. CO2-Werte unverändert (Mittelwerte aus Bandbreiten; K03 seit v1.9 2026-12-19 aus Fläche x Rate). Bewirtschaftungs-Modi Schutz/Restoration/Aquakultur dokumentiert. Pilot-Projekt-Register angelegt. Re-Numbering der nachfolgenden Kapitel in Band 4 v4.3 vorgesehen."
+      K04_salzmarschen: -0.08    # v1.10 2026-12-20: Schutz 0,042 + Wiederherstellung 0,036 (Bandbreite -0.02 bis -0.16); Griscom et al. 2017, SI Table S1; vorher -0.20 (STUB-Mittelwert)
+    hinweis: "K01-K04 v1.3 2026-05-28 STUB → band4-canonical: Vollkonzepte in Band 4 v4.2 KAPITEL 10b (Mangroven/Seegras/Kelp/Salzmarschen) mit 8-Sektionen-Format. CO2-Werte unverändert (Mittelwerte aus Bandbreiten; K03 seit v1.9 und K01/K02/K04 seit v1.10 hergeleitet). Bewirtschaftungs-Modi Schutz/Restoration/Aquakultur dokumentiert. Pilot-Projekt-Register angelegt. Re-Numbering der nachfolgenden Kapitel in Band 4 v4.3 vorgesehen."
       
 # Community-Integrations (außerhalb A-J Hebel-Domains)
 # Eigene strukturelle Schicht parallel zu domains:
@@ -254,7 +255,7 @@ domains:
 # Quelle: canon/de/04_Band4_Community_Integrations.md
 community_integrations:
   beschreibung: "Externe Community-Beiträge (AGENTIC_INTEGRATE-Pipeline) ohne Zuordnung zu A-J Hebel-Domains"
-  total: -3.0  # Gt CO₂eq/Jahr — erklärt Differenz Domain-Summe (-53.56) vs. reduktion_hart (-56.56)
+  total: -3.0  # Gt CO₂eq/Jahr — erklärt Differenz Domain-Summe (-53.20) vs. reduktion_hart (-56.20)
   integrations:
     C-2026-008:
       id: "C-2026-008"

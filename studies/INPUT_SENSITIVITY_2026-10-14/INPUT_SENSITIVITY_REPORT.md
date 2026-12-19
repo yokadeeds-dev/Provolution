@@ -1,6 +1,6 @@
 # Input-Sensitivität pro Hebel (Roadmap Paket 1)
 
-**Stand:** 2026-10-14, Werte neu gerechnet 2026-12-19 (co2_master v1.9) · **Charakter:** Studie (reproduzierbar, seed 42) · **Roadmap:** [`canon/decisions/DEC_2026-10-14_roadmap_external_validation.md`](../../canon/decisions/DEC_2026-10-14_roadmap_external_validation.md) Paket 1
+**Stand:** 2026-10-14, Werte neu gerechnet 2026-12-20 (co2_master v1.10) · **Charakter:** Studie (reproduzierbar, seed 42) · **Roadmap:** [`canon/decisions/DEC_2026-10-14_roadmap_external_validation.md`](../../canon/decisions/DEC_2026-10-14_roadmap_external_validation.md) Paket 1
 **Reproduzierbar:** `python studies/INPUT_SENSITIVITY_2026-10-14/input_sensitivity.py` → `results.txt`, `tornado_co2_ghg.csv`, `variance_levers.csv`, `Figure_Tornado(.png/.svg)`, `Figure_Tornado_EN(.png/.svg)`
 
 > **Note for external readers (EN):** One-at-a-time tornado analysis of all model inputs (41 lever values, 3 overlap amounts, 6 scenario parameters, 3 gas amounts) on the scenario-B net median, using the same Monte-Carlo draws as the headline (seed 42), plus a variance decomposition of layer-1 input uncertainty per lever. All inputs are read from `canon/data/*.yaml`; nothing is hard-coded. Ranges come from the data files or a documented default (±25 %).
@@ -9,7 +9,7 @@
 
 ## 1. Frage
 
-Welche Eingangswerte treiben die Netto-Ergebnisse (CO₂ netto −41,9 Gt/a; alle Treibhausgase netto −50,9 Gt CO₂eq/a, jeweils Szenario B) am stärksten? Daraus folgt, wo externe Belege (Pakete 2–4) am meisten bewirken.
+Welche Eingangswerte treiben die Netto-Ergebnisse (CO₂ netto −41,6 Gt/a; alle Treibhausgase netto −50,7 Gt CO₂eq/a, jeweils Szenario B) am stärksten? Daraus folgt, wo externe Belege (Pakete 2–4) am meisten bewirken.
 
 ## 2. Methode
 
@@ -30,7 +30,7 @@ Welche Eingangswerte treiben die Netto-Ergebnisse (CO₂ netto −41,9 Gt/a; all
 
 | Rang | Eingang | Art | CO₂ netto | alle THG netto |
 |---:|---|---|---:|---:|
-| 1 | Umsetzungsrate (70 % ↔ 85 %) | Szenario | **9,1** | **10,9** |
+| 1 | Umsetzungsrate (70 % ↔ 85 %) | Szenario | **9,0** | **10,9** |
 | 2 | Schicht 3 Folgewirkungen | Szenario | **7,3** | 7,4 |
 | 3 | Rebound-Rate (20 % ↔ 8 %) | Szenario | **5,6** | 5,6 |
 | 4 | **Overlap Domäne B** (17,0 ± 25 %) | Daten | **5,4** | 5,4 |
@@ -40,7 +40,7 @@ Welche Eingangswerte treiben die Netto-Ergebnisse (CO₂ netto −41,9 Gt/a; all
 | 8 | Overlap Domäne C (7,8 ± 25 %) | Daten | 2,5 | 2,5 |
 | 9 | Material-Engpässe | Szenario | 2,0 | 2,0 |
 | 10 | Klima-Verschlechterung | Szenario | 1,5 | 1,5 |
-| | CH₄-Menge / N₂O-Menge | Gas | – | 2,8 / 2,3 |
+| | CH₄-Menge / N₂O-Menge | Gas | – | 2,7 / 2,3 |
 
 Vollständige Tabelle: `tornado_co2_ghg.csv` (53 Eingänge).
 
@@ -54,7 +54,7 @@ Vollständige Tabelle: `tornado_co2_ghg.csv` (53 Eingänge).
 | C-2026-008 Präzisionsfermentation | 3,5 % |
 | D17 Hanf-Ökosystem | 3,0 % |
 | D16 CO₂-Senken Boden | 3,0 % |
-| **Top 3 zusammen** | **78,7 %** |
+| **Top 3 zusammen** | **78,6 %** |
 
 ## 4. Befunde
 

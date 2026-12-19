@@ -21,7 +21,7 @@
 | Natur-Tor (seit 2026-12-18) | eigenes Veto neben J: Bleibt `J_Natur > 0.50` nach der Veto-Kaskade, ist die Maßnahme nicht zulässig. J und SEC-J bleiben unverändert | `canon/de/06_framework_extensions_v2.0_SECJ.md` §12 · `canon/decisions/DEC_2026-12-18_natur_tor.md` |
 | **DEPRECATED** | SECJ_SPEC v1.0 (alte Formel `0.40·S + 0.25·E + 0.15·C + 0.20·J`) | `canon/de/SECJ_SPEC_v1.0.md` (Deprecation-Header) |
 
-Pre-v1.0-Manuskript-Formel (`0.5·S + 0.3·E + 0.1·C + 0.1·J`) ist ebenfalls überholt — siehe Corrigenda `canon/en/CORRIGENDUM_2026-04-27.md` + `CORRIGENDUM_2026-05-28.md` (Formel). Außerdem nutzt das Manuskript v0.1 in §3.1 und Limitation 5 noch die 3-Achsen-Formel `SEC = 0.5·S + 0.3·E + 0.2·C` (ohne J, Vor-SEC-J); sie ist durch SEC-J STANDARD (Zeile oben) ersetzt, der eingefrorene Snapshot bleibt unverändert (ergänzt 2026-12-12). Zahlen/Struktur-Drift des Submitted-Snapshots (n 40→49, 10→11 Domänen, SEC 0.914→SEC-J Ø 0.90, −58.0→−58.6) ist dokumentiert in `canon/en/CORRIGENDUM_2026-05-30.md`; die D18-Drift-Resolution (−58.6→−57.05, Netto −43.2→−42.2) in `canon/en/CORRIGENDUM_2026-10-14.md`; die D19/K03-Flächenrechnung (−57.05→−56.56, Netto −42.2→−41.9) in `canon/en/CORRIGENDUM_2026-12-19.md`.
+Pre-v1.0-Manuskript-Formel (`0.5·S + 0.3·E + 0.1·C + 0.1·J`) ist ebenfalls überholt — siehe Corrigenda `canon/en/CORRIGENDUM_2026-04-27.md` + `CORRIGENDUM_2026-05-28.md` (Formel). Außerdem nutzt das Manuskript v0.1 in §3.1 und Limitation 5 noch die 3-Achsen-Formel `SEC = 0.5·S + 0.3·E + 0.2·C` (ohne J, Vor-SEC-J); sie ist durch SEC-J STANDARD (Zeile oben) ersetzt, der eingefrorene Snapshot bleibt unverändert (ergänzt 2026-12-12). Zahlen/Struktur-Drift des Submitted-Snapshots (n 40→49, 10→11 Domänen, SEC 0.914→SEC-J Ø 0.90, −58.0→−58.6) ist dokumentiert in `canon/en/CORRIGENDUM_2026-05-30.md`; die D18-Drift-Resolution (−58.6→−57.05, Netto −43.2→−42.2) in `canon/en/CORRIGENDUM_2026-10-14.md`; die D19/K03-Flächenrechnung (−57.05→−56.56, Netto −42.2→−41.9) in `canon/en/CORRIGENDUM_2026-12-19.md`; die Herleitung von K01/K02/K04 (−56.56→−56.20, Netto −41.9→−41.6) in `canon/en/CORRIGENDUM_2026-12-20.md`.
 
 **Entscheidung 2026-05-29 (User):** PS-U 2.0 STANDARD ist die kanonische Provolution-Gewichtung. Band 5 (`canon/de/05_Band5_*`, v3.1) trug noch die v1.0-Gewichte und wurde mit PR #18 auf STANDARD reconciled (Formel, Berechnungsbeispiele, Priorisierungs-Matrix; Legacy-3-Achsen-Tabellen als solche markiert). **J wirkt primär über das Veto (J<0,50), nicht über sein Komposit-Gewicht (0,15)** — geringes Gewicht ≠ Abwertung.
 
@@ -35,14 +35,15 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 
 | Wert | Bedeutung | Status | Quelle |
 |---:|---|---|---|
-| **−56,56 Gt/a** | CO₂-Schicht 1 (direkt, „reduktion_hart“), gescreentes Brutto-Potenzial vor Rebound | ✅ **CURRENT** (v1.9, 2026-12-19: D19 und K03 auf Flächenrechnung) | `canon/data/co2_master.yaml` v1.9 `gesamt.reduktion_hart` |
-| **−85,06 Gt/a** | CO₂-Gesamtpotenzial (hart −56,56 + weich/vermieden −28,5) | ✅ **CURRENT** | co2_master.yaml `gesamt.total_potenzial` |
-| **0,980 (98,0 %)** | Anteil von Schicht 1 an der globalen Baseline (57,7 Gt CO₂eq, 2024, UNEP EGR 2025); das Gesamtpotenzial (−85,06) entspricht 147 %. Potenzial, keine Prognose. Seit 2026-12-12 (vorher 1,037 bei 55 Gt, ohne Quelle; `DEC_2026-12-12_baseline_global_emissions`) | ✅ **CURRENT** | co2_master.yaml `gesamt.anteil_global_emissions` |
-| **−41,9 Gt/a** | Realistischer **CO₂-Netto-Erwartungswert** (Monte-Carlo Szenario B, Median) [90 %-KI −51,2…−33,5] | ✅ **CURRENT** (realistische Lesart) | `studies/CO2_BILANZ_2026-05-28/monte_carlo.py` |
-| **−14,2 Gt/a** | CO₂-Netto bei **50 %-Umsetzungs-Stresstest** (Szenario S, Median) [−19,6…−9,2] | ✅ **CURRENT** (konservativ) | ebd. |
-| **−68,41 Gt CO₂eq/a** | **all-GHG** (CO₂+CH₄+N₂O+F-Gase, GWP100 AR6), Brutto-Potenzial nach quellenweiser Overlap-Zuordnung (nur belegte Overlaps). Grenzfälle: −56,56 (volle) … −70,41 (keine Überlappung) | ✅ **CURRENT** | `canon/data/impact_master.yaml` `ghg_total` · `canon/data/overlap_matrix.yaml` |
-| **−50,9 Gt CO₂eq/a** | **all-GHG netto** (nach Umsetzung, Verlusten, Rebound) — Monte-Carlo Szenario B, Median [90 %-KI −60,5…−42,4]; ≈ 88 % der 57,7-Gt-Baseline (die Baseline ist all-GHG → passender Vergleich) | ✅ **CURRENT** | `studies/CO2_BILANZ_2026-05-28/ghg_monte_carlo.py` · `canon/decisions/DEC_2026-10-14_ghg_monte_carlo.md` |
+| **−56,20 Gt/a** | CO₂-Schicht 1 (direkt, „reduktion_hart“), gescreentes Brutto-Potenzial vor Rebound | ✅ **CURRENT** (v1.10, 2026-12-20: K01, K02, K04 hergeleitet) | `canon/data/co2_master.yaml` v1.10 `gesamt.reduktion_hart` |
+| **−84,70 Gt/a** | CO₂-Gesamtpotenzial (hart −56,20 + weich/vermieden −28,5) | ✅ **CURRENT** | co2_master.yaml `gesamt.total_potenzial` |
+| **0,974 (97,4 %)** | Anteil von Schicht 1 an der globalen Baseline (57,7 Gt CO₂eq, 2024, UNEP EGR 2025); das Gesamtpotenzial (−84,70) entspricht 147 %. Potenzial, keine Prognose. Seit 2026-12-12 (vorher 1,037 bei 55 Gt, ohne Quelle; `DEC_2026-12-12_baseline_global_emissions`) | ✅ **CURRENT** | co2_master.yaml `gesamt.anteil_global_emissions` |
+| **−41,6 Gt/a** | Realistischer **CO₂-Netto-Erwartungswert** (Monte-Carlo Szenario B, Median) [90 %-KI −51,0…−33,4] | ✅ **CURRENT** (realistische Lesart) | `studies/CO2_BILANZ_2026-05-28/monte_carlo.py` |
+| **−14,0 Gt/a** | CO₂-Netto bei **50 %-Umsetzungs-Stresstest** (Szenario S, Median) [−19,5…−9,1] | ✅ **CURRENT** (konservativ) | ebd. |
+| **−68,05 Gt CO₂eq/a** | **all-GHG** (CO₂+CH₄+N₂O+F-Gase, GWP100 AR6), Brutto-Potenzial nach quellenweiser Overlap-Zuordnung (nur belegte Overlaps). Grenzfälle: −56,20 (volle) … −70,05 (keine Überlappung) | ✅ **CURRENT** | `canon/data/impact_master.yaml` `ghg_total` · `canon/data/overlap_matrix.yaml` |
+| **−50,7 Gt CO₂eq/a** | **all-GHG netto** (nach Umsetzung, Verlusten, Rebound) — Monte-Carlo Szenario B, Median [90 %-KI −60,2…−42,2]; ≈ 88 % der 57,7-Gt-Baseline (die Baseline ist all-GHG → passender Vergleich) | ✅ **CURRENT** | `studies/CO2_BILANZ_2026-05-28/ghg_monte_carlo.py` · `canon/decisions/DEC_2026-10-14_ghg_monte_carlo.md` |
 | ~~−58,6 / −87,1 / 1,065 / −43,2 / −14,9~~ | Werte vor der D18-Drift-Resolution (D18 trug −1,6 ohne Herleitung; Band 4: Urbane Landwirtschaft −0,05) | ❌ **SUPERSEDED** 2026-10-14 (Release v2.2 und älter) | `canon/decisions/DEC_2026-10-14_d18_band4_canonical.md` · `canon/en/CORRIGENDUM_2026-10-14.md` |
+| ~~−56,56 / −85,06 / 0,980 / −41,9 / −14,2 / −68,41 / −50,9~~ | Werte vor der Herleitung von K01, K02 und K04 (STUB-Mittelwerte −0,75 / −0,35 / −0,20) | ❌ **SUPERSEDED** 2026-12-20 (Zwischenstand 2026-12-19, kein Release) | `canon/decisions/DEC_2026-12-20_k01_k02_k04_herleitung.md` · `canon/en/CORRIGENDUM_2026-12-20.md` |
 | ~~−57,05 / −85,55 / 0,989 / −42,2 / −14,3 / −68,90 / −51,2~~ | Werte vor der D19/K03-Flächenrechnung (D19 trug −0,3 und K03 −0,20 ohne Herleitung; Band 4 ergibt −0,0003 und −0,01) | ❌ **SUPERSEDED** 2026-12-19 (Release v2.4 und älter) | `canon/decisions/DEC_2026-12-19_d19_k03_flaechenrechnung.md` · `canon/en/CORRIGENDUM_2026-12-19.md` |
 | ~~−68,85 / −51,6~~ | all-GHG-Werte vor der D18-Drift-Resolution | ❌ **SUPERSEDED** 2026-10-14 | ebd. |
 | ~~−64,5 Gt/a~~ | Früher als „all-GHG, Overlap-bereinigt“ geführt | ❌ **DEPRECATED** 2026-10-14 — war nie bereinigt, sondern die naive Summe auf CO₂-Basis v2.0 (−50,7−7,5−5,6−0,7) | `canon/decisions/DEC_2026-10-14_ghg_total_range.md` |
@@ -50,7 +51,7 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 | ~~−58,0 Gt/a~~ | Vor-Drift-Resolution-Wert (B09/B10, 2026-05-28) | ❌ **SUPERSEDED** | alte README/GitHub-Description-Stände |
 | ~~−32,3 Gt/a~~ | „Rebound-adjustiert“ (Pauschal-Rebound 50 % auf das nie bereinigte −64,5) | ❌ **DEPRECATED** 2026-10-14 — Rebound nur noch in Monte-Carlo | `canon/decisions/DEC_2026-10-14_rebound_single_source.md` |
 
-**Defensive Lesart aller Potenzial-Werte:** Es sind *gescreente technisch/systemische Potenziale unter definierten Annahmen* — keine Prognosen, keine sofort realisierbaren Jahres-Reduktionen. Sie enthalten Overlaps, Constraints und Unsicherheitsbänder. Die realistischen Netto-Größen sind die Monte-Carlo-Mediane (CO₂: −41,9 Szenario B / −14,2 Stresstest S; all-GHG: −50,9 Szenario B).
+**Defensive Lesart aller Potenzial-Werte:** Es sind *gescreente technisch/systemische Potenziale unter definierten Annahmen* — keine Prognosen, keine sofort realisierbaren Jahres-Reduktionen. Sie enthalten Overlaps, Constraints und Unsicherheitsbänder. Die realistischen Netto-Größen sind die Monte-Carlo-Mediane (CO₂: −41,6 Szenario B / −14,0 Stresstest S; all-GHG: −50,7 Szenario B).
 
 ---
 
@@ -89,11 +90,11 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 
 | Dokument | Status |
 |---|---|
-| `canon/data/co2_master.yaml` v1.9 | ✅ CURRENT — CO₂-SSoT (v1.7 = D18-Drift-Resolution, −58,6 → −57,05; v1.8 = Baseline 57,7 Gt; v1.9 = D19/K03-Flächenrechnung, −57,05 → −56,56) |
+| `canon/data/co2_master.yaml` v1.10 | ✅ CURRENT — CO₂-SSoT (v1.7 = D18-Drift-Resolution, −58,6 → −57,05; v1.8 = Baseline 57,7 Gt; v1.9 = D19/K03-Flächenrechnung, −57,05 → −56,56; v1.10 = K01/K02/K04 hergeleitet, −56,56 → −56,20) |
 | `canon/data/overlap_matrix.yaml` v1.1 | ✅ CURRENT — maschinenlesbare Doppelzählungs-Bereinigung (Hebel-Gruppen B/C/D + CO₂eq-↔-Gas-Schicht); geprüft durch Check 11 |
-| `canon/data/impact_master.yaml` v2.15 | ✅ CURRENT — Multi-Impact-SSoT (inkl. SEC-J-Scores); v2.7: GWP100 auf IPCC AR6 korrigiert (CH₄ −7,38 · N₂O −5,77 Gt CO₂eq/a); v2.12: Querschnitts-Auflage Just Transition (keine Wertänderung) |
+| `canon/data/impact_master.yaml` v2.16 | ✅ CURRENT — Multi-Impact-SSoT (inkl. SEC-J-Scores); v2.7: GWP100 auf IPCC AR6 korrigiert (CH₄ −7,38 · N₂O −5,77 Gt CO₂eq/a); v2.12: Querschnitts-Auflage Just Transition (keine Wertänderung) |
 | `canon/de/04_Band4_Anwendungen_v4.2.md` | ✅ CURRENT — Anwendungs-Kanon |
-| `canon/de/HEBEL_KATALOG_v1.0.md` (v1.19) | ✅ CURRENT — Hebel-Index |
+| `canon/de/HEBEL_KATALOG_v1.0.md` (v1.20) | ✅ CURRENT — Hebel-Index |
 | `canon/de/06_framework_extensions_v2.0_SECJ.md` | ✅ CURRENT — autoritative SEC-J-Spec |
 | `canon/METHOD_POSITIONING.md` | ✅ CURRENT (Entwurf) — Reviewer-Supplement: Einordnung ggü. MCDA/IAM/RDM (LIMITATIONS #14) |
 | `canon/LEVER_SELECTION.md` | ✅ CURRENT (Entwurf) — Reviewer-Supplement: Hebel-Aufnahme-/Ausschluss-Kriterien (LIMITATIONS #15) |
@@ -103,7 +104,7 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 | `studies/NATUR_TOR_2026-12-19/` | ✅ CURRENT (KI-Ersteinschätzung, kein unabhängiges Review) — Natur-Tor für C11, C12, B12, D19, K03; nannte als Nebenbefund die CO₂-Werte von D19 und K03 (am selben Tag korrigiert, `DEC_2026-12-19_d19_k03_flaechenrechnung`) |
 | `studies/ILLUSTRATIVE_CASES_2026-05-30/` | ✅ CURRENT (**Proof-of-Concept, KEINE Validierung**; N=7, Skala 0,085–0,94) — illustrative retrospektive Konkordanz-Probe + Failure-Mode-Lokalisierung (Großer Sprung · PKW-Maut · Open-House-Masken · ASFINAG · Apollo · Währungsreform); nicht verblindet/nicht powered, Validierungs-Roadmap im Report §7; adressiert LIMITATIONS #13 |
 | `studies/CONSISTENCY_MATRIX_2026-05-30/` | ✅ CURRENT (Erst-Entwurf) — 44×44 Hebel-Konsistenz-/Konflikt-Matrix (121 Kanten, C-Achse auditierbar); adressiert LIMITATIONS #16 |
-| `studies/CARBON_FLOW_2026-05-30/` | ✅ CURRENT — Carbon-Flow-Sankey (Brutto −85,06/−56,56 → Netto-Median −41,9, Overlaps bereinigt; aktualisiert 2026-12-19); adressiert LIMITATIONS #2/#16, Q4 |
+| `studies/CARBON_FLOW_2026-05-30/` | ✅ CURRENT — Carbon-Flow-Sankey (Brutto −84,70/−56,20 → Netto-Median −41,6, Overlaps bereinigt; aktualisiert 2026-12-20); adressiert LIMITATIONS #2/#16, Q4 |
 | `studies/PV_DEMO_2026-05-30/` | ✅ CURRENT (Methodik-Demo) — PV-Claim-Detektion + Modul-Routing (Blüm, Weidel); Behauptungs-Ebene, ≠ Maßnahmen-OoS |
 | `canon/de/SECJ_SPEC_v1.0.md` | ❌ DEPRECATED (Header gesetzt) |
 | `manuscript/peer_reviews/GEM_SYSTEM_PROMPT_PS_Universal_v1.1.md` | ⚠️ NICHT-KANONISCHES PARADIGMA — W_min-Hart-Gate-Screening-Gem (2026-03-29); Repo-Kanon nutzt PS-U-2.0-**Summenformel**. Paradigma-Hinweis im Header gesetzt; eigenständiges Screening-/Debug-Werkzeug, **keine** kanonischen SEC-J-Scores. *(Drift vom `spec_consistency_audit.py` derzeit nicht erfasst — Paradigma-Check ist offener Linter-Punkt.)* |
@@ -113,7 +114,8 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 | `manuscript/MANUSCRIPT_DRAFT_v0.1*` | ⚠️ Submitted-Snapshot — nur mit Corrigenda zitieren: Formel (`CORRIGENDUM_2026-04-27`+`2026-05-28`) + Zahlen/Struktur (`CORRIGENDUM_2026-05-30` → `CORRIGENDUM_2026-10-14` → `CORRIGENDUM_2026-12-12` → `CORRIGENDUM_2026-12-19`) |
 | `manuscript/MANUSCRIPT_CONSOLIDATED_v0.2.md` | 🛠️ Konsolidierter Entwurf (2026-12-12, nicht eingereicht): Headline-Werte nach STATUS v2.3, Formel SEC-J STANDARD; Tabellen 1/2 und Agentic-Zahlen als Legacy-Snapshot markiert |
 | `canon/en/CORRIGENDUM_2026-05-30.md` | ✅ gültig für v0.1 → v1.5 (n/Domänen/SEC-J-Ø); CO₂-Zahlen fortgeschrieben durch 2026-10-14 |
-| `canon/en/CORRIGENDUM_2026-12-19.md` | ✅ CURRENT — D19/K03-Flächenrechnung (−57,05 → −56,56; netto −42,2 → −41,9; alle Treibhausgase netto −51,2 → −50,9) |
+| `canon/en/CORRIGENDUM_2026-12-19.md` | ✅ CURRENT (Summen ersetzt durch `CORRIGENDUM_2026-12-20`) — D19/K03-Flächenrechnung (−57,05 → −56,56; netto −42,2 → −41,9; alle Treibhausgase netto −51,2 → −50,9) |
+| `canon/en/CORRIGENDUM_2026-12-20.md` | ✅ CURRENT — K01/K02/K04 hergeleitet (−56,56 → −56,20; netto −41,9 → −41,6; alle Treibhausgase netto −50,9 → −50,7) |
 | `canon/en/CORRIGENDUM_2026-12-12.md` | ✅ gültig für die Baseline 55 → 57,7 Gt; Prozentwerte durch 2026-12-19 fortgeschrieben (Schicht 1 = 98,9 %, Gesamtpotenzial 148,3 %) |
 | `canon/en/CORRIGENDUM_2026-10-14.md` | ✅ gültig für Werte; Prozentwerte durch 2026-12-12 fortgeschrieben; v1.5 → v2.3: D18-Drift-Resolution (−58,6 → −57,05; netto −43,2 → −42,2), GWP100 AR6, all-GHG-Werte |
 | `manuscript/JOURNAL_SUBMISSION_PACKAGE.md` | ⚠️ Ziel-Journal revidiert (Nature → ESG) |

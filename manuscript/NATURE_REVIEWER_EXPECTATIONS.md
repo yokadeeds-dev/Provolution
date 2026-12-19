@@ -3,7 +3,7 @@
 
 > **STATUS:** INTERNAL — Vorbereitungs-Notizen. Das Nature-Climate-Change-Ziel wurde **abgelöst** (tatsächlich eingereicht bei Earth System Governance, 2026-04-19). Zählungen hier (30 Anwendungen, Domains A–H) sind Vor-Kanon-Stand. Aktuell & autoritativ: [`canon/STATUS.md`](../canon/STATUS.md).
 >
-> ⚠️ **Zahlenstand (2026-12-19):** Die in dieser Datei genannten **−64,5 Gt CO₂eq/Jahr sind DEPRECATED** (nie overlap-bereinigt, sondern die naive Summe auf CO₂-Basis v2.0; `canon/decisions/DEC_2026-10-14_ghg_total_range.md`). Aktuell: **−56,56 Gt CO₂/a** gescreentes Brutto-Potenzial, **−41,9 Gt CO₂/a** realistisch netto (Monte-Carlo, Szenario B), all-GHG **−68,41 brutto / −50,9 netto** (STATUS §2). Die Stellen unten sind inline markiert. Die Vergleiche mit IPCC, Drawdown und IEA (Abschnitt 8) beruhten auf −64,5 und sind **neu zu begründen**, nicht zitierbar.
+> ⚠️ **Zahlenstand (2026-12-20):** Die in dieser Datei genannten **−64,5 Gt CO₂eq/Jahr sind DEPRECATED** (nie overlap-bereinigt, sondern die naive Summe auf CO₂-Basis v2.0; `canon/decisions/DEC_2026-10-14_ghg_total_range.md`). Aktuell: **−56,20 Gt CO₂/a** gescreentes Brutto-Potenzial, **−41,6 Gt CO₂/a** realistisch netto (Monte-Carlo, Szenario B), all-GHG **−68,05 brutto / −50,7 netto** (STATUS §2). Die Stellen unten sind inline markiert. Die Vergleiche mit IPCC, Drawdown und IEA (Abschnitt 8) beruhten auf −64,5 und sind **neu zu begründen**, nicht zitierbar.
 
 ---
 
@@ -12,7 +12,7 @@
 ### Was Reviewer prüfen:
 - **Neuartigkeit:** Gibt es bereits ähnliche Multi-Impact Frameworks?
 - **Advance over prior work:** Was ist besser als z.B. IPCC, Project Drawdown?
-- **Significance:** Ist ~~−64,5~~ [DEPRECATED; aktuell −56,56 brutto CO₂ / −41,9 netto] Gt CO₂eq/Jahr realistic und impactful genug?
+- **Significance:** Ist ~~−64,5~~ [DEPRECATED; aktuell −56,20 brutto CO₂ / −41,6 netto] Gt CO₂eq/Jahr realistic und impactful genug?
 
 ### Unsere Stärken:
 ✅ Erste systematische Integration von 6 Dimensionen (GHG, Environmental, Social, Energy, Governance, Pathways)
@@ -27,7 +27,7 @@
 ❓ "Warum ist euer Framework besser als bestehende Frameworks?"
    → ANTWORT: Multi-dimensional (nicht nur CO₂), SEC-validiert, empirisch getestet
    
-❓ "Ist ~~−64,5~~ [DEPRECATED; aktuell −56,56 brutto CO₂ / −41,9 netto] Gt realistisch erreichbar?"
+❓ "Ist ~~−64,5~~ [DEPRECATED; aktuell −56,20 brutto CO₂ / −41,6 netto] Gt realistisch erreichbar?"
    → ANTWORT: Ja, mit Skalierung + konservative Annahmen dokumentiert
 
 ---
@@ -109,7 +109,7 @@
 ❓ "Wie wurden die 180 Projekte ausgewählt? Selection bias?"
    → ⚠️  LÜCKE: Auswahlkriterien nicht dokumentiert
    
-❓ "Confidence intervals für die ~~−64,5~~ [DEPRECATED; aktuell −56,56 brutto CO₂ / −41,9 netto] Gt?"
+❓ "Confidence intervals für die ~~−64,5~~ [DEPRECATED; aktuell −56,20 brutto CO₂ / −41,6 netto] Gt?"
    → ANTWORT: ±25% = [-80.6, -48.4] Gt, Monte Carlo basiert
 
 ---
@@ -143,7 +143,7 @@
 ### Was Reviewer prüfen:
 - **Technology Readiness:** Sind die 30 Anwendungen bereits verfügbar?
 - **Scaling Barriers:** Dokumentiert?
-- **Timeframe:** Bis wann ~~−64,5~~ [DEPRECATED; aktuell −56,56 brutto CO₂ / −41,9 netto] Gt erreichbar?
+- **Timeframe:** Bis wann ~~−64,5~~ [DEPRECATED; aktuell −56,20 brutto CO₂ / −41,6 netto] Gt erreichbar?
 - **Lock-ins:** Adressiert?
 
 ### Unsere Stärken:
@@ -192,8 +192,8 @@
 ## 8. COMPARABILITY & BENCHMARKING
 
 ### Was Reviewer prüfen:
-- **Vs. IPCC:** Wie vergleicht sich ~~−64,5~~ [DEPRECATED; aktuell −56,56 brutto CO₂ / −41,9 netto] Gt mit IPCC Pathways?
-- **Vs. Project Drawdown:** ~~−64,5~~ [DEPRECATED; aktuell −56,56 brutto CO₂ / −41,9 netto] vs. -58 Gt - warum Unterschied? [Vergleich neu zu begründen]
+- **Vs. IPCC:** Wie vergleicht sich ~~−64,5~~ [DEPRECATED; aktuell −56,20 brutto CO₂ / −41,6 netto] Gt mit IPCC Pathways?
+- **Vs. Project Drawdown:** ~~−64,5~~ [DEPRECATED; aktuell −56,20 brutto CO₂ / −41,6 netto] vs. -58 Gt - warum Unterschied? [Vergleich neu zu begründen]
 - **Vs. IEA Net Zero:** 95% Overlap - was sind die 5%?
 
 ### Unsere Stärken:
@@ -202,7 +202,7 @@
 ✅ 95% Overlap mit IEA
 
 ### Potenzielle Reviewer-Fragen:
-❓ "Warum ~~−64,5~~ [DEPRECATED; aktuell −56,56 brutto CO₂ / −41,9 netto] Gt höher als Drawdown -58 Gt? [Prämisse entfallen: −56,56 liegt nicht mehr über Drawdown]"
+❓ "Warum ~~−64,5~~ [DEPRECATED; aktuell −56,20 brutto CO₂ / −41,6 netto] Gt höher als Drawdown -58 Gt? [Prämisse entfallen: −56,20 liegt nicht mehr über Drawdown]"
    → ANTWORT (VERALTET, nicht verwenden): Wir inkludieren alle Gase (CH₄, N₂O), Drawdown nur CO₂
    
 ❓ "Ist Provolution kompatibel mit 1.5°C Pathways?"
@@ -320,7 +320,7 @@
 - Methodological Rigor (GHG Protocol compliant)
 - Data Transparency (Open Source)
 - Novelty (SEC + Multi-Impact neu)
-- Significance (~~−64,5~~ [DEPRECATED; aktuell −56,56 brutto CO₂ / −41,9 netto] Gt war als major gedacht)
+- Significance (~~−64,5~~ [DEPRECATED; aktuell −56,20 brutto CO₂ / −41,6 netto] Gt war als major gedacht)
 
 ### ⚠️  MEDIUM (adressierbar):
 - Statistical Analysis (p-value fehlt)
