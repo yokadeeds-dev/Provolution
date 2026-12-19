@@ -1,6 +1,6 @@
 # Provolution — Autoritativer Status & Werte-Glossar
 
-**Stand:** 2026-12-18 (nach Release v2.4: Querschnitts-Auflage Just Transition; E-Wert bei 8 Hebeln nicht belegt; Werte-YAMLs co2 v1.8 / impact v2.13) · **Charakter:** eingefrorener Status-Snapshot (living document)
+**Stand:** 2026-12-18 (nach Release v2.4: Querschnitts-Auflage Just Transition; E-Wert bei 8 Hebeln nicht belegt; Natur-Tor als eigenes Veto; Werte-YAMLs co2 v1.8 / impact v2.13) · **Charakter:** eingefrorener Status-Snapshot (living document)
 **Zweck:** Eine einzige autoritative Quelle dafür, *welche* Methode, *welche* Kennzahlen und *welche* Dokumente aktuell gültig sind — und welche historisch/überholt sind.
 
 > **Note for external readers (EN):** This file is the single authoritative status snapshot. Headline totals appearing elsewhere in this repository may be historical. Whenever a number conflicts, **this file and the CANON data files (`canon/data/*.yaml`) take precedence.** All mitigation totals are *screened technical/systemic potential under stated assumptions* — **not forecasts** and **not immediately realizable annual reductions.**
@@ -17,6 +17,7 @@
 | J-Veto | `SEC-J = null`, wenn `J < 0.50` | s.o. `veto_threshold` |
 | J-Flag „soziale Inkonsistenz" | `J < 0.40` | `flag_soziale_inkonsistenz_threshold` |
 | J-Warnschwelle | `J < 0.80` (kein Veto, dokumentierte Implementierungs-Auflage) | `warning_threshold` |
+| Natur-Tor (seit 2026-12-18) | eigenes Veto neben J: Bleibt `J_Natur > 0.50` nach der Veto-Kaskade, ist die Maßnahme nicht zulässig. J und SEC-J bleiben unverändert | `canon/de/06_framework_extensions_v2.0_SECJ.md` §12 · `canon/decisions/DEC_2026-12-18_natur_tor.md` |
 | **DEPRECATED** | SECJ_SPEC v1.0 (alte Formel `0.40·S + 0.25·E + 0.15·C + 0.20·J`) | `canon/de/SECJ_SPEC_v1.0.md` (Deprecation-Header) |
 
 Pre-v1.0-Manuskript-Formel (`0.5·S + 0.3·E + 0.1·C + 0.1·J`) ist ebenfalls überholt — siehe Corrigenda `canon/en/CORRIGENDUM_2026-04-27.md` + `CORRIGENDUM_2026-05-28.md` (Formel). Außerdem nutzt das Manuskript v0.1 in §3.1 und Limitation 5 noch die 3-Achsen-Formel `SEC = 0.5·S + 0.3·E + 0.2·C` (ohne J, Vor-SEC-J); sie ist durch SEC-J STANDARD (Zeile oben) ersetzt, der eingefrorene Snapshot bleibt unverändert (ergänzt 2026-12-12). Zahlen/Struktur-Drift des Submitted-Snapshots (n 40→49, 10→11 Domänen, SEC 0.914→SEC-J Ø 0.90, −58.0→−58.6) ist dokumentiert in `canon/en/CORRIGENDUM_2026-05-30.md`; die D18-Drift-Resolution (−58.6→−57.05, Netto −43.2→−42.2) in `canon/en/CORRIGENDUM_2026-10-14.md`.
@@ -62,6 +63,7 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 | Gesamt-Ø SEC-J | **0,90** | 25 individuell + 1 Domain-Batch (A). Domänen E, F, G, H nicht berechenbar (vorher 5 Batch-Werte) |
 | Hebel ohne belegten E-Wert | **8** | E20, E21, F23, F24, F25, G27, H31, H32: E = `?`, kein SEC-Score. Heißt „nicht belegt“, nicht „ineffizient“. `canon/decisions/DEC_2026-12-18_roi_belege_e_werte.md` |
 | J-Veto-Auslösungen | **0** | kein Hebel `J < 0.50` |
+| Natur-Tor, geprüfte Hebel | **0 von 49** | Prüfung steht aus; bis dahin keine Aussage, ob ein Hebel das Tor besteht |
 | J-Warnschwellen (`J < 0.80`) | **3** | B09 (0,72) · B11 (0,78) · B12 (0,75) — Auflagen in impact_master.yaml. (C12 mit J = 0,82 liegt über der Schwelle; sein Lieferketten-Hinweis bleibt als Auflage erhalten, zählt aber nicht als Warnschwelle. Korrigiert 2026-12-12.) |
 | Querschnitts-Auflage Just Transition | **1** | gilt für alle Hebel mit Arbeitsplatzabbau in einem Sektor, unabhängig vom J-Wert; keine Score-Wirkung. Band 4 E21 Sektion 9 · `canon/decisions/DEC_2026-12-18_just_transition_querschnitt.md` |
 

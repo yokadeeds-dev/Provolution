@@ -1022,6 +1022,7 @@ Budget(M) = Base · SEC(M) · Complexity(M) · Impact(M)
 Parameters:
 - Base = Total Budget / Number of Measures
 - SEC-J(M) = 0.30·S + 0.25·E + 0.30·C + 0.15·J  (PS-U 2.0 STANDARD; null if J-veto)
+- Nature gate (since 2026-12-18): separate veto if J_Natur > 0.50 remains after the veto cascade; does not change J or SEC-J (`canon/de/06_framework_extensions_v2.0_SECJ.md` §12, German)
 - Complexity(M) ∈ [1.0, 3.0]
 - Impact(M) = CO₂_Potential(M) / Max_CO₂_Potential
 ```
