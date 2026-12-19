@@ -78,14 +78,14 @@ Seeigel zu entfernen wirkt, muss aber mit den Ursachen der Überzahl verbunden w
 
 ## Nebenbefund: zwei CO₂-Werte passen nicht zu ihren eigenen Annahmen
 
-Beim Lesen aufgefallen, **nicht geändert**, gehört nicht zum Natur-Tor:
+Beim Lesen aufgefallen, gehört nicht zum Natur-Tor. **Am selben Tag korrigiert** (D19 −0,0003 Gt, K03 −0,01 Gt): `canon/decisions/DEC_2026-12-19_d19_k03_flaechenrechnung.md`. Die Tabelle zeigt den Stand davor:
 
-| Hebel | Angaben in Band 4 | Daraus gerechnet | Geführter Wert |
+| Hebel | Angaben in Band 4 | Daraus gerechnet | Geführter Wert (bis 2026-12-19) |
 |---|---|---|---|
 | D19 | 5.000 ha · 30 t/ha/Jahr · 1,8 t CO₂/t | 0,27 **Mt**/Jahr = 0,00027 Gt | 0,3 Gt (rund 1.100-fach) |
 | K03 | 5 bis 8 Mio ha · 1 bis 2 t CO₂/ha/Jahr | 5 bis 16 Mt/Jahr = 0,005 bis 0,016 Gt | 0,20 Gt (rund 12- bis 40-fach) |
 
-Für 0,3 Gt bräuchte D19 mit diesen Annahmen rund 5,6 Mio ha. Dann wäre auch das Ergebnis „nicht berührt“ neu zu prüfen. Auch die +50 Mio t Eiweiß von D19 passen nicht zu 0,15 Mio t Biomasse. Bei K03 nennt Band 4 zusätzlich einen Export in die Tiefsee, aber ohne Zahl. Beide Werte gehen in die Headline (−57,05 Gt) ein, zusammen mit 0,5 Gt.
+Für 0,3 Gt bräuchte D19 mit diesen Annahmen rund 5,6 Mio ha. Dann wäre auch das Ergebnis „nicht berührt“ neu zu prüfen. Auch die +50 Mio t Eiweiß von D19 passen nicht zu 0,15 Mio t Biomasse. Bei K03 nennt Band 4 zusätzlich einen Export in die Tiefsee, aber ohne Zahl. Beide alten Werte gingen mit zusammen 0,5 Gt in die Headline ein (−57,05 Gt, seither −56,56 Gt).
 
 ## Grenzen
 

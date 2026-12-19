@@ -68,7 +68,7 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 | D16 | CO₂-SENKEN (BODEN) | co2_senken_boden | band4-canonical | -5.0 | konsistent |
 | D17 | HANF-ANBAU (NUTZPFLANZE) | hanf_oekosystem | band4-canonical | -2.8 | konsistent |
 | D18 | URBANE LANDWIRTSCHAFT | urbane_landwirtschaft | band4-canonical | -0.05 | konsistent (v1.13: Tag `ernaehrung` −1.6 → band4-canonical) |
-| D19 | ALGEN-BIORAFFINERIE | algen_bioraffinerie | band4-canonical | -0.3 | ✅ NEU v1.5 2026-05-28: Promotion Kategorie B → A (SEC 0.83 > 0.82); vollintegriert Band 4 v4.2 §5 D-Domain; D-bleibt-Entscheidung (kategoriell anders als K: Bioreaktor vs Ökosystem-Restoration) |
+| D19 | ALGEN-BIORAFFINERIE | algen_bioraffinerie | band4-canonical | -0.0003 | ✅ co2_master v1.9 2026-12-19: -0.3 → -0.0003 (5.000 ha × 30 t × 1,8 t CO₂). ✅ NEU v1.5 2026-05-28: Promotion Kategorie B → A (SEC 0.83 > 0.82); vollintegriert Band 4 v4.2 §5 D-Domain; D-bleibt-Entscheidung (kategoriell anders als K: Bioreaktor vs Ökosystem-Restoration) |
 
 ### Domain E — Bildung & Bewusstsein (4)
 
@@ -124,10 +124,10 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 |---|---|---|---|---:|---|
 | K01 | MANGROVEN-WIEDERHERSTELLUNG | mangroven | band4-canonical | -0.75 | ✅ v1.5 STUB → band4-canonical: Vollkonzept Band 4 v4.2 KAPITEL 10b mit 8-Sektionen-Format (~5–10 t CO₂/ha/yr; ~14 Mio ha global heute; Restoration-Potenzial 7–10 Mio ha über 30 Jahre) |
 | K02 | SEEGRAS-RESTAURATION | seegras | band4-canonical | -0.35 | ✅ v1.5 STUB → band4-canonical: Vollkonzept Band 4 v4.2 KAPITEL 10b (~2–3 t CO₂/ha/yr; ~30 Mio ha global; Restoration sehr arbeitsintensiv aber realisierbar) |
-| K03 | KELP-WÄLDER-WIEDERAUFBAU | kelp | band4-canonical | -0.20 | ✅ v1.5 STUB → band4-canonical: Vollkonzept Band 4 v4.2 KAPITEL 10b (~1–2 t CO₂/ha/yr + Tiefsee-C-Export; massive Verluste Kalifornien/Tasmanien; Seeigel-Ernte als Voraussetzung) |
+| K03 | KELP-WÄLDER-WIEDERAUFBAU | kelp | band4-canonical | -0.01 | ✅ co2_master v1.9 2026-12-19: -0.20 → -0.01 (5–8 Mio ha × 1–2 t CO₂). ✅ v1.5 STUB → band4-canonical: Vollkonzept Band 4 v4.2 KAPITEL 10b (~1–2 t CO₂/ha/yr + Tiefsee-C-Export; massive Verluste Kalifornien/Tasmanien; Seeigel-Ernte als Voraussetzung) |
 | K04 | SALZMARSCHEN-SCHUTZ UND RESTORATION | salzmarschen | band4-canonical | -0.20 | ✅ v1.5 STUB → band4-canonical: Vollkonzept Band 4 v4.2 KAPITEL 10b (~6–8 t CO₂/ha/yr — höchste Effizienz pro ha; Schutz > Restoration; UNESCO-Welterbe Wattenmeer als Vorbild) |
 
-**Domain K Total (Stub-Schätzung):** -0.9 bis -2.1 Gt CO₂eq/yr (Mittelwert ~-1.5)
+**Domain K Total (Stub-Schätzung):** -0.8 bis -1.8 Gt CO₂eq/yr (Mittelwert -1.31; bis 2026-12-19: -1.5)
 
 **Querschnitts-Notiz Marine-Wirkung:** Die direkten Marine-Hebel K01–K04 wirken zusammen mit indirekten Effekten anderer Domains auf das Meer:
 - B07 Kreislauf + B08 Hanf-Biopolymere → Mikroplastik-Reduktion in Ozeanen
@@ -135,9 +135,9 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 - B13 Lokale On-Demand-Fertigung → reduzierte Container-Schifffahrt → weniger Verschmutzung/Lärm
 - C11 Erneuerbare → schrumpfende Erdöl-Förderung → weniger Tanker-Spills
 
-Plus verwandter Hebel **D19 Algen-Bioraffinerie** (AUTO_INTEGRATE Kategorie B Kandidat): industriell-Bioreaktor-basiert, deshalb in D-Domain belassen, nicht in K verschoben. Bei Promotion zusätzlich -0.3 bis -0.5 Gt/yr.
+Plus verwandter Hebel **D19 Algen-Bioraffinerie** (AUTO_INTEGRATE Kategorie B Kandidat): industriell-Bioreaktor-basiert, deshalb in D-Domain belassen, nicht in K verschoben. CO₂-Wert seit 2026-12-19: -0.0003 Gt/yr.
 
-**Marine-Domain Reserve-Potenzial bei Voll-Ausbau:** ~-2 bis -3 Gt CO₂eq/yr (inkl. D19), plus qualitative Co-Benefits (Versauerungs-Stopp, biologische Pumpe, Phytoplankton-Stabilisierung — siehe Bilanz-Studie §11).
+**Marine-Domain Reserve-Potenzial bei Voll-Ausbau:** ~-2 bis -3 Gt CO₂eq/yr (Schätzung vom 2026-05-28 mit den alten Werten von D19 und K03, seither nicht neu gerechnet), plus qualitative Co-Benefits (Versauerungs-Stopp, biologische Pumpe, Phytoplankton-Stabilisierung — siehe Bilanz-Studie §11).
 
 ### Community-Integrations (5, außerhalb A-J)
 
@@ -162,7 +162,7 @@ Plus verwandter Hebel **D19 Algen-Bioraffinerie** (AUTO_INTEGRATE Kategorie B Ka
 | **n_total_kanonisch** | **49** | Hebel-Katalog v1.5: +D19 (=48+1) |
 | **n_domains** | **11** | A–K (Domain K voll-integriert 2026-05-28 v1.5) |
 | **n_yaml_quantified** | 41 | YAML SSOT (40 apps + 1 community; abgeleitet, CI-geprüft seit 2026-10-14) — **Subset** des Katalogs |
-| CO2-Reduktion (YAML, hart) | -57.05 Gt/yr | v1.7 nach D18-Drift-Resolution (vorher v1.3 -58.6; v1.2 -59.8) |
+| CO2-Reduktion (YAML, hart) | -56.56 Gt/yr | v1.9 nach D19/K03-Flächenrechnung (vorher v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
 
 ---
 
@@ -294,6 +294,9 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 ---
 
 ## Versions-History
+
+**v1.17 (2026-12-19, D19/K03-Flächenrechnung):**
+- D19 -0.3 → -0.0003 und K03 -0.20 → -0.01 Gt/yr, gerechnet aus Fläche × Ertrag in Band 4. reduktion_hart -57.05 → -56.56. Hebel-Anzahl und SEC-J unverändert. Entscheidung: `canon/decisions/DEC_2026-12-19_d19_k03_flaechenrechnung.md`
 
 **v1.16 (2026-12-18, E-Werte ohne Beleg):**
 - E-Wert von E20, E21, F23, F24, F25, G27, H31 und H32 auf `?` gesetzt. Domain-Ø SEC-J für E, F, G und H nicht berechenbar. Gesamt-Ø SEC-J bleibt 0,90, Basis jetzt 25 individuell + 1 Batch. Entscheidung: `canon/decisions/DEC_2026-12-18_roi_belege_e_werte.md`.
