@@ -5,7 +5,7 @@
 
 > **Hinweis:** Stand 2026-12-12: Das Manuskript wurde bei ESG per Desk Rejection abgelehnt (2026-06-22, vor dem Peer Review), es gibt keine laufende Response. Die Datei dient als Vorlage für künftige Reviews; eine finale Response ist auf **Englisch** zu verfassen. Dies ist die deutsche Arbeitsfassung der Argumente; bei den Reviews adaptieren/übersetzen.
 
-> **Zahlen-Hinweis (2026-10-14):** Werte in diesem Arbeitsdokument sind teils Stand v1.5 (−58,6 / −43,2 / −14,9). Für Antworten gelten die Werte vom 2026-12-19 aus [`canon/STATUS.md`](../canon/STATUS.md) §2 (−56,56 / −41,9 / −14,2; alle Treibhausgase −68,41 brutto, −50,9 netto) — siehe [`canon/en/CORRIGENDUM_2026-12-19.md`](../canon/en/CORRIGENDUM_2026-12-19.md).
+> **Zahlen-Hinweis (2026-10-14):** Werte in diesem Arbeitsdokument sind teils Stand v1.5 (−58,6 / −43,2 / −14,9). Für Antworten gelten die Werte vom 2026-12-20 aus [`canon/STATUS.md`](../canon/STATUS.md) §2 (−56,20 / −41,6 / −14,0; alle Treibhausgase −68,05 brutto, −50,7 netto) — siehe [`canon/en/CORRIGENDUM_2026-12-20.md`](../canon/en/CORRIGENDUM_2026-12-20.md).
 
 **Status-Legende:** ✅ adressiert (im Repo belegt) · ⏳ offen, geplant (echte wissenschaftliche Arbeit) · 📋 wird in der Revision/Corrigendum geliefert
 

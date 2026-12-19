@@ -1,17 +1,17 @@
 # Provolution CO₂ Budget — Figure Captions (submission-ready, EN)
 
 Monte-Carlo uncertainty study, n = 10,000 iterations per scenario, seed = 42.
-Data basis: `co2_master.yaml` v1.9 (layer 1 = −56.56 Gt, read live) + balance study §6. As of 2026-12-19 (D19/K03 area calculation).
+Data basis: `co2_master.yaml` v1.10 (layer 1 = −56.20 Gt, read live) + balance study §6. As of 2026-12-20 (K01/K02/K04 derived).
 Global baseline: UNEP Emissions Gap Report 2025 (year 2024) = 57.7 Gt CO₂eq/yr; read live from `canon/data/co2_master.yaml`.
 
 Scenarios:
 
 | Code | Scenario | impl | rebound | Median (Gt CO₂eq/yr) | 90% CI | % baseline |
 |---|---|---|---|---|---|---|
-| **S** | stress test, 50% deployment | 50% | 30% | −14.2 | [−19.6, −9.2] | 24.5% |
-| **A** | conservative-realistic | 70% | 20% | −30.2 | [−37.7, −23.3] | 52.3% |
-| **B** | expected value (mid-realistic) | 75% | 15% | −41.9 | [−51.2, −33.5] | 72.6% |
-| **C** | optimistic-realistic | 85% | 8% | −59.5 | [−71.2, −48.8] | 103.1% |
+| **S** | stress test, 50% deployment | 50% | 30% | −14.0 | [−19.5, −9.1] | 24.3% |
+| **A** | conservative-realistic | 70% | 20% | −30.0 | [−37.5, −23.2] | 51.9% |
+| **B** | expected value (mid-realistic) | 75% | 15% | −41.6 | [−51.0, −33.4] | 72.2% |
+| **C** | optimistic-realistic | 85% | 8% | −59.2 | [−70.9, −48.6] | 102.7% |
 
 Negative values denote net reduction. All figures are reproducible from
 `monte_carlo.py` (single source of truth); the figure scripts import that module
@@ -68,14 +68,14 @@ target-attainment probabilities:
 | Scenario | P(climate-positive) | P(net-zero) |
 |---|---|---|
 | S · stress test 50% | 0.0% | 0.0% |
-| A · conservative | 16.2% | 0.0% |
-| B · expected value | 92.5% | 0.3% |
-| C · optimistic | 100.0% | 60.4% |
+| A · conservative | 15.1% | 0.0% |
+| B · expected value | 91.9% | 0.3% |
+| C · optimistic | 100.0% | 58.8% |
 
 Translating the distribution into decision probabilities directly addresses
 robustness: even in the expected-value scenario B the climate-positive path is
-very likely (92.5%), while full net-zero becomes likely only under optimistic
-assumptions (C: 60.4%).
+very likely (91.9%), while full net-zero becomes likely only under optimistic
+assumptions (C: 58.8%).
 
 ## Figure 5 — Convergence diagnostic
 **File:** `Figure5_Convergence.png` / `.svg`

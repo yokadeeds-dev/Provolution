@@ -122,12 +122,12 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
-| K01 | MANGROVEN-WIEDERHERSTELLUNG | mangroven | band4-canonical | -0.75 | ✅ v1.5 STUB → band4-canonical: Vollkonzept Band 4 v4.2 KAPITEL 10b mit 8-Sektionen-Format (~5–10 t CO₂/ha/yr; ~14 Mio ha global heute; Restoration-Potenzial 7–10 Mio ha über 30 Jahre) |
-| K02 | SEEGRAS-RESTAURATION | seegras | band4-canonical | -0.35 | ✅ v1.5 STUB → band4-canonical: Vollkonzept Band 4 v4.2 KAPITEL 10b (~2–3 t CO₂/ha/yr; ~30 Mio ha global; Restoration sehr arbeitsintensiv aber realisierbar) |
+| K01 | MANGROVEN-WIEDERHERSTELLUNG | mangroven | band4-canonical | -0.60 | ✅ co2_master v1.10 2026-12-20: -0.75 → -0.60 (Schutz 0,13 + Wiederherstellung 0,47). ✅ v1.5 STUB → band4-canonical: Vollkonzept Band 4 v4.2 KAPITEL 10b mit 8-Sektionen-Format (~5–10 t CO₂/ha/yr; ~14 Mio ha global heute; Restoration-Potenzial 7–10 Mio ha über 30 Jahre) |
+| K02 | SEEGRAS-RESTAURATION | seegras | band4-canonical | -0.26 | ✅ co2_master v1.10 2026-12-20: -0.35 → -0.26 (Schutz 0,13 + Wiederherstellung 0,12). ✅ v1.5 STUB → band4-canonical: Vollkonzept Band 4 v4.2 KAPITEL 10b (~2–3 t CO₂/ha/yr; ~30 Mio ha global; Restoration sehr arbeitsintensiv aber realisierbar) |
 | K03 | KELP-WÄLDER-WIEDERAUFBAU | kelp | band4-canonical | -0.01 | ✅ co2_master v1.9 2026-12-19: -0.20 → -0.01 (5–8 Mio ha × 1–2 t CO₂). ✅ v1.5 STUB → band4-canonical: Vollkonzept Band 4 v4.2 KAPITEL 10b (~1–2 t CO₂/ha/yr + Tiefsee-C-Export; massive Verluste Kalifornien/Tasmanien; Seeigel-Ernte als Voraussetzung) |
-| K04 | SALZMARSCHEN-SCHUTZ UND RESTORATION | salzmarschen | band4-canonical | -0.20 | ✅ v1.5 STUB → band4-canonical: Vollkonzept Band 4 v4.2 KAPITEL 10b (~6–8 t CO₂/ha/yr — höchste Effizienz pro ha; Schutz > Restoration; UNESCO-Welterbe Wattenmeer als Vorbild) |
+| K04 | SALZMARSCHEN-SCHUTZ UND RESTORATION | salzmarschen | band4-canonical | -0.08 | ✅ co2_master v1.10 2026-12-20: -0.20 → -0.08 (Schutz 0,042 + Wiederherstellung 0,036). ✅ v1.5 STUB → band4-canonical: Vollkonzept Band 4 v4.2 KAPITEL 10b (~6–8 t CO₂/ha/yr — höchste Effizienz pro ha; Schutz > Restoration; UNESCO-Welterbe Wattenmeer als Vorbild) |
 
-**Domain K Total (Stub-Schätzung):** -0.8 bis -1.8 Gt CO₂eq/yr (Mittelwert -1.31; bis 2026-12-19: -1.5)
+**Domain K Total:** -0.95 Gt CO₂eq/yr (Spanne -0.5 bis -1.5; 2026-12-19: -1.31; davor: -1.5)
 
 **Querschnitts-Notiz Marine-Wirkung:** Die direkten Marine-Hebel K01–K04 wirken zusammen mit indirekten Effekten anderer Domains auf das Meer:
 - B07 Kreislauf + B08 Hanf-Biopolymere → Mikroplastik-Reduktion in Ozeanen
@@ -162,7 +162,7 @@ Plus verwandter Hebel **D19 Algen-Bioraffinerie** (AUTO_INTEGRATE Kategorie B Ka
 | **n_total_kanonisch** | **49** | Hebel-Katalog v1.5: +D19 (=48+1) |
 | **n_domains** | **11** | A–K (Domain K voll-integriert 2026-05-28 v1.5) |
 | **n_yaml_quantified** | 41 | YAML SSOT (40 apps + 1 community; abgeleitet, CI-geprüft seit 2026-10-14) — **Subset** des Katalogs |
-| CO2-Reduktion (YAML, hart) | -56.56 Gt/yr | v1.9 nach D19/K03-Flächenrechnung (vorher v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
+| CO2-Reduktion (YAML, hart) | -56.20 Gt/yr | v1.10, K01/K02/K04 hergeleitet (vorher v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
 
 ---
 
@@ -294,6 +294,9 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 ---
 
 ## Versions-History
+
+**v1.20 (2026-12-20, K01/K02/K04 hergeleitet):**
+- K01 -0.75 → -0.60, K02 -0.35 → -0.26, K04 -0.20 → -0.08 Gt/yr: Schutz plus Wiederherstellung, Raten aus Griscom et al. 2017. reduktion_hart -56.56 → -56.20. Hebel-Anzahl und SEC-J unverändert. Entscheidung: `canon/decisions/DEC_2026-12-20_k01_k02_k04_herleitung.md`
 
 **v1.19 (2026-12-19, E-Methode und Neubewertung):**
 - E ist ein Experten-Urteil auf einer festen Skala, nur mit Beleg (Entscheidung Yoka). Neu: C11 0,75 · D16 0,75 · K01 0,50 · K02 0,00 · K04 0,00. Alle übrigen Hebel `?`.

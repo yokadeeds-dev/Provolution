@@ -140,7 +140,7 @@ t2 = ["**Table 2 (current): Domain-level summary** *(same sources; SEC-J = mean 
       "", "| Domain | n | Mean SEC-J | CO₂ (Gt/year) |", "|--------|---|------------|---------------|"] + rows2
 
 NOTE = ("*Count: 44 levers (domains A–K) + 5 community integrations = 49, as in `canon/STATUS.md` §3. n/q = not CO₂-quantified in `co2_master.yaml` "
-        "(band-4 levers E22, F24, F25, F26 and four of the five community integrations); they carry no CO₂ value and are not part of the −56.56 Gt/year sum. "
+        "(band-4 levers E22, F24, F25, F26 and four of the five community integrations); they carry no CO₂ value and are not part of the −56.20 Gt/year sum. "
         "I35 and I36 are auto-integrate candidates with their own SEC-J values and are not among the 49. Domain totals already net out overlaps; "
         "lever values therefore do not add up to them. n/c = SEC-J not calculable because the efficiency value is not evidenced for this lever, "
         "or for at least one lever of the domain; this is not a finding of inefficiency "

@@ -10,7 +10,7 @@
 
 Band 4 dokumentiert **n kanonische Provolution-Hebel** (aktuell **49 Hebel im Kanon über 11 Domänen A–K**, davon **38 band4-canonical** mit Vollkonzept; Stand v1.5 2026-05-29). n wächst dynamisch via AUTO-INTEGRATE. Autoritative Zählung und Werte-Glossar: [`canon/STATUS.md`](../STATUS.md).
 
-**Kernaussage:** Die n kanonischen Hebel bilden ein vollständiges, konsistentes System zur systematischen Klimatransformation. Bei voller Implementation reduzieren sie CO₂-Emissionen um **-56.56 Gt/Jahr** (98,0 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; gescreentes Potenzial, keine Prognose — realistischer Netto-Median −41,9 Gt/Jahr, siehe canon/STATUS.md §2).
+**Kernaussage:** Die n kanonischen Hebel bilden ein vollständiges, konsistentes System zur systematischen Klimatransformation. Bei voller Implementation reduzieren sie CO₂-Emissionen um **-56.20 Gt/Jahr** (97,4 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; gescreentes Potenzial, keine Prognose — realistischer Netto-Median −41,6 Gt/Jahr, siehe canon/STATUS.md §2).
 
 **Basis:** Alle Hebel werden nach dem **SEC-Prinzip** (Band 1) geprüft. Einen belegten E-Wert haben seit 2026-12-19 nur fünf Hebel: C11, D16, K01, K02 und K04. Für alle übrigen ist kein Score berechenbar, ein Durchschnitt entfällt (`canon/decisions/DEC_2026-12-19_E_methode.md`).
 
@@ -2328,7 +2328,7 @@ Ozeane sind die größte aktive CO₂-Senke des Erdsystems (~8–10 Gt CO₂/Jah
 
 ### K01: MANGROVEN-WIEDERHERSTELLUNG
 
-**SEC-J-Score:** 0.83 | **Band:** 4 | **CO₂:** -0,75 Gt CO₂eq/Jahr (Mittelwert; Bandbreite -0,5 bis -1,0) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29)
+**SEC-J-Score:** 0.83 | **Band:** 4 | **CO₂:** -0,60 Gt CO₂eq/Jahr (Bandbreite -0,36 bis -0,88; bis 2026-12-19: -0,75 ohne Herleitung) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29)
 
 #### 1. DEFINITION
 Wiederherstellung und Schutz tropischer Mangrovenwälder als Küsten-Ökosysteme mit höchster CO₂-Bindungs- und Sediment-Speicher-Leistung pro Hektar. Mangroven binden 5–10 t CO₂/ha/yr in der Wachstumsphase und speichern darüber hinaus erhebliche Mengen in den anoxischen Küsten-Sedimenten über Jahrhunderte.
@@ -2345,7 +2345,7 @@ Wiederherstellung und Schutz tropischer Mangrovenwälder als Küsten-Ökosysteme
 - **SEC-J-Score: 0.83** (S:0.95, E:0.50, C:0.95, J:0.92 — PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
 
 #### 3. WIRKUNG
-- **Primär:** CO₂-Bindung -0,75 Gt/Jahr global bei 7–10 Mio ha Restoration über 30 Jahre
+- **Primär:** rund -0,60 Gt/Jahr global: Schutz der Bestände -0,13 Gt plus Wiederherstellung -0,47 Gt (7–10 Mio ha, gerechnet mit 8,5 Mio ha × 55,7 t CO₂/ha/Jahr; davon 23,5 t Bindung und 32,3 t vermiedener Abbau des alten Sedimentspeichers, letzterer nur rund 20 Jahre lang). Voller Wert erst, wenn die ganze Fläche wiederhergestellt ist. Raten: [Griscom et al. 2017](https://doi.org/10.1073/pnas.1710465114), Anhang Tabelle S1; Herleitung: `canon/decisions/DEC_2026-12-20_k01_k02_k04_herleitung.md`
 - **Sekundär:** Küstenschutz (Tsunami-/Sturmflut-Dämpfung Wellenenergie -50–66%), Fischbestand +200% in Kinderstuben, Biodiversität, Lokal-Einkommen
 - **Indikatoren:** Mangroven-Fläche 14 Mio ha → 21–24 Mio ha (30 Jahre), Aquakultur-Konversion zu Silvofishery-Mischsystemen 30%
 
@@ -2370,7 +2370,7 @@ Wiederherstellung und Schutz tropischer Mangrovenwälder als Küsten-Ökosysteme
 
 ### K02: SEEGRAS-RESTAURATION
 
-**SEC-J-Score:** 0.70 | **Band:** 4 | **CO₂:** -0,35 Gt CO₂eq/Jahr (Mittelwert; Bandbreite -0,2 bis -0,5) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29)
+**SEC-J-Score:** 0.70 | **Band:** 4 | **CO₂:** -0,26 Gt CO₂eq/Jahr (Bandbreite -0,10 bis -0,41; bis 2026-12-19: -0,35 ohne Herleitung) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29)
 
 #### 1. DEFINITION
 Wiederherstellung von Seegrasflächen in temperaten und tropischen Küstenmeeren. Seegras (z.B. Zostera marina, Posidonia oceanica) bindet 2–3 t CO₂/ha/yr in lebender Biomasse und speichert erhebliche zusätzliche Mengen in den Sedimenten über Jahrtausende.
@@ -2387,7 +2387,7 @@ Wiederherstellung von Seegrasflächen in temperaten und tropischen Küstenmeeren
 - **SEC-J-Score: 0.70** (S:0.92, E:0.00, C:0.95, J:0.90 — PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
 
 #### 3. WIRKUNG
-- **Primär:** CO₂-Bindung -0,35 Gt/Jahr bei 10 Mio ha Restoration
+- **Primär:** rund -0,26 Gt/Jahr: Schutz der Bestände -0,13 Gt plus Wiederherstellung -0,12 Gt (10 Mio ha × 12,5 t CO₂/ha/Jahr; davon 5,1 t Bindung und 7,3 t vermiedener Abbau des alten Sedimentspeichers, letzterer nur rund 20 Jahre lang). Raten: [Griscom et al. 2017](https://doi.org/10.1073/pnas.1710465114), Anhang Tabelle S1; Herleitung: `canon/decisions/DEC_2026-12-20_k01_k02_k04_herleitung.md`
 - **Sekundär:** Wasserklarheit +50%, Fischbestand +100% in Kinderstuben, Wellenschutz, Sauerstoff-Produktion, Biodiv
 - **Indikatoren:** Seegras-Fläche 30 Mio ha → 40 Mio ha (30 Jahre), Anker-Verbots-Zonen + Schleppnetz-Bann in Schutzgebieten 50%
 
@@ -2454,7 +2454,7 @@ Wiederherstellung temperater Kelp-Wälder (Macrocystis pyrifera, Laminaria sp., 
 
 ### K04: SALZMARSCHEN-SCHUTZ UND RESTORATION
 
-**SEC-J-Score:** 0.69 | **Band:** 4 | **CO₂:** -0,20 Gt CO₂eq/Jahr (Mittelwert; Bandbreite -0,1 bis -0,3) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29; K04 Salzmarschen)
+**SEC-J-Score:** 0.69 | **Band:** 4 | **CO₂:** -0,08 Gt CO₂eq/Jahr (Bandbreite -0,02 bis -0,16; bis 2026-12-19: -0,20 ohne Herleitung) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29; K04 Salzmarschen)
 
 #### 1. DEFINITION
 Schutz und Restoration von Salzmarschen — temperate und tropische Gezeiten-Lebensräume mit der höchsten CO₂-Bindungsrate pro Hektar aller Küstenökosysteme (6–8 t CO₂/ha/yr). Salzmarschen speichern Kohlenstoff in tiefen, anoxischen Torf-Sedimenten über Jahrtausende.
@@ -2471,7 +2471,7 @@ Schutz und Restoration von Salzmarschen — temperate und tropische Gezeiten-Leb
 - **SEC-J-Score: 0.69** (S:0.90, E:0.00, C:0.95, J:0.90 — PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
 
 #### 3. WIRKUNG
-- **Primär:** Schutz-CO₂-Erhalt -0,15 Gt/Jahr (vermiedener Sediment-C-Verlust durch Eindeichungs-/Bauverzicht) + Restoration -0,05 Gt/Jahr neu
+- **Primär:** rund -0,08 Gt/Jahr: Schutz-CO₂-Erhalt -0,042 Gt (vermiedener Sediment-C-Verlust durch Eindeichungs-/Bauverzicht) plus Restoration -0,036 Gt (2 Mio ha, Bandbreite 0,2 bis 3,2). Werte: [Griscom et al. 2017](https://doi.org/10.1073/pnas.1710465114), Anhang Tabelle S1; Herleitung: `canon/decisions/DEC_2026-12-20_k01_k02_k04_herleitung.md`
 - **Sekundär:** Küstenschutz bei Sturmfluten (Wellen-Dämpfung), Stickstoff-Filterung aus landwirtschaftlichen Einträgen, Biodiv (Kinderstuben für Vögel, Fische, Insekten)
 - **Indikatoren:** Salzmarschen-Schutzgebiete-Fläche +30% (30 Jahre), Eindeichungs-Rückbau (Managed-Realignment) in 100+ Küsten-Regionen
 
@@ -2498,7 +2498,7 @@ Schutz und Restoration von Salzmarschen — temperate und tropische Gezeiten-Leb
 
 | Dimension | Kommentar |
 |---|---|
-| **S (Sufficient)** | Sektor-Größe substanziell — Bandbreite -0,9 bis -2,1 Gt/yr; bei Salzmarschen-Hektar-Effizienz überproportional |
+| **S (Sufficient)** | Sektor-Größe substanziell — Bandbreite -0,5 bis -1,5 Gt/yr; bei Salzmarschen-Hektar-Effizienz überproportional |
 | **E (Efficient)** | Mangroven (K01) + Salzmarschen (K04) sehr effizient; Seegras (K02) + Kelp (K03) moderat |
 | **C (Consistent)** | Hoch konsistent mit D15 (regenerative LW, weniger Pestizid-Eintrag), D17 (Hanf-Faser als Alternative zu Mangrovenholz-Nutzung), B07 (weniger Mikroplastik), J01 (Bauverbot in Marsch-/Mangrove-Zonen) |
 | **J (Just)** | Küstengemeinden (oft strukturschwach) profitieren von Restoration; Aquakultur-Konversion zu Silvofishery (K01) als Just-Win-Win |
@@ -2783,7 +2783,7 @@ Die n kanonischen Hebel bilden ein **vernetztes System** mit drei Ebenen:
 - B07, C11, D16 auf voller Kapazität
 - **Net-Zero bis 2040-2050 erreicht**
 
-**Impact:** -56.56 Gt CO₂/Jahr (Potenzial), System vollständig implementiert, Star Trek-Moment
+**Impact:** -56.20 Gt CO₂/Jahr (Potenzial), System vollständig implementiert, Star Trek-Moment
 
 ---
 
@@ -2808,7 +2808,7 @@ Alle übrigen Hebel: nicht berechenbar, weil E nicht belegt ist. Das ist keine R
 5. B10 Abfall-Ressource - -2 Gt CO₂eq/Jahr
 6. B08 Biopolymere Hanf - -1.5 Gt/Jahr
 
-**Total CO₂-Impact:** -56.56 Gt/Jahr (98,0 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; Potenzial, keine Prognose)
+**Total CO₂-Impact:** -56.20 Gt/Jahr (97,4 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; Potenzial, keine Prognose)
 
 ---
 
@@ -2842,10 +2842,10 @@ Alle übrigen Hebel: nicht berechenbar, weil E nicht belegt ist. Das ist keine R
 | **Domain-Ø SEC-J** | für alle Domänen nicht berechenbar (bis 2026-12-19: A 0,92 · B 0,884 · C 0,90 · D 0,894 · I 0,913 · J 0,93 · K 0,913; E, F, G, H schon seit 2026-12-18) |
 | **SEC-J Warnschwellen (J < 0,80)** | **3 Hebel:** B09 J=0,72 (Algorithmisches-Management) · **B11 J=0,78** (H2-Just-Transition, PR #13) · **B12 J=0,75** (Tank-oder-Teller, PR #13) — Implementierungs-Auflagen in `impact_master.yaml` v2.4 `sec_j_scores.implementation_constraints` |
 | **J-Veto-Auslösungen (J < 0,50)** | 0 (keine) |
-| **CO₂-Potential Schicht 1 (direkt, Domain A–K + Communities)** | **−56,56 Gt/Jahr** (`co2_master.yaml` v1.9, nach D19/K03-Flächenrechnung 2026-12-19; v1.8: −57,05; v1.4: −58,6; v1.2: −59,8) |
-| **CO₂-Potential netto Szenario B (Erwartungswert, Monte-Carlo)** | **Median −41,9 Gt/yr [90 %-KI: −51,2, −33,5]** (N=10 000, `monte_carlo.py`) |
-| **alle Treibhausgase netto Szenario B** | **Median −50,9 Gt CO₂eq/yr [90 %-KI: −60,5, −42,4]** (`ghg_monte_carlo.py`) |
-| **CO₂-Potential netto Szenario S (50 %-Stresstest, PF-E7)** | Median −14,2 Gt/yr [90 %-KI: −19,6, −9,2] |
+| **CO₂-Potential Schicht 1 (direkt, Domain A–K + Communities)** | **−56,20 Gt/Jahr** (`co2_master.yaml` v1.10, K01/K02/K04 hergeleitet 2026-12-20; v1.9: −56,56; v1.8: −57,05; v1.4: −58,6; v1.2: −59,8) |
+| **CO₂-Potential netto Szenario B (Erwartungswert, Monte-Carlo)** | **Median −41,6 Gt/yr [90 %-KI: −51,0, −33,4]** (N=10 000, `monte_carlo.py`) |
+| **alle Treibhausgase netto Szenario B** | **Median −50,7 Gt CO₂eq/yr [90 %-KI: −60,2, −42,2]** (`ghg_monte_carlo.py`) |
+| **CO₂-Potential netto Szenario S (50 %-Stresstest, PF-E7)** | Median −14,0 Gt/yr [90 %-KI: −19,5, −9,1] |
 | **Finanzierung verfügbar** | €4.5 Billion/Jahr |
 | **Innovation-Beschleunigung** | -50% Time-to-Market |
 | **Fallbeispiele** | 200+ (inkl. Motorsport-Pilote I33; Pilot-Projekt-Register K01–K04 in KAPITEL 10b dokumentiert) |
@@ -2955,7 +2955,7 @@ Siehe `40_WORK/TEMPLATE_ANWENDUNG.md` für vollständiges Template und `40_WORK/
 ### Kernaussagen
 
 **1. Mathematischer Nachweis:**
-Provolution kann Klimakrise lösen. **-56.56 Gt CO₂/Jahr** Potenzial bei voller Implementation = 98,0 % der globalen Emissionen (Baseline 57,7 Gt CO₂eq 2024; realistischer Netto-Median −41,9 Gt CO₂ bzw. −50,9 Gt CO₂eq für alle Treibhausgase).
+Provolution kann Klimakrise lösen. **-56.20 Gt CO₂/Jahr** Potenzial bei voller Implementation = 97,4 % der globalen Emissionen (Baseline 57,7 Gt CO₂eq 2024; realistischer Netto-Median −41,6 Gt CO₂ bzw. −50,7 Gt CO₂eq für alle Treibhausgase).
 
 **2. System-Ansatz ist essentiell:**
 Einzelne Hebel reichen nicht. Die n kanonischen Hebel bilden ein vollständiges, konsistentes System.
