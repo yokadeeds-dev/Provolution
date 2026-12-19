@@ -2,7 +2,7 @@
 
 **Version:** 1.0
 **Datum:** 2026-04-18
-**Status:** AKTIV — quartalsweiser Prozess
+**Status:** HISTORISCH seit 2026-12-19. Der Benchmark legt keine E-Werte mehr fest (`canon/decisions/DEC_2026-12-19_E_methode.md`), nur noch Plausibilitätswert
 **Referenz:** Band 5, Kapitel 2.1 (E-II Portfolio-Normalisierung)
 **Nachfolger-Kandidat:** Automatisierung via `build_portfolio_benchmark.py` oder n8n-Workflow (siehe Abschnitt 7)
 

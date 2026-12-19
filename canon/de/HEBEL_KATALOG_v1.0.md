@@ -116,7 +116,7 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
-| J01 | KREISLAUF-GEBÄUDE | kreislauf_gebaeude | band4-canonical | -3.0 | ✅ v1.5 STUB → band4-canonical: Vollkonzept Band 4 v4.2 KAPITEL 10c mit 13-Sektionen-Format (Embodied-Carbon-Limit + Hempcrete + Hanfbast-Bewehrung + Hanffaser-Dämmung + Material-Pässe); SEC-J 0,93 (PR #13) |
+| J01 | KREISLAUF-GEBÄUDE | kreislauf_gebaeude | band4-canonical | -3.0 | ✅ v1.5 STUB → band4-canonical: Vollkonzept Band 4 v4.2 KAPITEL 10c mit 13-Sektionen-Format (Embodied-Carbon-Limit + Hempcrete + Hanfbast-Bewehrung + Hanffaser-Dämmung + Material-Pässe); SEC-J 0,93 (PR #13; seit v1.19 nicht berechenbar) |
 
 ### Domain K — Marine & Küste (4) · neu 2026-05-28
 
@@ -223,54 +223,54 @@ Individuell kalkulierte SEC-J-Werte (Audit 2026-05-28):
 
 | ID | S | E | C | J | SEC-J | Note |
 |---|:---:|:---:|:---:|:---:|:---:|---|
-| **B07** Kreislauf | 0,95 | 0,92 | 0,92 | 0,90 | **0,93** | |
-| **B08** Biopolymere Hanf | 0,92 | 0,87 | 0,92 | 0,85 | **0,90** | Zertifizierungs-Barriere für Kleinbauern beachten |
-| **B09** Materialfluss | 0,85 | 0,95 | 0,82 | **0,72** | **0,85** | ⚠️ Warnschwelle J<0,80 — Algorithmisches-Management-Risiko |
-| **B10** Abfall-Ressource | 0,93 | 0,90 | 0,90 | 0,88 | **0,91** | |
-| **C11** Erneuerbare | 0,95 | 0,95 | 0,92 | 0,85 | **0,93** | |
-| **C12** Speicher | 0,88 | 0,90 | 0,90 | 0,82 | **0,88** | ⚠️ Li/Co-Abbau — H31 + Lieferketten-Transparenz zwingend |
-| **C13** Smart Grid | 0,90 | 0,93 | 0,90 | 0,88 | **0,90** | |
-| **C14** Dezentral | 0,90 | 0,88 | 0,86 | **0,95** | **0,89** | |
-| **D15** Regen-LW | 0,93 | 0,92 | 0,91 | 0,90 | **0,92** | |
-| **D16** Boden-CO₂ | 0,92 | 0,92 | 0,86 | 0,88 | **0,90** | G27-Monitoring der Carbon-Payments zwingend |
-| **D17** Hanf-Anbau | 0,95 | 0,93 | 0,91 | 0,92 | **0,93** | |
-| **D18** Urbane LW | 0,85 | 0,82 | 0,92 | **0,94** | **0,88** | |
-| **D19** Algen-Bioraffinerie | 0,85 | 0,78 | 0,86 | 0,85 | **0,84** | |
+| **B07** Kreislauf | 0,95 | ? | 0,92 | 0,90 | **?** | |
+| **B08** Biopolymere Hanf | 0,92 | ? | 0,92 | 0,85 | **?** | Zertifizierungs-Barriere für Kleinbauern beachten |
+| **B09** Materialfluss | 0,85 | ? | 0,82 | **0,72** | **?** | ⚠️ Warnschwelle J<0,80 — Algorithmisches-Management-Risiko |
+| **B10** Abfall-Ressource | 0,93 | ? | 0,90 | 0,88 | **?** | |
+| **C11** Erneuerbare | 0,95 | 0,75 | 0,92 | 0,85 | **0,88** | |
+| **C12** Speicher | 0,88 | ? | 0,90 | 0,82 | **?** | ⚠️ Li/Co-Abbau — H31 + Lieferketten-Transparenz zwingend |
+| **C13** Smart Grid | 0,90 | ? | 0,90 | 0,88 | **?** | |
+| **C14** Dezentral | 0,90 | ? | 0,86 | **0,95** | **?** | |
+| **D15** Regen-LW | 0,93 | ? | 0,91 | 0,90 | **?** | |
+| **D16** Boden-CO₂ | 0,92 | 0,75 | 0,86 | 0,88 | **0,85** | G27-Monitoring der Carbon-Payments zwingend |
+| **D17** Hanf-Anbau | 0,95 | ? | 0,91 | 0,92 | **?** | |
+| **D18** Urbane LW | 0,85 | ? | 0,92 | **0,94** | **?** | |
+| **D19** Algen-Bioraffinerie | 0,85 | ? | 0,86 | 0,85 | **?** | |
 
 Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 
 | Domäne | Ø J | Ø SEC-J | Note |
 |---|:---:|:---:|---|
-| **A** Governance | 0,92 | 0,92 | A01/A02 demokratisieren Entscheidungs-Zugang |
+| **A** Governance | 0,92 | ? | A01/A02 demokratisieren Entscheidungs-Zugang |
 | **E** Bildung & Soziales | 0,93 | ? | E21 PS-U:JUSTICE J=0,95 als Justice-Anker |
 | **F** Technologie | 0,90 | ? | F25 bricht Patentmonopole |
 | **G** Monitoring | 0,90 | ? | |
 | **H** Meta-Framework | 0,90 | ? | H31 Internalisierung Externalitäten |
 
-`?` = nicht berechenbar: Bei E20, E21, F23, F24, F25, G27, H31 und H32 ist der E-Wert nicht belegt (`canon/decisions/DEC_2026-12-18_roi_belege_e_werte.md`). Das ist kein Urteil über ihre Effizienz.
+`?` = nicht belegt (E) bzw. nicht berechenbar (SEC-J, Ø). Bei 38 Hebeln fehlt ein tragfähiger Beleg für E, darunter alle aus A, E, F, G und H. Das ist kein Urteil über ihre Effizienz. Regel, Vergleich und Quelle je Hebel: `canon/decisions/DEC_2026-12-19_E_methode.md`.
 
-**Gesamt-Ø SEC-J: 0,90** (25 individuell + 1 batch) · **J-Veto-Auslösungen: 0** · **J-Warnschwellen <0,80: 3** (B09 J=0,72 · B11 J=0,78 · B12 J=0,75)
+**Gesamt-Ø SEC-J: nicht berechenbar** (E nur bei 5 Hebeln belegt: C11, D16, K01, K02, K04; bis v1.18: 0,90) · **J-Veto-Auslösungen: 0** · **J-Warnschwellen <0,80: 3** (B09 J=0,72 · B11 J=0,78 · B12 J=0,75) · **Flag INEFFIZIENT (E<0,40): 2** (K02, K04, nur auf das Ziel CO₂ bezogen)
 
 ### NEU PR #13: Domain I/J/K + Domain B vollständig (PS-U 2.0 STANDARD, 2026-05-29)
 
 | ID | S | E | C | J | SEC-J | Note |
 |---|:---:|:---:|:---:|:---:|:---:|---|
-| **I33** Kreislauf-Auto | 0,95 | 0,98 | 0,90 | 0,88 | **0,93** | TCO-Demokratisierung; Reparierbarkeit |
-| **I34** Kreislauf-LNF | 0,88 | 0,90 | 1,00 | 0,85 | **0,92** | Schutz Handwerk/Kleinflotten vor Entwertung |
-| **I35** Aktive Geschwindigkeits-Regulation | 0,90 | 0,95 | 0,90 | 0,82 | **0,90** | J4 vulnerable Verkehrsteilnehmer (Fußgänger/Radfahrer/Kinder) |
-| **I36** Kreislauf-Schwere-Nfz | 0,92 | 0,88 | 0,90 | 0,88 | **0,90** | Leistbarer ÖPNV-Ausbau für finanzschwache Kommunen |
-| **J01** Kreislauf-Gebäude | 0,90 | 0,92 | 1,00 | 0,85 | **0,93** | Urban Mining → leistbarer Wohnraum |
-| **K01** Mangroven | 0,95 | 0,90 | 0,95 | 0,92 | **0,93** | Küstenschutz Globaler Süden; Fischerei-Einkommen |
-| **K02** Seegras | 0,92 | 0,88 | 0,95 | 0,90 | **0,92** | Maritime Kinderstuben → Ernährungssouveränität |
-| **K03** Kelp | 0,90 | 0,92 | 0,90 | 0,88 | **0,90** | Dezentrale Aquakultur-Jobs |
-| **K04** Salzmarschen | 0,90 | 0,85 | 0,95 | 0,90 | **0,90** | Hochwasserschutz Küsteninfrastruktur |
-| **B11** Industrielle Transformation | 0,95 | 0,75 | 0,90 | **0,78** | **0,86** | ⚠️ Warnschwelle — Just-Transition-Auflage |
-| **B12** Nachhaltige Biomasse | 0,85 | 0,88 | 0,80 | **0,75** | **0,83** | ⚠️ Warnschwelle — FPIC + Anbauflächen-Ausschluss |
-| **B13** Lokale On-Demand-Fertigung | 0,88 | 0,90 | 0,95 | 0,92 | **0,91** | Demokratisiert Produktionsmittel |
+| **I33** Kreislauf-Auto | 0,95 | ? | 0,90 | 0,88 | **?** | TCO-Demokratisierung; Reparierbarkeit |
+| **I34** Kreislauf-LNF | 0,88 | ? | 1,00 | 0,85 | **?** | Schutz Handwerk/Kleinflotten vor Entwertung |
+| **I35** Aktive Geschwindigkeits-Regulation | 0,90 | ? | 0,90 | 0,82 | **?** | J4 vulnerable Verkehrsteilnehmer (Fußgänger/Radfahrer/Kinder) |
+| **I36** Kreislauf-Schwere-Nfz | 0,92 | ? | 0,90 | 0,88 | **?** | Leistbarer ÖPNV-Ausbau für finanzschwache Kommunen |
+| **J01** Kreislauf-Gebäude | 0,90 | ? | 1,00 | 0,85 | **?** | Urban Mining → leistbarer Wohnraum |
+| **K01** Mangroven | 0,95 | 0,50 | 0,95 | 0,92 | **0,83** | Küstenschutz Globaler Süden; Fischerei-Einkommen |
+| **K02** Seegras | 0,92 | 0,00 | 0,95 | 0,90 | **0,70** | Maritime Kinderstuben → Ernährungssouveränität |
+| **K03** Kelp | 0,90 | ? | 0,90 | 0,88 | **?** | Dezentrale Aquakultur-Jobs |
+| **K04** Salzmarschen | 0,90 | 0,00 | 0,95 | 0,90 | **0,69** | Hochwasserschutz Küsteninfrastruktur |
+| **B11** Industrielle Transformation | 0,95 | ? | 0,90 | **0,78** | **?** | ⚠️ Warnschwelle — Just-Transition-Auflage |
+| **B12** Nachhaltige Biomasse | 0,85 | ? | 0,80 | **0,75** | **?** | ⚠️ Warnschwelle — FPIC + Anbauflächen-Ausschluss |
+| **B13** Lokale On-Demand-Fertigung | 0,88 | ? | 0,95 | 0,92 | **?** | Demokratisiert Produktionsmittel |
 
-**Domain-Ø SEC-J (individuell):** B 0,884 (vollständig 7 Hebel) · C 0,90 · D 0,894 · I 0,913 · J 0,93 · K 0,913
+**Domain-Ø SEC-J:** für alle Domänen nicht berechenbar (bis v1.18: B 0,884 · C 0,90 · D 0,894 · I 0,913 · J 0,93 · K 0,913)
 
-**Pending:** Einzelhebel-Werte innerhalb A/E/F/G/H (Batch A tragfähig laut PR #11; E/F/G/H brauchen zuerst belegte E-Werte), F22/F27/G25/G26/G30/H33/E23 (AUTO_INTEGRATE Kategorien A/B), Communities C-2026-001/003/004/007/008
+**Pending:** Einzelhebel-Werte innerhalb A/E/F/G/H (brauchen zuerst belegte E-Werte), F22/F27/G25/G26/G30/H33/E23 (AUTO_INTEGRATE Kategorien A/B), Communities C-2026-001/003/004/007/008
 
 **Formel STANDARD:** `SEC-J(m) = 0,30·S + 0,25·E + 0,30·C + 0,15·J` (PS-U 2.0, für normale Maßnahmen-Audits)
 **Formel JUSTICE:** `SEC-J(m, justice) = 0,25·S + 0,15·E + 0,20·C + 0,40·J` (PS-U 2.0, für Gerechtigkeits-fokussierte Audits, z.B. E21)
@@ -294,6 +294,10 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 ---
 
 ## Versions-History
+
+**v1.19 (2026-12-19, E-Methode und Neubewertung):**
+- E ist ein Experten-Urteil auf einer festen Skala, nur mit Beleg (Entscheidung Yoka). Neu: C11 0,75 · D16 0,75 · K01 0,50 · K02 0,00 · K04 0,00. Alle übrigen Hebel `?`.
+- SEC-J nur noch für C11 0,88 · D16 0,85 · K01 0,83 · K02 0,70 · K04 0,69. Domain-Ø und Gesamt-Ø nicht berechenbar (vorher 0,90). S, C, J und CO₂-Werte unverändert. `canon/decisions/DEC_2026-12-19_E_methode.md`
 
 **v1.18 (2026-12-19, F25/F26 und Belegprüfung E):**
 - F26 „10x Leverage“ und F25 „Licensing-Costs -€100 Mrd“ in Band 4 (DE und EN) gestrichen, Vergleichswerte mit Quelle ergänzt. Scores unverändert.

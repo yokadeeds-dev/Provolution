@@ -186,7 +186,7 @@ SEC-Score(M) = α·S(M) + β·E(M) + γ·C(M)
 
 Where:
 - S(M) = Sufficiency degree (W(M) / W_min, normalized 0-1)
-- E(M) = Efficiency degree (1 - R(M)/R_max, normalized 0-1)
+- E(M) = Efficiency degree (0-1), expert judgement on a fixed scale with evidence, otherwise `?` (`canon/decisions/DEC_2026-12-19_E_methode.md`; the earlier formula 1 - R(M)/R_max is historical)
 - C(M) = Consistency degree (1 if consistent, 0 otherwise)
 - α, β, γ = Weighting factors (α + β + γ = 1)
 

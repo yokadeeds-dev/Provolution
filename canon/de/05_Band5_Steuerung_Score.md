@@ -95,23 +95,9 @@ J-Veto: Wenn J(M) < 0.50 → SEC-J-Score(M) = null  (Maßnahme nicht zulässig)
 Wo:
 S(M) = min( W(M) / W_min , 1.0 )    (Sufficiency: Wirkung vs. Minimum)
 
-E(M) = Ressourcen-Optimalität, berechnet auf eine von zwei Weisen:
-
-  (E-I)  Budget-Auslastung — wenn Maßnahme ein Budget-Limit hat:
-           E(M) = 1 − R(M) / R_max(M)
-         mit R(M) = Ressourcenverbrauch, R_max(M) = zugeteiltes Maximum.
-         Gültig für: A-, H-Domäne (Governance-Apps mit Budget-Cap).
-
-  (E-II) Portfolio-Normalisierung — für Impact-Maßnahmen (CO₂-Reduktion):
-           cost_rate(M)       = R(M) / W(M)                          [€/Gt CO₂eq]
-           cost_rate_benchmark = Median( cost_rate(M_i) ) über Portfolio
-           E(M) = max( 0, min( 1, 1 − cost_rate(M) / cost_rate_benchmark ) )
-         → Maßnahmen, die **günstiger als Portfolio-Median** sind, erhalten E > 0.
-         → Extremwert-Clipping [0,1] verhindert Überschlagen bei Best-Performern.
-         Gültig für: B-, C-, D-, I-, J-Domäne (Impact-Apps).
-
-  Auswahl zwischen E-I und E-II wird pro Maßnahme-Typ festgelegt und im
-  Scoring-Template dokumentiert.
+E(M) ∈ {0,00 · 0,25 · 0,50 · 0,75 · 1,00} oder "?"   (Efficiency: Experten-Urteil auf fester Skala)
+       im Vergleich mit realistischen Alternativen für dasselbe Ziel, nur mit Beleg;
+       "?" = nicht belegt → SEC-J nicht berechenbar
 
 C(M) ∈ [0, 1]  abgestuftes Experten-Urteil (Consistency: Widerspruchsfreiheit)
        1,0 = keine erkannten Widersprüche; Abstufung nach dokumentierten Konflikten und Abhängigkeiten
@@ -124,6 +110,10 @@ J(M) = ( equity_score(M) + 1 ) / 2           (Justice: Verteilungsgerechtigkeit)
 
 **Gewichte (PS-U 2.0 STANDARD):** S=0.30, E=0.25, C=0.30, J=0.15  ·  *v1.0 (0.40/0.25/0.15/0.20) DEPRECATED seit 2026-05-10*
 **Spec:** `canon/de/06_framework_extensions_v2.0_SECJ.md` (autoritativ) · Werte-Glossar `canon/STATUS.md`
+
+> **E-Wert, maßgeblich seit 2026-12-19:** E wird nicht berechnet, sondern als Experten-Urteil auf einer festen Skala vergeben (0,00 bis 1,00 in fünf Ankerstufen, verglichen mit realistischen Alternativen für dasselbe Ziel) und nur mit Beleg, sonst `?`. Regel: `canon/decisions/DEC_2026-12-19_E_methode.md`, Skala: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`.
+
+**Historisch, seit 2026-12-19 nicht mehr maßgeblich:** die beiden Kostenformeln (E-I) Budget-Auslastung `1 − R(M)/R_max(M)` und (E-II) Portfolio-Normalisierung `max(0, min(1, 1 − cost_rate(M)/cost_rate_benchmark))`. E-II vergibt jedem Hebel ab dem Median eine 0, und die kanonischen E-Werte wurden nie damit berechnet. Parameter, Rechenbeispiele 1 bis 3 und der Benchmark 26,0 €/t bleiben nur zur Nachvollziehbarkeit stehen.
 
 **Parameter:**
 - **W(M):** Tatsächliche Wirkung der Maßnahme M (Gt CO₂eq/Jahr)
@@ -139,9 +129,9 @@ J(M) = ( equity_score(M) + 1 ) / 2           (Justice: Verteilungsgerechtigkeit)
 
 #### 2.2 Berechnungsbeispiele
 
-> *Illustrative Beispiele zur Formel-Anwendung (PS-U 2.0 STANDARD). Die Eingabewerte sind didaktisch; die **kanonischen Per-Hebel-SEC-J-Werte** stehen in `canon/data/impact_master.yaml` / `HEBEL_KATALOG_v1.0.md` (dort B07 = 0,93, C11 = 0,93) und können wegen verfeinerter Eingaben minimal abweichen.*
+> *Historische Beispiele zur Rechenweise mit den E-Werten bis 2026-12-19. Seitdem gilt: B07 und A01 haben keinen belegten E-Wert, ihr SEC-J ist nicht berechenbar. C11 hat E = 0,75 und SEC-J = 0,88. Kanonische Werte: `canon/data/impact_master.yaml` / `HEBEL_KATALOG_v1.0.md`.*
 
-**Beispiel 1: B07 (Kreislaufwirtschaft) — kanonisch SEC-J = 0,93**
+**Beispiel 1: B07 (Kreislaufwirtschaft) — historisch SEC-J = 0,93**
 
 **Wirkung (S):**
 - CO₂-Reduktion: 23 Gt/Jahr (tatsächlich)
@@ -167,18 +157,18 @@ J(M) = ( equity_score(M) + 1 ) / 2           (Justice: Verteilungsgerechtigkeit)
 
 **Gesamt:**
 SEC-J(B07) = 0.30·0.95 + 0.25·0.90 + 0.30·0.92 + 0.15·0.84
-           = 0.285 + 0.225 + 0.276 + 0.126 = **0.912** (illustrativ; kanonisch 0,93 mit E = 0,92, J = 0,90)
+           = 0.285 + 0.225 + 0.276 + 0.126 = **0.912** (illustrativ; bis 2026-12-19 kanonisch 0,93 mit E = 0,92, J = 0,90)
 
-**Beispiel 2: C11 (Erneuerbare Integration) — kanonisch SEC-J = 0,93**
+**Beispiel 2: C11 (Erneuerbare Integration) — historisch SEC-J = 0,93**
 
 - S = 0.95 (15 Gt CO₂/Jahr, W_min = 12 Gt)
 - E = 0.92 (sehr ressourceneffizient)
 - C = 0.92 (Legacy-Wert aus Band 4, Nachrüstung 2026-05-28)
 - J = 0.90 (Beispielwert, equity_score = +0.80)
 - SEC-J = 0.30·0.95 + 0.25·0.92 + 0.30·0.92 + 0.15·0.90
-        = 0.285 + 0.230 + 0.276 + 0.135 = **0.926** (illustrativ; kanonisch 0,93)
+        = 0.285 + 0.230 + 0.276 + 0.135 = **0.926** (illustrativ; bis 2026-12-19 kanonisch 0,93)
 
-**Beispiel 3: A01 (SEC-Priorisierung) — illustrativ ≈ 0,99 (Domain A in impact_master batch-bewertet, Ø 0,92)**
+**Beispiel 3: A01 (SEC-Priorisierung) — illustrativ ≈ 0,99 (Domain A bis 2026-12-19 batch-bewertet, Ø 0,92)**
 
 - S = 1.0 (ermöglicht alle anderen Maßnahmen)
 - E = 0.95 (minimaler Ressourcenverbrauch)
@@ -200,7 +190,7 @@ SEC-J(B07) = 0.30·0.95 + 0.25·0.90 + 0.30·0.92 + 0.15·0.84
 > *PS-U-Konvention: keine wertenden Adjektive oder Bewertungs-Sterne — die formalen Verdicts (BESTANDEN/TEILBESTANDEN/FALSIFIZIERT) und Zahlenwerte sprechen für sich.*
 
 **Provolution-Status (49 Hebel über 11 Domänen A–K, Stand v1.5):**
-- Gesamt-Ø SEC-J: **0,90** (25 individuell kalkuliert + 1 Domain-Batch; E, F, G und H nicht berechenbar, weil E bei 8 Hebeln nicht belegt ist; Quelle `canon/data/impact_master.yaml`)
+- Gesamt-Ø SEC-J: nicht berechenbar, weil E nur bei 5 Hebeln belegt ist (C11, D16, K01, K02, K04; bis 2026-12-19: 0,90; Quelle `canon/data/impact_master.yaml`)
 - J-Veto-Auslösungen: 0 · J-Warnschwellen (J<0,80): 3 (B09/B11/B12)
 - Werte-Glossar und autoritative Zählung: `canon/STATUS.md`
 
@@ -222,7 +212,7 @@ C11 (Erneuerbare) - Batterie-Technologie verbessert sich
 
 **Frequenz:** Quartalsweise Review aller n kanonischen Hebel
 
-**Spezifischer Prozess Portfolio-Benchmark (E-II):**
+**Spezifischer Prozess Portfolio-Benchmark (E-II), historisch seit 2026-12-19:**
 Die Kalibrierung des `cost_rate_benchmark` aus der E-II-Formel (Kapitel 2.1) ist ein eigenständiger quartalsweiser Prozess, dokumentiert in `canon/docs/RUNBOOK_PORTFOLIO_BENCHMARK.md`. Der jeweils aktuelle Benchmark wird in `canon/data/impact_master.yaml` unter `portfolio_benchmark.current` geführt.
 
 ---
@@ -271,7 +261,7 @@ Restliche Hebel
 | 1 | A01 | SEC-Priorisierung | — | — | - | 1 |
 | 2 | H30 | Finanzierung | — | — | A01 | 1 |
 | 3 | G27 | Monitoring | — | — | A01 | 1 |
-| 4 | B07 | Kreislaufwirtschaft | 0.90 | 0.93 | H30, G27 | 2 |
+| 4 | B07 | Kreislaufwirtschaft | 0.90 | ? | H30, G27 | 2 |
 | 5 | C11 | Erneuerbare | — | — | H30, G27 | 2 |
 | 6 | D17 | Hanf-Ökosystem | — | — | H30, G27 | 2 |
 | 7 | B08 | Biopolymere | — | — | B07, D17 | 2 |
@@ -280,7 +270,7 @@ Restliche Hebel
 | 10 | D15 | Regenerative Landwirt. | — | — | - | 2 |
 | ... | ... | ... | ... | ... | ... | ... |
 
-*J = — bedeutet: Einzelwert in dieser Matrix nicht ausgewiesen. **Autoritative Per-Hebel-SEC-J-Werte: `canon/data/impact_master.yaml` / `HEBEL_KATALOG_v1.0.md`** (25 individuell kalkuliert + 1 Domain-Batch). Diese Matrix zeigt nur die Phasen-/Abhängigkeits-Logik.*
+*J = — bedeutet: Einzelwert in dieser Matrix nicht ausgewiesen. **Autoritative Per-Hebel-SEC-J-Werte: `canon/data/impact_master.yaml` / `HEBEL_KATALOG_v1.0.md`** (E nur bei 5 Hebeln belegt, sonst `?`). Diese Matrix zeigt nur die Phasen-/Abhängigkeits-Logik.*
 
 #### 3.4 Phasenmodell
 

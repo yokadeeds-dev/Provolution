@@ -93,6 +93,8 @@ Eine Maßnahme, die das Ziel nicht erreicht, ist nutzlos – egal wie effizient 
 
 ### 2.2 E – EFFICIENT (Effizient)
 
+> **E-Wert, maßgeblich seit 2026-12-19:** E wird nicht berechnet, sondern als Experten-Urteil auf einer festen Skala vergeben (0,00 bis 1,00 in fünf Ankerstufen, verglichen mit realistischen Alternativen für dasselbe Ziel) und nur mit Beleg, sonst `?`. Regel: `canon/decisions/DEC_2026-12-19_E_methode.md`, Skala: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`. Das Prinzip darunter bleibt unverändert.
+
 **Definition:**
 Jede Maßnahme minimiert Ressourcenverbrauch bei gegebener Wirkung.
 

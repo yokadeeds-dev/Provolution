@@ -154,7 +154,7 @@ Alle Platzhalter in allen Dokumenten werden automatisch aktualisiert:
 
 | Platzhalter | Wert | Beschreibung |
 |-------------|------|--------------|
-| `0.90` | 0.90 | Durchschnittlicher SEC-Score (22 von 30 Hebeln; bis 2026-12-18: 0.895) |
+| `{{SEC_SCORE_AVG}}` | nicht berechenbar | Durchschnittlicher SEC-Score (seit 2026-12-19: E bei 38 Hebeln nicht belegt; bis dahin 0.90) |
 | `55.0` | 55.0 | Globale Emissionen Baseline (Gt/Jahr) |
 
 ---

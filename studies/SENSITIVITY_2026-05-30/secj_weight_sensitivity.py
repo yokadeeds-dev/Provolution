@@ -9,7 +9,7 @@ Verdict-Klassen, J-Veto) gegenüber der Wahl der Gewichte
 
 Liest die 25 individuell kalkulierten Hebel aus der SSoT
 (canon/data/impact_master.yaml → sec_j_scores.individual_calculated),
-hardcodet KEINE Werte. Pure Python (kein numpy/scipy/yaml).
+hardcodet KEINE Werte. Python mit PyYAML (kein numpy/scipy).
 
 Verwendung:
     python studies/SENSITIVITY_2026-05-30/secj_weight_sensitivity.py
@@ -17,7 +17,7 @@ Verwendung:
 Reproduzierbar: random-seed=42 (wie Reliability-Studie 2026-04-20).
 """
 
-import re
+import yaml
 import sys
 import math
 import random
@@ -54,22 +54,15 @@ SCHEMES = {
 
 def load_levers():
     """Liest die individual_calculated-Hebel (s,e,c,j,sec_j) aus impact_master."""
-    text = IMPACT.read_text(encoding="utf-8")
-    start = text.index("individual_calculated:")
-    end = text.index("domain_batch:", start)
-    block = text[start:end]
-    pat = re.compile(
-        r"^\s*([A-Za-z0-9_]+):\s*\{\s*s:\s*([\d.]+),\s*e:\s*([\d.]+),"
-        r"\s*c:\s*([\d.]+),\s*j:\s*([\d.]+),\s*sec_j:\s*([\d.]+)",
-        re.M,
-    )
+    # Stand v2.14: Seit v2.15 (DEC_2026-12-19_E_methode) fehlt E bei den meisten Hebeln.
+    # Die Analyse bleibt auf dem Stand, für den der Report geschrieben ist.
+    data = yaml.safe_load(IMPACT.read_text(encoding="utf-8"))["sec_j_scores"]["individual_calculated"]
     levers = []
-    for m in pat.finditer(block):
+    for key, v in data.items():
         levers.append({
-            "id": m.group(1),
-            "s": float(m.group(2)), "e": float(m.group(3)),
-            "c": float(m.group(4)), "j": float(m.group(5)),
-            "stored": float(m.group(6)),
+            "id": key,
+            "s": v["s"], "e": v["e_bis_v2_14"], "c": v["c"], "j": v["j"],
+            "stored": v["sec_j_bis_v2_14"],
         })
     return levers
 

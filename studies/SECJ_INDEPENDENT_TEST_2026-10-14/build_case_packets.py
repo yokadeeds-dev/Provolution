@@ -55,7 +55,9 @@ for key, v in secj.items():
     if lid not in sections or "STUB" in sections[lid][0]:
         continue
     pool.append({"id": lid, "key": key, "title": sections[lid][0], "domain": lid[0],
-                 "s": v["s"], "e": v["e"], "c": v["c"], "j": v["j"], "sec_j": v["sec_j"]})
+                 "s": v["s"], "c": v["c"], "j": v["j"],
+                 # Autoren-Werte = Stand v2.14 (PROTOCOL.md, Hinweis 2026-12-19)
+                 "e": v["e_bis_v2_14"], "sec_j": v["sec_j_bis_v2_14"]})
 
 rng = random.Random(SEED)
 lowest_j = min(pool, key=lambda r: r["j"])

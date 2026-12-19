@@ -5,6 +5,8 @@
 **Domain:** I – Mobilität
 **Version:** 0.1 (2026-04-17)
 
+> **Hinweis 2026-12-19:** Die SEC-Werte in dieser Datei sind ein früherer Stand. E ist nicht belegt, ein Score nicht berechenbar (`canon/decisions/DEC_2026-12-19_E_methode.md`).
+
 ---
 
 ## Kern-Idee

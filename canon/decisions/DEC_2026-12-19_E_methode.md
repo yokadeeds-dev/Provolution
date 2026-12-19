@@ -1,6 +1,6 @@
 # DEC 2026-12-19: Methode für den E-Wert
 
-**Status:** Methode ENTSCHIEDEN (Yoka, 2026-12-19, Entscheidungskarte: „Experten-Urteil, Skala, Beleg“). Neubewertung unten ist der Vorschlag dazu. **Umsetzung im Kanon steht noch aus:** `impact_master.yaml`, Band 1/3/4/5, STATUS, HEBEL_KATALOG und Manuskript v0.2 tragen bis dahin die bisherigen E-Werte.
+**Status:** Methode ENTSCHIEDEN (Yoka, 2026-12-19, Entscheidungskarte: „Experten-Urteil, Skala, Beleg“). Die Neubewertung unten ist der Vorschlag dazu und im Kanon umgesetzt (impact_master v2.15); sie gilt mit dem Merge durch Yoka.
 
 ## Regel
 
@@ -42,13 +42,24 @@ Bei K01, K02 und K04 zählt nur das Ziel CO₂. Küstenschutz und Fischerei sind
 
 Nach der Regel vom 2026-12-18 entfällt ein Durchschnitt, sobald einem Hebel E fehlt. Damit werden alle Domain-Ø SEC-J (A 0,92 · B 0,884 · C 0,90 · D 0,894 · I 0,913 · J 0,93 · K 0,913) und der Gesamt-Ø (0,90) nicht berechenbar. S, C, J, J-Veto, Warnschwellen und CO₂-Werte bleiben unverändert.
 
-## Offene Umsetzung
+K02 und K04 lösen mit E = 0,00 den Flag INEFFIZIENT aus (E < 0,40, Pflicht-Hinweis ohne Veto, Extension v2.0 §3). Ihr SEC-J liegt jetzt unter 0,80 und damit in der Stufe „bedingt tragfähig“.
 
-- `impact_master.yaml` v2.14, Band 4 DE/EN, STATUS, HEBEL_KATALOG v1.18, Band 5, Executive Summary EN, `co2_master.yaml`, Manuskript v0.2 samt Tabellen.
-- E-Definitionen in Band 1, 3, 5, SECJ_SPEC und Extension v2.0 auf die Skala verweisen, Kostenformel in Band 5 und RUNBOOK als historisch kennzeichnen.
-- `_tools/spec_consistency_audit.py` (Checks 4, 9, 13) und `_tools/build_manuscript_tables.py` auf leere E-Werte umstellen.
-- `author_scores.csv` des unabhängigen Tests und die Gewichts-Sensitivität beruhen auf den alten E-Werten: Umgang festlegen und dokumentieren.
-- Schwellen für AUTO-INTEGRATE (SEC, E) und Community-Einträge mit eigenem E prüfen.
+## Abgleich mit der Flächenrechnung D19/K03 (`DEC_2026-12-19_d19_k03_flaechenrechnung`)
+
+Beide Hebel haben E = `?`, es gibt keinen Widerspruch. Die kleineren CO₂-Mengen erhöhen die Kosten je Tonne stark: Bei D19 stehen 25 Mrd € Investition rund 0,27 Mt CO₂/Jahr gegenüber. Das ist kein Beleg für einen niedrigen E-Wert, weil Investition und Ertrag Annahmen aus Band 4 ohne Quelle sind und der Hebel auch Eiweiß liefern soll. Wird E später belegt, ist mit den neuen Mengen zu rechnen.
+
+## Umgesetzt
+
+`impact_master.yaml` v2.15 · `co2_master.yaml` (Ø) · Band 1, 2, 3, 4, 5 (DE und EN) · Extension v2.0 · SECJ_SPEC · RUNBOOK · STATUS · LIMITATIONS 19 · HEBEL_KATALOG v1.19 · Executive Summary EN · Manuskript v0.2 · Audit-Checks 4, 9 und 13 · Tabellengenerator. Frühere Werte stehen je Hebel unter `e_bis_v2_14`.
+
+## Offen
+
+- Unabhängiger Test: `author_scores.csv` bleibt auf Stand v2.14. Vor der Vorab-Registrierung ist zu klären, wie F2 mit fehlenden E-Werten umgeht (Hinweis in PROTOCOL.md).
+- Die Gewichts-Sensitivität beschreibt den Stand v2.14.
+- AUTO-INTEGRATE arbeitet mit den Schwellen SEC ≥ 0,82 und E ≥ 0,70. Ohne E ist dort keine Aufnahme begründbar.
+- Community-Einträge tragen E aus eigener Zählung und sind nicht geprüft. F22, G28 und G29 hatten nie einen E-Wert.
+- S und C sind nicht auf Belege geprüft.
+- Das eingefrorene Manuskript v0.1 nennt weiter Durchschnittswerte. Ein Corrigendum ist nicht angelegt.
 
 ---
 

@@ -231,26 +231,29 @@ def check_band4_secj_sync(repo: Path) -> int:
     band4_text = band4.read_text(encoding="utf-8", errors="ignore")
     yaml_text = yaml_file.read_text(encoding="utf-8", errors="ignore")
 
+    def _num(x):  # "?" / "nicht berechenbar" / null = E nicht belegt → -1 (sortierbar)
+        return -1.0 if x in ("?", "nicht berechenbar", "null") else float(x.replace(",", "."))
+
     # Tolerant gegenüber Markdown-fett (**SEC-J-Score: 0.93**)
     band4_pattern = re.compile(
-        r"SEC-J-Score:\s*(\d+[.,]\d+)\s*\*{0,2}\s*"
-        r"\(S:\s*(\d+[.,]\d+),\s*E:\s*(\d+[.,]\d+),"
+        r"SEC-J-Score:\s*(\d+[.,]\d+|nicht berechenbar)\s*\*{0,2}\s*"
+        r"\(S:\s*(\d+[.,]\d+),\s*E:\s*(\d+[.,]\d+|\?),"
         r"\s*C:\s*(\d+[.,]\d+),\s*J:\s*(\d+[.,]\d+)"
     )
 
     band4_values = set()
     for match in band4_pattern.finditer(band4_text):
-        secj, s, e, c, j = [float(x.replace(",", ".")) for x in match.groups()]
+        secj, s, e, c, j = [_num(x) for x in match.groups()]
         band4_values.add((s, e, c, j, secj))
 
     yaml_pattern = re.compile(
-        r"s:\s*(\d\.\d+),\s*e:\s*(\d\.\d+),\s*c:\s*(\d\.\d+),"
-        r"\s*j:\s*(\d\.\d+),\s*sec_j:\s*(\d\.\d+)"
+        r"s:\s*(\d\.\d+),\s*e:\s*(\d\.\d+|null),\s*c:\s*(\d\.\d+),"
+        r"\s*j:\s*(\d\.\d+),\s*sec_j:\s*(\d\.\d+|null)"
     )
 
     yaml_values = set()
     for match in yaml_pattern.finditer(yaml_text):
-        s, e, c, j, sec_j = [float(x) for x in match.groups()]
+        s, e, c, j, sec_j = [_num(x) for x in match.groups()]
         yaml_values.add((s, e, c, j, sec_j))
 
     print(f"  Band 4: {len(band4_values)} Hebel mit SEC-J-Score-Zeile")
@@ -472,7 +475,8 @@ def check_secj(imp) -> int:
     s = imp["sec_j_scores"]
     veto, warn = s["meta"]["veto_threshold"], s["meta"]["warning_threshold"]
     constraints = s.get("implementation_constraints") or {}
-    n = 0
+    n = n_ohne = 0
+    ohne_e = set()  # Domänen, in denen mindestens einem Hebel E fehlt
     for key, v in s["individual_calculated"].items():
         if not isinstance(v, dict) or not all(x in v for x in ("s", "e", "c", "j", "sec_j")):
             continue
@@ -482,6 +486,20 @@ def check_secj(imp) -> int:
             if v["sec_j"] is not None:
                 issues += _fail(f"{key}: J={j} < {veto} → SEC-J muss null sein (Veto), ist {v['sec_j']}")
             continue
+        # E-Methode (DEC_2026-12-19_E_methode): ohne Beleg kein E und kein SEC-J; mit E nur Ankerwerte samt Beleg
+        if v["e"] is None:
+            ohne_e.add(key[0])
+            n_ohne += 1
+            if v["sec_j"] is not None:
+                issues += _fail(f"{key}: E nicht belegt → SEC-J muss null sein, ist {v['sec_j']}")
+            if j is not None and j < warn and "warning" not in v and key.split("_")[0] not in constraints:
+                issues += _fail(f"{key}: J={j} < {warn} ohne warning/implementation_constraint")
+            continue
+        if v["e"] not in (0.0, 0.25, 0.5, 0.75, 1.0) or not v.get("e_beleg"):
+            issues += _fail(f"{key}: E={v['e']} ist kein Ankerwert der Skala oder hat kein e_beleg")
+        if v["sec_j"] is None:
+            issues += _fail(f"{key}: E belegt, aber SEC-J null")
+            continue
         calc = 0.30 * v["s"] + 0.25 * v["e"] + 0.30 * v["c"] + 0.15 * v["j"]
         if abs(calc - v["sec_j"]) > 0.011:
             issues += _fail(f"{key}: SEC-J {v['sec_j']} ≠ STANDARD-Formel {calc:.3f}")
@@ -490,18 +508,27 @@ def check_secj(imp) -> int:
     # E nicht belegt → kein Hebel-Score, kein Domain-Ø; Gesamt-Ø aus den verbleibenden Werten
     missing = (s.get("e_nicht_belegt") or {}).get("hebel") or {}
     for lid, v in missing.items():
+        ohne_e.add(lid[0])
         if v["e"] is not None or v["sec"] is not None:
             issues += _fail(f"{lid}: in e_nicht_belegt, aber e/sec nicht null")
         for key, b in s["domain_batch"].items():
             if key.startswith(lid[0] + "_") and b["mean_sec_j"] is not None:
                 issues += _fail(f"{key}: mean_sec_j trotz nicht belegtem E bei {lid}")
-    vals = [v["sec_j"] for v in s["individual_calculated"].values() if isinstance(v, dict) and v.get("sec_j") is not None]
-    vals += [b["mean_sec_j"] for b in s["domain_batch"].values() if b["mean_sec_j"] is not None]
+    for dom, mean in (s["aggregate"].get("domain_means_individual") or {}).items():
+        if dom in ohne_e and mean is not None:
+            issues += _fail(f"domain_means_individual.{dom}={mean} trotz Hebel ohne belegtes E")
     agg = s["aggregate"]["gesamt_durchschnitt_sec_j"]
-    if abs(sum(vals) / len(vals) - agg) > 0.0051:
-        issues += _fail(f"gesamt_durchschnitt_sec_j {agg} ≠ {sum(vals) / len(vals):.4f}")
+    if ohne_e:
+        if agg is not None:
+            issues += _fail(f"gesamt_durchschnitt_sec_j {agg} trotz Hebeln ohne belegtes E (muss null sein)")
+    else:
+        vals = [v["sec_j"] for v in s["individual_calculated"].values() if isinstance(v, dict) and v.get("sec_j") is not None]
+        vals += [b["mean_sec_j"] for b in s["domain_batch"].values() if b["mean_sec_j"] is not None]
+        if agg is None or abs(sum(vals) / len(vals) - agg) > 0.0051:
+            issues += _fail(f"gesamt_durchschnitt_sec_j {agg} ≠ {sum(vals) / len(vals):.4f}")
     if issues == 0:
-        print(f"  ✅ {n} individuell berechnete Hebel: Formel, Veto und Warnschwelle konsistent; {len(missing)} Hebel ohne belegtes E")
+        print(f"  ✅ {n} individuell geführte Hebel: Formel, Veto und Warnschwelle konsistent; "
+              f"{n_ohne + len(missing)} Hebel ohne belegtes E, {n - n_ohne} mit Beleg")
     return issues
 
 
@@ -690,14 +717,16 @@ def check_secj_test_packets(repo: Path, imp=None) -> int:
                 issues += _fail(f"{d.name}/author_scores.csv {r['code']}: Hebel {r['hebel']} nicht in sec_j_scores.individual_calculated")
                 continue
             for k in ("s", "e", "c", "j", "sec_j"):
-                if not _close(float(r[k]), e[k], 0.005):
-                    issues += _fail(f"{d.name}/author_scores.csv {r['code']} {r['hebel']}.{k} {r[k]} ≠ impact_master {e[k]}"
+                # Autoren-Werte des Tests sind der dokumentierte Stand v2.14 (PROTOCOL.md, Hinweis 2026-12-19)
+                soll = e.get(f"{k}_bis_v2_14", e[k])
+                if not _close(float(r[k]), soll, 0.005):
+                    issues += _fail(f"{d.name}/author_scores.csv {r['code']} {r['hebel']}.{k} {r[k]} ≠ impact_master {soll}"
                                     " (nach Einfrieren: Versions-Update dokumentieren, nicht stillschweigend ändern)")
     test_codes = {p.stem for p in packets if p.stem.startswith("F")}
     if sealed != test_codes:
         issues += _fail(f"{d.name}: Testfälle {sorted(test_codes)} ≠ versiegelte Autoren-Scores {sorted(sealed)}")
     if issues == 0:
-        print(f"  ✅ {d.name}: {len(packets)} Fallmappen ohne Autoren-Bewertungen; {len(sealed)} Testfälle versiegelt; Scores = impact_master")
+        print(f"  ✅ {d.name}: {len(packets)} Fallmappen ohne Autoren-Bewertungen; {len(sealed)} Testfälle versiegelt; Scores = impact_master Stand v2.14")
     return issues
 
 

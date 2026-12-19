@@ -1,5 +1,7 @@
 # DEC 2026-12-19: Belegprüfung der übrigen E-Werte
 
+> **Nachtrag 2026-12-19:** Überholt durch `canon/decisions/DEC_2026-12-19_E_methode.md`. Dort ist die Methode entschieden und jeder Hebel neu bewertet. Die Recherche und die Quellen unten bleiben gültig; H30 ist nicht mehr als belegt eingestuft.
+
 **Status:** ENTWURF, **nicht entschieden**. Kein E-Wert und kein Score ist geändert.
 **Auftrag:** Yoka, 2026-12-19 („ja“ zu den offenen Punkten aus `DEC_2026-12-18_roi_belege_e_werte.md`)
 **Zwischenstand:** Yoka, 2026-12-19: „Erst E-Methode klären“. Die Optionen unten ruhen bis dahin, siehe `DEC_2026-12-19_E_methode.md`.
