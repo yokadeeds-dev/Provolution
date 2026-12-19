@@ -1582,7 +1582,7 @@ Systematic development of open-source climate technologies and data infrastructu
 #### 3. IMPACT
 - **Primary:** Innovation speed +70%, global access +80%, tech costs -50%
 - **Secondary:** Collaborative innovation +90%, startup barriers -60%, developing country access +80%
-- **Indicators:** Open climate tech 5%→50% (15 years), licensing costs -€100B, access +80%
+- **Indicators:** Open climate tech 5%→50% (15 years), access +80%. Saved licensing costs are not quantified: royalties in climate technology are considered rather low, about 1% of the sales price for wind turbines ([Barton 2008](https://www.chathamhouse.org/sites/default/files/public/Research/Energy,%20Environment%20and%20Development/1008barton.pdf))
 
 #### 4. RESOURCES
 - **Financial:** €2B initial (open-source foundations), €500M/year, break-even N/A (public good)
@@ -1606,7 +1606,7 @@ Systematic development of open-source climate technologies and data infrastructu
 Code review and vulnerability scanning (α₁=0.85): AI analysis of pull requests, security vulnerabilities, and license compliance. Bug detection (α₂=0.88): Pattern recognition for known error classes and regression detection. Documentation generation (α₃=0.80): Automatic API docs, sample code, and translation into target languages.
 
 **SEC Optimization through AI Agents:**
-S: Innovation speed from 91% to 98% through parallel code review and automated quality gates (+7.7%). E: Licensing costs -100% (open-source), developer productivity +50%. C: Uniform standards across repos, languages, and communities.
+S: Innovation speed from 91% to 98% through parallel code review and automated quality gates (+7.7%). E: No licence fees for the open technology itself, developer productivity +50%. C: Uniform standards across repos, languages, and communities.
 
 **SEC Score Impact:**
 SEC Score not calculable because E is not evidenced (until 2026-12-18: 0.91 → 0.98)
@@ -1634,7 +1634,7 @@ Multi-tool approach to accelerating climate innovation: moonshot programmes, pri
 
 #### 2. SEC PROOF
 - **Sufficient:** Time-to-market -50% (15→7 years), breakthrough rate +60%, W_min 40% ✅
-- **Efficient:** €10B acceleration fund triggers €100B private capital, 10× leverage ✅
+- **Efficient:** Hypothesis, no leverage factor determined (scenario assumption €10B fund). Observed ratios of private to public money are mostly well below 10: 0.37 to 1.06 for development banks, depending on country group ([Attridge & Engen 2019, cited in CGD](https://www.cgdev.org/sites/default/files/PP156-Kenny-Marginal-Not-Transformational.pdf)), and 2.5 on average for verified energy-transition projects of the Green Climate Fund ([EIA 2026](https://eia-international.org/wp-content/uploads/EIA_Study-on-the-GCF-Private-Co-Finance-Mobilisation-for-Energy-Transitions_June-2026.pdf)). The EU fund EFSI targeted 15x total investment; the Court of Auditors considers the reported values partly overstated ([ECA 2019](https://op.europa.eu/webpub/eca/special-reports/efsi-3-2019/en/index.html)). A leverage factor measures capital, not cost-effectiveness.
 - **Consistent:** Compatible with F23–F25, H31 (regulation), H30 (financing) ✅
 - **SEC Score: 0.89** (S:0.88, E:0.92, C:0.87)
 

@@ -70,9 +70,9 @@ SEC ist in Band 4 der Mittelwert aus S, E und C. SEC-J JUSTICE ist 0,25·S + 0,1
 
 ## Weiter offen
 
-- E-Werte der übrigen Hebel (etwa E19, E22, F26, H30) wurden hier nicht auf Belege geprüft. Nach derselben Regel steht das noch aus.
-- F26: „10x Leverage“ ohne Quelle (Hebelung von Kapital, kein ROI)
-- F25 §3: „Licensing-Costs -€100 Mrd“ als Indikator ohne Quelle
+- E-Werte der übrigen Hebel (etwa E19, E22, F26, H30) wurden hier nicht auf Belege geprüft. Nachgeholt in `DEC_2026-12-19_e_werte_pruefung.md`.
+- F26: „10x Leverage“ ohne Quelle: erledigt 2026-12-19, gestrichen
+- F25 §3: „Licensing-Costs -€100 Mrd“ als Indikator ohne Quelle: erledigt 2026-12-19, gestrichen
 - Break-Even-Zeiten und Prozentwerte in §2 bis §4 dieser Hebel ohne Einzelquelle
 
 ## Prüfung

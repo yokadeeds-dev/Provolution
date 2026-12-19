@@ -295,6 +295,10 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 
 ## Versions-History
 
+**v1.17 (2026-12-19, F25/F26 und Belegprüfung E):**
+- F26 „10x Leverage“ und F25 „Licensing-Costs -€100 Mrd“ in Band 4 (DE und EN) gestrichen, Vergleichswerte mit Quelle ergänzt. Scores unverändert.
+- E-Werte der übrigen 35 Hebel auf Belege geprüft, Vorschlag in `canon/decisions/DEC_2026-12-19_e_werte_pruefung.md` (nicht entschieden).
+
 **v1.16 (2026-12-18, E-Werte ohne Beleg):**
 - E-Wert von E20, E21, F23, F24, F25, G27, H31 und H32 auf `?` gesetzt. Domain-Ø SEC-J für E, F, G und H nicht berechenbar. Gesamt-Ø SEC-J bleibt 0,90, Basis jetzt 25 individuell + 1 Batch. Entscheidung: `canon/decisions/DEC_2026-12-18_roi_belege_e_werte.md`.
 

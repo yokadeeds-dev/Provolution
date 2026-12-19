@@ -1782,7 +1782,7 @@ Systematischer Aufbau von Open-Source-Klima-Technologien und -Daten-Infrastruktu
 #### 3. WIRKUNG
 - **Primär:** Innovation-Speed +70%, Global-Access +80%, Tech-Costs -50%
 - **Sekundär:** Collaborative-Innovation +90%, Startup-Barriers -60%, Developing-Countries-Access +80%
-- **Indikatoren:** Open-Climate-Tech 5%→50% (15 Jahre), Licensing-Costs -€100 Mrd, Access +80%
+- **Indikatoren:** Open-Climate-Tech 5%→50% (15 Jahre), Access +80%. Eingesparte Lizenzkosten sind nicht beziffert: Lizenzgebühren gelten in der Klimatechnik als eher niedrig, bei Windturbinen etwa 1 % des Verkaufspreises ([Barton 2008](https://www.chathamhouse.org/sites/default/files/public/Research/Energy,%20Environment%20and%20Development/1008barton.pdf))
 
 #### 4. RESSOURCEN
 - **Finanziell:** €2 Mrd Initial (Open-Source-Foundations), €500M/Jahr, Break-Even N/A (Public-Good)
@@ -1806,7 +1806,7 @@ Systematischer Aufbau von Open-Source-Klima-Technologien und -Daten-Infrastruktu
 Code-Review und Vulnerability-Scanning (α₁=0.85): AI-Analyse von Pull-Requests, Security-Schwachstellen und Lizenz-Compliance. Bug-Detection (α₂=0.88): Pattern-Recognition für bekannte Fehlerklassen und Regression-Detection. Documentation-Generation (α₃=0.80): Automatische API-Docs, Beispiel-Code und Übersetzung in Zielsprachen.
 
 **SEC-Optimierung durch KI-Agenten:**
-S: Innovation-Speed von 91% auf 98% durch parallele Code-Review und automatisierte Qualitäts-Gates (+7.7%). E: Licensing-Kosten -100% (Open-Source), Entwickler-Produktivität +50%. C: Einheitliche Standards über Repos, Sprachen und Communities.
+S: Innovation-Speed von 91% auf 98% durch parallele Code-Review und automatisierte Qualitäts-Gates (+7.7%). E: Keine Lizenzgebühren für die offene Technologie selbst, Entwickler-Produktivität +50%. C: Einheitliche Standards über Repos, Sprachen und Communities.
 
 **SEC-Score-Impact:**
 SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-18: 0.91 → 0.98)
@@ -1834,7 +1834,7 @@ Multi-Tool-Ansatz zur Beschleunigung von Klima-Innovation: Moonshot-Programmes, 
 
 #### 2. SEC-NACHWEIS
 - **Sufficient:** Time-to-Market -50% (15→7 Jahre), Breakthrough-Rate +60%, W_min 40% ✅
-- **Efficient:** €10 Mrd Acceleration-Fund triggert €100 Mrd Private-Capital, 10x Leverage ✅
+- **Efficient:** Hypothese, kein Hebelfaktor bestimmt (Szenario-Annahme €10 Mrd Fonds). Beobachtete Verhältnisse von privatem zu öffentlichem Geld liegen meist deutlich unter 10: bei Entwicklungsbanken 0,37 bis 1,06 je nach Ländergruppe ([Attridge & Engen 2019, zitiert nach CGD](https://www.cgdev.org/sites/default/files/PP156-Kenny-Marginal-Not-Transformational.pdf)), bei geprüften Energiewende-Projekten des Green Climate Fund im Mittel 2,5 ([EIA 2026](https://eia-international.org/wp-content/uploads/EIA_Study-on-the-GCF-Private-Co-Finance-Mobilisation-for-Energy-Transitions_June-2026.pdf)). Beim EU-Fonds EFSI waren 15x Gesamtinvestition das Ziel; der Rechnungshof hält die gemeldeten Werte teils für überhöht ([ECA 2019](https://op.europa.eu/webpub/eca/special-reports/efsi-3-2019/en/index.html)). Ein Hebelfaktor misst Kapital, nicht Kosteneffizienz.
 - **Consistent:** Kompatibel mit F23-F25, H31 (Regulation), H30 (Financing) ✅
 - **SEC-Score: 0.89** (S:0.88, E:0.92, C:0.87)
 
