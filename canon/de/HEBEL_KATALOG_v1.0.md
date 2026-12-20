@@ -30,6 +30,8 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 
 ### Domain A — Governance & Steuerung (6)
 
+*CO₂-Werte indirekt: Wirkung über andere Hebel, nicht in der Summe (seit 2026-12-20).*
+
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
 | A01 | SEC-PRIORISIERUNG | sec_priorisierung | band4-canonical | -2.0 | konsistent |
@@ -66,11 +68,13 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 |---|---|---|---|---:|---|
 | D15 | REGENERATIVE LANDWIRTSCHAFT | regen_landwirtschaft | band4-canonical | -4.0 | konsistent |
 | D16 | CO₂-SENKEN (BODEN) | co2_senken_boden | band4-canonical | -5.0 | konsistent |
-| D17 | HANF-ANBAU (NUTZPFLANZE) | hanf_oekosystem | band4-canonical | -2.8 | konsistent |
+| D17 | HANF-ANBAU (NUTZPFLANZE) | hanf_oekosystem | band4-canonical | -2.8 | ⏳ in Prüfung: nicht hergeleitet und zu hoch (`canon/decisions/DEC_2026-12-20_d17_enabler_co2_vorschlag.md`) |
 | D18 | URBANE LANDWIRTSCHAFT | urbane_landwirtschaft | band4-canonical | -0.05 | konsistent (v1.13: Tag `ernaehrung` −1.6 → band4-canonical) |
 | D19 | ALGEN-BIORAFFINERIE | algen_bioraffinerie | band4-canonical | -0.0003 | ✅ co2_master v1.9 2026-12-19: -0.3 → -0.0003 (5.000 ha × 30 t × 1,8 t CO₂). ✅ NEU v1.5 2026-05-28: Promotion Kategorie B → A (SEC 0.83 > 0.82); vollintegriert Band 4 v4.2 §5 D-Domain; D-bleibt-Entscheidung (kategoriell anders als K: Bioreaktor vs Ökosystem-Restoration) |
 
 ### Domain E — Bildung & Bewusstsein (4)
+
+*CO₂-Werte indirekt: Wirkung über andere Hebel, nicht in der Summe (seit 2026-12-20).*
 
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
@@ -80,6 +84,8 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 | E22 | KULTUR-TRANSFORMATION | (nicht in YAML) | band4-canonical | n/a | YAML hat E22 nicht; CO2-Wirkung nicht quantifiziert |
 
 ### Domain F — Technologie & Innovation (5)
+
+*CO₂-Werte indirekt: Wirkung über andere Hebel, nicht in der Summe (seit 2026-12-20).*
 
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
@@ -91,6 +97,8 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 
 ### Domain G — Monitoring & Kontrolle (3)
 
+*CO₂-Werte indirekt: Wirkung über andere Hebel, nicht in der Summe (seit 2026-12-20).*
+
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
 | G27 | MESS-INFRASTRUKTUR | mrv_system | band4-canonical | -0.3 | konsistent (MRV ≈ Mess-Infrastruktur) |
@@ -98,6 +106,8 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 | G29 | — | blockchain_tracking | yaml-only | -0.1 | nicht in Band 4; YAML seit Commit 6bc312e |
 
 ### Domain H — Meta-Framework & Finanzierung (3)
+
+*CO₂-Werte indirekt: Wirkung über andere Hebel, nicht in der Summe (seit 2026-12-20).*
 
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
@@ -162,7 +172,7 @@ Plus verwandter Hebel **D19 Algen-Bioraffinerie** (AUTO_INTEGRATE Kategorie B Ka
 | **n_total_kanonisch** | **49** | Hebel-Katalog v1.5: +D19 (=48+1) |
 | **n_domains** | **11** | A–K (Domain K voll-integriert 2026-05-28 v1.5) |
 | **n_yaml_quantified** | 41 | YAML SSOT (40 apps + 1 community; abgeleitet, CI-geprüft seit 2026-10-14) — **Subset** des Katalogs |
-| CO2-Reduktion (YAML, hart) | -56.20 Gt/yr | v1.10, K01/K02/K04 hergeleitet (vorher v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
+| CO2-Reduktion (YAML, hart) | -43.00 Gt/yr | v1.11, ohne die indirekten Domänen A, E bis H (-13.2 Gt) (vorher v1.10 -56.20; v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
 
 ---
 
@@ -276,7 +286,7 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 **Formel JUSTICE:** `SEC-J(m, justice) = 0,25·S + 0,15·E + 0,20·C + 0,40·J` (PS-U 2.0, für Gerechtigkeits-fokussierte Audits, z.B. E21)
 **J-Veto:** J<0,50 → SEC-J=null · **J-Flag SOZIALE INKONSISTENZ:** J<0,40 → Pflicht-Hinweis · **Warnschwelle:** J<0,80 → Implementierungs-Auflagen
 **Quelle (autoritativ):** `canon/de/06_framework_extensions_v2.0_SECJ.md` (PS-U 2.0 Extension)
-**Daten-SSoT:** `canon/data/impact_master.yaml` v2.17 TEIL 6.5 + `studies/AI_AUDIT_2026-05-28/PF_SEC-J_NACHRUESTUNG_2026-05-28.md`
+**Daten-SSoT:** `canon/data/impact_master.yaml` v2.18 TEIL 6.5 + `studies/AI_AUDIT_2026-05-28/PF_SEC-J_NACHRUESTUNG_2026-05-28.md`
 **Deprecated:** `canon/de/SECJ_SPEC_v1.0.md` (alte Single-Formel 0,40·S + 0,25·E + 0,15·C + 0,20·J)
 
 ---
@@ -294,6 +304,9 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 ---
 
 ## Versions-History
+
+**v1.22 (2026-12-20, indirekte Domänen nicht addiert):**
+- A, E, F, G und H (zusammen -13.2 Gt/yr) behalten ihre Werte, zählen aber nicht mehr in reduktion_hart: -56.20 → -43.00. Einzelwerte, Hebel-Anzahl und SEC-J unverändert; D17 (-2.8) weiter in Prüfung. Entscheidung: `canon/decisions/DEC_2026-12-20_d17_enabler_co2_vorschlag.md`
 
 **v1.21 (2026-12-20, S und C nur mit Beleg):**
 - S und C nach derselben Regel wie E: S bei 5, C bei 12 von 43 Hebeln belegt, sonst `?`. SEC-J nur noch für C11 (0,88 → 0,69); D16, K01, K02 und K04 entfallen. J, Hebel-Anzahl und CO₂-Werte unverändert. Entscheidung: `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`

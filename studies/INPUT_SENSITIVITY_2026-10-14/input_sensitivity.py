@@ -79,6 +79,8 @@ for dkey, g in ovl["lever_overlaps"].items():
 RANGE_RE = re.compile(r"Bandbreite\s+(-?\d+(?:\.\d+)?)\s+bis\s+(-?\d+(?:\.\d+)?)")
 levers = []  # (key, domain, value, low, high, factor, range_source)
 for dkey, d in co2["domains"].items():
+    if not d.get("zaehlt_in_summe", True):
+        continue  # indirekte Domänen (A, E-H) sind nicht Teil von Schicht 1
     for key, val in (d.get("apps") or {}).items():
         line = next((l for l in raw_co2.splitlines() if l.strip().startswith(key + ":")), "")
         m = RANGE_RE.search(line)
@@ -247,13 +249,13 @@ def tornado_figure(lang="de"):
         "de": {"t": "Input-Sensitivität · Szenario B (Median): Δ bei unterem / oberem Eingangswert",
                "co2": f"CO₂ netto (Basis {base_co2:+.1f} Gt/yr)", "ghg": f"alle Treibhausgase netto (Basis {base_ghg:+.1f} Gt CO₂eq/yr)",
                "x": "Δ Netto-Median [Gt/yr]  (negativ = mehr Reduktion)", "lo": "unterer Wert", "hi": "oberer Wert",
-               "src": "Quelle: input_sensitivity.py · co2_master v1.10 · overlap_matrix v1.1 · monte_carlo.py (seed 42) · "
+               "src": "Quelle: input_sensitivity.py · co2_master v1.11 · overlap_matrix v1.1 · monte_carlo.py (seed 42) · "
                       "Bandbreiten: YAML oder Standard ±25 %; Szenario-Parameter A↔C",
                "cat": {"Hebel": "Hebel", "Overlap": "Overlap", "Szenario-Parameter": "Szenario", "Gasmenge": "Gas"}},
         "en": {"t": "Input sensitivity · scenario B (median): Δ at lower / upper input value",
                "co2": f"CO₂ net (base {base_co2:+.1f} Gt/yr)", "ghg": f"all greenhouse gases net (base {base_ghg:+.1f} Gt CO₂eq/yr)",
                "x": "Δ net median [Gt/yr]  (negative = more reduction)", "lo": "lower value", "hi": "upper value",
-               "src": "Source: input_sensitivity.py · co2_master v1.10 · overlap_matrix v1.1 · monte_carlo.py (seed 42) · "
+               "src": "Source: input_sensitivity.py · co2_master v1.11 · overlap_matrix v1.1 · monte_carlo.py (seed 42) · "
                       "ranges: YAML or default ±25 %; scenario parameters A↔C",
                "cat": {"Hebel": "lever", "Overlap": "overlap", "Szenario-Parameter": "scenario", "Gasmenge": "gas"}},
     }[lang]

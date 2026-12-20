@@ -10,7 +10,7 @@
 
 Band 4 dokumentiert **n kanonische Provolution-Hebel** (aktuell **49 Hebel im Kanon über 11 Domänen A–K**, davon **38 band4-canonical** mit Vollkonzept; Stand v1.5 2026-05-29). n wächst dynamisch via AUTO-INTEGRATE. Autoritative Zählung und Werte-Glossar: [`canon/STATUS.md`](../STATUS.md).
 
-**Kernaussage:** Die n kanonischen Hebel bilden ein vollständiges, konsistentes System zur systematischen Klimatransformation. Bei voller Implementation reduzieren sie CO₂-Emissionen um **-56.20 Gt/Jahr** (97,4 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; gescreentes Potenzial, keine Prognose — realistischer Netto-Median −41,6 Gt/Jahr, siehe canon/STATUS.md §2).
+**Kernaussage:** Die n kanonischen Hebel bilden ein vollständiges, konsistentes System zur systematischen Klimatransformation. Bei voller Implementation reduzieren sie CO₂-Emissionen um **-43.00 Gt/Jahr** (74,5 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; gescreentes Potenzial, keine Prognose — realistischer Netto-Median −33,3 Gt/Jahr, siehe canon/STATUS.md §2).
 
 **Basis:** Alle Hebel werden nach dem **SEC-Prinzip** (Band 1) geprüft. S, E und C zählen nur mit Beleg. Alle drei belegt sind seit 2026-12-20 nur bei C11, deshalb hat nur C11 einen Score; ein Durchschnitt entfällt (`canon/decisions/DEC_2026-12-19_E_methode.md`, `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`).
 
@@ -2781,9 +2781,9 @@ Die n kanonischen Hebel bilden ein **vernetztes System** mit drei Ebenen:
 
 - Alle Hebel auf 80-100% Skalierung
 - B07, C11, D16 auf voller Kapazität
-- **Net-Zero bis 2040-2050 erreicht**
+- **Net-Zero bis 2040-2050 als Ziel** (rechnerisch nur im optimistischen Szenario C und nur über alle Treibhausgase)
 
-**Impact:** -56.20 Gt CO₂/Jahr (Potenzial), System vollständig implementiert, Star Trek-Moment
+**Impact:** -43.00 Gt CO₂/Jahr (Potenzial), System vollständig implementiert, Star Trek-Moment
 
 ---
 
@@ -2804,11 +2804,11 @@ Alle übrigen Hebel: nicht berechenbar, weil S, E oder C nicht belegt ist. Bis 2
 5. B10 Abfall-Ressource - -2 Gt CO₂eq/Jahr
 6. B08 Biopolymere Hanf - -1.5 Gt/Jahr
 
-**Total CO₂-Impact:** -56.20 Gt/Jahr (97,4 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; Potenzial, keine Prognose)
+**Total CO₂-Impact:** -43.00 Gt/Jahr (74,5 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; Potenzial, keine Prognose)
 
 ---
 
-**Enabler-Hebel (keine direkte CO₂-Wirkung, aber essentiell):**
+**Enabler-Hebel (keine direkte CO₂-Wirkung, aber essentiell):** Die Domänen A, E, F, G und H sind mit zusammen −13,2 Gt ausgewiesen. Diese Wirkung entsteht über andere, schon gezählte Hebel und ist deshalb seit 2026-12-20 nicht Teil der Summe (`canon/decisions/DEC_2026-12-20_d17_enabler_co2_vorschlag.md`).
 
 **Meta-Framework:**
 - H30 Finanzierung: +€4.5 Billion/Jahr → finanziert alle übrigen
@@ -2838,15 +2838,15 @@ Alle übrigen Hebel: nicht berechenbar, weil S, E oder C nicht belegt ist. Bis 2
 | **Domain-Ø SEC-J** | für alle Domänen nicht berechenbar (bis 2026-12-19: A 0,92 · B 0,884 · C 0,90 · D 0,894 · I 0,913 · J 0,93 · K 0,913; E, F, G, H schon seit 2026-12-18) |
 | **SEC-J Warnschwellen (J < 0,80)** | **3 Hebel:** B09 J=0,72 (Algorithmisches-Management) · **B11 J=0,78** (H2-Just-Transition, PR #13) · **B12 J=0,75** (Tank-oder-Teller, PR #13) — Implementierungs-Auflagen in `impact_master.yaml` v2.4 `sec_j_scores.implementation_constraints` |
 | **J-Veto-Auslösungen (J < 0,50)** | 0 (keine) |
-| **CO₂-Potential Schicht 1 (direkt, Domain A–K + Communities)** | **−56,20 Gt/Jahr** (`co2_master.yaml` v1.10, K01/K02/K04 hergeleitet 2026-12-20; v1.9: −56,56; v1.8: −57,05; v1.4: −58,6; v1.2: −59,8) |
-| **CO₂-Potential netto Szenario B (Erwartungswert, Monte-Carlo)** | **Median −41,6 Gt/yr [90 %-KI: −51,0, −33,4]** (N=10 000, `monte_carlo.py`) |
-| **alle Treibhausgase netto Szenario B** | **Median −50,7 Gt CO₂eq/yr [90 %-KI: −60,2, −42,2]** (`ghg_monte_carlo.py`) |
-| **CO₂-Potential netto Szenario S (50 %-Stresstest, PF-E7)** | Median −14,0 Gt/yr [90 %-KI: −19,5, −9,1] |
+| **CO₂-Potential Schicht 1 (direkt, Domain B, C, D, I, J, K + Communities)** | **−43,00 Gt/Jahr** (`co2_master.yaml` v1.11, indirekte Domänen A, E bis H mit −13,2 Gt nicht addiert; v1.10: −56,20; v1.9: −56,56; v1.8: −57,05; v1.4: −58,6; v1.2: −59,8) |
+| **CO₂-Potential netto Szenario B (Erwartungswert, Monte-Carlo)** | **Median −33,3 Gt/yr [90 %-KI: −40,9, −26,5]** (N=10 000, `monte_carlo.py`) |
+| **alle Treibhausgase netto Szenario B** | **Median −42,3 Gt CO₂eq/yr [90 %-KI: −50,2, −35,4]** (`ghg_monte_carlo.py`) |
+| **CO₂-Potential netto Szenario S (50 %-Stresstest, PF-E7)** | Median −9,4 Gt/yr [90 %-KI: −13,8, −5,6] |
 | **Finanzierung verfügbar** | €4.5 Billion/Jahr |
 | **Innovation-Beschleunigung** | -50% Time-to-Market |
 | **Fallbeispiele** | 200+ (inkl. Motorsport-Pilote I33; Pilot-Projekt-Register K01–K04 in KAPITEL 10b dokumentiert) |
 | **Real-World-validiert** | 100% (band4-canonical inkl. D19 + K01–K04 v1.5) |
-| **Zeithorizont Net-Zero** | 2040-2050 (Szenario C: klar netto-negativ, 111,1 % Baseline) |
+| **Zeithorizont Net-Zero** | 2040-2050 als Ziel (nur im optimistischen Szenario C: CO₂ 84,8 %, alle Treibhausgase 102,6 % der Baseline; Erwartungswert B: 57,6 % bzw. 73,3 %) |
 | **Methodik-Prüfung** | PF v1.0.1 (Probatio Familia, externe Methodik-Audit) — Verdict TEILBESTANDEN, alle 4 kritischen Ebenen ✅; E4/E7 in Bilanz-Studie v1.5 mit Monte-Carlo + Stresstest adressiert (Re-Run nach Drift-Resolution durchgeführt) |
 
 ---
@@ -2951,7 +2951,7 @@ Siehe `40_WORK/TEMPLATE_ANWENDUNG.md` für vollständiges Template und `40_WORK/
 ### Kernaussagen
 
 **1. Mathematischer Nachweis:**
-Provolution kann Klimakrise lösen. **-56.20 Gt CO₂/Jahr** Potenzial bei voller Implementation = 97,4 % der globalen Emissionen (Baseline 57,7 Gt CO₂eq 2024; realistischer Netto-Median −41,6 Gt CO₂ bzw. −50,7 Gt CO₂eq für alle Treibhausgase).
+Provolution kann Klimakrise lösen. **-43.00 Gt CO₂/Jahr** Potenzial bei voller Implementation = 74,5 % der globalen Emissionen (Baseline 57,7 Gt CO₂eq 2024; realistischer Netto-Median −33,3 Gt CO₂ bzw. −42,3 Gt CO₂eq für alle Treibhausgase).
 
 **2. System-Ansatz ist essentiell:**
 Einzelne Hebel reichen nicht. Die n kanonischen Hebel bilden ein vollständiges, konsistentes System.

@@ -66,9 +66,12 @@ def human(key):
     return " ".join(key.split("_")[1:]).capitalize()
 
 co2_app = {}
+INDIRECT = set()
 for dom in co2["domains"].values():
     for k, v in dom["apps"].items():
         co2_app[lever_id(k)] = (k, v)
+        if not dom.get("zaehlt_in_summe", True):
+            INDIRECT.add(lever_id(k))
 ids = (set(co2_app) | {lever_id(k) for k in indiv} | set(BAND4_NOT_QUANTIFIED)) - set(CANDIDATES)
 ids = sorted(ids, key=lambda x: (x[0], int(x[1:])))
 
@@ -90,7 +93,7 @@ for i in ids:
     s, j = sec_cell(i)
     jflag = "" if j is None else f"{j:.2f}" + (" ⚠" if j < 0.80 else "")
     c = co2_app.get(i)
-    cval = "n/q" if c is None else fmt(c[1])
+    cval = "n/q" if c is None else fmt(c[1]) + (" †" if i in INDIRECT else "")
     rows1.append(f"| {i} | {name} | {DOM_NAME[i[0]]} | {s} | {jflag or '—'} | {cval} |")
 
 com = co2["community_integrations"]
@@ -133,14 +136,14 @@ for L in "ABCDEFGHIJK":
     else:
         mean, basis = "n/a", ""
     tot_n += len(members)
-    rows2.append(f"| {L} {DOM_NAME[L]} | {len(members)} | {mean} ({basis}) | {fmt(dom['total'])} |")
+    rows2.append(f"| {L} {DOM_NAME[L]} | {len(members)} | {mean} ({basis}) | {fmt(dom['total'])}{'' if dom.get('zaehlt_in_summe', True) else ' †'} |")
 rows2.append(f"| Community | {len(comm_ids)} | — | {fmt(com['total'])} |")
 rows2.append(f"| **Sum (layer 1)** | **{tot_n} + {len(comm_ids)} = {tot_n + len(comm_ids)}** | n/c ({sum(v['sec_j'] is not None for v in indiv.values())} scored) | **{fmt(co2['gesamt']['reduktion_hart'])}** |")
 t2 = ["**Table 2 (current): Domain-level summary** *(same sources; SEC-J = mean of the domain, only if S, E and C are evidenced for every lever; CO₂ = domain total from co2_master)*",
       "", "| Domain | n | Mean SEC-J | CO₂ (Gt/year) |", "|--------|---|------------|---------------|"] + rows2
 
 NOTE = ("*Count: 44 levers (domains A–K) + 5 community integrations = 49, as in `canon/STATUS.md` §3. n/q = not CO₂-quantified in `co2_master.yaml` "
-        "(band-4 levers E22, F24, F25, F26 and four of the five community integrations); they carry no CO₂ value and are not part of the −56.20 Gt/year sum. "
+        "(band-4 levers E22, F24, F25, F26 and four of the five community integrations); they carry no CO₂ value and are not part of the −43.00 Gt/year sum. Domains A and E to H (†, together −13.2 Gt) act through other levers that are already counted; their values are shown but not summed. "
         "I35 and I36 are auto-integrate candidates with their own SEC-J values and are not among the 49. Domain totals already net out overlaps; "
         "lever values therefore do not add up to them. n/c = SEC-J not calculable because S, E or C is not evidenced for this lever, "
         "or for at least one lever of the domain; this is not a negative finding "

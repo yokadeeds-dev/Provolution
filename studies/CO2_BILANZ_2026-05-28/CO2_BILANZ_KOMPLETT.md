@@ -7,6 +7,8 @@
 **Hinweis 2026-12-12:** Datierter Stand v1.5. Die Baseline (55 Gt) ist seither durch 57,7 Gt (UNEP 2024) ersetzt (`canon/decisions/DEC_2026-12-12_baseline_global_emissions.md`), aktuelle Werte stehen in `canon/STATUS.md` und `canon/data/*.yaml`. Die Prozentwerte unten gelten für 55 Gt.
 **Zweck:** ehrliche Gesamtbilanz aller Provolution-Hebel inkl. Effekte 2./3. Ordnung, mit klar dokumentierten Annahmen, Unsicherheiten und Quellen.
 
+> ⚠️ **Update 2026-12-20 (2):** Die indirekten Domänen A, E, F, G und H (−13,2 Gt) werden nicht mehr addiert (`canon/decisions/DEC_2026-12-20_d17_enabler_co2_vorschlag.md`). Aktuell: Schicht 1 −43,00 Gt, netto Szenario B −33,3 Gt. Im Median erreicht kein Szenario mehr Net-Zero beim CO₂ (C: 84,8 %). Diese Werte ersetzen alle folgenden.
+>
 > ⚠️ **Update 2026-12-20:** K01, K02 und K04 sind hergeleitet (`canon/decisions/DEC_2026-12-20_k01_k02_k04_herleitung.md`). Aktuell: Schicht 1 −56,20 Gt, netto Szenario B −41,6 Gt. Diese Werte ersetzen alle folgenden.
 >
 > ⚠️ **Update 2026-12-19:** D19 und K03 sind auf die Flächenrechnung korrigiert (`canon/decisions/DEC_2026-12-19_d19_k03_flaechenrechnung.md`). Aktuell: Schicht 1 −56,56 Gt, netto Szenario B −41,9 Gt. Diese Werte ersetzen auch die im folgenden Hinweis genannten.

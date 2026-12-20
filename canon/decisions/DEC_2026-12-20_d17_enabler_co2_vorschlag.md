@@ -1,9 +1,29 @@
-# Vorschlag: CO₂-Wert D17 Hanf und die indirekten Domänen A, E bis H
+# DEC 2026-12-20: CO₂-Wert D17 Hanf und die indirekten Domänen A, E bis H
 
 **Datum:** 2026-12-20
-**Status:** VORSCHLAG, nicht entschieden. Kein CO₂-Wert ist geändert.
+**Status:** ENTSCHIEDEN, Option A (Yoka, Entscheidungskarte „Hanf berichtigen, A/E–H nicht addieren“, 2026-12-20). Der Teil zu A und E bis H ist umgesetzt und gilt mit dem Merge durch Yoka. Der Hanf-Wert ist **noch nicht geändert**, weil der Volltext nicht lesbar war, siehe Abschnitt 0.
 **Auftrag:** Yoka, Entscheidungskarte „Ja, alle drei (1A 2A 3A)“, 2026-12-20
-**Betrifft:** `canon/data/co2_master.yaml`, `impact_master.yaml`, `canon/STATUS.md`, Monte-Carlo-Skripte
+**Betrifft:** `canon/data/co2_master.yaml` v1.11, `impact_master.yaml` v2.18, `canon/STATUS.md`, Monte-Carlo-Skripte
+
+## 0. Umsetzung
+
+| Kennzahl (Gt pro Jahr) | vorher | **jetzt** |
+|---|---:|---:|
+| direkte Summe, brutto | −56,20 | **−43,00** |
+| Anteil an 57,7 Gt | 97,4 % | **74,5 %** |
+| mit weichen Vermeidungen (−28,5) | −84,70 | **−71,50** |
+| realistisch netto, Szenario B | −41,6 [−51,0 bis −33,4] | **−33,3 [−40,9 bis −26,5]** |
+| Stresstest, halbe Umsetzung | −14,0 | **−9,4** |
+| alle Treibhausgase, brutto | −68,05 | **−54,85** |
+| alle Treibhausgase, netto B | −50,7 [−60,2 bis −42,2] | **−42,3 [−50,2 bis −35,4]** |
+
+- **A, E, F, G, H:** Werte unverändert ausgewiesen. Neues Feld `zaehlt_in_summe: false` in `co2_master.yaml`, dazu `gesamt.indirekt_nicht_addiert: -13.2`. Das Prüfskript rechnet beides nach.
+- **Folge für die Szenarien:** Beim CO₂ erreicht im Median kein Szenario mehr die Netto-Null (C: 84,8 %, vorher 102,7 %). Über alle Treibhausgase erreicht C 102,6 %.
+- **Korrekturnotiz:** `canon/en/CORRIGENDUM_2026-12-20_INDIRECT_DOMAINS.md`.
+
+**D17 Hanf, Stand der Prüfung:** Der Verlag sperrt den automatischen Abruf des Volltexts von Deng et al. 2026, eine freie Kopie wurde nicht gefunden. Gelesen ist nur das Abstract. Dort passen die Zahlen nicht ohne Weiteres zusammen: Von brutto 9 bis 24,75 t auf netto 2,46 t müssten 6,5 bis 22 t Anbau-Emissionen je Hektar abgehen. Vermutlich stammt die 2,46 aus einer einzelnen Studie mit anderer Grundlage. Das klärt nur der Volltext. Fest steht, dass −2,8 Gt zu hoch sind: 56 t je Hektar liegen über dem höchsten Bruttowert in Band 4. Bis zur Klärung bleibt D17 mit −2,8 Gt in der Summe und ist als „in Prüfung“ markiert. Mit −0,12 Gt läge die direkte Summe bei −40,32 Gt (69,9 %).
+
+Die folgenden Abschnitte sind der Vorschlag, wie er zur Entscheidung vorlag.
 
 ## Kurz
 
@@ -47,7 +67,7 @@ Drei Gründe gegen das Addieren:
 2. **Die Überschneidung ist nicht abgezogen.** `overlap_matrix.yaml` bereinigt nur innerhalb von B, C und D. `LIMITATIONS.md` Punkt 16 führt die Korrektur zwischen Domänen als teilweise offen.
 3. **Die Wirkung steckt ein zweites Mal im Monte-Carlo.** Dort gibt es eine Umsetzungsrate (Szenario B: 75 %). Bessere Steuerung, Bildung und Geld sind genau das, was diese Rate hebt.
 
-Für die 16 Einzelwerte fand sich keine Herleitung im Repo. Dass solche Hebel wirken, ist teilweise belegt, etwa CO₂-Preise mit 4 bis 15 % weniger Emissionen ([Döbbeling-Hildebrandt et al. 2024](https://doi.org/10.1038/s41467-024-48512-w)). Das ist aber die Minderung in Kraftwerken und Fabriken, keine zusätzliche.
+Für die 17 Einzelwerte fand sich keine Herleitung im Repo. Dass solche Hebel wirken, ist teilweise belegt, etwa CO₂-Preise mit 4 bis 15 % weniger Emissionen ([Döbbeling-Hildebrandt et al. 2024](https://doi.org/10.1038/s41467-024-48512-w)). Das ist aber die Minderung in Kraftwerken und Fabriken, keine zusätzliche.
 
 **Gegenargument:** Ein Teil könnte zusätzlich sein, zum Beispiel sparsameres Verhalten, das kein anderer Hebel abdeckt. Wie groß er ist, sagt keine gelesene Quelle. Solange das offen ist, gehört er nicht in die Summe.
 

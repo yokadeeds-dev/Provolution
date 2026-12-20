@@ -12,6 +12,8 @@ Volume 4 documents **n canonical Provolution levers** (currently **49 levers acr
 
 **Core Statement:** The n canonical levers form a complete, consistent system for systematic climate transformation. At full implementation, they reduce CO₂ emissions by **-50.7 Gt/year** (92% of global emissions).
 
+> ⚠️ **Historical values.** The −50.7 Gt/year and 92% in this translation date from January 2026. Current: **−43.00 Gt/year** screened direct potential (74.5% of 57.7 Gt CO₂eq), realistic net median −33.3 Gt CO₂/year. The indirect domains A and E to H (−13.2 Gt) are listed but no longer summed. See [`canon/STATUS.md`](../STATUS.md) §2.
+
 **Foundation:** All levers are assessed by the **SEC Principle** (Volume 1). S, E and C count only with evidence. Since 2026-12-20 all three are evidenced for C11 only, so only C11 has a score, and there is no average (`canon/decisions/DEC_2026-12-19_E_methode.md`, `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`).
 
 > **S, E and C values:** All three are expert judgements on a fixed five-step scale, E relative to realistic alternatives. `?` means "not evidenced", not "poor". The "Sufficient", "Efficient" and "Consistent" items in the individual sections, including check marks, are statements of the framework and not evidence in themselves.
