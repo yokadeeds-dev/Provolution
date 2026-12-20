@@ -1,38 +1,40 @@
 # Band 4 – Community Integrations (SSOT)
 
+> **Stand 2026-12-20:** S, E, C und die Plausibilität aller fünf Einträge sind nicht belegt und stehen auf `?` (bis dahin S = E = C = 1,0). `?` heißt „nicht belegt“, nicht „schlecht“. Sachfehler sind berichtigt, jeweils mit „berichtigt“ gekennzeichnet. Quellen: `studies/SC_BELEGE_2026-12-20/3_IJ_Community.md`, Entscheidung: `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`.
+
 ## Integrationen
 
 
 ### C-2026-001 — Photovoltaik-basierte Wasserdesinfektion in ländlichen Regionen
 - Datum: 2026-01-22
-- SEC_total: 1.0 (S=1.0, E=1.0, C=1.0)
-- Plausibility_P: 1.0
+- SEC_total: nicht berechenbar (S=?, E=?, C=?; bis 2026-12-20: 1.0)
+- Plausibility_P: ? (nicht belegt; bis 2026-12-20: 1.0)
 - Evidence_Level: 1
 
 Kurzbeschreibung:
-Installation von solarbetriebenen UV-Desinfektionssystemen für Trinkwasser in Gemeinden ohne Netzanschluss. Kombiniert 500 Watt PV-Module mit UV-C LEDs zur Desinfektion von 2000 Liter pro Tag. Reduziert CO₂-Emissionen um 300 kg pro Jahr durch Ersatz von Holzfeuerung.
+Installation von solarbetriebenen UV-Desinfektionssystemen für Trinkwasser in Gemeinden ohne Netzanschluss. Kombiniert 500 Watt PV-Module mit UV-C LEDs zur Desinfektion von 2000 Liter pro Tag. Die früher genannten 300 kg CO₂-Minderung pro Jahr sind nicht hergeleitet und nicht belegt.
 
 Maßnahme:
 Gemeinden installieren solarbetriebene UV-Desinfektionsanlagen mit 500 W PV-Leistung und 40 W UV-C LEDs für 2000 L/Tag Durchsatz. Betrieb durch geschulte Wasserkomitees, Wartung quartalsweise durch regionale Techniker.
 
 Wirkmechanismus:
 - Solarmodule erzeugen Strom, dadurch werden UV-C LEDs betrieben
-- UV-C Strahlung (254 nm) zerstört Bakterien-DNA, weil sie Thymin-Dimere bildet
-- Pathogene werden inaktiviert, dadurch sinkt die Krankheitsrate um 60%
+- UV-C Strahlung (LED: etwa 265 bis 275 nm; berichtigt, 254 nm ist die Linie der Quecksilber-Niederdrucklampe) zerstört Bakterien-DNA, weil sie Thymin-Dimere bildet
+- Pathogene werden inaktiviert (berichtigt: „Krankheitsrate −60 %“ ist nicht gestützt; ein Feldversuch mit Haushaltsanlagen in Mexiko fand weniger E. coli im Wasser, aber keinen signifikanten Rückgang von Durchfall, Gruber et al. 2013, doi 10.4269/ajtmh.13-0017)
 - Chemische Desinfektion entfällt, was Transportemissionen reduziert
 - Batteriespeicher ermöglicht Betrieb auch nachts, wenn Nachfrage besteht
 
 Ressourcen:
 - CAPEX (Invest): 3000 EUR pro Anlage
-- OPEX (laufend): 150 EUR/Jahr (UV-Lampen-Wechsel, Reinigung)
-- Energie: 500 W PV-Kapazität, 40 W UV-C Verbrauch
+- OPEX (laufend): 150 EUR/Jahr (LED-Modul-Wechsel, Reinigung)
+- Energie: 500 W PV-Kapazität, 40 W elektrische Leistung der UV-C-LEDs (bei im Mittel 2,23 % Wirkungsgrad rund 0,9 W UV-C; ob das für 2000 L/Tag reicht, ist nicht nachgewiesen)
 - Fläche: 5 m² für PV-Module
 - Material: PV-Module, UV-C LEDs, Durchflussreaktoren, 200 Ah Batterie
 - Personal/Komplexität: 1 Techniker pro 10 Anlagen, Schulung 3 Tage
 - Zeit bis Wirkung: 6 Monate (Beschaffung + Installation + Schulung)
 
 Risiken/Nebenwirkungen:
-- Risiko: UV-Lampen-Ausfall reduziert Wirkung auf 0%, Wartung kritisch
+- Risiko: Ausfall der UV-C-LEDs reduziert Wirkung auf 0%, Wartung kritisch
 - Mögliche Nebenwirkung: Keine Restwirkung im Verteilungsnetz, Rekontamination möglich
 - Gegenmaßnahme: Redundante UV-Einheiten, regelmäßige Wasserqualitäts-Tests
 
@@ -40,21 +42,21 @@ Risiken/Nebenwirkungen:
 
 ### C-2026-003 — Dezentrale Regenwasser-Speicherung durch Neubaupflicht und Silo-Nachrüstung
 - Datum: 2026-01-22
-- SEC_total: 1.0 (S=1.0, E=1.0, C=1.0)
-- Plausibility_P: 0.75
+- SEC_total: nicht berechenbar (S=?, E=?, C=?; bis 2026-12-20: 1.0)
+- Plausibility_P: ? (nicht belegt; bis 2026-12-20: 0.75)
 - Evidence_Level: 1
 
 Kurzbeschreibung:
-Verpflichtende Installation von Regenwasser-Zisternen in allen Neubauten (min. 5 m³) kombiniert mit Nachrüstung bestehender landwirtschaftlicher und industrieller Silos (geschätzt 180.000 Silos in Deutschland) durch selbstregulierende Stöpsel-Systeme zur saisonalen Wasserspeicherung. Gesamtspeicherkapazität: 54 Millionen m³ zusätzliches Brauchwasser, was 40% des Trinkwasserverbrauchs für Toiletten, Gartenbewässerung und Waschmaschinen in Haushalten ersetzen kann. Doppelnutzung bestehender Infrastruktur (Silos für Ernte im Sommer, Wasser im Winter/Frühjahr) reduziert Neuinvestitionen und schützt vor Dürre und Hochwasser gleichzeitig.
+Verpflichtende Installation von Regenwasser-Zisternen in allen Neubauten (min. 5 m³) kombiniert mit Nachrüstung bestehender landwirtschaftlicher und industrieller Silos (geschätzt 180.000 Silos in Deutschland) durch selbstregulierende Stöpsel-Systeme zur saisonalen Wasserspeicherung. Gesamtspeicherkapazität: 54 Millionen m³ zusätzliches Brauchwasser. Das sind bei einer Füllung pro Jahr 1,4 % der Wasserabgabe an Haushalte und Kleingewerbe (rund 3,8 Mrd. m³, UBA 2022; berichtigt, vorher 40 %). Das Wasser in Silos liegt auf den Höfen und steht Haushalten nicht zur Verfügung. Doppelnutzung bestehender Infrastruktur (Silos für Ernte und Wasser) kann Neuinvestitionen verringern. Gegen Dürre hilft sie nur begrenzt: In Trockenzeiten ist die Einsparung laut UBA am geringsten.
 
 Maßnahme:
-**Neubauten (ab 2027):** Gesetzliche Verpflichtung für alle Neubauten >100 m² Wohnfläche: Installation von Regenwasser-Zisternen (min. 5 m³ für EFH, 20 m³ für MFH). Wasser wird für Toilettenspülung (35% des Verbrauchs), Waschmaschine (15%) und Gartenbewässerung (10%) genutzt. Förderprogramm: 1.000 EUR Zuschuss pro Zisterne. **Silo-Nachrüstung (2028-2035):** Freiwilliges Programm mit 70% Förderung für Landwirte und Industrie: Nachrüstung von 180.000 Silos (Durchschnitt 300 m³) mit selbstregulierenden Stöpsel-Systemen, die automatisch zwischen Getreide-/Material-Lagerung (Mai-Oktober) und Wasserspeicherung (November-April) wechseln. Hygiene-Standard: Nur Brauchwasser (Landwirtschaft, Industrie-Kühlung, Brandschutz), nicht Trinkwasser.
+**Neubauten (ab 2027):** Gesetzliche Verpflichtung für alle Neubauten >100 m² Wohnfläche: Installation von Regenwasser-Zisternen (min. 5 m³ für EFH, 20 m³ für MFH). Wasser wird für Toilettenspülung (27% des Verbrauchs), Waschmaschine (12%) und Gartenbewässerung (10%) genutzt. Förderprogramm: 1.000 EUR Zuschuss pro Zisterne. **Silo-Nachrüstung (2028-2035):** Freiwilliges Programm mit 70% Förderung für Landwirte und Industrie: Nachrüstung von 180.000 Silos (Durchschnitt 300 m³) mit selbstregulierenden Stöpsel-Systemen, die zwischen Getreide-/Material-Lagerung und Wasserspeicherung wechseln. Kalender berichtigt: Getreide wird von Ende Juni bis August geerntet und danach gelagert, Silos sind deshalb eher im Frühsommer leer als im Winter. Ob eine Wassernutzung im Winter möglich ist, ist offen. Hygiene-Standard: Nur Brauchwasser (Landwirtschaft, Industrie-Kühlung, Brandschutz), nicht Trinkwasser.
 
 Wirkmechanismus:
 - Regenwasser wird von Dachflächen gesammelt und in Zisternen gespeichert, dadurch wird Trinkwasser für Toiletten und Garten unnötig
-- Selbstregulierende Stöpsel-Systeme in Silos öffnen sich automatisch nach Ernte (Oktober), wenn Silos leer sind, dadurch wird Regenwasser im Winter gesammelt ohne Nutzungskonflikt
+- Selbstregulierende Stöpsel-Systeme in Silos öffnen sich, wenn Silos leer sind; nach der Ernte sind sie voll, ein Nutzungskonflikt ist also möglich (berichtigt)
 - Dezentrale Speicherung puffert Starkregen ab, was Kanalisation entlastet und Hochwasser-Risiko reduziert um geschätzt 15% bei Extremereignissen
-- Weniger Trinkwasseraufbereitung senkt Energie- und Chemikalienverbrauch in Wasserwerken um 12 kWh/m³ eingesparten Trinkwassers
+- Weniger Trinkwasseraufbereitung senkt Energie- und Chemikalienverbrauch in Wasserwerken um rund 0,4 kWh/m³ eingesparten Trinkwassers (Schweizer Wert, Eawag 2011; berichtigt, vorher 12 kWh/m³)
 - Dürre-Resilienz steigt durch lokale Wasserreserven, weil Landwirte in Trockenperioden auf gespeichertes Regenwasser zurückgreifen können statt Grundwasser zu pumpen
 - Bestehende Infrastruktur (Silos) wird doppelt genutzt, was massive Neuinvestitionen vermeidet und schnelle Skalierung ermöglicht
 
@@ -62,12 +64,12 @@ Ressourcen:
 - CAPEX (Invest Neubauten): 3.500 EUR pro Zisterne (5 m³, inkl. Filter, Pumpe, Leitungen)
 - CAPEX (Invest Silo-Nachrüstung): 8.000 EUR pro Silo (selbstregulierender Stöpsel, Sensoren, Reinigungssystem, Installation)
 - OPEX (laufend): 120 EUR/Jahr pro Zisterne (Wartung, Filterreinigung), 350 EUR/Jahr pro Silo (Sensorkalibrierung, Reinigung)
-- Energie: 180 Wh/m³ für Pumpen (vs. 12.000 Wh/m³ für Trinkwasseraufbereitung = Netto-Einsparung 11.820 Wh/m³)
+- Energie: 180 Wh/m³ für Pumpen gegen rund 400 Wh/m³ für Trinkwasser (berichtigt, vorher 12.000), rechnerisch höchstens 220 Wh/m³ weniger. Eine britische Untersuchung fand für typische Anlagen rund 40 % mehr CO₂ als bei Leitungswasser (Environment Agency 2010)
 - Fläche: Keine zusätzliche Fläche nötig (Zisternen unterirdisch, Silos bereits vorhanden)
 - Material: Beton-/Kunststoff-Zisternen, Edelstahl-Stöpsel mit Sensorik, Filtermembranen, PE-Rohre
 - Personal/Komplexität: 1 Installateur + 1 Helfer, 2 Tage pro Zisterne, 3 Tage pro Silo-Nachrüstung
 - Zeit bis Wirkung: 1 Jahr (erste Neubauten), 3 Jahre (erste Silo-Nachrüstungen sichtbar)
-- Speichervolumen: 5 m³/Neubau (300.000 Neubauten/Jahr = 1,5 Mio. m³/Jahr zusätzlich), 300 m³/Silo (180.000 Silos = 54 Mio. m³ Gesamtpotenzial)
+- Speichervolumen: 5 m³/Neubau (76.100 neue Wohngebäude im Jahr 2024 = rund 0,4 Mio. m³/Jahr zusätzlich; berichtigt, 300.000 sind eher Wohnungen), 300 m³/Silo (180.000 Silos = 54 Mio. m³ Gesamtpotenzial)
 
 Risiken/Nebenwirkungen:
 - Risiko: Silo-Hygiene bei Wechsel Getreide/Wasser - Kontamination möglich, abhängig von Reinigungsprotokollen (Lösung: Nur Brauchwasser, nicht Trinkwasser)
@@ -79,21 +81,22 @@ Risiken/Nebenwirkungen:
 
 ### C-2026-004 — Dezentrale Regenwasser-Speicherung durch Neubaupflicht und Silo-Nachrüstung mit Schwimmersystemen
 - Datum: 2026-01-22
-- SEC_total: 1.0 (S=1.0, E=1.0, C=1.0)
-- Plausibility_P: 0.75
+- SEC_total: nicht berechenbar (S=?, E=?, C=?; bis 2026-12-20: 1.0)
+- Plausibility_P: ? (nicht belegt; bis 2026-12-20: 0.75)
 - Evidence_Level: 1
+- Doppelung: gleiche Maßnahme und dieselben 54 Mio. m³ wie C-2026-003, nicht addieren
 
 Kurzbeschreibung:
-Verpflichtende Installation von Regenwasser-Zisternen in allen Neubauten (min. 5 m³) kombiniert mit Nachrüstung bestehender landwirtschaftlicher Silos (geschätzt 180.000 Silos in Deutschland) durch einfache mechanische Schwimmer-Stöpsel zur saisonalen Wasserspeicherung. Regenwasser ersetzt 64% des Trinkwassers im Haushalt (Toilette, Waschmaschine, Geschirrspüler, Garten) und ist besser für Pflanzen (kein Chlor, weicher, nährstoffreicher). Gesamtspeicherkapazität: 54 Millionen m³ Brauchwasser, finanziert durch Versicherungsrabatte (Hochwasserschutz-Bonus) und kommunale Nutzungsverträge.
+Verpflichtende Installation von Regenwasser-Zisternen in allen Neubauten (min. 5 m³) kombiniert mit Nachrüstung bestehender landwirtschaftlicher Silos (geschätzt 180.000 Silos in Deutschland) durch einfache mechanische Schwimmer-Stöpsel zur saisonalen Wasserspeicherung. Regenwasser ersetzt 32,5 bis 38 % des Trinkwassers in Einfamilienhäusern und 17 bis 24 % bei dichter Bebauung (UBA-Simulation; berichtigt, vorher 64 %) und ist besser für Pflanzen (kein Chlor, weicher, nährstoffreicher). Gesamtspeicherkapazität: 54 Millionen m³ Brauchwasser (1,4 % der Abgabe an Haushalte und Kleingewerbe), finanziert durch Versicherungsrabatte (Hochwasserschutz-Bonus) und kommunale Nutzungsverträge.
 
 Maßnahme:
-**Neubauten (ab 2027):** Gesetzliche Verpflichtung für alle Neubauten >100 m² Wohnfläche: Installation von Regenwasser-Zisternen (min. 5 m³ für EFH, 20 m³ für MFH). Wasser wird für Toilettenspülung (27%), Waschmaschine (15%), Geschirrspüler (12%) und Gartenbewässerung (10%) genutzt = 64% Ersatzquote. **Finanzierung:** 1.000 EUR Zuschuss pro Zisterne PLUS 15% Versicherungsrabatt bei Hochwasser-Versicherung (durchschnittlich 180 EUR/Jahr Ersparnis). **Silo-Nachrüstung (2028-2035):** Freiwilliges Programm mit 70% Förderung für Landwirte: Nachrüstung von 180.000 Silos (Durchschnitt 300 m³) mit mechanischen Schwimmer-Stöpseln, die automatisch zwischen Getreide-Lagerung (Mai-Oktober) und Wasserspeicherung (November-April) wechseln - komplett wartungsfrei wie WC-Spülkasten. **Kommunale Verträge:** Landwirte erhalten 500 EUR/Jahr Nutzungsentschädigung von Kommune für Wasserspeicher-Kapazität (Hochwasserschutz-Beitrag). Hygiene-Standard: Nur Brauchwasser (nicht Trinkwasser).
+**Neubauten (ab 2027):** Gesetzliche Verpflichtung für alle Neubauten >100 m² Wohnfläche: Installation von Regenwasser-Zisternen (min. 5 m³ für EFH, 20 m³ für MFH). Wasser wird für Toilettenspülung (27%), Waschmaschine (12%) und Gartenbewässerung genutzt (berichtigt; die Summe von 64 % wird in der Simulation des UBA nicht erreicht). **Finanzierung:** 1.000 EUR Zuschuss pro Zisterne PLUS 15% Versicherungsrabatt bei Hochwasser-Versicherung (durchschnittlich 180 EUR/Jahr Ersparnis). **Silo-Nachrüstung (2028-2035):** Freiwilliges Programm mit 70% Förderung für Landwirte: Nachrüstung von 180.000 Silos (Durchschnitt 300 m³) mit mechanischen Schwimmer-Stöpseln für die Wasserphase; eine jährliche Inspektion bleibt nötig (berichtigt, vorher „komplett wartungsfrei“). Kalender berichtigt: Getreide wird von Ende Juni bis August geerntet und danach gelagert, Silos sind deshalb eher im Frühsommer leer als im Winter. Ob eine Wassernutzung im Winter möglich ist, ist offen. **Kommunale Verträge:** Landwirte erhalten 500 EUR/Jahr Nutzungsentschädigung von Kommune für Wasserspeicher-Kapazität (Hochwasserschutz-Beitrag). Hygiene-Standard: Nur Brauchwasser (nicht Trinkwasser).
 
 Wirkmechanismus:
 - Regenwasser wird von Dachflächen gesammelt und in Zisternen gespeichert, dadurch wird Trinkwasser für Toiletten, Waschmaschinen, Geschirrspüler und Garten unnötig
-- Mechanische Schwimmer-Stöpsel in Silos öffnen sich automatisch wenn Füllstand unter 10% sinkt (nach Ernte im Oktober), dadurch wird Regenwasser im Winter gesammelt ohne Elektronik oder Wartung - funktioniert wie WC-Spülkasten seit 100 Jahren bewährt
+- Mechanische Schwimmer regeln den Wasserstand im Silo. Auf den Füllstand von Getreide reagieren sie nicht; das Umschalten zwischen Getreide und Wasser muss von Hand erfolgen (berichtigt)
 - Dezentrale Speicherung puffert Starkregen ab, was Kanalisation entlastet und Hochwasser-Risiko reduziert um geschätzt 15% bei Extremereignissen, weil 54 Mio. m³ Wasser zurückgehalten werden
-- Weniger Trinkwasseraufbereitung senkt Energie- und Chemikalienverbrauch in Wasserwerken um 12 kWh/m³ eingesparten Trinkwassers, weil Chlorierung und Filterung entfallen
+- Weniger Trinkwasseraufbereitung senkt Energie- und Chemikalienverbrauch in Wasserwerken um rund 0,4 kWh/m³ eingesparten Trinkwassers (Schweizer Wert, Eawag 2011; berichtigt, vorher 12 kWh/m³), weil Chlorierung und Filterung entfallen
 - Regenwasser ist besser für Pflanzen als Leitungswasser, weil es weicher ist (kein Kalk), keinen Chlor enthält und natürliche Nährstoffe aus der Atmosphäre mitbringt, dadurch steigt Pflanzenwachstum um 15-20%
 - Versicherungsrabatte machen Installation attraktiv, weil Versicherungen Schadenrisiko durch Hochwasserschutz um 12% senken können und diesen Vorteil weitergeben
 - Bestehende Infrastruktur (Silos) wird doppelt genutzt, was massive Neuinvestitionen vermeidet und schnelle Skalierung ermöglicht
@@ -102,13 +105,13 @@ Ressourcen:
 - CAPEX (Invest Neubauten): 3.500 EUR pro Zisterne (5 m³, inkl. Filter, Pumpe, Leitungen für 4 Nutzungsarten)
 - CAPEX (Invest Silo-Nachrüstung): 2.400 EUR pro Silo (mechanischer Schwimmer-Stöpsel, Grobfilter, Installation - deutlich günstiger als Elektronik!)
 - OPEX (laufend): 120 EUR/Jahr pro Zisterne (Wartung, Filterreinigung), 80 EUR/Jahr pro Silo (jährliche Inspektion, Schwimmer-Check)
-- Energie: 180 Wh/m³ für Pumpen (vs. 12.000 Wh/m³ für Trinkwasseraufbereitung = Netto-Einsparung 11.820 Wh/m³)
+- Energie: 180 Wh/m³ für Pumpen gegen rund 400 Wh/m³ für Trinkwasser (berichtigt, vorher 12.000), rechnerisch höchstens 220 Wh/m³ weniger. Eine britische Untersuchung fand für typische Anlagen rund 40 % mehr CO₂ als bei Leitungswasser (Environment Agency 2010)
 - Fläche: Keine zusätzliche Fläche nötig (Zisternen unterirdisch, Silos bereits vorhanden)
 - Material: Beton-/Kunststoff-Zisternen, Edelstahl-Schwimmer (mechanisch), Grobfilter, PE-Rohre für 4 Entnahmestellen (WC, Waschmaschine, Geschirrspüler, Garten)
 - Personal/Komplexität: 1 Installateur + 1 Helfer, 3 Tage pro Zisterne (wegen 4 Anschlüssen), 1 Tag pro Silo-Nachrüstung (Schwimmer = simpel)
 - Zeit bis Wirkung: 1 Jahr (erste Neubauten), 2 Jahre (erste Silo-Nachrüstungen sichtbar)
-- Speichervolumen: 5 m³/Neubau (300.000 Neubauten/Jahr = 1,5 Mio. m³/Jahr zusätzlich), 300 m³/Silo (180.000 Silos = 54 Mio. m³ Gesamtpotenzial)
-- Finanzierung: Amortisation über Versicherungsrabatt (180 EUR/Jahr) + Wassereinsparung (250 EUR/Jahr bei 64% Ersatzquote) = 430 EUR/Jahr, ROI nach 8 Jahren
+- Speichervolumen: 5 m³/Neubau (76.100 neue Wohngebäude im Jahr 2024 = rund 0,4 Mio. m³/Jahr zusätzlich; berichtigt, 300.000 sind eher Wohnungen), 300 m³/Silo (180.000 Silos = 54 Mio. m³ Gesamtpotenzial)
+- Finanzierung: Mit den Angaben des Eintrags (180 EUR Versicherungsrabatt + 250 EUR Wasser − 120 EUR Betriebskosten = 310 EUR/Jahr) rund 11,3 Jahre Amortisation, mit 1.000 EUR Zuschuss rund 8 (berichtigt, vorher ohne Betriebskosten). Der Rabatt ist nicht belegt. Laut UBA 2026 deckt die Trinkwassereinsparung die Kosten in keinem der neun untersuchten Fälle
 
 Risiken/Nebenwirkungen:
 - Risiko: Silo-Hygiene bei Wechsel Getreide/Wasser - Kontamination möglich, abhängig von Reinigungsprotokollen (Lösung: Nur Brauchwasser, Schwimmer verhindert Restgetreide-Kontakt)
@@ -121,16 +124,15 @@ Risiken/Nebenwirkungen:
 
 ### C-2026-007 — Globale Energie-Effizienz als Querschnittsprinzip in Industrie, Gebäuden und Verkehr
 - Datum: 2026-04-18
-- SEC Community: 1.0 (S=1.0, E=1.0, C=1.0)  · ungewichtet (S+E+C)/3
-- SEC Framework Legacy: 1.0  · gewichtet 0.5·S+0.3·E+0.2·C (Legacy; SEC-J mit J ausstehend)
-- Plausibility_P: 0.75
+- SEC Community: nicht berechenbar (S=?, E=?, C=?; bis 2026-12-20: 1.0)
+- Plausibility_P: ? (nicht belegt; bis 2026-12-20: 0.75)
 - Evidence_Level: 2
 
 Kurzbeschreibung:
-Systematische Steigerung der Energie-Effizienz in allen Sektoren — die nicht-verbrauchte kWh ist die kosteneffizienteste, schnellste und konfliktärmste „erneuerbare" Energie. Maßnahmen reichen von Gebäude-Sanierung (Passivhaus-Standard) über Industrie-Retrofits (Wärmerückgewinnung, effiziente Antriebe) bis hin zu Geräte-Standards (LED, A+++) und Verhaltens-Anreizen. Reduziert Primärenergie-Bedarf um 30–40 % bis 2050 und entlastet damit Erneuerbaren-Ausbau, Speicher und Netz.
+Systematische Steigerung der Energie-Effizienz in allen Sektoren — die nicht verbrauchte kWh kann besonders günstig sein; bei Gebäudesanierung gilt das nicht allgemein (Fowlie et al. 2018: Kosten etwa doppelt so hoch wie die Ersparnis). Maßnahmen reichen von Gebäude-Sanierung (Passivhaus-Standard) über Industrie-Retrofits (Wärmerückgewinnung, effiziente Antriebe) bis hin zu Geräte-Standards (LED, beste Energielabel-Klassen) und Verhaltens-Anreizen. Reduziert Primärenergie-Bedarf um 30–40 % bis 2050 und entlastet damit Erneuerbaren-Ausbau, Speicher und Netz.
 
 Maßnahme:
-Regulatoren setzen Mindest-Effizienz-Standards für Gebäude (Passivhaus-Niveau Neubau, Sanierungspflicht bei Eigentümerwechsel ab Stichtag), Geräte (Energielabel-Pflicht, Verbot ineffizienter Klassen) und Industrie-Anlagen (verpflichtende Energie-Audits ab definierter Größenschwelle). Hersteller bringen effiziente Produkte (A+++, LED, Wärmepumpen) auf den Markt; Energie-Versorger und Bau-Industrie übernehmen Beratung und Umsetzung von Sanierungen / Retrofits. Endverbraucher werden durch Förderprogramme (Zuschüsse, günstige Kredite) und transparente Energielabels in der Geräte-Auswahl unterstützt; Smart Meters + Energie-Management-Systeme machen Verbrauch in Echtzeit sichtbar.
+Regulatoren setzen Mindest-Effizienz-Standards für Gebäude (Passivhaus-Niveau Neubau, Sanierungspflicht bei Eigentümerwechsel ab Stichtag), Geräte (Energielabel-Pflicht, Verbot ineffizienter Klassen) und Industrie-Anlagen (verpflichtende Energie-Audits ab definierter Größenschwelle). Hersteller bringen effiziente Produkte (LED, Wärmepumpen, beste Energielabel-Klassen) auf den Markt; Energie-Versorger und Bau-Industrie übernehmen Beratung und Umsetzung von Sanierungen / Retrofits. Endverbraucher werden durch Förderprogramme (Zuschüsse, günstige Kredite) und transparente Energielabels in der Geräte-Auswahl unterstützt; Smart Meters + Energie-Management-Systeme machen Verbrauch in Echtzeit sichtbar.
 
 Wirkmechanismus:
 - Ineffiziente Prozesse + Altanlagen → hoher Energiebedarf bei gleichem Nutzen → Effizienz-Steigerungen **reduzieren** Primärenergie-Bedarf um ~30–40 %, was den Bedarf an zusätzlichen Kraftwerken **senkt** und damit CO₂-Emissionen vermeidet
@@ -148,7 +150,7 @@ Ressourcen:
 - Zeit bis Wirkung: kurzfristig 2025–2030 (LED, Geräte-Austausch), mittelfristig 2030–2040 (Gebäude-Sanierungen, Industrie-Retrofits), langfristig 2040–2050 (Tief-Renovierung Altbestand)
 
 Risiken/Nebenwirkungen:
-- Risiko: **Rebound-Effekt** — Effizienz-Steigerung senkt Betriebskosten → erhöhter Konsum (größere Wohnfläche, mehr Geräte) → tatsächliche Einsparungen geringer als technisches Potenzial
+- Risiko: **Rebound-Effekt** — Effizienz-Steigerung senkt Betriebskosten → erhöhter Konsum (größere Wohnfläche, mehr Geräte) → tatsächliche Einsparungen geringer als technisches Potenzial; gesamtwirtschaftlich kann der Rebound mehr als die Hälfte der erwarteten Einsparung aufzehren (Brockway et al. 2021, doi 10.1016/j.rser.2021.110781)
   - Gegenmaßnahme: Suffizienz-Kommunikation (siehe E22), absolute Verbrauchs-Caps statt nur relative Effizienz-Vorgaben
 - Risiko: **Embodied Energy** — vorzeitiger Geräte-/Material-Austausch verursacht Produktions-Emissionen, die Lebenszyklus-Bilanz verschlechtern können
   - Gegenmaßnahme: Lebenszyklus-Analysen verpflichtend, optimaler Austauschzeitpunkt regelbasiert definieren
@@ -162,13 +164,13 @@ Risiken/Nebenwirkungen:
 
 ### C-2026-008 — Präzisionsfermentation + Regenerative Hanf-Kaskade (Integriertes Bioökonomie-System)
 - Datum: 2026-04-18 · Aktualisiert: 2026-04-18 (v2 · Eingang-ID: PF-DAIRY-2026-X99-HEMP)
-- SEC Community: 1.0 (S=1.0, E=1.0, C=1.0)  · ungewichtet (S+E+C)/3
-- SEC Framework Legacy: 1.0  · gewichtet 0.5·S+0.3·E+0.2·C (Legacy; SEC-J mit J ausstehend)
-- Plausibility_P: 1.0
+- SEC Community: nicht berechenbar (S=?, E=?, C=?; bis 2026-12-20: 1.0)
+- Plausibility_P: ? (nicht belegt; bis 2026-12-20: 1.0)
 - Evidence_Level: 2
-- PS-Verdict: BESTANDEN (EXZELLENTE SYNERGIE DURCH REGENERATIVE KASKADE · E1–E8 alle ✅ · PS:FULL)
+- PS-Verdict: zurückgestellt, bis S, E und C belegt sind (bis 2026-12-20: BESTANDEN, E1–E8 alle ✅, PS:FULL)
 - Domäne: Klima / Ernährung / Materialien / Governance
 - CO₂-Impact: ~−3,0 Gt CO₂eq/Jahr (PF-Protein −2,0 + Hanf-Kaskade additive −1,0; additive zu B08/D17)
+- Hinweis zum CO₂-Wert: Die −2,0 Gt liegen über den Emissionen des gesamten Milchsektors (rund 1,71 Gt CO₂eq im Jahr 2015, FAO/GDP). Der Wert ist nicht belegt und noch nicht geändert; er wird mit den übrigen CO₂-Werten geprüft (`canon/decisions/DEC_2026-12-20_d17_enabler_co2_vorschlag.md`)
 
 Kurzbeschreibung:
 Zweigliedriges System: (1) Präzisionsfermentation (PF) substituiert tierische Milch- und Spezialproteine durch Bioreaktoren (K. phaffii, S. cerevisiae) mit >95 % Qualitätskonformität. (2) „Great Land Liberation" — die freiwerdenden Weideflächen (bis 100 Mio. ha) werden durch eine 3–5-jährige Nutzhanf-Interphase regeneriert: Phytoremediation nitratbelasteter Böden, CO₂-Sequestrierung (9–22 t/ha/Saison), Bodenstrukturverbesserung und sofortige Einkommensalternative für ehemalige Milchbauern als Faser- und Schill-Zulieferer. Hanf fungiert als „Transitional Crop", der die soziökonomische Brücke zwischen Tierhaltung und neuer Bioökonomie schlägt, und als Rohstoffquelle für biobasierte Werkstoffe (Hempcrete, Biokunststoffe, Verbundmaterialien).
@@ -178,11 +180,11 @@ Maßnahme:
 (Hanf-Ebene) Transformationsfonds finanziert Dekortikationsanlagen (Fasertrennung) direkt in regionalen Hubs; Landwirte wechseln von Rohmilch-Lieferanten zu standardisierten Faser- und Schill-Baustein-Produzenten; KPIs: Regenerations-Ratio (Anteil freigewordener Weideflächen mit Hanf/Rewilding ≥24 Monate), Substitution-Credit (t fossiles CO₂ vermieden via Hempcrete-Standard), Bioliteracy-Index (Qualifizierungen Bioreaktor-Management + Hanf-Verarbeitungslinie).
 
 Wirkmechanismus:
-- PF eliminiert metabolischen Overhead der Tierhaltung: statt 6–10 kg Futter pro kg tierisches Protein produzieren Bioreaktoren 10–50 g Protein/L/Lauf — Faktor 50–100× effizienter, dadurch sinken Energie- und Flächenbedarf um 70–90 %
+- PF eliminiert metabolischen Overhead der Tierhaltung: statt 6–10 kg Futter pro kg tierisches Protein produzieren Bioreaktoren 10–50 g Protein/L/Lauf (berichtigt: „Faktor 50–100“ verglich Futter je kg Protein mit Gramm je Liter Tank). Bei rund 4,4 kg Zucker je kg Protein (Fletcher et al. 2024) ist der Rohstoffbedarf rechnerisch um Faktor 1,4 bis 2,3 kleiner; für ein Getränk aus Präzisionsfermentation sind 60 bis 68 % weniger Landnutzung, aber 402 bis 878 % mehr Wasserverbrauch als bei Kuhmilch berichtet (Quandt et al. 2026)
 - Hefe-Expression (K. phaffii) liefert strukturidentische Milchproteine inkl. αs1-Casein-Phosphorylierung, dadurch sind Schmelz-, Gel- und Emulgiereigenschaften funktional gleichwertig — Protein-Ausbeute-Ziel: >40 g/L
-- Hanf-Interphase auf „Liberated Lands": 100–120 Tage bis Ernte, Sequestrierung 9–22 t CO₂/ha/Saison (E11-Benchmark); Pfahlwurzeln bis 3 m Tiefe verbessern Bodenaggregation und Wasserretention, weil verdichtete Gülle-Böden aufgebrochen werden
+- Hanf-Interphase auf „Liberated Lands": 100–120 Tage bis Ernte, Sequestrierung 9–22 t CO₂/ha/Saison (E11-Benchmark); Pfahlwurzeln können verdichtete Böden auflockern. Der Umbruch von Grünland zu Acker kostet im gemäßigten Klima aber rund 36 % des Bodenkohlenstoffs (Poeplau et al. 2011); auf früheren Weiden ist das gegenzurechnen (berichtigt). 9–22 t sind Bruttoaufnahme, dauerhaft gespeichert ist nur der Anteil in langlebigen Produkten
 - Phytoremediation: Hanf zieht Nitrate aus Gülle-belasteten Böden (→ N₂O-Reduktion) und bindet Schwermetalle (Cd, Pb), dadurch werden „Rote Gebiete" in 3–5 Jahren sanierungsfähig
-- Hanffaser-Wertschöpfung ersetzt fossile Prozesse: Hempcrete (−130 kg CO₂/m³ vs. Beton), Hanf-Cellulose-Biokunststoff (−70 % CO₂ vs. PET), Bio-Kollagen+Hanffaser-Verbund als tierfreies Leder — additive Einsparung ~1,0 Gt CO₂eq/Jahr über B08/D17 hinaus
+- Hanffaser-Wertschöpfung ersetzt fossile Prozesse: Hempcrete (netto rund −110 kg CO₂/m³, Wert aus J01; berichtigt, vorher −130), Hanf-Cellulose-Biokunststoff (−70 % CO₂ vs. PET), Bio-Kollagen+Hanffaser-Verbund als tierfreies Leder — additive Einsparung ~1,0 Gt CO₂eq/Jahr über B08/D17 hinaus
 
 Ressourcen:
 - CAPEX (Micro-PF-Hub 10–200 L): €50.000–200.000 pro Hub (Integration bestehende Molkerei)

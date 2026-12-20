@@ -14,7 +14,10 @@ Datum: 2026-10-14 · Protokoll: PROTOCOL.md · Entscheidung: canon/decisions/DEC
    Wirkung, Ressourcen, Skalierung, Fallbeispiele, Synergien. Entfernt werden alle Autoren-
    Bewertungen: SEC-J-Score-Zeilen, Abschnitt „SEC-NACHWEIS“, Abschnitt „AGENTIC POTENZIAL“,
    Verweise auf Kanon/Archiv. Ein Leak-Check bricht ab, falls Score-Spuren übrig bleiben.
-3. Ausgaben: cases.csv (Auswahl, OHNE Autoren-Scores), author_scores.csv (getrennt, erst bei der
+3. Vier schwache Vergleichsfälle (Entscheidung 2026-12-20, DEC_2026-12-20_unabhaengiger_test_optionen) aus
+   vergleichsfaelle/V01–V04.md (Quellen: vergleichsfaelle/QUELLEN.md). Sie laufen unter denselben neutralen
+   Codes F01–F16 mit; nur cases.csv kennt ihre Rolle (nicht an die Bewerter:innen geben).
+4. Ausgaben: cases.csv (Auswahl, OHNE Autoren-Scores), author_scores.csv (getrennt, erst bei der
    Auswertung öffnen), case_packets/*.md, score_sheet_template.csv.
 """
 
@@ -55,8 +58,8 @@ for key, v in secj.items():
     if lid not in sections or "STUB" in sections[lid][0]:
         continue
     pool.append({"id": lid, "key": key, "title": sections[lid][0], "domain": lid[0],
-                 "s": v["s"], "c": v["c"], "j": v["j"],
-                 # Autoren-Werte = Stand v2.14 (PROTOCOL.md, Hinweis 2026-12-19)
+                 # Frühere Autoren-Werte (Stand v2.14), nur zum Vergleich mitberichtet (PROTOCOL.md §6)
+                 "s": v["s_bis_v2_16"], "c": v["c_bis_v2_16"], "j": v["j"],
                  "e": v["e_bis_v2_14"], "sec_j": v["sec_j_bis_v2_14"]})
 
 rng = random.Random(SEED)
@@ -72,6 +75,12 @@ rng.shuffle(rest)
 training = rest[:N_TRAIN]
 assert len(selected) == sum(QUOTA.values()), f"{len(selected)} Testfälle statt {sum(QUOTA.values())}"
 
+VERGLEICH = os.path.join(HERE, "vergleichsfaelle")
+for name in ("V01", "V02", "V03", "V04"):
+    titel, body = open(os.path.join(VERGLEICH, f"{name}.md"), encoding="utf-8").read().split("\n", 1)
+    sections[name] = (titel.removeprefix("TITEL: "), body)
+    selected.append({"id": name, "key": name, "title": sections[name][0], "domain": "V"})
+
 # Reihenfolge für die Rater zufällig (seed), Fall-Codes ohne Hebel-ID → zusätzliche Verblindung
 rng.shuffle(selected)
 for i, r in enumerate(training, 1):
@@ -83,6 +92,21 @@ DROP_SECTIONS = ("NACHWEIS", "AGENTIC", "OFFENE PUNKTE")  # NACHWEIS deckt SEC- 
 DROP_LINE = re.compile(r"SEC-J|SEC-Score|SEC:|\bSEC\b|Score|✅|⚠️|\bJ\s*=\s*0|\bW_min\b|\*\*CANON:\*\*|\*\*Archiv:\*\*|"
                        r"Band:\*\*|PS-U|PF-|Probatio", re.I)
 LEAK = re.compile(r"SEC-|NACHWEIS|AGENTIC|\bS:\s*0[.,]\d|\bJ:\s*0[.,]\d|Score|✅|PS-U|Probatio|\bPR #", re.I)
+
+HEBEL_REF = re.compile(r"\b[A-K]\d\d[ab]?\b(?: \(([^()]*)\))?")
+KLARNAME = {"D17a": "Mehrfachernte", "D17b": "Hanf auf Bahnflächen", "E11": "Hanf-Anwendungen", "I34": "Kreislauf-Transporter",
+            "I35": "Aktive Geschwindigkeitsregelung", "J02": "Hybrid-Hochbau", "B11": "Industrielle Transformation",
+            "B12": "Nachhaltige Biomasse"}
+
+
+def _klarname(m):
+    """„C11 (Erneuerbare)“ → „Erneuerbare“; allein stehendes Kürzel → Titel des Hebels."""
+    lid = re.match(r"[A-K]\d\d[ab]?", m.group(0)).group(0)
+    titel = KLARNAME.get(lid) or (sections[lid[:3]][0].title() if lid[:3] in sections else "")
+    zusatz = HEBEL_REF.sub(lambda k: "", m.group(1) or "").replace("  ", " ")  # Kürzel im Klammerzusatz
+    if zusatz.startswith("und "):
+        return f"{titel} ({zusatz})"
+    return zusatz or titel
 
 
 def blind_text(body):
@@ -97,6 +121,7 @@ def blind_text(body):
         if skip or DROP_LINE.search(line):
             continue
         out.append(line)
+    out = [HEBEL_REF.sub(_klarname, z) for z in out]  # Hebel-Kürzel verrieten die Kanon-Fälle
     text = re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip()
     text = re.sub(r"(\n-{3,})+\s*$", "", text).strip()  # abschließende Trennlinien
     return text
@@ -109,21 +134,22 @@ for r in training + selected:
     if LEAK.search(txt):
         raise SystemExit(f"Leak in Fallmappe {r['code']} ({r['id']}): {LEAK.search(txt).group(0)}")
     hdr = (f"# Fall {r['code']}{' (Training)' if r['code'].startswith('T') else ''}: {title.title()}\n\n"
-           "> Verblindete Fallbeschreibung aus Provolution Band 4 v4.2. Alle Bewertungen der Autoren "
-           "(Scores, Begründungen, Nachweise) sind entfernt. Bitte nur mit RUBRIC.md bewerten.\n\n")
-    with open(os.path.join(HERE, "case_packets", f"{r['code']}.md"), "w", encoding="utf-8") as f:
+           "> Verblindete Fallbeschreibung einer Klimamaßnahme, ohne Bewertungen. "
+           "Bitte nur mit RUBRIC.md bewerten.\n\n")
+    with open(os.path.join(HERE, "case_packets", f"{r['code']}.md"), "w", encoding="utf-8", newline="\n") as f:
         f.write(hdr + txt + "\n")
 
 with open(os.path.join(HERE, "cases.csv"), "w", encoding="utf-8", newline="") as f:
     w = csv.writer(f)
     w.writerow(["code", "rolle", "domain", "titel"])
     for r in training + selected:
-        w.writerow([r["code"], "training" if r["code"].startswith("T") else "test", r["domain"], r["title"].title()])
+        w.writerow([r["code"], "training" if r["code"].startswith("T") else "vergleich" if r["domain"] == "V" else "test", r["domain"], r["title"].title()])
 
+kanon = [r for r in selected if r["domain"] != "V"]
 with open(os.path.join(HERE, "author_scores.csv"), "w", encoding="utf-8", newline="") as f:
     w = csv.writer(f)
     w.writerow(["code", "hebel", "s", "e", "c", "j", "sec_j"])
-    for r in selected:
+    for r in kanon:
         w.writerow([r["code"], r["key"], r["s"], r["e"], r["c"], r["j"], r["sec_j"]])
 
 with open(os.path.join(HERE, "score_sheet_template.csv"), "w", encoding="utf-8", newline="") as f:
@@ -132,10 +158,10 @@ with open(os.path.join(HERE, "score_sheet_template.csv"), "w", encoding="utf-8",
     for r in training + selected:
         w.writerow(["R?", "1", r["code"], "", "", "", "", "", "", ""])
 
-print(f"Pool: {len(pool)} Hebel mit Vollabschnitt · Test: {len(selected)} · Training: {len(training)}")
+print(f"Pool: {len(pool)} Hebel mit Vollabschnitt · Test: {len(kanon)} + {len(selected) - len(kanon)} Vergleichsfälle · Training: {len(training)}")
 print("Pflichtfall (niedrigstes J):", lowest_j["id"], lowest_j["j"])
 print("Testfälle:", ", ".join(f"{r['code']}={r['id']}" for r in sorted(selected, key=lambda r: r["code"])))
 print("Training:", ", ".join(f"{r['code']}={r['id']}" for r in training))
-js = [r["j"] for r in selected]
-print(f"Spannweite Autoren-SEC-J im Test-Set: {min(r['sec_j'] for r in selected)} – {max(r['sec_j'] for r in selected)}; "
+js = [r["j"] for r in kanon]
+print(f"Spannweite Autoren-SEC-J im Test-Set: {min(r['sec_j'] for r in kanon)} – {max(r['sec_j'] for r in kanon)}; "
       f"J: {min(js)} – {max(js)}")

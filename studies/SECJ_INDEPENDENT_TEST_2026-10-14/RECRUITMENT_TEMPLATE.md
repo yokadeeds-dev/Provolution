@@ -6,7 +6,7 @@ Vorlage zum Anpassen und Versenden durch den Autor. Platzhalter stehen in `[ecki
 
 ## Deutsch
 
-**Betreff:** Anfrage: unabhängige Bewertung von 12 Klimamaßnahmen (ca. 3 Stunden)
+**Betreff:** Anfrage: unabhängige Bewertung von 16 Klimamaßnahmen (ca. 4 Stunden)
 
 Guten Tag [Name],
 
@@ -14,7 +14,7 @@ ich entwickle ein offenes Bewertungsverfahren für Klimamaßnahmen (vier Kriteri
 
 **Was ich Sie bitten würde:**
 - eine kurze Einführung (ca. 30 Minuten, online, [Termin]),
-- 12 kurze Fallbeschreibungen mit einer vorgegebenen Skala bewerten (ca. 2–3 Stunden, frei einteilbar, bis [Datum]),
+- 16 kurze Fallbeschreibungen mit einer vorgegebenen Skala bewerten (ca. 3–4 Stunden, frei einteilbar, bis [Datum]),
 - 6 davon nach zwei Wochen noch einmal bewerten (ca. 1 Stunde).
 
 **Wichtig:** Ihre Einschätzung ist unabhängig. Sie sehen meine Bewertungen nicht, und eine Abweichung ist ein ebenso wertvolles Ergebnis wie eine Übereinstimmung. Ich veröffentliche die Ergebnisse unabhängig davon, wie sie ausfallen. Ihr Name erscheint nur, wenn Sie das ausdrücklich wünschen; sonst nur ein Pseudonym (z. B. „R03“).
@@ -30,7 +30,7 @@ Mit freundlichen Grüßen
 
 ## English
 
-**Subject:** Request: independent rating of 12 climate measures (approx. 3 hours)
+**Subject:** Request: independent rating of 16 climate measures (approx. 4 hours)
 
 Dear [Name],
 
@@ -38,7 +38,7 @@ I am developing an open assessment framework for climate measures (four criteria
 
 **What I would ask of you:**
 - a short introduction (approx. 30 minutes, online, [date]),
-- rating 12 short case descriptions on a given scale (approx. 2–3 hours, at your own pace, by [date]),
+- rating 16 short case descriptions on a given scale (approx. 3–4 hours, at your own pace, by [date]),
 - re-rating 6 of them two weeks later (approx. 1 hour).
 
 **Important:** your judgement is independent. You will not see my scores, and disagreement is as valuable a result as agreement. I will publish the results regardless of the outcome. Your name will only appear if you explicitly wish so; otherwise only a pseudonym (e.g. "R03").

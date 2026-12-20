@@ -12,9 +12,11 @@ Volume 4 documents **n canonical Provolution levers** (currently **49 levers acr
 
 **Core Statement:** The n canonical levers form a complete, consistent system for systematic climate transformation. At full implementation, they reduce CO₂ emissions by **-50.7 Gt/year** (92% of global emissions).
 
-**Foundation:** All levers are assessed by the **SEC Principle** (Volume 1). Since 2026-12-19 only C11 and D16 in this volume have an evidenced E value (plus K01, K02 and K04 in the German Volume 4). No score can be calculated for the others, and no average (`canon/decisions/DEC_2026-12-19_E_methode.md`).
+> ⚠️ **Historical values.** The −50.7 Gt/year and 92% in this translation date from January 2026. Current: **−40.32 Gt/year** screened direct potential (69.9% of 57.7 Gt CO₂eq), realistic net median −31.6 Gt CO₂/year. The indirect domains A and E to H (−13.2 Gt) are listed but no longer summed; D17 hemp is provisionally −0.12 Gt. See [`canon/STATUS.md`](../STATUS.md) §2.
 
-> **E values and efficiency statements:** E is an expert judgement on a fixed scale relative to realistic alternatives. `?` means "not evidenced", not "inefficient". The "Efficient" items in the individual sections are statements of the framework and not evidence in themselves.
+**Foundation:** All levers are assessed by the **SEC Principle** (Volume 1). S, E and C count only with evidence. Since 2026-12-20 all three are evidenced for C11 only, so only C11 has a score, and there is no average (`canon/decisions/DEC_2026-12-19_E_methode.md`, `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`).
+
+> **S, E and C values:** All three are expert judgements on a fixed five-step scale, E relative to realistic alternatives. `?` means "not evidenced", not "poor". The "Sufficient", "Efficient" and "Consistent" items in the individual sections, including check marks, are statements of the framework and not evidence in themselves.
 
 ---
 
@@ -76,7 +78,7 @@ Each lever follows a **7-section template:**
 
 ### A01: SEC PRIORITIZATION
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 1, 5
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 1, 5
 
 #### 1. DEFINITION
 Objective evaluation system for climate protection measures based on SEC criteria. Enables quantitative prioritization under resource constraints.
@@ -89,7 +91,7 @@ Objective evaluation system for climate protection measures based on SEC criteri
 - **Sufficient:** Objectivity +55% (40%→95%), W_min 50% ✅
 - **Efficient:** 25× more efficient than manual discussion (1h vs. 10h per measure) ✅
 - **Consistent:** Based on SEC Framework, mathematically consistent ✅
-- **SEC Score: not calculable** (S:0.95, E:?, C:0.95)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Objectivity +55%, decision time -96% (10h→0.4h), consensus +70%
@@ -121,7 +123,7 @@ Data extraction & preprocessing (α₁=0.90): Automatic parsing of project docum
 S: Effectiveness amplification +12% through systematic completeness checks; AI detects overlooked co-benefits. E: Time savings τ_manual=60min → τ_agentic=5min (factor β=12), cost reduction ΔC=-92%. C: Error reduction ε_human=8% → ε_agentic=1.2% (factor 6.7), automatic updates on lever changes.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-19: 0.95 → 1.00)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-19: 0.95 → 1.00)
 
 **Critical Constraints:**
 Human-in-the-loop for decisions >€500k and ethical trade-offs. Automatic warning for social conflicts. All AI decisions logged, 48h review period.
@@ -135,7 +137,7 @@ Human-in-the-loop for decisions >€500k and ethical trade-offs. Automatic warni
 
 ### A02: DECISION MAP
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 2
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 2
 
 #### 1. DEFINITION
 Visual tool for mapping complex decision situations with nodes, branches, probabilities, and consequences. Makes decision logic transparent.
@@ -148,7 +150,7 @@ Visual tool for mapping complex decision situations with nodes, branches, probab
 - **Sufficient:** Transparency +45% (40%→85%), W_min 30% ✅
 - **Efficient:** €50k development vs. €200k manual workshops, 10× more efficient ✅
 - **Consistent:** Based on SEC Framework, no contradictions ✅
-- **SEC Score: not calculable** (S:0.90, E:?, C:1.00)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Decision transparency +45%, consensus finding -30% time
@@ -180,7 +182,7 @@ Automatic decision tree generation (α₁=0.87): ML extraction of decision nodes
 S: Transparency from 85% to 91% through automatic visualization of all decision paths (+6.5%). E: Decision time from 4 months to 1.4 months (340% throughput). C: Consistency checks across all stakeholders automated, error rate -75%.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-19: 0.92 → 0.98)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-19: 0.92 → 0.98)
 
 **Critical Constraints:**
 Human-in-the-loop for strategic decisions. Stakeholder consultation mandatory for political trade-offs. All AI visualizations reviewed by humans.
@@ -194,7 +196,7 @@ Human-in-the-loop for strategic decisions. Stakeholder consultation mandatory fo
 
 ### A03: RISK ASSESSMENT
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 5
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 5
 
 #### 1. DEFINITION
 Systematic framework for identifying, quantifying, and prioritizing risks in climate protection measures. Uses Monte Carlo simulation and sensitivity analysis.
@@ -207,7 +209,7 @@ Systematic framework for identifying, quantifying, and prioritizing risks in cli
 - **Sufficient:** Risk transparency +60% (30%→90%), failures -40%, W_min 50% ✅
 - **Efficient:** €80k tool vs. €300k external consultants, 4× more efficient ✅
 - **Consistent:** Integrated with A01 (Consistent evaluation), A02 (risks visualized) ✅
-- **SEC Score: not calculable** (S:0.85, E:?, C:0.90)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Failures -40% (25%→15%), risk transparency +60%
@@ -239,7 +241,7 @@ Monte Carlo simulation (α₁=0.90): Automated risk quantification with 10,000+ 
 S: Risk transparency from 90% to 97% through complete scenario coverage (+7.9%). E: Analysis time from 4 weeks to 3 days (93% time savings). C: Automatic integration of all n canonical levers, cross-risk correlations detected.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-19: 0.88 → 0.96)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-19: 0.88 → 0.96)
 
 **Critical Constraints:**
 Human review for risks >€10M impact. Catastrophe scenarios human-validated. Insurance assessments reviewed by experts.
@@ -253,7 +255,7 @@ Human review for risks >€10M impact. Catastrophe scenarios human-validated. In
 
 ### A04: SCENARIO COMPARISON
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 2
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 2
 
 #### 1. DEFINITION
 Tool for quantitative comparison of alternative future scenarios. Shows trade-offs, uncertainties, and path dependencies for climate strategies.
@@ -266,7 +268,7 @@ Tool for quantitative comparison of alternative future scenarios. Shows trade-of
 - **Sufficient:** Scenario robustness +50% (40%→90%), surprises -35%, W_min 60% ✅
 - **Efficient:** €40k tool vs. €150k consulting, 4× more efficient ✅
 - **Consistent:** Based on Probatio bifurcation theory, compatible with A02 ✅
-- **SEC Score: not calculable** (S:0.83, E:?, C:0.85)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Strategy robustness +50%, adaptability +40%
@@ -298,7 +300,7 @@ Scenario generation (α₁=0.83): ML algorithms for alternative future paths bas
 S: Scenario robustness from 90% to 97% through systematic testing of all assumptions (+8.0%). E: Comparison time from 6 weeks to 4 days (91% time savings). C: Consistency across all scenarios through uniform framework basis.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-19: 0.85 → 0.94)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-19: 0.85 → 0.94)
 
 **Critical Constraints:**
 Strategic scenario selection decided by humans. Political sensitivities taken into account. Black-swan events human-defined.
@@ -312,7 +314,7 @@ Strategic scenario selection decided by humans. Political sensitivities taken in
 
 ### A05: PILOT PROJECT FRAMEWORK
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 4
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 4
 
 #### 1. DEFINITION
 Structured framework for planning, executing, and evaluating pilot projects. Defines success criteria, abort conditions, scaling paths.
@@ -325,7 +327,7 @@ Structured framework for planning, executing, and evaluating pilot projects. Def
 - **Sufficient:** Pilot success rate +55% (40%→95%), learning rate +80%, W_min 70% ✅
 - **Efficient:** €30k framework vs. €200k trial-and-error, 7× more efficient ✅
 - **Consistent:** Based on SEC principles, compatible with A06 ✅
-- **SEC Score: not calculable** (S:0.90, E:?, C:0.90)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Pilot success rate +55%, time-to-scale -40% (5→3 years)
@@ -357,7 +359,7 @@ Pilot design optimization (α₁=0.80): ML recommendations for optimal pilot par
 S: Pilot success rate to 95% through data-driven design optimization (+8.2%). E: Setup time from 3 months to 3 weeks (77% time savings). C: Standardized evaluation across all pilots, comparable.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-19: 0.91 → 0.99)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-19: 0.91 → 0.99)
 
 **Critical Constraints:**
 Abort decisions made by humans. Ethical pilot criteria human-defined. Stakeholder communication remains human.
@@ -371,7 +373,7 @@ Abort decisions made by humans. Ethical pilot criteria human-defined. Stakeholde
 
 ### A06: SCALING PROTOCOL
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 4
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 4
 
 #### 1. DEFINITION
 Standardized protocol for systematically scaling successful pilot projects from local through regional to global. Defines phase gates, metrics, abort conditions.
@@ -384,7 +386,7 @@ Standardized protocol for systematically scaling successful pilot projects from 
 - **Sufficient:** Scaling success rate +65% (30%→95%), time-to-global -50%, W_min 60% ✅
 - **Efficient:** €50k protocol vs. €500k trial-and-error, 10× more efficient ✅
 - **Consistent:** Compatible with A05, all levers use 3-phase model ✅
-- **SEC Score: not calculable** (S:0.88, E:?, C:0.88)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Scaling success rate +65%, time-to-global -50% (10→5 years)
@@ -416,7 +418,7 @@ Scaling readiness assessment (α₁=0.82): ML evaluation of whether pilot is rea
 S: Scaling success rate to 95% through precise readiness evaluation (+8.4%). E: Planning time from 2 months to 2 weeks (75% time savings). C: Consistent scaling protocols across all levers.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-19: 0.89 → 0.97)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-19: 0.89 → 0.97)
 
 **Critical Constraints:**
 Go/no-go decisions made by humans. Risk acceptance human-defined. Stakeholder buy-in validated by humans.
@@ -439,7 +441,7 @@ Go/no-go decisions made by humans. Risk acceptance human-defined. Stakeholder bu
 
 ### B07: CIRCULAR ECONOMY
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 4 | **CO₂:** -23 Gt/year
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 4 | **CO₂:** -23 Gt/year
 
 #### 1. DEFINITION
 Systemic approach to transforming linear production systems (take-make-waste) into circular loops. Materials remain in use through re-use, repair, refurbish, recycle.
@@ -452,7 +454,7 @@ Systemic approach to transforming linear production systems (take-make-waste) in
 - **Sufficient:** Resource waste -70% (90%→20%), CO₂ -45%, W_min 50% ✅
 - **Efficient:** ROI 3–5 years, material costs -40%, energy -30%, highly efficient ✅
 - **Consistent:** Compatible with B08 (biopolymers), B09 (material flow), B10 (waste-resource) ✅
-- **SEC Score: not calculable** (S:0.95, E:?, C:0.92)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Resource waste -70%, CO₂ emissions -45% (23 Gt/year)
@@ -484,7 +486,7 @@ Material flow tracking (α₁=0.87): IoT- and digital-twin-based tracking of mat
 S: Resource efficiency from 93% to 98% through complete material transparency (+5.4%). E: Reverse logistics costs -35% through intelligent route planning. C: Uniform circularity assessment across product categories and industries.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-19: 0.93 → 0.98)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-19: 0.93 → 0.98)
 
 **Critical Constraints:**
 Material declaration and circularity claims human-audited. Human decision on downcycling vs. recycling. Product liability for refurbished goods clearly regulated.
@@ -498,7 +500,7 @@ Material declaration and circularity claims human-audited. Human decision on dow
 
 ### B08: BIOPOLYMERS (HEMP)
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 4 | **CO₂:** -1.5 Gt/year
+**SEC Score:** not calculable (S and E not evidenced) | **Volume:** 4 | **CO₂:** -1.5 Gt/year
 
 #### 1. DEFINITION
 Replacement of petrochemical polymers with bio-based alternatives from renewable raw materials. Focus on hemp due to high CO₂ sequestration, rapid growth, multi-use potential.
@@ -509,9 +511,9 @@ Replacement of petrochemical polymers with bio-based alternatives from renewable
 
 #### 2. SEC PROOF
 - **Sufficient:** CO₂ reduction 1.5 Gt/year (50% substitution), plastic waste -60%, W_min 1 Gt ✅
-- **Efficient:** Hemp sequesters 3.7 t CO₂/ha, cost-neutral at scale ✅
+- **Efficient:** Hemp sequesters about 2.46 t CO₂/ha net (provisional, see D17), cost-neutral at scale ✅
 - **Consistent:** Compatible with B07 (circular), D17 (hemp cultivation) ✅
-- **SEC Score: not calculable** (S:0.92, E:?, C:0.92)
+- **SEC Score: not calculable** (S:?, E:?, C:0.50)
 
 #### 3. IMPACT
 - **Primary:** CO₂ reduction 1.5 Gt/year, plastic waste -60%
@@ -543,7 +545,7 @@ Polymer design optimization (α₁=0.83): ML development of bio-based formulatio
 S: Material performance from 90% to 95% through optimized polymer formulation (+5.6%). E: Development time -40%, production costs -25% through ML-guided design of experiments. C: Standardized bio-quality across batches, cultivation regions, and end users.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-19: 0.90 → 0.95)
+SEC Score not calculable because S and E are not evidenced (until 2026-12-19: 0.90 → 0.95)
 
 **Critical Constraints:**
 Food-contact and medical product approvals reviewed by humans. Biodegradability certification (DIN EN 13432) by accredited laboratories. THC verification for hemp raw material documented.
@@ -557,7 +559,7 @@ Food-contact and medical product approvals reviewed by humans. Biodegradability 
 
 ### B09: MATERIAL FLOW CONTROL
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 5
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 5
 
 #### 1. DEFINITION
 Digital-twin-based system for real-time control of material flows. Optimizes resource use, minimizes waste, increases transparency.
@@ -570,7 +572,7 @@ Digital-twin-based system for real-time control of material flows. Optimizes res
 - **Sufficient:** Material waste -25% (30%→5%), transparency +70%, W_min 20% ✅
 - **Efficient:** €200k vs. €2M waste/year, ROI 1.2 months (!), extremely efficient ✅
 - **Consistent:** Compatible with B07 (circular), B10 (waste tracking), G27 (monitoring) ✅
-- **SEC Score: not calculable** (S:0.85, E:?, C:0.82)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Material waste -25%, storage costs -40%, lead time -30%
@@ -602,7 +604,7 @@ Digital twin synchronization (α₁=0.90): IoT sensor data flowing in real time 
 S: Material efficiency from 87% to 94% through precise flow control (+8.0%). E: Storage costs -40%, shortages -80%, lead time -30%. C: Uniform control standards across production facilities and supply chain tiers.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-19: 0.87 → 0.94)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-19: 0.87 → 0.94)
 
 **Critical Constraints:**
 Human approval for supplier changes >€100k. Data protection for supply chain data (competitively sensitive). Cybersecurity for digital twin with sensor chain.
@@ -616,7 +618,7 @@ Human approval for supplier changes >€100k. Data protection for supply chain d
 
 ### B10: WASTE-TO-RESOURCE
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 4 | **CO₂:** -2 Gt CO₂eq/year
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 4 | **CO₂:** -2 Gt CO₂eq/year
 
 #### 1. DEFINITION
 Systematic transformation of waste streams into valuable resources through sorting, processing, and upcycling. "Waste = Food" principle.
@@ -629,7 +631,7 @@ Systematic transformation of waste streams into valuable resources through sorti
 - **Sufficient:** Waste -80% (50→10 Gt/year), recovery +€400B/year, W_min 60% ✅
 - **Efficient:** ROI 3 years, material sales +€400B/year, profitable ✅
 - **Consistent:** Compatible with B07 (circular), B08 (bio), B09 (tracking) ✅
-- **SEC Score: not calculable** (S:0.93, E:?, C:0.90)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Waste -80%, resource recovery €400B/year
@@ -661,7 +663,7 @@ AI sorting robotics (α₁=0.91): Computer-vision-guided separation of plastic, 
 S: Recovery rate from 91% to 96% through precise sorting (+5.5%). E: Sorting costs -50%, material revenues +25% through higher purity. C: Uniform quality standards across recycling plants and secondary raw material specifications.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-19: 0.91 → 0.96)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-19: 0.91 → 0.96)
 
 **Critical Constraints:**
 Hazardous material detection (batteries, chemicals) with human confirmation. Pollutant limits for secondary raw materials legally prescribed. Worker protection in residual manual sorting.
@@ -684,7 +686,7 @@ Hazardous material detection (batteries, chemicals) with human confirmation. Pol
 
 ### C11: RENEWABLE INTEGRATION
 
-**SEC Score:** 0.87 | **Volume:** 4 | **CO₂:** -15 Gt/year
+**SEC Score:** 0.70 | **Volume:** 4 | **CO₂:** -15 Gt/year
 
 #### 1. DEFINITION
 Systematic integration of renewable energies (solar, wind, hydro) into existing electricity grids. Solves intermittency through smart grid, demand response, storage combination.
@@ -697,7 +699,7 @@ Systematic integration of renewable energies (solar, wind, hydro) into existing 
 - **Sufficient:** CO₂ reduction 15 Gt/year (80% renewables), W_min 10 Gt ✅
 - **Efficient:** LCOE solar/wind €30–40/MWh vs. coal €60–100/MWh, 50% cheaper ✅
 - **Consistent:** Compatible with C12 (storage), C13 (smart grids), C14 (decentralized) ✅
-- **SEC Score: 0.87** (S:0.95, E:0.75, C:0.92)
+- **SEC Score: 0.70** (S:0.75, E:0.75, C:0.50)
 
 #### 3. IMPACT
 - **Primary:** CO₂ reduction 15 Gt/year, renewables 20%→80%
@@ -731,7 +733,7 @@ Generation forecasting (α₁=0.89): ML-based prediction of solar/wind output ba
 S: Renewable utilization from 94% to 99% through precise forecasting and curtailment reduction (+5.3%). E: Grid connection costs -20% through intelligent feed-in control. C: Consistent integration across different grid levels and operators.
 
 **SEC Score Impact:**
-Not recalculated with the new E (until 2026-12-19: 0.94 → 0.99)
+Not recalculated with the new values (until 2026-12-19: 0.94 → 0.99)
 
 **Critical Constraints:**
 Grid stability decisions remain with grid operators. Blackout risk thresholds human-defined. Redundant backup systems for failure scenarios.
@@ -758,7 +760,7 @@ Multi-technology portfolio for energy storage: batteries, pumped hydro, hydrogen
 - **Sufficient:** Storage 0.5→3 TWh required (80% renewables), W_min 2 TWh ✅
 - **Efficient:** Battery cost €300→€50/kWh (2030), pumped hydro €20/kWh, efficient ✅
 - **Consistent:** Compatible with C11 (integration), C13 (smart dispatch), D16 (H₂) ✅
-- **SEC Score: not calculable** (S:0.88, E:?, C:0.90)
+- **SEC Score: not calculable** (S:0.25, E:?, C:0.50)
 
 #### 3. IMPACT
 - **Primary:** Storage 0.5→3 TWh (15 years), renewable utilization +30%
@@ -804,7 +806,7 @@ Thermal monitoring with emergency shutdown. Fire protection systems human-monito
 
 ### C13: SMART GRIDS
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 4
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 4
 
 #### 1. DEFINITION
 Intelligent electricity grids with bidirectional communication, real-time monitoring, automatic load control. Optimizes supply/demand, integrates renewables + storage + e-mobility.
@@ -817,7 +819,7 @@ Intelligent electricity grids with bidirectional communication, real-time monito
 - **Sufficient:** Grid efficiency +15% (90%→95%), blackout risk -60%, W_min 10% ✅
 - **Efficient:** €300B investment, €100B/year savings, ROI 3 years ✅
 - **Consistent:** Compatible with C11 (renewables), C12 (storage dispatch), C14 (micro-grids) ✅
-- **SEC Score: not calculable** (S:0.90, E:?, C:0.90)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Grid efficiency +15%, losses 10%→5%, peak load -20%
@@ -849,7 +851,7 @@ Load balancing with edge AI (α₁=0.94): Millisecond-fast load distribution thr
 S: Grid stability from 91% to 96% through proactive fault prevention and self-healing mechanisms (+5.5%). E: Grid losses -25% through optimized voltage control and reactive power compensation. C: Uniform grid standards through AI-coordinated multi-operator systems.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-19: 0.91 → 0.96)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-19: 0.91 → 0.96)
 
 **Critical Constraints:**
 Grid code compliance for all AI decisions. Human override authority for system-critical states. Cybersecurity with air gap for primary protection.
@@ -863,7 +865,7 @@ Grid code compliance for all AI decisions. Human override authority for system-c
 
 ### C14: DECENTRALIZED SUPPLY
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 4
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 4
 
 #### 1. DEFINITION
 Shift from central large power plants to decentralized micro-grids and prosumers. Rooftop solar, local batteries, community energy systems.
@@ -876,7 +878,7 @@ Shift from central large power plants to decentralized micro-grids and prosumers
 - **Sufficient:** Resilience +70%, energy access +1B people, W_min 500M ✅
 - **Efficient:** Micro-grid €60/MWh vs. grid extension €200/MWh (remote), 3× cheaper ✅
 - **Consistent:** Compatible with C11 (renewables), C12 (local storage), C13 (bidirectional) ✅
-- **SEC Score: not calculable** (S:0.90, E:?, C:0.86)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Energy access +1B, grid resilience +70%, community ownership +50%
@@ -908,7 +910,7 @@ Microgrid dispatch (α₁=0.87): Optimal real-time control of local generation, 
 S: Resilience and energy access from 88% to 94% through intelligent microgrid control (+6.8%). E: Energy costs -25% through local optimization and peer trading. C: Uniform microgrid standards across community sizes and technology mixes.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-19: 0.88 → 0.94)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-19: 0.88 → 0.94)
 
 **Critical Constraints:**
 Community governance and ownership models decided by humans. Grid synchronization safety at reconnection. Billing and accounting GDPR-compliant.
@@ -931,7 +933,7 @@ Community governance and ownership models decided by humans. Grid synchronizatio
 
 ### D15: REGENERATIVE AGRICULTURE
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 4 | **CO₂:** -4 Gt/year
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 4 | **CO₂:** -4 Gt/year
 
 #### 1. DEFINITION
 Agricultural system that regenerates soil instead of degrading it. Practices: no-till, cover crops, crop rotation, composting, mob grazing. Increases soil carbon, biodiversity, water retention.
@@ -944,7 +946,7 @@ Agricultural system that regenerates soil instead of degrading it. Practices: no
 - **Sufficient:** CO₂ sequestration 4 Gt/year (50% conversion), soil health +60%, W_min 2 Gt ✅
 - **Efficient:** Yields constant/+10%, input costs -30%, profitable ✅
 - **Consistent:** Compatible with D16 (CO₂ sinks), D17 (hemp rotation), B07 (circular) ✅
-- **SEC Score: not calculable** (S:0.93, E:?, C:0.91)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** CO₂ sequestration 4 Gt/year, soil health +60%, erosion -80%
@@ -976,7 +978,7 @@ Precision agriculture via satellite data (α₁=0.84): Continuous monitoring of 
 S: Sequestration rate from 92% to 97% through optimized practices (+5.4%). E: Input costs -20% with stable yields through precise fertilization and irrigation. C: Uniform sustainability assessment across farms and regions.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-19: 0.92 → 0.97)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-19: 0.92 → 0.97)
 
 **Critical Constraints:**
 Organic standards human-certified. Farmer acceptance and local knowledge take priority. Biodiversity protection before productivity maximization.
@@ -990,12 +992,12 @@ Organic standards human-certified. Farmer acceptance and local knowledge take pr
 
 ### D16: CO₂ SINKS (SOIL)
 
-**SEC Score:** 0.84 | **Volume:** 4 | **CO₂:** -5 Gt/year + 200 Gt cumulative
+**SEC Score:** not calculable (S not evidenced) | **Volume:** 4 | **CO₂:** -5 Gt/year + 200 Gt cumulative
 
 #### 1. DEFINITION
 Systematic use of soils as CO₂ sinks through increased organic carbon build-up. Combines regenerative agriculture, reforestation, biochar, wetland restoration.
 
-**Problem:** Soils have lost 2,500 Gt C; potential to re-absorb 200–300 Gt, currently unused.
+**Problem:** Soils have lost about 133 Gt C through land use (top 2 m, Sanderman et al. 2017); part of it can be re-absorbed, currently unused.
 
 **Target group:** Farmers, forestry managers, carbon offset buyers, governments
 
@@ -1003,10 +1005,10 @@ Systematic use of soils as CO₂ sinks through increased organic carbon build-up
 - **Sufficient:** CO₂ sequestration 5 Gt/year (full use), W_min 3 Gt ✅
 - **Efficient:** Cost €10–50/t CO₂ vs. DAC €300/t, 6–30× more cost-efficient ✅
 - **Consistent:** Compatible with D15 (regen-ag), D17 (hemp cultivation), C11 (biomass) ✅
-- **SEC Score: 0.84** (S:0.92, E:0.75, C:0.86)
+- **SEC Score: not calculable** (S:?, E:0.75, C:0.50)
 
 #### 3. IMPACT
-- **Primary:** CO₂ sequestration 5 Gt/year, soil-C +200–300 Gt (cumulative 50 years)
+- **Primary:** CO₂ sequestration 5 Gt/year, cumulative 200–300 Gt CO₂ over 50 years (55–82 Gt C)
 - **Secondary:** Soil fertility +50%, water retention +40%, erosion -70%
 - **Indicators:** SOC 1%→3% (50 years), sequestration 5 Gt/year, cumulative 200 Gt
 
@@ -1035,7 +1037,7 @@ Soil carbon monitoring (α₁=0.85): Satellite- and sensor-based SOC estimation 
 S: Sequestration accuracy from 90% to 95% through continuous MRV (+5.6%). E: MRV costs -60% per tonne CO₂, credit price premium through higher verification depth. C: Uniform measurement methodology across biomes, countries, and project types.
 
 **SEC Score Impact:**
-Not recalculated with the new E (until 2026-12-19: 0.90 → 0.95)
+SEC Score not calculable because S is not evidenced (until 2026-12-19: 0.90 → 0.95)
 
 **Critical Constraints:**
 Additionality and permanence human-validated (no double counting). Indigenous land rights prioritized in reforestation projects. Monoculture avoidance through biodiversity criteria.
@@ -1049,23 +1051,23 @@ Additionality and permanence human-validated (no double counting). Indigenous la
 
 ### D17: HEMP CULTIVATION (INDUSTRIAL CROP)
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 4 | **CO₂:** -0.2 Gt/year (185 Mt)
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 4 | **CO₂:** -0.12 Gt/year (provisional, supported by the abstract only ([Deng et al. 2026](https://doi.org/10.1016/j.indcrop.2026.124623)); until 2026-12-20: 185 Mt, −2.8 Gt in the data set)
 
 #### 1. DEFINITION
-Cultivation of industrial hemp for multi-use: fibers (B08), seeds (protein/oil), biomass (energy), soil regeneration. Fast growth (4 months), 3.7 t CO₂/ha sequestration.
+Cultivation of industrial hemp for multi-use: fibers (B08), seeds (protein/oil), biomass (energy), soil regeneration. Fast growth (4 months), about 2.46 t CO₂/ha net per season (provisional).
 
 **Problem:** Hemp cultivation illegal/heavily regulated (despite <0.3% THC), massive opportunity unused for materials/food/CO₂ sinks.
 
 **Target group:** Farmers, agricultural industry, policy-makers (legalization)
 
 #### 2. SEC PROOF
-- **Sufficient:** CO₂ sequestration 185 Mt/year (50 Mha), protein for +50M people, W_min 100 Mt ✅
+- **Sufficient:** CO₂ sequestration about 120 Mt/year (50 Mha, provisional), protein for +50M people, W_min 100 Mt ✅
 - **Efficient:** Yields 10 t/ha/year, minimal inputs, water use 50% less than cotton (hemp approx. 2,000–3,000 L/kg vs. cotton 7,000–10,000 L/kg); regional substitution additionally decouples from conventional textile transport chains (cultivation in Central Asia/India → processing in Bangladesh → EU market), avoids 0.5–1.0 kg CO₂/kg fabric in logistics emissions ✅
 - **Consistent:** Compatible with B08 (biopolymers), D15 (rotation crop), D16 (CO₂ sink) ✅
-- **SEC Score: not calculable** (S:0.95, E:?, C:0.91)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
-- **Primary:** CO₂ sequestration 185 Mt/year, hemp fiber 10 Mt/year, protein 5 Mt/year
+- **Primary:** CO₂ sequestration about 120 Mt/year net of cultivation (provisional), hemp fiber 10 Mt/year, protein 5 Mt/year
 - **Secondary:** Soil regeneration (deep roots), pesticide use -100%, water use -50%; when substituting ~10% of global cotton (~2.5 Mt/year) with regionally grown hemp: transport emissions avoided 1.25–2.5 Mt CO₂/year + water savings ~20–25B L/year
 - **Indicators:** Hemp cultivation 0.5→50 Mha (20 years), fiber output 10 Mt
 
@@ -1094,7 +1096,7 @@ Cultivation optimization through precision agriculture (α₁=0.81): Sensor-base
 S: Hemp fiber quality from 93% to 98% through optimized harvest timing and drying processes (+5.4%). E: Processing costs -30% through automated sorting and waste minimization. C: Standardized bio-quality across cultivation regions through uniform AI monitoring.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-19: 0.93 → 0.98)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-19: 0.93 → 0.98)
 
 **Critical Constraints:**
 THC limits (<0.3%) continuously monitored. Organic certification human-validated. Seed traceability for compliance.
@@ -1108,7 +1110,7 @@ THC limits (<0.3%) continuously monitored. Organic certification human-validated
 
 ### D18: URBAN AGRICULTURE
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 4
+**SEC Score:** not calculable (S and E not evidenced) | **Volume:** 4
 
 #### 1. DEFINITION
 Food production in cities: vertical farms, rooftop gardens, community gardens, aquaponics. Reduces transport, increases freshness, strengthens urban resilience.
@@ -1121,7 +1123,7 @@ Food production in cities: vertical farms, rooftop gardens, community gardens, a
 - **Sufficient:** Urban food production 5% local, transport CO₂ -50 Mt/year, W_min 30 Mt ✅
 - **Efficient:** Yield/m² 10× vs. rural (vertical), but energy-intensive (LED), break-even complex ✅
 - **Consistent:** Compatible with D15 (organic), B07 (food waste compost), C14 (decentralized energy) ✅
-- **SEC Score: not calculable** (S:0.85, E:?, C:0.92)
+- **SEC Score: not calculable** (S:?, E:?, C:0.50)
 
 #### 3. IMPACT
 - **Primary:** Urban food production 0%→5%, transport CO₂ -50 Mt/year, food miles -80%
@@ -1153,7 +1155,7 @@ Climate control (α₁=0.88): Optimization of LED spectrum, temperature, CO₂, 
 S: Yield/m² from 86% to 92% through optimized growth conditions (+7.0%). E: Energy consumption -30% through dynamic LED dimming during demand phases. C: Standardized cultivation protocols across vertical farm locations.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-19: 0.86 → 0.92)
+SEC Score not calculable because S and E are not evidenced (until 2026-12-19: 0.86 → 0.92)
 
 **Critical Constraints:**
 Food safety (HACCP) monitored by humans. Energy footprint must be covered by renewables (otherwise not CO₂-negative). Community garden culture not displaced by tech dominance.
@@ -1175,7 +1177,7 @@ Food safety (HACCP) monitored by humans. Energy footprint must be covered by ren
 
 ### E19: AWARENESS BUILDING
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 4
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 4
 
 #### 1. DEFINITION
 Systematic education programmes on the climate crisis, systems thinking, Provolution principles. Target groups: schools, universities, public, decision-makers. Goal: awareness → action.
@@ -1188,7 +1190,7 @@ Systematic education programmes on the climate crisis, systems thinking, Provolu
 - **Sufficient:** Awareness 30%→70%, action rate 20%→50%, W_min 50% ✅
 - **Efficient:** €10B programme reaches 1B people, €10/person, very efficient ✅
 - **Consistent:** Compatible with all levers (awareness is the foundation), E20 (participation) ✅
-- **SEC Score: not calculable** (S:0.88, E:?, C:0.83)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Awareness +40pp (30%→70%), action rate +30pp (20%→50%)
@@ -1220,7 +1222,7 @@ Personalization of learning content (α₁=0.76): Adaptive learning with individ
 S: Behaviour change from 87% to 92% through personalized awareness programmes (+5.7%). E: Education costs -40% through scalable learning platforms. C: Consistent curriculum quality across countries and languages.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-19: 0.87 → 0.92)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-19: 0.87 → 0.92)
 
 **Critical Constraints:**
 Pedagogical review of new modules mandatory. Human support for learning difficulties. Age-appropriate content control and bias review.
@@ -1234,7 +1236,7 @@ Pedagogical review of new modules mandatory. Human support for learning difficul
 
 ### E20: PARTICIPATION
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 4
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 4
 
 #### 1. DEFINITION
 Structured involvement of citizens in climate decisions: citizens' assemblies, participatory budgeting, co-design of policies. Democratizes climate governance.
@@ -1247,7 +1249,7 @@ Structured involvement of citizens in climate decisions: citizens' assemblies, p
 - **Sufficient:** Policy acceptance +50% (60%→90%), implementation success +40%, W_min 30% ✅
 - **Efficient:** Hypothesis, not evidenced: citizens' assemblies (scenario assumption €5B) avoid resistance costs that exceed them. No factor has been determined; systematic approaches for measuring the impact of climate assemblies are still scarce ([Skarzauskiene et al. 2025](https://www.frontiersin.org/articles/10.3389/fclim.2025.1680125)).
 - **Consistent:** Compatible with A02 (transparency), E19 (awareness), E21 (justice) ✅
-- **SEC Score: not calculable** (S:0.85, E:?, C:0.82)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Policy acceptance +50%, implementation success +40%, citizen trust +45%
@@ -1279,7 +1281,7 @@ Categorization of citizen feedback with NLP (α₁=0.78): Clustering large input
 S: Participation quality from 85% to 90% through systematic evaluation of all contributions (+5.9%). E: Feedback capacity 30%→70%, moderation costs -50%. C: Uniform evaluation standards across citizens' assemblies and digital platforms.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-18: 0.85 → 0.90)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-18: 0.85 → 0.90)
 
 **Critical Constraints:**
 Human moderation of public comments mandatory. GDPR compliance in all processing. Expert verification for complex subject matter.
@@ -1293,7 +1295,7 @@ Human moderation of public comments mandatory. GDPR compliance in all processing
 
 ### E21: JUSTICE MECHANISMS
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 4
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 4
 
 #### 1. DEFINITION
 Systematic mechanisms for equitable distribution of climate burdens and benefits. Addresses climate justice, just transition, loss and damage. Principle: polluters pay, vulnerable are protected.
@@ -1306,7 +1308,7 @@ Systematic mechanisms for equitable distribution of climate burdens and benefits
 - **Sufficient:** Justice index +50% (40%→90%), social acceptance +60%, W_min 30% ✅
 - **Efficient:** Hypothesis, not evidenced: a Just Transition Fund (scenario assumption €100B) avoids social costs that exceed it. No factor has been determined.
 - **Consistent:** Compatible with E20 (participation), H30 (financing), all levers ✅
-- **SEC Score: not calculable** (S:0.85, E:?, C:0.83)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Justice index +50%, social acceptance +60%, resistance costs -70%
@@ -1339,7 +1341,7 @@ Vulnerability mapping via satellite data (α₁=0.77): Identification of affecte
 S: Justice index from 86% to 91% through data-driven needs identification (+5.8%). E: Programme efficiency +40% through more targeted allocation. C: Uniform justice criteria across regions and sectors.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-18: 0.86 → 0.91)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-18: 0.86 → 0.91)
 
 **Critical Constraints:**
 Community self-determination absolute priority. Cultural sensitivity monitored by humans. Anti-discrimination safeguards in all allocation algorithms.
@@ -1381,7 +1383,7 @@ Community self-determination absolute priority. Cultural sensitivity monitored b
 
 ### E22: CULTURAL TRANSFORMATION
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 4
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 4
 
 #### 1. DEFINITION
 Profound transformation of cultural norms from consumption/growth to sustainability/sufficiency. Methods: storytelling, arts, media campaigns, role models. Goal: values shift.
@@ -1394,7 +1396,7 @@ Profound transformation of cultural norms from consumption/growth to sustainabil
 - **Sufficient:** Culture index +40% (30%→70% sustainability values), consumption -20%, W_min 30% ✅
 - **Efficient:** €10B campaigns reach 2B people, €5/person, efficient ✅
 - **Consistent:** Compatible with E19 (awareness), E20 (participation), B07 (consumption reduction) ✅
-- **SEC Score: not calculable** (S:0.83, E:?, C:0.81)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Culture index +40%, consumer behaviour -20%, sufficiency acceptance +50%
@@ -1426,7 +1428,7 @@ Narrative resonance analysis (α₁=0.75): Sentiment and engagement analysis on 
 S: Culture index effectiveness from 84% to 89% through resonant narrative selection (+6.0%). E: Campaign reach +300% at the same cost through target-group-precise delivery. C: Consistency of core narratives across media, arts, and communities.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-19: 0.84 → 0.89)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-19: 0.84 → 0.89)
 
 **Critical Constraints:**
 Cultural autonomy of artists strictly respected. No manipulation of democratic discourse (propaganda risk). Diversity and anti-greenwashing human-curated.
@@ -1448,7 +1450,7 @@ Cultural autonomy of artists strictly respected. No manipulation of democratic d
 
 ### F23: RESEARCH PRIORITIZATION
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 5
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 5
 
 #### 1. DEFINITION
 SEC-based prioritization of climate research projects. Maximizes impact per € of research through systematic evaluation. Focus on high-impact, high-feasibility technologies.
@@ -1461,7 +1463,7 @@ SEC-based prioritization of climate research projects. Maximizes impact per € 
 - **Sufficient:** Impact/€ +60%, breakthrough probability +40%, W_min 40% ✅
 - **Efficient:** Hypothesis for the prioritization itself, no factor determined (scenario assumption €1B reallocation). Only the benefit of evaluated energy research is evidenced: six studies of US programmes combined give a benefit-cost ratio of 11:1 at a 7% discount rate ([US DOE 2017](https://www.energy.gov/sites/prod/files/2017/11/f46/Aggregate%20ROI%20impact%20for%20EERE%20RD%20-%2010-31-17%20%28002%29%20-%2011-17%20%28optimized%29.pdf)). This measures selected programmes, not SEC-based reallocation.
 - **Consistent:** Based on A01 (SEC prioritization), compatible with F24–F26 ✅
-- **SEC Score: not calculable** (S:0.90, E:?, C:0.88)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Impact/€ +60%, breakthrough rate +40%, time-to-market -30%
@@ -1493,7 +1495,7 @@ Impact forecasting (α₁=0.83): ML estimation of CO₂/SEC impact of planned re
 S: Impact/€ from 90% to 95% through better prioritization (+5.6%). E: Review time -60% for funding decisions, duplication avoidance saves €B. C: Uniform evaluation methodology across funders and countries.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-18: 0.90 → 0.95)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-18: 0.90 → 0.95)
 
 **Critical Constraints:**
 Peer review as gold standard remains human-led. Fundamental research must not be displaced by short-term impact metrics. Diversity (geography, career stage) as constraint.
@@ -1507,7 +1509,7 @@ Peer review as gold standard remains human-led. Fundamental research must not be
 
 ### F24: TECHNOLOGY TRANSFER
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 4
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 4
 
 #### 1. DEFINITION
 Systematic transfer of climate technologies from development to market and from wealthy to developing countries. Addresses the valley of death (lab→market), North-South gap.
@@ -1520,7 +1522,7 @@ Systematic transfer of climate technologies from development to market and from 
 - **Sufficient:** Commercialization rate +50% (10%→60%), global access +40%, W_min 30% ✅
 - **Efficient:** Hypothesis, not evidenced: transfer programmes (scenario assumption €5B) avoid duplicate development that costs more than they do. No factor has been determined.
 - **Consistent:** Compatible with F23 (research), F25 (open-source), F26 (acceleration) ✅
-- **SEC Score: not calculable** (S:0.87, E:?, C:0.87)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Commercialization rate +50%, tech diffusion speed +60%, global access +40%
@@ -1552,7 +1554,7 @@ Technology readiness assessment (α₁=0.82): TRL evaluation through ML analysis
 S: Commercialization rate from 88% to 94% through precise market matching (+6.8%). E: Time-to-market -40%, transfer costs -30% through automated IP due diligence. C: Uniform TRL evaluation across technology fields and countries.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-18: 0.88 → 0.94)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-18: 0.88 → 0.94)
 
 **Critical Constraints:**
 IP negotiations finalized by legal experts. North-South equity: transfer terms not exploitative. Human review for dual-use technologies.
@@ -1566,7 +1568,7 @@ IP negotiations finalized by legal experts. North-South equity: transfer terms n
 
 ### F25: OPEN-SOURCE INFRASTRUCTURE
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 4
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 4
 
 #### 1. DEFINITION
 Systematic development of open-source climate technologies and data infrastructure. Avoids patent monopolies, accelerates innovation, enables global access.
@@ -1579,7 +1581,7 @@ Systematic development of open-source climate technologies and data infrastructu
 - **Sufficient:** Innovation speed +70%, global access +80%, costs -50%, W_min 50% ✅
 - **Efficient:** Hypothesis for climate technologies, no factor determined (scenario assumption €2B). Comparison from software: around €1B invested by companies in the EU (2018) compares with an estimated €65–95B impact on the European economy ([European Commission 2021](https://digital-strategy.ec.europa.eu/en/news/commission-publishes-study-impact-open-source-european-economy)). These are not saved licensing costs.
 - **Consistent:** Compatible with F23 (research), F24 (transfer), F26 (acceleration) ✅
-- **SEC Score: not calculable** (S:0.92, E:?, C:0.88)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Innovation speed +70%, global access +80%, tech costs -50%
@@ -1611,7 +1613,7 @@ Code review and vulnerability scanning (α₁=0.85): AI analysis of pull request
 S: Innovation speed from 91% to 98% through parallel code review and automated quality gates (+7.7%). E: No licence fees for the open technology itself, developer productivity +50%. C: Uniform standards across repos, languages, and communities.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-18: 0.91 → 0.98)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-18: 0.91 → 0.98)
 
 **Critical Constraints:**
 Security audit before each major release reviewed by humans. License compliance through legal review. Community governance and code of conduct human-moderated.
@@ -1625,7 +1627,7 @@ Security audit before each major release reviewed by humans. License compliance 
 
 ### F26: INNOVATION ACCELERATION
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 4
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 4
 
 #### 1. DEFINITION
 Multi-tool approach to accelerating climate innovation: moonshot programmes, prize competitions, regulatory sandboxes, fast-track approvals, venture capital funds.
@@ -1638,7 +1640,7 @@ Multi-tool approach to accelerating climate innovation: moonshot programmes, pri
 - **Sufficient:** Time-to-market -50% (15→7 years), breakthrough rate +60%, W_min 40% ✅
 - **Efficient:** Hypothesis, no leverage factor determined (scenario assumption €10B fund). Observed ratios of private to public money are mostly well below 10: 0.37 to 1.06 for development banks, depending on country group ([Attridge & Engen 2019, cited in CGD](https://www.cgdev.org/sites/default/files/PP156-Kenny-Marginal-Not-Transformational.pdf)), and 2.5 on average for verified energy-transition projects of the Green Climate Fund ([EIA 2026](https://eia-international.org/wp-content/uploads/EIA_Study-on-the-GCF-Private-Co-Finance-Mobilisation-for-Energy-Transitions_June-2026.pdf)). The EU fund EFSI targeted 15x total investment; the Court of Auditors considers the reported values partly overstated ([ECA 2019](https://op.europa.eu/webpub/eca/special-reports/efsi-3-2019/en/index.html)). A leverage factor measures capital, not cost-effectiveness.
 - **Consistent:** Compatible with F23–F25, H31 (regulation), H30 (financing) ✅
-- **SEC Score: not calculable** (S:0.88, E:?, C:0.87)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Time-to-market -50%, breakthrough rate +60%, funding volume +400%
@@ -1670,7 +1672,7 @@ Startup screening (α₁=0.84): ML scoring of pitch decks and teams for success 
 S: Time-to-market from 89% to 95% through accelerated programme processes (+6.7%). E: Screening costs -50%, fund deployment +100% through automated pipelines. C: Uniform acceleration standards across funds, incubators, and countries.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-19: 0.89 → 0.95)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-19: 0.89 → 0.95)
 
 **Critical Constraints:**
 Investment decisions reviewed by humans (fiduciary duty). Risk selection bias audits mandatory (Solyndra lessons). Human selection of moonshot targets to avoid tunnel vision.
@@ -1692,7 +1694,7 @@ Investment decisions reviewed by humans (fiduciary duty). Risk selection bias au
 
 ### G27: MEASUREMENT INFRASTRUCTURE
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 5
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 5
 
 #### 1. DEFINITION
 Comprehensive monitoring system for all Provolution levers: real-time CO₂ tracking, resource use, impact vs. target. Enables adaptive control, early corrections.
@@ -1705,7 +1707,7 @@ Comprehensive monitoring system for all Provolution levers: real-time CO₂ trac
 - **Sufficient:** Monitoring granularity +95% (countries→projects), data latency 1 year→real-time, W_min 80% ✅
 - **Efficient:** Hypothesis for CO₂ monitoring, no factor determined (scenario assumption €50B). Comparison from weather observation: a benefit-cost ratio above 25 for better observation networks in least developed countries and small island states ([WMO 2021](https://wmo.int/node/13697)). This cannot be transferred to emissions monitoring without further examination.
 - **Consistent:** Fundamental for all other canonical levers (measurement = control), A01–F26 ✅
-- **SEC Score: not calculable** (S:0.93, E:?, C:0.91)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Monitoring coverage 20%→95%, data latency 12 months→real-time, granularity +95%
@@ -1737,7 +1739,7 @@ Satellite/IoT integration (α₁=0.89): Fusion of satellite, sensor, and reporti
 S: Monitoring accuracy from 92% to 97% through multi-source fusion (+5.4%). E: Monitoring costs -60% through automation of data processing. C: Uniform metrics across all other canonical levers and countries.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-18: 0.92 → 0.97)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-18: 0.92 → 0.97)
 
 **Critical Constraints:**
 Data sovereignty and privacy protection (national regulations). Scientific peer review for new indicators. Open data standard where legally permissible.
@@ -1759,7 +1761,7 @@ Data sovereignty and privacy protection (national regulations). Scientific peer 
 
 ### H30: FINANCING MECHANISMS
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 5
+**SEC Score:** not calculable (S and E not evidenced) | **Volume:** 5
 
 #### 1. DEFINITION
 Portfolio of financing mechanisms for Provolution: carbon pricing (€50–200/t CO₂), green bonds, subsidy shifts, multilateral funds, private capital mobilization.
@@ -1772,7 +1774,7 @@ Portfolio of financing mechanisms for Provolution: carbon pricing (€50–200/t
 - **Sufficient:** Financing €500B→€5T/year (10×), fossil subsidies €500→0B, W_min €3T ✅
 - **Efficient:** Carbon pricing generates €2T/year, self-financing, highly efficient ✅
 - **Consistent:** Finances all other canonical levers, E21 (just transition), H31 (regulation) ✅
-- **SEC Score: not calculable** (S:0.95, E:?, C:0.90)
+- **SEC Score: not calculable** (S:?, E:?, C:0.50)
 
 #### 3. IMPACT
 - **Primary:** Financing +10× (€500B→€5T/year), fossil subsidies -100%
@@ -1804,7 +1806,7 @@ ESG classification and greenwashing detection (α₁=0.84): ML analysis of corpo
 S: Transparency from 93% to 98% through complete fund-use traceability (+5.4%). E: Due diligence time -60%, trading costs -45% through automated carbon market clearing. C: Uniform ESG standards across investors and jurisdictions.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-19: 0.93 → 0.98)
+SEC Score not calculable because S and E are not evidenced (until 2026-12-19: 0.93 → 0.98)
 
 **Critical Constraints:**
 Audit of critical investments by financial experts. Manual verification for ESG data uncertainties. Anti-money laundering and EU taxonomy compliance human-reviewed.
@@ -1818,7 +1820,7 @@ Audit of critical investments by financial experts. Manual verification for ESG 
 
 ### H31: REGULATORY FRAMEWORK
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 5
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 5
 
 #### 1. DEFINITION
 Coherent regulatory framework for all Provolution levers: standards, mandates, bans, incentives. Creates level playing field, enforces internalization of externalities.
@@ -1831,7 +1833,7 @@ Coherent regulatory framework for all Provolution levers: standards, mandates, b
 - **Sufficient:** Regulation coherence +70%, compliance rate +50%, loopholes -80%, W_min 50% ✅
 - **Efficient:** Hypothesis, not evidenced: a coherent regulatory framework (scenario assumption €10B) saves compliance costs that exceed it. No factor has been determined.
 - **Consistent:** Enables all other canonical levers, H30 (carbon pricing = regulation), H32 (global coordination) ✅
-- **SEC Score: not calculable** (S:0.90, E:?, C:0.88)
+- **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Regulation coherence +70%, compliance rate +50%, innovation barriers -60%
@@ -1863,7 +1865,7 @@ Regulatory impact assessment (α₁=0.81): ML analysis of proposed standards for
 S: Regulation coherence from 91% to 96% through systematic arbitrage detection (+5.5%). E: Compliance costs -45%, regulatory review time -60% through automated standards matching. C: Uniform regulatory frameworks across sectors, ISO/IEC standards harmonized.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-18: 0.91 → 0.96)
+SEC Score not calculable because S, E and C are not evidenced (until 2026-12-18: 0.91 → 0.96)
 
 **Critical Constraints:**
 Regulatory authority remains with agencies. Market manipulation protection and anti-money laundering compliance. Human final decision on sanctions and enforcement.
@@ -1877,7 +1879,7 @@ Regulatory authority remains with agencies. Market manipulation protection and a
 
 ### H32: GLOBAL COORDINATION
 
-**SEC Score:** not calculable (E not evidenced) | **Volume:** 5
+**SEC Score:** not calculable (E and C not evidenced) | **Volume:** 5
 
 #### 1. DEFINITION
 Global coordination system for Provolution implementation: UN coordination, multilateral agreements, knowledge-sharing platforms, dispute resolution. Prevents free-riding, enables synergies.
@@ -1890,7 +1892,7 @@ Global coordination system for Provolution implementation: UN coordination, mult
 - **Sufficient:** Global coordination index +60%, free-riding -70%, synergies +80%, W_min 50% ✅
 - **Efficient:** Hypothesis for UN coordination, no factor determined (scenario assumption €20B). Model estimate for comparison: cooperation under Article 6 of the Paris Agreement could lower the cost of national climate targets by about $250B per year in 2030 ([IETA/CPLC 2019](https://www.ieta.org/initiatives/modelling-the-economic-benefits-of-article-6/), GCAM model, co-funded by companies and governments). This is a potential, not an observed effect.
 - **Consistent:** Coordinates all other canonical levers globally, H30 (finance), H31 (regulation) ✅
-- **SEC Score: not calculable** (S:0.90, E:?, C:0.88)
+- **SEC Score: not calculable** (S:0.25, E:?, C:?)
 
 #### 3. IMPACT
 - **Primary:** Global coordination +60%, free-riding -70%, knowledge sharing +80%
@@ -1922,7 +1924,7 @@ Diplomatic support analytics (α₁=0.72): Analysis of national climate position
 S: Coordination effectiveness from 90% to 95% through data-driven negotiation preparation (+5.6%). E: Implementation speed +50% through automated knowledge transfer. C: Uniform coordination standards across all 195 contracting parties.
 
 **SEC Score Impact:**
-SEC Score not calculable because E is not evidenced (until 2026-12-18: 0.90 → 0.95)
+SEC Score not calculable because E and C are not evidenced (until 2026-12-18: 0.90 → 0.95)
 
 **Critical Constraints:**
 Diplomatic decisions exclusively human. National sovereignty strictly respected. Confidentiality of negotiating positions top priority.
@@ -2007,11 +2009,10 @@ The n canonical levers form a **networked system** with three levels:
 
 ### 10.3 Metrics Summary
 
-**Levers with a calculable three-axis SEC Score (2 of the 30 in this volume):**
-1. C11 Renewable Integration — 0.87
-2. D16 CO₂ Sinks Soil — 0.84
+**Levers with a calculable three-axis SEC Score (1 of the 30 in this volume):**
+1. C11 Renewable Integration — 0.70
 
-All others: not calculable because E is not evidenced. This is not a ranking and not a judgement on the others (`canon/decisions/DEC_2026-12-19_E_methode.md`).
+All others: not calculable because S, E or C is not evidenced. Until 2026-12-20 D16 also had a score (0.84). This is not a judgement on the others (`canon/decisions/DEC_2026-12-19_E_methode.md`, `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`).
 
 ---
 
@@ -2052,7 +2053,7 @@ All others: not calculable because E is not evidenced. This is not a ranking and
 |----------|-------|
 | **Total levers (Volume 4)** | n (currently 30) |
 | **Domains** | 8 (A–H) |
-| **Average SEC Score** | not calculable (E not evidenced for all levers) |
+| **Average SEC Score** | not calculable (S, E and C evidenced for C11 only) |
 | **CO₂ potential** | -50.7 Gt/year |
 | **Financing available** | €4.5T/year |
 | **Innovation acceleration** | -50% time-to-market |
@@ -2184,7 +2185,7 @@ Without just transition → political backlash → failure.
 
 - n canonical levers fully documented
 - 8 domains covered (A–H)
-- Average SEC Score: not calculable (E not evidenced for all levers)
+- Average SEC Score: not calculable (S, E and C evidenced for C11 only)
 - CO₂ potential: -50.7 Gt/year
 - 180+ case studies (successes + failures)
 - Fully cross-referenced

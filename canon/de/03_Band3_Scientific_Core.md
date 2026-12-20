@@ -504,7 +504,7 @@ Probatio(M) requires: S(M) = 1.0
 
 ## KAPITEL 5: EFFICIENT (EFFIZIENT) - VOLLSTÄNDIGE FORMALISIERUNG
 
-> **E-Wert, maßgeblich seit 2026-12-19:** E wird nicht berechnet, sondern als Experten-Urteil auf einer festen Skala vergeben (0,00 bis 1,00 in fünf Ankerstufen, verglichen mit realistischen Alternativen für dasselbe Ziel) und nur mit Beleg, sonst `?`. Regel: `canon/decisions/DEC_2026-12-19_E_methode.md`, Skala: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`. Die folgenden Formeln sind historisch und beschreiben die Grundidee, sie legen keine E-Werte fest.
+> **E-Wert, maßgeblich seit 2026-12-19:** E wird nicht berechnet, sondern als Experten-Urteil auf einer festen Skala vergeben (0,00 bis 1,00 in fünf Ankerstufen, verglichen mit realistischen Alternativen für dasselbe Ziel) und nur mit Beleg, sonst `?`. Regel: `canon/decisions/DEC_2026-12-19_E_methode.md`, Skala: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`. Die folgenden Formeln sind historisch und beschreiben die Grundidee, sie legen keine E-Werte fest. Für S und C gilt seit 2026-12-20 dasselbe: `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`.
 
 ### 5.0 Einleitung
 
@@ -2532,7 +2532,7 @@ S(M) = { 1.0  wenn Actual_Impact ≥ Required_Impact
 
 ## B.3 EFFICIENT (EFFIZIENT)
 
-> **E-Wert, maßgeblich seit 2026-12-19:** E wird nicht berechnet, sondern als Experten-Urteil auf einer festen Skala vergeben (0,00 bis 1,00 in fünf Ankerstufen, verglichen mit realistischen Alternativen für dasselbe Ziel) und nur mit Beleg, sonst `?`. Regel: `canon/decisions/DEC_2026-12-19_E_methode.md`, Skala: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`. Die folgenden Formeln sind historisch und beschreiben die Grundidee, sie legen keine E-Werte fest.
+> **E-Wert, maßgeblich seit 2026-12-19:** E wird nicht berechnet, sondern als Experten-Urteil auf einer festen Skala vergeben (0,00 bis 1,00 in fünf Ankerstufen, verglichen mit realistischen Alternativen für dasselbe Ziel) und nur mit Beleg, sonst `?`. Regel: `canon/decisions/DEC_2026-12-19_E_methode.md`, Skala: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`. Die folgenden Formeln sind historisch und beschreiben die Grundidee, sie legen keine E-Werte fest. Für S und C gilt seit 2026-12-20 dasselbe: `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`.
 
 ### E1: NPV-basierte Effizienz
 

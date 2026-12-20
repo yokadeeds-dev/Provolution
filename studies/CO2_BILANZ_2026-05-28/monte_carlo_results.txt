@@ -2,40 +2,40 @@
 PROVOLUTION CO2-BILANZ · MONTE-CARLO-SIMULATION
 ==============================================================================
 N=10000 Iterationen pro Szenario · seed=42
-Brutto Schicht 1: -56.2 ±5.6 Gt CO2eq/yr
+Brutto Schicht 1: -40.32 ±4.0 Gt CO2eq/yr
 Quelle: co2_master.yaml (gesamt.reduktion_hart, live gelesen) + Bilanz-Studie §6
 
 ──────────────────────────────────────────────────────────────────────────────
 A · konservativ-realistisch
   Parameter: impl=70%, rebound=20%, engpässe=3.0 Gt, klima=2.0 Gt
-  Mittelwert: -30.1 Gt CO2eq/yr (Standardabweichung ±4.4)
-  Median:     -30.0 Gt CO2eq/yr
-  90% KI:     [-37.5, -23.2] Gt CO2eq/yr
-  50% IQR:    [-32.9, -27.1] Gt CO2eq/yr
+  Mittelwert: -21.2 Gt CO2eq/yr (Standardabweichung ±3.2)
+  Median:     -21.1 Gt CO2eq/yr
+  90% KI:     [-26.7, -16.1] Gt CO2eq/yr
+  50% IQR:    [-23.3, -19.0] Gt CO2eq/yr
 
 ──────────────────────────────────────────────────────────────────────────────
 B · mittel-realistisch (Erwartungswert)
   Parameter: impl=75%, rebound=15%, engpässe=2.0 Gt, klima=1.5 Gt
-  Mittelwert: -41.8 Gt CO2eq/yr (Standardabweichung ±5.3)
-  Median:     -41.6 Gt CO2eq/yr
-  90% KI:     [-51.0, -33.4] Gt CO2eq/yr
-  50% IQR:    [-45.3, -38.1] Gt CO2eq/yr
+  Mittelwert: -31.7 Gt CO2eq/yr (Standardabweichung ±4.2)
+  Median:     -31.6 Gt CO2eq/yr
+  90% KI:     [-38.8, -25.1] Gt CO2eq/yr
+  50% IQR:    [-34.5, -28.8] Gt CO2eq/yr
 
 ──────────────────────────────────────────────────────────────────────────────
 C · optimistisch-realistisch
   Parameter: impl=85%, rebound=8%, engpässe=1.0 Gt, klima=0.5 Gt
-  Mittelwert: -59.4 Gt CO2eq/yr (Standardabweichung ±6.8)
-  Median:     -59.2 Gt CO2eq/yr
-  90% KI:     [-70.9, -48.6] Gt CO2eq/yr
-  50% IQR:    [-63.9, -54.7] Gt CO2eq/yr
+  Mittelwert: -47.0 Gt CO2eq/yr (Standardabweichung ±5.6)
+  Median:     -46.8 Gt CO2eq/yr
+  90% KI:     [-56.4, -38.1] Gt CO2eq/yr
+  50% IQR:    [-50.7, -43.1] Gt CO2eq/yr
 
 ──────────────────────────────────────────────────────────────────────────────
 S · Stresstest 50%-Umsetzung (PF-E7-Adressierung)
   Parameter: impl=50%, rebound=30%, engpässe=5.0 Gt, klima=3.0 Gt
-  Mittelwert: -14.1 Gt CO2eq/yr (Standardabweichung ±3.2)
-  Median:     -14.0 Gt CO2eq/yr
-  90% KI:     [-19.5, -9.1] Gt CO2eq/yr
-  50% IQR:    [-16.2, -12.0] Gt CO2eq/yr
+  Mittelwert: -8.6 Gt CO2eq/yr (Standardabweichung ±2.4)
+  Median:     -8.5 Gt CO2eq/yr
+  90% KI:     [-12.6, -4.8] Gt CO2eq/yr
+  50% IQR:    [-10.1, -6.9] Gt CO2eq/yr
 
 ==============================================================================
 ZUSAMMENFASSUNG · ZITIERBARE KERNZAHLEN
@@ -43,19 +43,19 @@ ZUSAMMENFASSUNG · ZITIERBARE KERNZAHLEN
 
 Szenario                                             Median                 90% KI
 ──────────────────────────────────────────────────────────────────────────────
-A · konservativ-realistisch                           -30.0         [-37.5, -23.2]
-B · mittel-realistisch (Erwartungswert)               -41.6         [-51.0, -33.4]
-C · optimistisch-realistisch                          -59.2         [-70.9, -48.6]
-S · Stresstest 50%-Umsetzung (PF-E7-Adressierung)      -14.0          [-19.5, -9.1]
+A · konservativ-realistisch                           -21.1         [-26.7, -16.1]
+B · mittel-realistisch (Erwartungswert)               -31.6         [-38.8, -25.1]
+C · optimistisch-realistisch                          -46.8         [-56.4, -38.1]
+S · Stresstest 50%-Umsetzung (PF-E7-Adressierung)       -8.5          [-12.6, -4.8]
 
 Globale Baseline (UNEP EGR 2025, 2024; live aus co2_master.yaml): 57.7 Gt CO2eq/yr
 
 Szenario                                           % Baseline
 ──────────────────────────────────────────────────────────────────────────────
-A · konservativ-realistisch                            51.9%  (Teil-Reduktion)
-B · mittel-realistisch (Erwartungswert)                72.2%  (Klima-positiv-Pfad)
-C · optimistisch-realistisch                          102.7%  (Net-Zero erreicht)
-S · Stresstest 50%-Umsetzung (PF-E7-Adressierung)       24.3%  (Teil-Reduktion)
+A · konservativ-realistisch                            36.6%  (Teil-Reduktion)
+B · mittel-realistisch (Erwartungswert)                54.7%  (Teil-Reduktion)
+C · optimistisch-realistisch                           81.2%  (Klima-positiv-Pfad)
+S · Stresstest 50%-Umsetzung (PF-E7-Adressierung)       14.7%  (Teil-Reduktion)
 
 PF-Report E4-Adressierung: Monte-Carlo-Propagation auf 3 Hauptszenarien + Stresstest ✓
 PF-Report E7-Adressierung: Stresstest 50%-Umsetzung als 4. Szenario ✓
@@ -63,12 +63,12 @@ PF-Report E7-Adressierung: Stresstest 50%-Umsetzung als 4. Szenario ✓
 ==============================================================================
 SENKEN-SENSITIVITÄT · Rebound ohne Senken (Boden D15∪D16 + Blue Carbon K)
 ==============================================================================
-Senken-Netto: 6.0 Gt = 10.6% von Schicht 1 (aus co2_master + overlap_matrix)
+Senken-Netto: 6.0 Gt = 14.8% von Schicht 1 (aus co2_master + overlap_matrix)
 Szenario                                           Headline  ohne Senken       Δ
 ──────────────────────────────────────────────────────────────────────────────
-A · konservativ-realistisch                           -30.0        -30.8    -0.8
-B · mittel-realistisch (Erwartungswert)               -41.6        -42.3    -0.7
-C · optimistisch-realistisch                          -59.2        -59.6    -0.4
-S · Stresstest 50%-Umsetzung (PF-E7-Adressierung)      -14.0        -14.9    -0.9
+A · konservativ-realistisch                           -21.1        -22.0    -0.8
+B · mittel-realistisch (Erwartungswert)               -31.6        -32.2    -0.7
+C · optimistisch-realistisch                          -46.8        -47.2    -0.4
+S · Stresstest 50%-Umsetzung (PF-E7-Adressierung)       -8.5         -9.4    -0.9
 
 Headline-Werte bleiben die konservative Methodik (Rebound auf ganze Schicht 1).

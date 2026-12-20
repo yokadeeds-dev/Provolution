@@ -154,7 +154,7 @@ Alle Platzhalter in allen Dokumenten werden automatisch aktualisiert:
 
 | Platzhalter | Wert | Beschreibung |
 |-------------|------|--------------|
-| `{{SEC_SCORE_AVG}}` | nicht berechenbar | Durchschnittlicher SEC-Score (seit 2026-12-19: E bei 38 Hebeln nicht belegt; bis dahin 0.90) |
+| `{{SEC_SCORE_AVG}}` | nicht berechenbar | Durchschnittlicher SEC-Score (seit 2026-12-20: S, E und C nur bei C11 belegt; bis 2026-12-19 0.90) |
 | `55.0` | 55.0 | Globale Emissionen Baseline (Gt/Jahr) |
 
 ---
@@ -168,7 +168,7 @@ Alle Platzhalter in allen Dokumenten werden automatisch aktualisiert:
 domains:
   D_food_land:
     apps:
-      D17_hanf_oekosystem: -2.8  # Neu
+      D17_hanf_oekosystem: -0.12  # Neu
 ```
 
 ### 2. Platzhalter-Mapping ergänzen

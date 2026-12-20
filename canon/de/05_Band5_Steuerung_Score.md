@@ -7,7 +7,7 @@
 **Datum:** 2026-04-27
 **Status:** Publication-Ready
 
-> ⚠️ **Hinweis zu Kennzahlen:** Dieser Band enthält historische Headline-Werte (u.a. **−50,7 Gt/Jahr** als „100 % von Ziel"). Der **aktuelle autoritative CO₂-hart-Wert ist −56,20 Gt/Jahr** (`canon/data/co2_master.yaml` v1.10). Für alle gültigen Kennzahlen und das Werte-Glossar gilt [`canon/STATUS.md`](../STATUS.md) als Quelle. Fließtext-Werte hier sind Lesefassung, nicht Wertequelle.
+> ⚠️ **Hinweis zu Kennzahlen:** Dieser Band enthält historische Headline-Werte (u.a. **−50,7 Gt/Jahr** als „100 % von Ziel"). Der **aktuelle autoritative CO₂-hart-Wert ist −40,32 Gt/Jahr** (`canon/data/co2_master.yaml` v1.11). Für alle gültigen Kennzahlen und das Werte-Glossar gilt [`canon/STATUS.md`](../STATUS.md) als Quelle. Fließtext-Werte hier sind Lesefassung, nicht Wertequelle.
 >
 > ⚠️ **SEC-J-Gewichte aktualisiert (2026-05-29):** Dieser Band wurde ursprünglich (v3.1, 2026-04-27) mit der **DEPRECATED v1.0-Formel** `0,40·S + 0,25·E + 0,15·C + 0,20·J` verfasst. Autoritativ ist seit 2026-05-10 **PS-U 2.0 STANDARD** `0,30·S + 0,25·E + 0,30·C + 0,15·J` (`canon/de/06_framework_extensions_v2.0_SECJ.md`). Formel und Berechnungsbeispiele unten wurden darauf umgestellt. **Per-Hebel-SEC-J-Werte sind kanonisch ausschließlich in `canon/data/impact_master.yaml` / `HEBEL_KATALOG_v1.0.md`** — Tabellen in diesem Band sind illustrativ.
 
@@ -93,13 +93,16 @@ SEC-J-Score(M) = 0.30·S(M) + 0.25·E(M) + 0.30·C(M) + 0.15·J(M)   (PS-U 2.0 S
 J-Veto: Wenn J(M) < 0.50 → SEC-J-Score(M) = null  (Maßnahme nicht zulässig)
 
 Wo:
-S(M) = min( W(M) / W_min , 1.0 )    (Sufficiency: Wirkung vs. Minimum)
+S(M) ∈ {0,00 · 0,25 · 0,50 · 0,75 · 1,00} oder "?"   (Sufficiency: Experten-Urteil auf fester Skala)
+       Beitrag im Verhältnis zur belegten Problemgröße, nur mit Beleg;
+       früher min( W(M) / W_min , 1.0 ), historisch
 
 E(M) ∈ {0,00 · 0,25 · 0,50 · 0,75 · 1,00} oder "?"   (Efficiency: Experten-Urteil auf fester Skala)
        im Vergleich mit realistischen Alternativen für dasselbe Ziel, nur mit Beleg;
        "?" = nicht belegt → SEC-J nicht berechenbar
 
-C(M) ∈ [0, 1]  abgestuftes Experten-Urteil (Consistency: Widerspruchsfreiheit)
+C(M) ∈ {0,00 · 0,25 · 0,50 · 0,75 · 1,00} oder "?"   (Consistency: Experten-Urteil auf fester Skala)
+       nach dem schwersten belegten Konflikt, nur mit Beleg;
        1,0 = keine erkannten Widersprüche; Abstufung nach dokumentierten Konflikten und Abhängigkeiten
 
 J(M) = ( equity_score(M) + 1 ) / 2           (Justice: Verteilungsgerechtigkeit)
@@ -111,7 +114,7 @@ J(M) = ( equity_score(M) + 1 ) / 2           (Justice: Verteilungsgerechtigkeit)
 **Gewichte (PS-U 2.0 STANDARD):** S=0.30, E=0.25, C=0.30, J=0.15  ·  *v1.0 (0.40/0.25/0.15/0.20) DEPRECATED seit 2026-05-10*
 **Spec:** `canon/de/06_framework_extensions_v2.0_SECJ.md` (autoritativ) · Werte-Glossar `canon/STATUS.md`
 
-> **E-Wert, maßgeblich seit 2026-12-19:** E wird nicht berechnet, sondern als Experten-Urteil auf einer festen Skala vergeben (0,00 bis 1,00 in fünf Ankerstufen, verglichen mit realistischen Alternativen für dasselbe Ziel) und nur mit Beleg, sonst `?`. Regel: `canon/decisions/DEC_2026-12-19_E_methode.md`, Skala: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`.
+> **E-Wert, maßgeblich seit 2026-12-19:** E wird nicht berechnet, sondern als Experten-Urteil auf einer festen Skala vergeben (0,00 bis 1,00 in fünf Ankerstufen, verglichen mit realistischen Alternativen für dasselbe Ziel) und nur mit Beleg, sonst `?`. Regel: `canon/decisions/DEC_2026-12-19_E_methode.md`, Skala: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`. Für S und C gilt seit 2026-12-20 dasselbe: `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`.
 
 **Historisch, seit 2026-12-19 nicht mehr maßgeblich:** die beiden Kostenformeln (E-I) Budget-Auslastung `1 − R(M)/R_max(M)` und (E-II) Portfolio-Normalisierung `max(0, min(1, 1 − cost_rate(M)/cost_rate_benchmark))`. E-II vergibt jedem Hebel ab dem Median eine 0, und die kanonischen E-Werte wurden nie damit berechnet. Parameter, Rechenbeispiele 1 bis 3 und der Benchmark 26,0 €/t bleiben nur zur Nachvollziehbarkeit stehen.
 
@@ -129,7 +132,7 @@ J(M) = ( equity_score(M) + 1 ) / 2           (Justice: Verteilungsgerechtigkeit)
 
 #### 2.2 Berechnungsbeispiele
 
-> *Historische Beispiele zur Rechenweise mit den E-Werten bis 2026-12-19. Seitdem gilt: B07 und A01 haben keinen belegten E-Wert, ihr SEC-J ist nicht berechenbar. C11 hat E = 0,75 und SEC-J = 0,88. Kanonische Werte: `canon/data/impact_master.yaml` / `HEBEL_KATALOG_v1.0.md`.*
+> *Historische Beispiele zur Rechenweise mit den E-Werten bis 2026-12-19. Seitdem gilt: B07 und A01 haben keinen belegten E-Wert, ihr SEC-J ist nicht berechenbar. Seit 2026-12-20 gilt die Belegpflicht auch für S und C; nur C11 hat alle drei Werte und damit einen SEC-J (0,69). Kanonische Werte: `canon/data/impact_master.yaml` / `HEBEL_KATALOG_v1.0.md`.*
 
 **Beispiel 1: B07 (Kreislaufwirtschaft) — historisch SEC-J = 0,93**
 
@@ -190,7 +193,7 @@ SEC-J(B07) = 0.30·0.95 + 0.25·0.90 + 0.30·0.92 + 0.15·0.84
 > *PS-U-Konvention: keine wertenden Adjektive oder Bewertungs-Sterne — die formalen Verdicts (BESTANDEN/TEILBESTANDEN/FALSIFIZIERT) und Zahlenwerte sprechen für sich.*
 
 **Provolution-Status (49 Hebel über 11 Domänen A–K, Stand v1.5):**
-- Gesamt-Ø SEC-J: nicht berechenbar, weil E nur bei 5 Hebeln belegt ist (C11, D16, K01, K02, K04; bis 2026-12-19: 0,90; Quelle `canon/data/impact_master.yaml`)
+- Gesamt-Ø SEC-J: nicht berechenbar, weil S, E und C nur bei C11 belegt sind (bis 2026-12-19: 0,90; Quelle `canon/data/impact_master.yaml`)
 - J-Veto-Auslösungen: 0 · J-Warnschwellen (J<0,80): 3 (B09/B11/B12)
 - Werte-Glossar und autoritative Zählung: `canon/STATUS.md`
 
@@ -270,7 +273,7 @@ Restliche Hebel
 | 10 | D15 | Regenerative Landwirt. | — | — | - | 2 |
 | ... | ... | ... | ... | ... | ... | ... |
 
-*J = — bedeutet: Einzelwert in dieser Matrix nicht ausgewiesen. **Autoritative Per-Hebel-SEC-J-Werte: `canon/data/impact_master.yaml` / `HEBEL_KATALOG_v1.0.md`** (E nur bei 5 Hebeln belegt, sonst `?`). Diese Matrix zeigt nur die Phasen-/Abhängigkeits-Logik.*
+*J = — bedeutet: Einzelwert in dieser Matrix nicht ausgewiesen. **Autoritative Per-Hebel-SEC-J-Werte: `canon/data/impact_master.yaml` / `HEBEL_KATALOG_v1.0.md`** (nur mit Beleg, sonst `?`; SEC-J nur für C11). Diese Matrix zeigt nur die Phasen-/Abhängigkeits-Logik.*
 
 #### 3.4 Phasenmodell
 
@@ -440,7 +443,7 @@ Impact(M) = CO₂-Potential / Max CO₂-Potential
 - Jahr 2: 1 Mio Hektar Anbaufläche
 - Jahr 3: 10 Mio Hektar
 - Jahr 4: 40 Mio Hektar
-- Jahr 5: 80 Mio Hektar, 4 Gt CO₂/Jahr
+- Jahr 5: 80 Mio Hektar, 4 Gt CO₂/Jahr <!-- HISTORISCH: D17 ist seit 2026-12-20 vorläufig mit 0,12 Gt auf 50 Mio. ha geführt, siehe canon/STATUS.md §2 -->
 
 #### 5.3 Phase 3: Scale-Up (Jahr 5-10)
 
@@ -452,7 +455,7 @@ Impact(M) = CO₂-Potential / Max CO₂-Potential
 - M10 (Jahr 10): Kipppunkte kompensiert
 
 **KPIs Jahr 10:**
-- CO₂-Reduktion: 50.7 Gt/Jahr (100% von Ziel) <!-- HISTORISCH: aktueller autoritativer Wert −56,20 Gt/Jahr, siehe canon/STATUS.md §2 -->
+- CO₂-Reduktion: 50.7 Gt/Jahr (100% von Ziel) <!-- HISTORISCH: aktueller autoritativer Wert −40,32 Gt/Jahr, siehe canon/STATUS.md §2 -->
 - SEC-Durchschnitt: ≥0.85 (stabil)
 - Kosten-Nutzen: Positiv (ROI >1.0)
 - Soziale Akzeptanz: >70%

@@ -30,6 +30,8 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 
 ### Domain A — Governance & Steuerung (6)
 
+*CO₂-Werte indirekt: Wirkung über andere Hebel, nicht in der Summe (seit 2026-12-20).*
+
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
 | A01 | SEC-PRIORISIERUNG | sec_priorisierung | band4-canonical | -2.0 | konsistent |
@@ -66,11 +68,13 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 |---|---|---|---|---:|---|
 | D15 | REGENERATIVE LANDWIRTSCHAFT | regen_landwirtschaft | band4-canonical | -4.0 | konsistent |
 | D16 | CO₂-SENKEN (BODEN) | co2_senken_boden | band4-canonical | -5.0 | konsistent |
-| D17 | HANF-ANBAU (NUTZPFLANZE) | hanf_oekosystem | band4-canonical | -2.8 | konsistent |
+| D17 | HANF-ANBAU (NUTZPFLANZE) | hanf_oekosystem | band4-canonical | -0.12 | ⏳ vorläufig, nur aus der Zusammenfassung belegt ([Deng et al. 2026](https://doi.org/10.1016/j.indcrop.2026.124623)); vorher -2.8 ohne Herleitung (`canon/decisions/DEC_2026-12-20_d17_enabler_co2_vorschlag.md`) |
 | D18 | URBANE LANDWIRTSCHAFT | urbane_landwirtschaft | band4-canonical | -0.05 | konsistent (v1.13: Tag `ernaehrung` −1.6 → band4-canonical) |
 | D19 | ALGEN-BIORAFFINERIE | algen_bioraffinerie | band4-canonical | -0.0003 | ✅ co2_master v1.9 2026-12-19: -0.3 → -0.0003 (5.000 ha × 30 t × 1,8 t CO₂). ✅ NEU v1.5 2026-05-28: Promotion Kategorie B → A (SEC 0.83 > 0.82); vollintegriert Band 4 v4.2 §5 D-Domain; D-bleibt-Entscheidung (kategoriell anders als K: Bioreaktor vs Ökosystem-Restoration) |
 
 ### Domain E — Bildung & Bewusstsein (4)
+
+*CO₂-Werte indirekt: Wirkung über andere Hebel, nicht in der Summe (seit 2026-12-20).*
 
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
@@ -80,6 +84,8 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 | E22 | KULTUR-TRANSFORMATION | (nicht in YAML) | band4-canonical | n/a | YAML hat E22 nicht; CO2-Wirkung nicht quantifiziert |
 
 ### Domain F — Technologie & Innovation (5)
+
+*CO₂-Werte indirekt: Wirkung über andere Hebel, nicht in der Summe (seit 2026-12-20).*
 
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
@@ -91,6 +97,8 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 
 ### Domain G — Monitoring & Kontrolle (3)
 
+*CO₂-Werte indirekt: Wirkung über andere Hebel, nicht in der Summe (seit 2026-12-20).*
+
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
 | G27 | MESS-INFRASTRUKTUR | mrv_system | band4-canonical | -0.3 | konsistent (MRV ≈ Mess-Infrastruktur) |
@@ -98,6 +106,8 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 | G29 | — | blockchain_tracking | yaml-only | -0.1 | nicht in Band 4; YAML seit Commit 6bc312e |
 
 ### Domain H — Meta-Framework & Finanzierung (3)
+
+*CO₂-Werte indirekt: Wirkung über andere Hebel, nicht in der Summe (seit 2026-12-20).*
 
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
@@ -162,7 +172,7 @@ Plus verwandter Hebel **D19 Algen-Bioraffinerie** (AUTO_INTEGRATE Kategorie B Ka
 | **n_total_kanonisch** | **49** | Hebel-Katalog v1.5: +D19 (=48+1) |
 | **n_domains** | **11** | A–K (Domain K voll-integriert 2026-05-28 v1.5) |
 | **n_yaml_quantified** | 41 | YAML SSOT (40 apps + 1 community; abgeleitet, CI-geprüft seit 2026-10-14) — **Subset** des Katalogs |
-| CO2-Reduktion (YAML, hart) | -56.20 Gt/yr | v1.10, K01/K02/K04 hergeleitet (vorher v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
+| CO2-Reduktion (YAML, hart) | -40.32 Gt/yr | v1.11, ohne die indirekten Domänen A, E bis H (-13.2 Gt), D17 vorläufig -0.12 (vorher v1.10 -56.20; v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
 
 ---
 
@@ -223,19 +233,19 @@ Individuell kalkulierte SEC-J-Werte (Audit 2026-05-28):
 
 | ID | S | E | C | J | SEC-J | Note |
 |---|:---:|:---:|:---:|:---:|:---:|---|
-| **B07** Kreislauf | 0,95 | ? | 0,92 | 0,90 | **?** | |
-| **B08** Biopolymere Hanf | 0,92 | ? | 0,92 | 0,85 | **?** | Zertifizierungs-Barriere für Kleinbauern beachten |
-| **B09** Materialfluss | 0,85 | ? | 0,82 | **0,72** | **?** | ⚠️ Warnschwelle J<0,80 — Algorithmisches-Management-Risiko |
-| **B10** Abfall-Ressource | 0,93 | ? | 0,90 | 0,88 | **?** | |
-| **C11** Erneuerbare | 0,95 | 0,75 | 0,92 | 0,85 | **0,88** | |
-| **C12** Speicher | 0,88 | ? | 0,90 | 0,82 | **?** | ⚠️ Li/Co-Abbau — H31 + Lieferketten-Transparenz zwingend |
-| **C13** Smart Grid | 0,90 | ? | 0,90 | 0,88 | **?** | |
-| **C14** Dezentral | 0,90 | ? | 0,86 | **0,95** | **?** | |
-| **D15** Regen-LW | 0,93 | ? | 0,91 | 0,90 | **?** | |
-| **D16** Boden-CO₂ | 0,92 | 0,75 | 0,86 | 0,88 | **0,85** | G27-Monitoring der Carbon-Payments zwingend |
-| **D17** Hanf-Anbau | 0,95 | ? | 0,91 | 0,92 | **?** | |
-| **D18** Urbane LW | 0,85 | ? | 0,92 | **0,94** | **?** | |
-| **D19** Algen-Bioraffinerie | 0,85 | ? | 0,86 | 0,85 | **?** | |
+| **B07** Kreislauf | ? | ? | ? | 0,90 | **?** | |
+| **B08** Biopolymere Hanf | ? | ? | 0,50 | 0,85 | **?** | Zertifizierungs-Barriere für Kleinbauern beachten |
+| **B09** Materialfluss | ? | ? | ? | **0,72** | **?** | ⚠️ Warnschwelle J<0,80 — Algorithmisches-Management-Risiko |
+| **B10** Abfall-Ressource | ? | ? | ? | 0,88 | **?** | |
+| **C11** Erneuerbare | 0,75 | 0,75 | 0,50 | 0,85 | **0,69** | |
+| **C12** Speicher | 0,25 | ? | 0,50 | 0,82 | **?** | ⚠️ Li/Co-Abbau — H31 + Lieferketten-Transparenz zwingend |
+| **C13** Smart Grid | ? | ? | ? | 0,88 | **?** | |
+| **C14** Dezentral | ? | ? | ? | **0,95** | **?** | |
+| **D15** Regen-LW | ? | ? | ? | 0,90 | **?** | |
+| **D16** Boden-CO₂ | ? | 0,75 | 0,50 | 0,88 | **?** | G27-Monitoring der Carbon-Payments zwingend |
+| **D17** Hanf-Anbau | ? | ? | ? | 0,92 | **?** | |
+| **D18** Urbane LW | ? | ? | 0,50 | **0,94** | **?** | |
+| **D19** Algen-Bioraffinerie | 0,00 | ? | 0,25 | 0,85 | **?** | |
 
 Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 
@@ -247,36 +257,36 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 | **G** Monitoring | 0,90 | ? | |
 | **H** Meta-Framework | 0,90 | ? | H31 Internalisierung Externalitäten |
 
-`?` = nicht belegt (E) bzw. nicht berechenbar (SEC-J, Ø). Bei 38 Hebeln fehlt ein tragfähiger Beleg für E, darunter alle aus A, E, F, G und H. Das ist kein Urteil über ihre Effizienz. Regel, Vergleich und Quelle je Hebel: `canon/decisions/DEC_2026-12-19_E_methode.md`.
+`?` = nicht belegt (S, E, C) bzw. nicht berechenbar (SEC-J, Ø). Das ist kein Urteil über den Hebel. Belegt sind S bei 5, E bei 5 und C bei 12 von 43 Hebeln. Regel, Vergleich und Quelle je Hebel: `canon/decisions/DEC_2026-12-19_E_methode.md` (E) und `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md` (S, C).
 
-**Gesamt-Ø SEC-J: nicht berechenbar** (E nur bei 5 Hebeln belegt: C11, D16, K01, K02, K04; bis v1.18: 0,90) · **J-Veto-Auslösungen: 0** · **J-Warnschwellen <0,80: 3** (B09 J=0,72 · B11 J=0,78 · B12 J=0,75) · **Flag INEFFIZIENT (E<0,40): 2** (K02, K04, nur auf das Ziel CO₂ bezogen)
+**Gesamt-Ø SEC-J: nicht berechenbar** (S, E und C nur bei C11 belegt; bis v1.18: 0,90) · **J-Veto-Auslösungen: 0** · **J-Warnschwellen <0,80: 3** (B09 J=0,72 · B11 J=0,78 · B12 J=0,75) · **Flag INEFFIZIENT (E<0,40): 2** (K02, K04, nur auf das Ziel CO₂ bezogen)
 
 ### NEU PR #13: Domain I/J/K + Domain B vollständig (PS-U 2.0 STANDARD, 2026-05-29)
 
 | ID | S | E | C | J | SEC-J | Note |
 |---|:---:|:---:|:---:|:---:|:---:|---|
-| **I33** Kreislauf-Auto | 0,95 | ? | 0,90 | 0,88 | **?** | TCO-Demokratisierung; Reparierbarkeit |
-| **I34** Kreislauf-LNF | 0,88 | ? | 1,00 | 0,85 | **?** | Schutz Handwerk/Kleinflotten vor Entwertung |
-| **I35** Aktive Geschwindigkeits-Regulation | 0,90 | ? | 0,90 | 0,82 | **?** | J4 vulnerable Verkehrsteilnehmer (Fußgänger/Radfahrer/Kinder) |
-| **I36** Kreislauf-Schwere-Nfz | 0,92 | ? | 0,90 | 0,88 | **?** | Leistbarer ÖPNV-Ausbau für finanzschwache Kommunen |
-| **J01** Kreislauf-Gebäude | 0,90 | ? | 1,00 | 0,85 | **?** | Urban Mining → leistbarer Wohnraum |
-| **K01** Mangroven | 0,95 | 0,50 | 0,95 | 0,92 | **0,83** | Küstenschutz Globaler Süden; Fischerei-Einkommen |
-| **K02** Seegras | 0,92 | 0,00 | 0,95 | 0,90 | **0,70** | Maritime Kinderstuben → Ernährungssouveränität |
-| **K03** Kelp | 0,90 | ? | 0,90 | 0,88 | **?** | Dezentrale Aquakultur-Jobs |
-| **K04** Salzmarschen | 0,90 | 0,00 | 0,95 | 0,90 | **0,69** | Hochwasserschutz Küsteninfrastruktur |
-| **B11** Industrielle Transformation | 0,95 | ? | 0,90 | **0,78** | **?** | ⚠️ Warnschwelle — Just-Transition-Auflage |
-| **B12** Nachhaltige Biomasse | 0,85 | ? | 0,80 | **0,75** | **?** | ⚠️ Warnschwelle — FPIC + Anbauflächen-Ausschluss |
-| **B13** Lokale On-Demand-Fertigung | 0,88 | ? | 0,95 | 0,92 | **?** | Demokratisiert Produktionsmittel |
+| **I33** Kreislauf-Auto | ? | ? | ? | 0,88 | **?** | TCO-Demokratisierung; Reparierbarkeit |
+| **I34** Kreislauf-LNF | ? | ? | ? | 0,85 | **?** | Schutz Handwerk/Kleinflotten vor Entwertung |
+| **I35** Aktive Geschwindigkeits-Regulation | 0,50 | ? | ? | 0,82 | **?** | J4 vulnerable Verkehrsteilnehmer (Fußgänger/Radfahrer/Kinder) |
+| **I36** Kreislauf-Schwere-Nfz | ? | ? | ? | 0,88 | **?** | Leistbarer ÖPNV-Ausbau für finanzschwache Kommunen |
+| **J01** Kreislauf-Gebäude | ? | ? | 0,50 | 0,85 | **?** | Urban Mining → leistbarer Wohnraum |
+| **K01** Mangroven | ? | 0,50 | 0,50 | 0,92 | **?** | Küstenschutz Globaler Süden; Fischerei-Einkommen |
+| **K02** Seegras | ? | 0,00 | ? | 0,90 | **?** | Maritime Kinderstuben → Ernährungssouveränität |
+| **K03** Kelp | ? | ? | ? | 0,88 | **?** | Dezentrale Aquakultur-Jobs |
+| **K04** Salzmarschen | ? | 0,00 | 0,50 | 0,90 | **?** | Hochwasserschutz Küsteninfrastruktur |
+| **B11** Industrielle Transformation | ? | ? | 0,50 | **0,78** | **?** | ⚠️ Warnschwelle — Just-Transition-Auflage |
+| **B12** Nachhaltige Biomasse | ? | ? | ? | **0,75** | **?** | ⚠️ Warnschwelle — FPIC + Anbauflächen-Ausschluss |
+| **B13** Lokale On-Demand-Fertigung | ? | ? | 0,50 | 0,92 | **?** | Demokratisiert Produktionsmittel |
 
 **Domain-Ø SEC-J:** für alle Domänen nicht berechenbar (bis v1.18: B 0,884 · C 0,90 · D 0,894 · I 0,913 · J 0,93 · K 0,913)
 
-**Pending:** Einzelhebel-Werte innerhalb A/E/F/G/H (brauchen zuerst belegte E-Werte), F22/F27/G25/G26/G30/H33/E23 (AUTO_INTEGRATE Kategorien A/B), Communities C-2026-001/003/004/007/008
+**Pending:** Einzelhebel-Werte innerhalb A/E/F/G/H (brauchen zuerst belegte S-, E- und C-Werte), F22/F27/G25/G26/G30/H33/E23 (AUTO_INTEGRATE Kategorien A/B), Communities C-2026-001/003/004/007/008
 
 **Formel STANDARD:** `SEC-J(m) = 0,30·S + 0,25·E + 0,30·C + 0,15·J` (PS-U 2.0, für normale Maßnahmen-Audits)
 **Formel JUSTICE:** `SEC-J(m, justice) = 0,25·S + 0,15·E + 0,20·C + 0,40·J` (PS-U 2.0, für Gerechtigkeits-fokussierte Audits, z.B. E21)
 **J-Veto:** J<0,50 → SEC-J=null · **J-Flag SOZIALE INKONSISTENZ:** J<0,40 → Pflicht-Hinweis · **Warnschwelle:** J<0,80 → Implementierungs-Auflagen
 **Quelle (autoritativ):** `canon/de/06_framework_extensions_v2.0_SECJ.md` (PS-U 2.0 Extension)
-**Daten-SSoT:** `canon/data/impact_master.yaml` v2.3 TEIL 6.5 + `studies/AI_AUDIT_2026-05-28/PF_SEC-J_NACHRUESTUNG_2026-05-28.md`
+**Daten-SSoT:** `canon/data/impact_master.yaml` v2.18 TEIL 6.5 + `studies/AI_AUDIT_2026-05-28/PF_SEC-J_NACHRUESTUNG_2026-05-28.md`
 **Deprecated:** `canon/de/SECJ_SPEC_v1.0.md` (alte Single-Formel 0,40·S + 0,25·E + 0,15·C + 0,20·J)
 
 ---
@@ -294,6 +304,12 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 ---
 
 ## Versions-History
+
+**v1.22 (2026-12-20, indirekte Domänen nicht addiert, D17 berichtigt):**
+- A, E, F, G und H (zusammen -13.2 Gt/yr) behalten ihre Werte, zählen aber nicht mehr in reduktion_hart. D17 Hanf -2.8 → -0.12, vorläufig, nur aus der Zusammenfassung belegt. reduktion_hart -56.20 → -40.32. Übrige Einzelwerte, Hebel-Anzahl und SEC-J unverändert. Entscheidung: `canon/decisions/DEC_2026-12-20_d17_enabler_co2_vorschlag.md`
+
+**v1.21 (2026-12-20, S und C nur mit Beleg):**
+- S und C nach derselben Regel wie E: S bei 5, C bei 12 von 43 Hebeln belegt, sonst `?`. SEC-J nur noch für C11 (0,88 → 0,69); D16, K01, K02 und K04 entfallen. J, Hebel-Anzahl und CO₂-Werte unverändert. Entscheidung: `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`
 
 **v1.20 (2026-12-20, K01/K02/K04 hergeleitet):**
 - K01 -0.75 → -0.60, K02 -0.35 → -0.26, K04 -0.20 → -0.08 Gt/yr: Schutz plus Wiederherstellung, Raten aus Griscom et al. 2017. reduktion_hart -56.56 → -56.20. Hebel-Anzahl und SEC-J unverändert. Entscheidung: `canon/decisions/DEC_2026-12-20_k01_k02_k04_herleitung.md`

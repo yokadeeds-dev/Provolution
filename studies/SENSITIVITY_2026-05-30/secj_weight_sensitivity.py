@@ -54,14 +54,14 @@ SCHEMES = {
 
 def load_levers():
     """Liest die individual_calculated-Hebel (s,e,c,j,sec_j) aus impact_master."""
-    # Stand v2.14: Seit v2.15 (DEC_2026-12-19_E_methode) fehlt E bei den meisten Hebeln.
+    # Stand v2.14: Seit v2.15 (DEC_2026-12-19_E_methode) fehlt E, seit v2.17 auch S und C bei den meisten Hebeln.
     # Die Analyse bleibt auf dem Stand, für den der Report geschrieben ist.
     data = yaml.safe_load(IMPACT.read_text(encoding="utf-8"))["sec_j_scores"]["individual_calculated"]
     levers = []
     for key, v in data.items():
         levers.append({
             "id": key,
-            "s": v["s"], "e": v["e_bis_v2_14"], "c": v["c"], "j": v["j"],
+            "s": v["s_bis_v2_16"], "e": v["e_bis_v2_14"], "c": v["c_bis_v2_16"], "j": v["j"],
             "stored": v["sec_j_bis_v2_14"],
         })
     return levers
