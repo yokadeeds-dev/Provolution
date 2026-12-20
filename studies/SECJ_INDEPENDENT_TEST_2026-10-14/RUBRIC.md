@@ -1,6 +1,6 @@
 # Bewertungsskala für unabhängige Bewerterinnen und Bewerter (SEC-J)
 
-**Version:** 1.0 · 2026-10-14 · **gehört zu:** [PROTOCOL.md](PROTOCOL.md)
+**Version:** 1.1 · 2026-12-20 · **gehört zu:** [PROTOCOL.md](PROTOCOL.md)
 
 Sie bewerten jede Maßnahme auf **vier Achsen**, jeweils auf einer Skala von **0,00 bis 1,00 in Schritten von 0,05**. Grundlage ist ausschließlich die Fallmappe (`case_packets/`) und Ihr Fachwissen. Bitte keine weiteren Provolution-Dokumente lesen. Dort stehen die Bewertungen der Autoren.
 
@@ -66,8 +66,6 @@ Zu jeder Maßnahme notieren Sie außerdem Ihre **Sicherheit** (1 = geraten … 5
 ## Hinweise
 
 - Bewerten Sie **jede Achse unabhängig** von den anderen. Eine teure Maßnahme kann trotzdem gerecht sein.
-- Fehlen Ihnen Informationen, bewerten Sie nach bestem Wissen und senken Sie die **Sicherheit**. Bitte keine Achse leer lassen.
+- Fehlen Ihnen Informationen, bewerten Sie nach bestem Wissen und senken Sie die **Sicherheit**. Reichen Fallmappe und Fachwissen für eine Achse gar nicht aus, tragen Sie **`?`** ein. Bitte kein Feld leer lassen.
 - Den Gesamtwert müssen Sie nicht berechnen; das geschieht in der Auswertung.
 - Die Trainingsfälle T01 und T02 dienen nur dem Einüben der Skala und werden nicht ausgewertet.
-
-> **Hinweis zur Herkunft der Skala:** Band 5 definiert S, E und J als Formeln (z. B. S = Wirkung / Mindestwirkung) und C binär (0/1). Die vorhandenen Scores im Repo sind aber abgestufte Experten-Urteile (z. B. C = 0,82). Diese Skala macht das Urteil explizit und für Dritte nachvollziehbar. Ob unabhängige Personen damit dieselben Werte erreichen, ist genau die Frage dieses Tests.

@@ -185,9 +185,9 @@ SEC-Score(M) = α·S(M) + β·E(M) + γ·C(M)
 ```
 
 Wo:
-- S(M) = Sufficiency-Grad (W(M) / W_min, normiert 0-1)
+- S(M) = Sufficiency-Grad (0-1), Experten-Urteil auf fester Skala mit Beleg, sonst `?` (`canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`; die frühere Formel W(M) / W_min ist historisch)
 - E(M) = Efficiency-Grad (0-1), Experten-Urteil auf fester Skala mit Beleg, sonst `?` (`canon/decisions/DEC_2026-12-19_E_methode.md`; die frühere Formel 1 - R(M)/R_max ist historisch)
-- C(M) = Consistency-Grad (1 wenn konsistent, 0 sonst)
+- C(M) = Consistency-Grad (0-1), Experten-Urteil auf fester Skala mit Beleg, sonst `?` (`canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`; früher nur 1 oder 0)
 - α, β, γ = Gewichtungsfaktoren (α + β + γ = 1)
 
 **Standard-Gewichtung (neutral):**

@@ -1,15 +1,19 @@
 code,rolle,domain,titel
 T01,training,K,Mangroven-Wiederherstellung
 T02,training,K,Salzmarschen-Schutz Und Restoration
-F01,test,D,Urbane Landwirtschaft
-F02,test,B,Abfall-Zu-Ressource
-F03,test,K,Kelp-Wälder-Wiederaufbau
-F04,test,B,Materialfluss-Steuerung
-F05,test,B,Biopolymere (Hanf)
-F06,test,C,Smart Grids
-F07,test,D,Hanf-Anbau (Nutzpflanze)
-F08,test,C,Dezentrale Versorgung
+F01,test,J,Kreislauf-Gebäude
+F02,vergleich,V,Technische Co₂-Entnahme
+F03,test,I,Kreislauf-Auto
+F04,test,K,Seegras-Restauration
+F05,vergleich,V,Stratosphärische Aerosole
+F06,test,B,Abfall-Zu-Ressource
+F07,vergleich,V,Biokraftstoffe
+F08,test,D,Urbane Landwirtschaft
 F09,test,D,Co₂-Senken (Boden)
-F10,test,K,Seegras-Restauration
-F11,test,I,Kreislauf-Auto
-F12,test,J,Kreislauf-Gebäude
+F10,test,B,Biopolymere (Hanf)
+F11,test,B,Materialfluss-Steuerung
+F12,test,C,Smart Grids
+F13,test,K,Kelp-Wälder-Wiederaufbau
+F14,test,D,Hanf-Anbau (Nutzpflanze)
+F15,test,C,Dezentrale Versorgung
+F16,vergleich,V,Kernkraft-Neubau

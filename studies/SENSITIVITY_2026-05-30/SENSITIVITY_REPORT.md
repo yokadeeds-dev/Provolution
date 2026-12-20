@@ -3,7 +3,7 @@
 **Stand:** 2026-05-30 · **Charakter:** Reviewer-Supplement (Ergebnis-Report) · **Companion zu:** [`canon/STATUS.md`](../../canon/STATUS.md), [`canon/LIMITATIONS.md`](../../canon/LIMITATIONS.md)
 **Reproduzierbar:** `python studies/SENSITIVITY_2026-05-30/secj_weight_sensitivity.py` (seed=42, N_MC=20.000)
 
-> **Hinweis 2026-12-19:** Der Report beschreibt den Stand impact_master v2.14. Seit der E-Methode (`canon/decisions/DEC_2026-12-19_E_methode.md`) haben nur noch 5 der 25 Hebel einen E-Wert. Das Skript liest die früheren Werte aus `e_bis_v2_14`; das Ergebnis gilt nicht für die aktuellen Scores.
+> **Hinweis 2026-12-19:** Der Report beschreibt den Stand impact_master v2.14. Seit der E-Methode (`canon/decisions/DEC_2026-12-19_E_methode.md`) haben nur noch 5 der 25 Hebel einen E-Wert. Das Skript liest die früheren Werte aus `e_bis_v2_14`; das Ergebnis gilt nicht für die aktuellen Scores. Seit 2026-12-20 hat nur noch C11 einen SEC-J.
 
 Antwort auf den Reviewer-Einwand „Die SEC-J-Gewichte (0,30/0,25/0,30/0,15) sind willkürlich — wo ist die Sensitivitätsanalyse?" ([`LIMITATIONS.md`](../../canon/LIMITATIONS.md) #5/#12, Reviewer-Q2). Geprüft wird, wie stark **Mittelwert, Hebel-Ranking, Verdict-Klassen und J-Veto** auf die Wahl der Gewichte reagieren.
 

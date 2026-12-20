@@ -93,7 +93,7 @@ A measure that fails to achieve the goal is useless – regardless of how effici
 
 ### 2.2 E – EFFICIENT
 
-> **E value, authoritative since 2026-12-19:** E is not computed. It is an expert judgement on a fixed scale (0.00 to 1.00 in five anchor steps, relative to realistic alternatives for the same goal), given only with evidence, otherwise `?`. Rule: `canon/decisions/DEC_2026-12-19_E_methode.md`, scale: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`. The principle below is unchanged.
+> **E value, authoritative since 2026-12-19:** E is not computed. It is an expert judgement on a fixed scale (0.00 to 1.00 in five anchor steps, relative to realistic alternatives for the same goal), given only with evidence, otherwise `?`. Rule: `canon/decisions/DEC_2026-12-19_E_methode.md`, scale: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`. The principle below is unchanged. Since 2026-12-20 the same applies to S and C: `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`.
 
 **Definition:**
 Every measure minimizes resource consumption for a given effect.

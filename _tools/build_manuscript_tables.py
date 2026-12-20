@@ -99,7 +99,7 @@ for cid in comm_ids:
     nm = COMMUNITY_NAMES.get(cid, cid)
     if cid in com["integrations"]:
         c = com["integrations"][cid]
-        rows1.append(f"| {cid} | {nm} | Community | {c['sec_community']:.2f} (legacy 3-axis) | — | {fmt(com['total'])} |")
+        rows1.append(f"| {cid} | {nm} | Community | {'n/c' if c['sec_community'] is None else format(c['sec_community'], '.2f') + ' (legacy 3-axis)'} | — | {fmt(com['total'])} |")
     else:
         rows1.append(f"| {cid} | {nm} | Community | n/a | — | n/q |")
 cand_rows = []
@@ -126,7 +126,7 @@ for L in "ABCDEFGHIJK":
         mean = f"{sum(vals)/len(vals):.2f}"
         basis = f"{len(vals)} scored"
     elif BATCH_KEY.get(L) in batch and batch[BATCH_KEY[L]]["mean_sec_j"] is None:
-        mean, basis = "n/c", "E not evidenced"
+        mean, basis = "n/c", "S, E or C not evidenced"
     elif BATCH_KEY.get(L) in batch:
         mean = f"{batch[BATCH_KEY[L]]['mean_sec_j']:.2f}"
         basis = "batch"
@@ -136,15 +136,15 @@ for L in "ABCDEFGHIJK":
     rows2.append(f"| {L} {DOM_NAME[L]} | {len(members)} | {mean} ({basis}) | {fmt(dom['total'])} |")
 rows2.append(f"| Community | {len(comm_ids)} | — | {fmt(com['total'])} |")
 rows2.append(f"| **Sum (layer 1)** | **{tot_n} + {len(comm_ids)} = {tot_n + len(comm_ids)}** | n/c ({sum(v['sec_j'] is not None for v in indiv.values())} scored) | **{fmt(co2['gesamt']['reduktion_hart'])}** |")
-t2 = ["**Table 2 (current): Domain-level summary** *(same sources; SEC-J = mean of the domain, only if every lever has an evidenced efficiency value; CO₂ = domain total from co2_master)*",
+t2 = ["**Table 2 (current): Domain-level summary** *(same sources; SEC-J = mean of the domain, only if S, E and C are evidenced for every lever; CO₂ = domain total from co2_master)*",
       "", "| Domain | n | Mean SEC-J | CO₂ (Gt/year) |", "|--------|---|------------|---------------|"] + rows2
 
 NOTE = ("*Count: 44 levers (domains A–K) + 5 community integrations = 49, as in `canon/STATUS.md` §3. n/q = not CO₂-quantified in `co2_master.yaml` "
         "(band-4 levers E22, F24, F25, F26 and four of the five community integrations); they carry no CO₂ value and are not part of the −56.20 Gt/year sum. "
         "I35 and I36 are auto-integrate candidates with their own SEC-J values and are not among the 49. Domain totals already net out overlaps; "
-        "lever values therefore do not add up to them. n/c = SEC-J not calculable because the efficiency value is not evidenced for this lever, "
-        "or for at least one lever of the domain; this is not a finding of inefficiency "
-        "(`canon/decisions/DEC_2026-12-19_E_methode.md`).*")
+        "lever values therefore do not add up to them. n/c = SEC-J not calculable because S, E or C is not evidenced for this lever, "
+        "or for at least one lever of the domain; this is not a negative finding "
+        "(`canon/decisions/DEC_2026-12-19_E_methode.md`, `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`).*")
 block = START + "\n\n" + "\n".join(t1) + "\n\n" + "\n".join(t2) + "\n\n" + NOTE + "\n\n" + END
 if "--apply" in sys.argv:
     if START in text:
