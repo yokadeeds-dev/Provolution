@@ -47,7 +47,7 @@ Three structural problems underlie this fragmentation:
 
 Several frameworks exist for evaluating climate measures at scale. The IPCC Sixth Assessment Report (AR6) [1] provides authoritative scenario analysis across mitigation pathways but does not prescribe or rank specific measures, and its outputs are probabilistic projections rather than actionable decision tools. The IEA Net Zero by 2050 roadmap [2] identifies 400 milestones but does not provide a unified scoring methodology or cross-domain consistency check. Project Drawdown [7] quantifies the CO₂ impact of individual solutions but treats them as independent and additive, ignoring interaction effects.
 
-At the organizational level, approaches such as Science-Based Targets (SBTi) [11] and the GHG Protocol [9] provide measurement standards for specific scopes of emissions but do not address the challenge of prioritizing measures across domains under shared resource constraints.
+At the organizational level, the GHG Protocol [9] provides accounting standards for defined scopes of emissions, and the Corporate Net-Zero Standard of the Science Based Targets initiative (SBTi) [11] sets requirements for corporate emission targets on these scopes. Version 2.0 of the latter also introduces an implementation hierarchy, which gives actions close to the emission source priority over more indirect ones. This orders types of action within a company's own targets; neither standard addresses the challenge of prioritizing measures across domains under shared resource constraints.
 
 ### 1.3 Contribution of This Work
 
@@ -58,6 +58,8 @@ This paper introduces two nested contributions:
 **Provolution** — the normative, climate-specific application of Probatio Systemica, comprising 49 levers across 11 domains, with explicit SEC-J scores, CO₂ impact estimates, resource requirements, scaling roadmaps, and case study validation.
 
 The combined framework addresses the three structural problems identified above: it provides a universal verification standard (the SEC Principle and its mathematical formalization), systematically tests for cross-domain consistency as a first-class criterion, and is explicitly designed to be falsifiable through defined falsification scenarios.
+
+Throughout this paper, S, E and C denote verification conditions, not the sustainability strategies of sufficiency, efficiency and consistency (see Section 2.2).
 
 ---
 
@@ -75,6 +77,8 @@ The combined framework addresses the three structural problems identified above:
 The core construct is the **SEC Principle**, which defines three necessary conditions for a measure M to be verified (probated).
 
 ### 2.2 The SEC Principle
+
+**Terminology note.** In this paper, *sufficient*, *efficient* and *consistent* denote verification conditions on a measure: S relates the achieved to the minimum required impact (W/W_min), E the resource use to that of realistic alternatives for the same goal, and C denotes the absence of systemic contradictions with other measures. They should not be confused with the sustainability strategies of the same names. In the energy policy literature, sufficiency means absolute reductions in the use of energy-based services through societal and lifestyle changes; it stands next to technological efficiency and to consistency, that is, renewable energies and, more generally, closed material and energy loops [16]. A measure can therefore score high on S (sufficient impact) whichever of these strategies it follows, and a high S score does not mark it as a sufficiency measure.
 
 #### 2.2.1 S — Sufficient
 
@@ -523,6 +527,8 @@ The meta-application H30 (carbon pricing at €80/t, EU ETS scale) generates app
 
 **Probatio Systemica vs. MCA/MCDA:** Multi-criteria decision analysis (MCDA) frameworks share the multi-dimensional aggregation structure of the SEC score. The key difference is that MCDA typically weights criteria according to stakeholder preferences (often elicited through surveys), while Probatio Systemica uses a single universal score formula with explicitly stated normative weights. This makes Probatio Systemica less flexible but more transparent and reproducible.
 
+**Relation to strategy types and leverage points.** A separate strand of literature classifies interventions by strategy type or by depth of intervention instead of scoring them. Zell-Ziegler et al. [16] identify 230 sufficiency-related policy measures in European energy and climate plans. Brad et al. [19] classify 356 demand-side measures in transport and housing (EU and Austria) by the avoid-shift-improve framework and find only 17 avoid measures. Abson et al. [17] order the points at which interventions act from shallow to deep as parameters, feedbacks, design and intent. Applying this scale to 301 articles on food and energy systems, Dorninger et al. [18] find that 41% study interventions on parameters and 5% on intent (multiple classifications possible). SEC-J captures neither property: the 49 levers are not coded by strategy type or leverage depth, and a SEC-J score does not indicate how deeply a lever intervenes in a system. Such a coding is beyond the scope of this paper.
+
 ### 6.3 Ethical Considerations
 
 **Justice and distribution.** The explicit inclusion of E21 (Justice Mechanisms) as a canonical application reflects the recognition that climate transformation that fails to address inequitable burden distribution will face political backlash and implementation failure — as demonstrated by the failure of the USA coal transition and the Yellow Vest protests in France. The global job balance of the energy transition (+40M new jobs vs. −15M fossil fuel jobs [1,2]) is positive in aggregate but regionally concentrated, requiring active just-transition programmes as a precondition for political viability.
@@ -587,7 +593,7 @@ Climate transformation from this perspective is not primarily a technological pr
 
 10. Ellen MacArthur Foundation. *Completing the Picture: How the Circular Economy Tackles Climate Change* (Ellen MacArthur Foundation, 2019). https://www.ellenmacarthurfoundation.org/completing-the-picture
 
-11. Science Based Targets initiative. *SBTi Corporate Manual, Version 2.1 (TVT-INF-002)* (SBTi, 2023). https://files.sciencebasedtargets.org/production/files/SBTi-Corporate-Manual-v2.1.pdf
+11. Science Based Targets initiative. *SBTi Corporate Net-Zero Standard, Version 2.0* (SBTi, 2026). https://sciencebasedtargets.org/corporate-net-zero-standard-v2
 
 12. IRENA. *Renewable Power Generation Costs in 2022* (International Renewable Energy Agency, 2023). https://www.irena.org/publications/2023/Aug/Renewable-Power-Generation-Costs-in-2022
 
@@ -596,6 +602,14 @@ Climate transformation from this perspective is not primarily a technological pr
 14. UNEP. *Emissions Gap Report 2025: Off Target — Continued Collective Inaction Puts Global Temperature Goal at Risk* (United Nations Environment Programme, 2025). https://wedocs.unep.org/handle/20.500.11822/48854
 
 15. Armstrong McKay, D.I. et al. Exceeding 1.5°C global warming could trigger multiple climate tipping points. *Science* **377**, eabn7950 (2022). https://doi.org/10.1126/science.abn7950
+
+16. Zell-Ziegler, C. et al. Enough? The role of sufficiency in European energy and climate plans. *Energy Policy* **157**, 112483 (2021). https://doi.org/10.1016/j.enpol.2021.112483
+
+17. Abson, D.J. et al. Leverage points for sustainability transformation. *Ambio* **46**, 30–39 (2017). https://doi.org/10.1007/s13280-016-0800-y
+
+18. Dorninger, C. et al. Leverage points for sustainability transformation: a review on interventions in food and energy systems. *Ecological Economics* **171**, 106570 (2020). https://doi.org/10.1016/j.ecolecon.2019.106570
+
+19. Brad, A. et al. Existing demand-side climate change mitigation policies neglect avoid options. *Communications Earth & Environment* **6**, 773 (2025). https://doi.org/10.1038/s43247-025-02800-5
 
 *Sector-specific references and additional per-application citations are provided in Supplementary Material (Band 4 Application Documentation).*
 
