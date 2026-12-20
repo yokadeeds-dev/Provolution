@@ -481,7 +481,7 @@ All n canonical applications at 80–100% scaling. Net-zero target: 2040–2050.
 
 The optional agentic integration layer quantifies AI-enhancement potential. The following figures are from Draft v0.1 (40 applications, three-axis SEC). **They have not been recomputed under SEC-J and are historical** (see `canon/en/CORRIGENDUM_2026-05-30.md`). Key findings of that snapshot:
 
-- **Average SEC improvement:** +8.7% (range: +5.3% to +8.4%)
+- **SEC improvement per application:** +5.3% to +8.4% (the mean given in Draft v0.1 lies outside this range and is withdrawn)
 - **Average automation confidence:** α_mean = 0.82
 - **Highest enhancement:** A03 Risk Assessment (+7.9%), A04 Scenario Comparison (+8.0%), A05/A06 Pilot/Scaling (+8.2%, +8.4%)
 - **Most constrained:** A01 (capped at +5.3% due to human-decision-only constraint at SEC ceiling)
