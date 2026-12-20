@@ -54,6 +54,7 @@ Ein bestandener Test würde also nicht zeigen, dass jemand die Hebel unterscheid
 
 ## Unabhängig von der Wahl
 
+- Auch S und C der Autoren sind bei keinem Hebel voll belegt (`DEC_2026-12-20_s_c_belege_pruefung`). Ein Vergleich mit ihnen (Option B) prüft also ebenfalls nur Autoren-Urteile. Das spricht zusätzlich für A.
 - `author_scores.csv` enthält für K02 und K03 S-Werte, die mit den früheren, höheren CO₂-Mengen vergeben wurden (`DEC_2026-12-19_d19_k03_flaechenrechnung`, `DEC_2026-12-20_k01_k02_k04_herleitung`).
 - Skala: Die Bewerter arbeiten in Schritten von 0,05, die geltenden E-Werte nutzen nur die fünf Ankerstufen. Für den Vergleich ist das unkritisch, es gehört aber ins Protokoll.
 - Weiter offen aus dem Oktober: wer anfragt, Aufwandsentschädigung, Plattform für die Registrierung.
