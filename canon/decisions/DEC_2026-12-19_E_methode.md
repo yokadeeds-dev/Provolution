@@ -59,7 +59,7 @@ Beide Hebel haben E = `?`, es gibt keinen Widerspruch. Die kleineren CO₂-Menge
 - AUTO-INTEGRATE arbeitet mit den Schwellen SEC ≥ 0,82 und E ≥ 0,70. Ohne E ist dort keine Aufnahme begründbar.
 - Community-Einträge tragen E aus eigener Zählung und sind nicht geprüft. F22, G28 und G29 hatten nie einen E-Wert.
 - S und C sind nicht auf Belege geprüft.
-- Das eingefrorene Manuskript v0.1 nennt weiter Durchschnittswerte. Ein Corrigendum ist nicht angelegt.
+- Das eingefrorene Manuskript v0.1 nennt weiter Durchschnittswerte. Nachtrag 2026-12-20: Korrekturnotiz angelegt, `canon/en/CORRIGENDUM_2026-12-20_E_SCORES.md`.
 
 ---
 
