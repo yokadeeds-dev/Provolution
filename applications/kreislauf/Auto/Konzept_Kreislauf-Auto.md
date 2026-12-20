@@ -1,6 +1,6 @@
 # Das Kreislauf-Auto
 
-> **Hinweis 2026-12-19:** Die SEC-Werte in dieser Datei sind ein früherer Stand. E ist nicht belegt, ein Score nicht berechenbar (`canon/decisions/DEC_2026-12-19_E_methode.md`).
+> **Hinweis 2026-12-20:** Die SEC-Werte in dieser Datei sind ein früherer Stand. S, E und C sind nicht belegt, ein Score nicht berechenbar (`canon/decisions/DEC_2026-12-19_E_methode.md`, `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`).
 
 **Ein systemisches Mobilitätskonzept im Rahmen der Provolution / SEC-J**
 *Extrahiert aus der Probatio-Systemica-2.0-Analyse*

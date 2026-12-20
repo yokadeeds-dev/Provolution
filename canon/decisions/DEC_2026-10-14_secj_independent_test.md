@@ -25,7 +25,7 @@
 
 ## Offen, Entscheidung des Autors
 
-1. **Arm B:** Sollen die 4 verworfenen Optionen (Biokraftstoffe, Kernkraft, BECCS/DAC, Solar-Geoengineering) als Kontrastfälle dazukommen? Voraussetzung: eigene Bewertung durch den Autor vorab (versiegelt) plus neutrale Fallmappen. Nutzen: größere Spannweite und Abschluss von LEVER_SELECTION §5.
+1. ✅ **Arm B: entschieden 2026-12-20, ja** (`DEC_2026-12-20_unabhaengiger_test_optionen`; ohne Vorab-Werte der Autoren, Protokoll 2.0 mit neuer Entscheidungsregel). Ursprüngliche Frage: Sollen die 4 verworfenen Optionen (Biokraftstoffe, Kernkraft, BECCS/DAC, Solar-Geoengineering) als Kontrastfälle dazukommen? Voraussetzung: eigene Bewertung durch den Autor vorab (versiegelt) plus neutrale Fallmappen. Nutzen: größere Spannweite und Abschluss von LEVER_SELECTION §5.
 2. **Rekrutierung:** Wer spricht die Bewerter:innen an? Vorlage: `RECRUITMENT_TEMPLATE.md`.
 3. **Aufwandsentschädigung:** ja oder nein, Höhe.
 4. **Vorab-Registrierung:** Plattform (Vorschlag: OSF) und Zeitpunkt (vor dem ersten Versand).

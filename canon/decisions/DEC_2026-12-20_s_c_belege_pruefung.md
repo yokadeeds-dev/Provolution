@@ -1,11 +1,87 @@
 # DEC 2026-12-20: Belegprüfung von S, C und den Community-Einträgen
 
-**Status:** ENTWURF, **nicht entschieden**. Kein Score und kein CO₂-Wert ist geändert.
+**Status:** ✅ ENTSCHIEDEN am 2026-12-20: **Option A** für S und C, Community-Einträge auf `?`, CO₂-Nebenbefund als eigener Auftrag (Yoka, Entscheidungskarte „Ja, alle drei (1A 2A 3A)“). Umgesetzt in `impact_master.yaml` v2.17. Kein CO₂-Wert ist geändert.
 **Auftrag:** Yoka, 2026-12-20 („weiter“ zu den offenen Punkten nach der E-Methode)
 **Maßstab:** Skala aus `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`, Belegregel wie bei E (`DEC_2026-12-19_E_methode`)
-**Einzelbefunde mit Quellen:** `studies/SC_BELEGE_2026-12-20/` (vier Dateien, 102 DOIs)
+**Einzelbefunde mit Quellen:** `studies/SC_BELEGE_2026-12-20/` (fünf Dateien, die ersten vier mit 102 DOIs)
 
-## Ergebnis
+## Entscheidung: die Regel
+
+S und C sind wie E Experten-Urteile auf den fünf Ankerstufen der Skala (0 / 0,25 / 0,50 / 0,75 / 1,00). Sie zählen nur mit Beleg, sonst `?`. `?` heißt „nicht belegt“, nicht „schlecht“.
+
+**S (reicht die Wirkung?)** bekommt einen Wert, wenn alles zutrifft:
+
+1. Die Größe des Problems, wie Band 4 es nennt, und der Beitrag des Hebels sind beide belegt, sodass ein Verhältnis entsteht.
+2. Die Quelle betrifft den Hauptteil des Hebels.
+3. Die Zahl wurde in der Quelle gelesen, nicht nur in einem Suchauszug.
+4. Es gibt keine gleich starke Gegenquelle, und die Spanne reicht nicht über mehr als zwei benachbarte Stufen.
+
+Der Wert ist die Stufe, die dem Verhältnis am nächsten liegt. 1,00 nur, wenn das Ziel voll erreicht wird.
+
+**C (verträgt es sich?)** richtet sich nach dem schwersten belegten Konflikt eines tragenden Bausteins. Die Quelle muss erkennen lassen, wie schwer er ist und ob er lösbar ist. 0,75 und 1,00 brauchen eine Quelle, die den ganzen Hebel abdeckt; keine Konflikte gefunden zu haben reicht nicht.
+
+Die alten Werte waren kein Ausgangspunkt. Alle neuen Werte sind KI-gestützte Vorschläge für das Autoren-Urteil und bis zum unabhängigen Test Selbstbewertung.
+
+## Neue Werte
+
+| Hebel | S alt → neu | C alt → neu | Grund |
+|---|---|---|---|
+| B08 | 0,92 → ? | 0,92 → **0,50** | Ackerfläche und Ökosysteme gegen Treibhausgase |
+| B11 | 0,95 → ? | 0,90 → **0,50** | sauberer Strom, Schrott und CO₂-Speicher knapp |
+| B13 | 0,88 → ? | 0,95 → **0,50** | Massenfertigung braucht meist mehr Energie |
+| C11 | 0,95 → **0,75** | 0,92 → **0,50** | 80 % Ziel gegen fast 90 % Bedarf: große Teile, kleine Lücke. C: Rohstoffe und Schutzgebiete sind ernste, aber lösbare Konflikte |
+| C12 | 0,88 → **0,25** | 0,90 → **0,50** | 3 TWh sind 19 bis 25 % des Bedarfs |
+| D16 | 0,92 → ? | 0,86 → **0,50** | Aufforstung konkurriert mit Landwirtschaft |
+| D18 | 0,85 → ? | 0,92 → **0,50** | vertikale Farmen brauchen viel Strom |
+| D19 | 0,85 → **0,00** | 0,86 → **0,25** | 0,002 % der Industrieemissionen. C: meist mehr Energie hinein als heraus |
+| H30 | 0,95 → ? | 0,90 → **0,50** | Subventionsabbau und CO₂-Preis treffen Haushalte ungleich |
+| H32 | 0,90 → **0,25** | 0,88 → ? | ohne Sanktionen wirken internationale Verträge meist nicht |
+| I35 | 0,90 → **0,50** | 0,90 → ? | Unfälle −36 bis −59 %, also etwa die Hälfte |
+| J01 | 0,90 → ? | 1,00 → **0,50** | Flächenbedarf für Holzbau |
+| K01 | 0,95 → ? | 0,95 → **0,50** | Landrechte und Garnelenteiche |
+| K04 | 0,90 → ? | 0,95 → **0,50** | Agrarland geht bei Deichrückverlegung verloren |
+
+Alle übrigen 29 Hebel: S und C `?`.
+
+| Kennzahl | vorher | jetzt |
+|---|---:|---:|
+| Hebel mit belegtem S / E / C | 43 / 5 / 43 geführt, S und C ohne Beleg | **5 / 5 / 12** von 43 |
+| Hebel mit SEC-J | 5 | **1** |
+| C11 | 0,88 | **0,69** |
+| D16 · K01 · K02 · K04 | 0,85 · 0,83 · 0,70 · 0,69 | nicht berechenbar |
+| C11, drei Achsen (EN Band 4) | 0,87 | **0,70** |
+
+**Knappe Entscheidungen:**
+
+- **D16, S = `?`:** Mit den 5 Gt aus Band 4 ergäbe sich 0,56 bis 0,71. Die belegte Spanne von 2 bis 5,1 Gt gegen 7 bis 9 Gt Bedarf reicht aber über drei Stufen (0,22 bis 0,73). Fuss et al. warnen außerdem davor, die Einzelpotenziale zu addieren. Würde man nur die 5 Gt gelten lassen, hätte D16 S 0,50 oder 0,75 und einen SEC-J von 0,62 bis 0,69.
+- **K01, S = `?`:** Kartierte Flächen ergeben 0,04 bis 0,23, hohe Schätzungen 0,64 bis über 1.
+- **K02:** Verlust und wiederherstellbare Fläche passen in den Quellen nicht zusammen; für C ist der Beleg zu dünn.
+- **K04, S = `?`:** Spanne 0,04 bis über 1.
+- **B07, S = `?`:** 22,8 Gt (Circle Economy) gegen rund 1,4 Gt aus dem IPCC-Bericht, kein Ausgleich möglich.
+- **B12, C = `?`:** Wie schwer der Konflikt ist, hängt an der Biomasse-Menge, und die legt der Kanon nicht fest. Höchstens 0,50.
+- **D17, J01, I34, S = `?`:** Der CO₂-Wert selbst ist ungeklärt (siehe Nebenbefund).
+
+**Quellen je Wert:**
+
+- **C11 S:** IEA Net Zero by 2050 (2021): fast 90 % Erneuerbare im Strom 2050 nötig, C11 zielt auf 80 %
+- **C12 S:** IRENA 2017: Bedarf 11.89-15.72 TWh bis 2030 (mit E-Autos), C12 zielt auf 3 TWh
+- **D19 S:** IPCC AR6 WGIII Kap. 11: Industrie 14.1 Gt direkt, D19 0.27 Mt brutto
+- **H32 S:** Hoffman et al. 2022, doi 10.1073/pnas.2122854119; Nordhaus 2015, doi 10.1257/aer.15000001: Verträge ohne Sanktionen verfehlen meist ihre Wirkung
+- **I35 S:** Carsten & Tate 2005, doi 10.1016/j.aap.2004.02.007: -36 % Unfälle mit Verletzten, -48 % schwere, -59 % tödliche (Modell)
+- **B08 C:** Escobar et al. 2018, doi 10.1088/1748-9326/aaeafb; Erradhouani et al. 2026, doi 10.1038/s41467-026-69016-9: Landnutzung und Ökosystemschäden; Reststoffe entlasten (Zheng & Suh 2019)
+- **B11 C:** IEA Iron and Steel Roadmap: +720 TWh Strom; Watari et al. 2024, doi 10.1098/rsta.2023.0233: CO₂-Speicher, sauberer Strom und Schrott knapp
+- **B13 C:** Jung et al. 2023, doi 10.1021/acs.est.2c04927: Vorteil meist nur unter rund 1000 Stück/Jahr; Kellens et al. 2017, doi 10.1111/jiec.12629
+- **C11 C:** Wang et al. 2023, doi 10.1016/j.joule.2023.01.001; Sonter et al. 2020, doi 10.1038/s41467-020-17928-5; Rehbein et al. 2020, doi 10.1111/gcb.15067: Rohstoffe und Schutzgebiete; lösbar laut IPCC AR6 WGIII SPM C.4.3
+- **C12 C:** Schomberg et al. 2021, doi 10.1038/s43247-020-00080-9; Graham et al. 2021, doi 10.3390/su132011274: Wasser und Lithiumabbau; Knappheit unwahrscheinlich (IRENA 2017)
+- **D16 C:** Fuss et al. 2018, doi 10.1088/1748-9326/aabf9f; State of CDR 2024, Kap. 8: Aufforstung konkurriert mit Landwirtschaft, mit Landplanung minderbar; bei voller Nutzung schwer
+- **D18 C:** Blom et al. 2022, doi 10.1016/j.jclepro.2022.134443: Strombedarf vertikaler Farmen, Fußabdruck 2.3- bis 16.7-fach; gilt nicht für Gärten
+- **D19 C:** Sevigné-Itoiz et al. 2012, doi 10.1016/j.biombioe.2012.01.026; Wilson et al. 2020, doi 10.1007/s12155-020-10178-9: Photobioreaktoren meist mit negativer Energiebilanz
+- **H30 C:** Jewell et al. 2018 nach Carbon Brief; Ohlendorf et al. 2021, doi 10.1007/s10640-020-00521-1: Verteilungskonflikte, mit Ausgleich lösbar
+- **J01 C:** Mishra et al. 2022, doi 10.1038/s41467-022-32244-w: Holzbauten für 90 % der neuen Stadtbevölkerung brauchen bis 2100 bis zu 149 Mio ha mehr Plantagen und mehr Holz aus ungeschützten Naturwäldern; mit starker Steuerung lösbar
+- **K01 C:** Friess et al. 2024, doi 10.1017/cft.2024.9: Landrechte und Garnelenteiche, mit Leitlinien und Beispielen überwindbar
+- **K04 C:** Schuerch et al. 2022, doi 10.5194/nhess-22-2879-2022; EEA Climate-ADAPT: Agrarland durch Deichrückverlegung, mit gemeinsamer Planung lösbar
+
+## Befund der Prüfung (Werte bis 2026-12-20)
 
 Geprüft sind S und C der 43 Hebel mit vergebenen Werten. **Kein einziger Wert ist voll belegt.**
 
@@ -105,7 +181,7 @@ Dabei sind CO₂-Werte aufgefallen, die in der Gesamtsumme (−56,20 Gt) stecken
 | **I34 Transporter** | −0,3 Gt | Die eigene Herleitung (10 % von 1,0 Gt) ergibt 0,1 |
 | **Domänen A, E, F, G, H** | zusammen −13,2 Gt | Diese Hebel wirken überwiegend indirekt, indem sie andere Hebel beschleunigen. Deren Wirkung ist schon gezählt. Das sind 23 % der Summe; ein Abzug zwischen den Domänen fehlt (siehe auch LIMITATIONS 16) |
 
-## Zu entscheiden: Wie weiter mit S und C?
+## Optionen, gewählt wurde A
 
 | Option | Was passiert | Folge für SEC-J (heute 5 Hebel) |
 |---|---|---|
@@ -115,13 +191,14 @@ Dabei sind CO₂-Werte aufgefallen, die in der Gesamtsumme (−56,20 Gt) stecken
 
 **Warum A:** S, E und C folgen dann derselben Regel. Für 37 S-Werte und 28 C-Werte gibt es Quellen, aus denen sich ein neuer Wert prüfen lässt. Bei B müsste die Arbeit erklären, warum E einen Beleg braucht und S und C nicht.
 
-**Community-Einträge, Vorschlag:** S, E und C auf `?` und die oben genannten Sachfehler berichtigen. Die −3,0 Gt von C-2026-008 werden zusammen mit den CO₂-Werten geprüft.
+**Community-Einträge, umgesetzt:** S, E, C und Plausibilität stehen auf `?`, die Sachfehler in `canon/de/04_Band4_Community_Integrations.md` sind berichtigt. Dabei auch berichtigt: D16 in Band 4 („2500 Gt C verloren“ → rund 133 Gt C, Sanderman et al. 2017). Die −3,0 Gt von C-2026-008 werden zusammen mit den CO₂-Werten geprüft.
 
-**CO₂-Nebenbefund, Vorschlag:** eigener Auftrag, zuerst D17 und die Domänen A, E, F, G und H, weil sie die Gesamtsumme am stärksten bewegen.
+**CO₂-Nebenbefund:** eigener Auftrag, Vorschlag in `DEC_2026-12-20_d17_enabler_co2_vorschlag.md`, zuerst D17 und die Domänen A, E, F, G und H, weil sie die Gesamtsumme am stärksten bewegen.
 
 ## Grenzen
 
 - Schnellrecherche durch KI-Agenten, meist Abstracts. Was je Quelle gelesen wurde, steht in den Einzeldateien.
 - Alle 102 DOIs sind auf Existenz, Titel und Jahr geprüft. Am Abstract oder Original zusätzlich gegengelesen sind die Kernaussagen zu K01, K03, D17, C12, E19, H32 und C-2026-001.
-- Gesperrt oder nur teilweise lesbar waren unter anderem mehrere IPCC-Kapitel. Pauliuk 2021, Mishra 2022, IEA 2023 und Fletcher 2024 vor einer Übernahme in den Kanon am Original prüfen.
+- Gesperrt oder nur teilweise lesbar waren unter anderem mehrere IPCC-Kapitel. Pauliuk 2021 und IEA 2023 vor einer Übernahme in den Kanon am Original prüfen. Für die Umsetzung zusätzlich gegengelesen: Mishra 2022 (Abstract, J01 C) und Fletcher 2024 (Original, 4,4 kg Saccharose je kg Protein).
+- State of CDR 2024 (Teil des Belegs zu D16 C) lag nur als Suchauszug vor; der Wert stützt sich auf Fuss et al. 2018.
 - J ist nicht geprüft. Die Fallbeispiele in Band 4 sind es ebenfalls nicht.

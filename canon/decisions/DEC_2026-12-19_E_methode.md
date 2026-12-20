@@ -58,7 +58,7 @@ Beide Hebel haben E = `?`, es gibt keinen Widerspruch. Die kleineren CO₂-Menge
 - Die Gewichts-Sensitivität beschreibt den Stand v2.14.
 - AUTO-INTEGRATE arbeitet mit den Schwellen SEC ≥ 0,82 und E ≥ 0,70. Ohne E ist dort keine Aufnahme begründbar.
 - Community-Einträge tragen E aus eigener Zählung und sind nicht geprüft. F22, G28 und G29 hatten nie einen E-Wert.
-- S und C sind nicht auf Belege geprüft. Nachtrag 2026-12-20: geprüft, Entwurf in `DEC_2026-12-20_s_c_belege_pruefung.md`, noch nicht entschieden.
+- S und C sind nicht auf Belege geprüft. Nachtrag 2026-12-20: geprüft und nach derselben Regel neu bewertet, siehe `DEC_2026-12-20_s_c_belege_pruefung.md`. Seitdem hat nur noch C11 einen SEC-J (0,69).
 - Das eingefrorene Manuskript v0.1 nennt weiter Durchschnittswerte. Nachtrag 2026-12-20: Korrekturnotiz angelegt, `canon/en/CORRIGENDUM_2026-12-20_E_SCORES.md`.
 
 ---

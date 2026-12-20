@@ -1,19 +1,49 @@
 # DEC 2026-12-20: Unabhängiger Test, womit wird verglichen?
 
-**Status:** ENTWURF, **nicht entschieden**. Protokoll, Skala, Fälle und `author_scores.csv` sind nicht geändert.
+**Status:** ✅ ENTSCHIEDEN am 2026-12-20: **Option A** (Yoka, Entscheidungskarte „Ja, alle drei (1A 2A 3A)“). Umgesetzt im Protokoll 2.0.
 **Auftrag:** Yoka, 2026-12-20 („weiter“ zu den offenen Punkten nach der E-Methode)
 **Vorgänger:** `DEC_2026-10-14_secj_independent_test` · `DEC_2026-12-19_E_methode`
 **Zeitpunkt:** Es sind noch keine Bewertungen erhoben und nichts ist vorab registriert. Jede Änderung ist jetzt noch sauber möglich.
+
+## Entscheidung und Umsetzung
+
+Der Test misst, ob die Externen untereinander übereinstimmen und schwache von starken Fällen trennen. Die Autoren-Werte zählen nur noch als Vergleich.
+
+- **Vier Vergleichsfälle** sind geschrieben: Biokraftstoffe, Kernkraft-Neubau, BECCS/DAC, Solar-Geoengineering (`vergleichsfaelle/`, mit Quellen). Alle 16 Fälle sind neu gemischt (F01–F16).
+- **Neue Regel** in `PROTOCOL.md` §7 und `analyze.py`. Die Autoren-Werte können das Ergebnis nicht mehr beeinflussen; der Selbsttest prüft das.
+- **`?` ist erlaubt**, höchstens 25 % der Gesamtwerte dürfen deshalb fehlen.
+- **Abweichung von Punkt 2 der Empfehlung:** Alle Autoren-Werte kommen aus dem Stand v2.14, auch S, C und J, weil S und C seit der Neubewertung meist `?` sind.
+
+**Probe mit erfundenen Bewertern** (`regel_probe.py`):
+
+| Art | Verhalten der Bewerter:innen | bestanden | grob | nicht |
+|---|---|---:|---:|---:|
+| wertlos | alle geben überall 0,50 | 0 % | 0 % | 100 % |
+| wertlos | alle geben überall 0,75 | 0 % | 0 % | 100 % |
+| wertlos | alle geben überall 0,90 | 0 % | 0 % | 100 % |
+| wertlos | alle geben überall 1,00 | 0 % | 0 % | 100 % |
+| wertlos | überall 0,90 mit kleinem Rauschen (0,05) | 0 % | 0 % | 100 % |
+| wertlos | jede Person ihr eigener Pauschalwert | 0 % | 0 % | 100 % |
+| wertlos | reiner Zufall zwischen 0,80 und 1,00 | 0 % | 0 % | 100 % |
+| wertlos | reiner Zufall zwischen 0 und 1 | 0 % | 0 % | 100 % |
+| wertlos | einig, aber Fälle zufällig vertauscht | 4 % | 1 % | 95 % |
+| brauchbar | Band-4-Hebel breit gestreut, Rauschen 0,05 | 100 % | 0 % | 0 % |
+| brauchbar | Band-4-Hebel breit gestreut, Rauschen 0,10 | 79 % | 21 % | 0 % |
+| brauchbar | frühere Autoren-Werte, Rauschen 0,05 | 1 % | 99 % | 0 % |
+| brauchbar | frühere Autoren-Werte, Rauschen 0,10 | 0 % | 100 % | 0 % |
+| brauchbar | nur zwei Schubladen: Band 4 0,90, Rest 0,30 | 0 % | 100 % | 0 % |
+
+Pauschalwerte fallen jetzt immer durch. Die unterste Zeilengruppe zeigt auch die Grenze: Liegen die Band-4-Hebel wirklich so eng beieinander wie in den früheren Autoren-Werten, ist nur „grob bestanden“ erreichbar.
 
 ## Anlass
 
 Der Test vergleicht externe Bewertungen mit den Autoren-Werten vom Stand v2.14. Von den 12 Testfällen haben seit der E-Methode nur noch zwei einen E-Wert: F09 (D16, 0,75) und F10 (K02, 0,00). Für die anderen zehn gibt es keinen gültigen SEC-J mehr, mit dem man vergleichen könnte.
 
-## Wichtiger Nebenbefund: Die Regel lässt wertlose Bewertungen durch
+## Wichtiger Nebenbefund: Die Regel lässt wertlose Bewertungen durch (Stand vor der Änderung)
 
-Die Autoren-Werte der Testfälle liegen alle eng beieinander (SEC-J 0,85 bis 0,93). Ich habe die festgelegte Regel mit absichtlich unbrauchbaren Bewertungen geprüft (`studies/SECJ_INDEPENDENT_TEST_2026-10-14/regel_probe.py`, je 5 erfundene Bewerter):
+Die Autoren-Werte der Testfälle liegen alle eng beieinander (SEC-J 0,85 bis 0,93). Ich habe die festgelegte Regel mit absichtlich unbrauchbaren Bewertungen geprüft (je 5 erfundene Bewerter):
 
-| Verhalten der Bewerter | Abweichung SEC-J | Urteil nach heutiger Regel |
+| Verhalten der Bewerter | Abweichung SEC-J | Urteil nach damaliger Regel |
 |---|---:|---|
 | alle geben überall 0,90 | 0,017 | zuverlässig, **reproduziert** |
 | alle geben überall 1,00 | 0,098 | zuverlässig, **reproduziert** |

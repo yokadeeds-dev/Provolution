@@ -261,8 +261,8 @@ community_integrations:
       id: "C-2026-008"
       hash: "b5ebb212e17b0dc905b49f062e289f6a2890a5f8e2b5112f6e89aff7b33c00d0"  # SHA-256 von Präzisionsfermentation.docx (ermittelt 2026-10-14)
       source_ref: "github.com/yokadeeds-dev/Provolution-legacy @ b279e92 : 07_SOURCE/community_submissions/accepted/Präzisionsfermentation.docx"
-      sec_community: 1.0
-      plausibility_p: 1.0
+      sec_community: null  # nicht belegt seit 2026-12-20 (DEC_2026-12-20_s_c_belege_pruefung); bis dahin 1.0
+      plausibility_p: null  # nicht belegt seit 2026-12-20; bis dahin 1.0
       decision_date: "2026-04-18"
       evidence_level: 2
       dossier: null  # Generiertes Dossier existierte nie (Legacy enthält nur C-2026-001…007); Quelle siehe source_ref
@@ -271,7 +271,7 @@ community_integrations:
 
 # Zusätzliche Metriken für Analyse
 metrics:
-  durchschnitt_sec_score: null  # nicht berechenbar seit 2026-12-19: E ist bei 38 Hebeln nicht belegt (DEC_2026-12-19_E_methode; autoritativ STATUS.md §3). Bis dahin 0.90 (SEC-J), davor 0.914 (3-Achsen). Key-Name aus Kompat-Gründen beibehalten (gelesen von _tools/build_impact_references.py → {{SEC_SCORE_AVG}})
+  durchschnitt_sec_score: null  # nicht berechenbar seit 2026-12-19: S, E oder C ist bei fast allen Hebeln nicht belegt (DEC_2026-12-19_E_methode, DEC_2026-12-20_s_c_belege_pruefung; autoritativ STATUS.md §3). Bis dahin 0.90 (SEC-J), davor 0.914 (3-Achsen). Key-Name aus Kompat-Gründen beibehalten (gelesen von _tools/build_impact_references.py → {{SEC_SCORE_AVG}})
   anzahl_anwendungen: 41  # ABGELEITET (v1.6): Summe domains.*.apps (40) + community_integrations (1) = CO₂-quantifiziertes Subset; Kanon-Gesamtzahl 49 siehe canon/STATUS.md §3. Wird von _tools/spec_consistency_audit.py gegen die Struktur geprüft.
   anzahl_domains: 11  # ABGELEITET (v1.6): Anzahl Einträge unter domains (A–K)
   hoechste_einzelanwendung: 

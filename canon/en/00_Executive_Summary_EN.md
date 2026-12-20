@@ -28,7 +28,7 @@ A **mathematically rigorous framework** for systematic climate transformation ba
 |--------|-------|
 | **CO₂ Reduction Potential** | -50.7 Gt/year |
 | **Climate Applications** | 30 (across 8 domains) |
-| **Average SEC Score** | not calculable (efficiency evidenced for 5 levers only) |
+| **Average SEC Score** | not calculable (S, E and C evidenced for one lever only, C11) |
 | **Framework Correlation** | 0.94 (validated) |
 
 ### 8 Domains

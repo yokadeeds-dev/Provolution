@@ -92,13 +92,16 @@ SEC-J-Score(M) = 0.30·S(M) + 0.25·E(M) + 0.30·C(M) + 0.15·J(M)   (PS-U 2.0 S
 J-Veto: If J(M) < 0.50 → SEC-J-Score(M) = null  (measure not admissible)
 
 Where:
-S(M) = min( W(M) / W_min , 1.0 )    (Sufficiency: Impact vs. Minimum)
+S(M) ∈ {0.00, 0.25, 0.50, 0.75, 1.00} or "?"   (Sufficiency: expert judgement on a fixed scale)
+       contribution relative to the evidenced size of the problem, only with evidence;
+       formerly min( W(M) / W_min , 1.0 ), historical
 
 E(M) ∈ {0.00, 0.25, 0.50, 0.75, 1.00} or "?"   (Efficiency: expert judgement on a fixed scale)
        relative to realistic alternatives for the same goal, only with evidence;
        "?" = not evidenced → SEC-J not calculable
 
-C(M) ∈ [0, 1]  graded expert judgement (Consistency: freedom from contradiction)
+C(M) ∈ {0.00, 0.25, 0.50, 0.75, 1.00} or "?"   (Consistency: expert judgement on a fixed scale)
+       set by the most severe documented conflict, only with evidence;
        1.0 = no contradictions identified; graded by documented conflicts and dependencies
 
 J(M) = ( equity_score(M) + 1 ) / 2           (Justice: Distributive justice)
@@ -110,7 +113,7 @@ J(M) = ( equity_score(M) + 1 ) / 2           (Justice: Distributive justice)
 **Weights (PS-U 2.0 STANDARD):** S=0.30, E=0.25, C=0.30, J=0.15  ·  *v1.0 (0.40/0.25/0.15/0.20) DEPRECATED since 2026-05-10*
 **Spec:** `canon/de/06_framework_extensions_v2.0_SECJ.md` (authoritative) · value glossary `canon/STATUS.md`
 
-> **E value, authoritative since 2026-12-19:** E is not computed. It is an expert judgement on a fixed scale (0.00 to 1.00 in five anchor steps, relative to realistic alternatives for the same goal), given only with evidence, otherwise `?`. Rule: `canon/decisions/DEC_2026-12-19_E_methode.md`, scale: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`.
+> **E value, authoritative since 2026-12-19:** E is not computed. It is an expert judgement on a fixed scale (0.00 to 1.00 in five anchor steps, relative to realistic alternatives for the same goal), given only with evidence, otherwise `?`. Rule: `canon/decisions/DEC_2026-12-19_E_methode.md`, scale: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`. Since 2026-12-20 the same applies to S and C: `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`.
 
 **Historical, not authoritative since 2026-12-19:** the two cost formulas (E-I) budget utilization `1 − R(M)/R_max(M)` and (E-II) portfolio normalization `max(0, min(1, 1 − cost_rate(M)/cost_rate_benchmark))`. E-II gives 0 to every lever at or above the median, and the canonical E values were never computed with it. Parameters, worked examples 1 to 3 and the benchmark of 26.0 €/t are kept for traceability only.
 
@@ -128,7 +131,7 @@ J(M) = ( equity_score(M) + 1 ) / 2           (Justice: Distributive justice)
 
 #### 2.2 Calculation Examples
 
-> *Historical examples of the calculation with the E values used until 2026-12-19. Since then B07 and A01 have no evidenced E value and their SEC-J is not calculable; C11 has E = 0.75 and SEC-J = 0.88. Canonical values: `canon/data/impact_master.yaml` / `HEBEL_KATALOG_v1.0.md`.*
+> *Historical examples of the calculation with the E values used until 2026-12-19. Since then B07 and A01 have no evidenced E value and their SEC-J is not calculable; since 2026-12-20 S and C also require evidence, and only C11 has all three values and therefore a SEC-J (0.69). Canonical values: `canon/data/impact_master.yaml` / `HEBEL_KATALOG_v1.0.md`.*
 
 **Example 1: B07 (Circular Economy) — historical SEC-J = 0.93**
 
@@ -189,7 +192,7 @@ SEC-J(B07) = 0.30·0.95 + 0.25·0.90 + 0.30·0.92 + 0.15·0.84
 > *PS-U convention: no evaluative adjectives or rating stars — the formal verdicts (PASSED/PARTIALLY PASSED/FALSIFIED) and numeric values speak for themselves.*
 
 **Provolution status (49 levers across 11 domains A–K, as of v1.5):**
-- Overall mean SEC-J: not calculable, because E is evidenced for only 5 levers (C11, D16, K01, K02, K04; until 2026-12-19: 0.90; source `canon/data/impact_master.yaml`)
+- Overall mean SEC-J: not calculable, because S, E and C are evidenced for C11 only (until 2026-12-19: 0.90; source `canon/data/impact_master.yaml`)
 - J-veto triggers: 0 · J warning thresholds (J<0.80): 3 (B09/B11/B12)
 - Value glossary and authoritative count: `canon/STATUS.md`
 

@@ -1,6 +1,6 @@
 # Provolution — Autoritativer Status & Werte-Glossar
 
-**Stand:** 2026-12-19 (nach Release v2.4: Querschnitts-Auflage Just Transition; E-Methode mit Belegpflicht, E bei 38 Hebeln nicht belegt; Natur-Tor als eigenes Veto; D19/K03-Flächenrechnung; Werte-YAMLs co2 v1.9 / impact v2.15) · **Charakter:** eingefrorener Status-Snapshot (living document)
+**Stand:** 2026-12-20 (nach Release v2.4: Querschnitts-Auflage Just Transition; S, E und C nur mit Beleg, SEC-J nur für C11 berechenbar; Natur-Tor als eigenes Veto; D19/K03-Flächenrechnung; Werte-YAMLs co2 v1.10 / impact v2.17) · **Charakter:** eingefrorener Status-Snapshot (living document)
 **Zweck:** Eine einzige autoritative Quelle dafür, *welche* Methode, *welche* Kennzahlen und *welche* Dokumente aktuell gültig sind — und welche historisch/überholt sind.
 
 > **Note for external readers (EN):** This file is the single authoritative status snapshot. Headline totals appearing elsewhere in this repository may be historical. Whenever a number conflicts, **this file and the CANON data files (`canon/data/*.yaml`) take precedence.** All mitigation totals are *screened technical/systemic potential under stated assumptions* — **not forecasts** and **not immediately realizable annual reductions.**
@@ -13,7 +13,7 @@
 |---|---|---|
 | Methoden-Version | **PS-U 2.0 / SEC-J** (autoritativ seit 2026-05-10) | `canon/de/06_framework_extensions_v2.0_SECJ.md` |
 | Formel STANDARD | `SEC-J = 0.30·S + 0.25·E + 0.30·C + 0.15·J` | impact_master.yaml `sec_j_scores.meta.formula_standard` |
-| E-Wert (seit 2026-12-19) | Experten-Urteil auf fester Skala (0,00 / 0,25 / 0,50 / 0,75 / 1,00) gegen realistische Alternativen, nur mit Beleg, sonst `?`. Die Formeln für E in Band 2, 3 und 5 sind historisch | `canon/decisions/DEC_2026-12-19_E_methode.md` · Skala: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md` |
+| S-, E- und C-Werte (E seit 2026-12-19, S und C seit 2026-12-20) | Experten-Urteile auf fester Skala (0,00 / 0,25 / 0,50 / 0,75 / 1,00), E gegen realistische Alternativen, nur mit Beleg, sonst `?`. Die früheren Formeln für S, E und C sind historisch | `canon/decisions/DEC_2026-12-19_E_methode.md` · `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md` · Skala: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md` |
 | Formel JUSTICE | `SEC-J = 0.25·S + 0.15·E + 0.20·C + 0.40·J` (J-fokussierte Audits, z.B. E21) | impact_master.yaml `formula_justice` |
 | J-Veto | `SEC-J = null`, wenn `J < 0.50` | s.o. `veto_threshold` |
 | J-Flag „soziale Inkonsistenz" | `J < 0.40` | `flag_soziale_inkonsistenz_threshold` |
@@ -63,9 +63,9 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 | Hebel im Kanon gesamt | **49** | inkl. Communities, STUB, yaml-only |
 | band4-canonical | **38** | Vollkonzept in Band 4 v4.2 |
 | STUB | **1** | nur I34 (Kreislauf-LNF) |
-| Gesamt-Ø SEC-J | **nicht berechenbar** | E fehlt bei 38 Hebeln, damit entfallen auch alle Domain-Ø. Bis 2026-12-19: 0,90. `canon/decisions/DEC_2026-12-19_E_methode.md` |
-| Hebel mit belegtem E-Wert | **5** | SEC-J: C11 0,88 · D16 0,85 · K01 0,83 · K02 0,70 · K04 0,69. K02 und K04 tragen mit E = 0,00 den Flag INEFFIZIENT (E < 0,40), nur auf das Ziel CO₂ bezogen |
-| Hebel ohne belegten E-Wert | **38** | E = `?`, kein SEC-J. Heißt „nicht belegt“, nicht „ineffizient“. Dazu F22, G28, G29 ohne je vergebenes E; Communities (E aus eigener Zählung) noch nicht geprüft |
+| Gesamt-Ø SEC-J | **nicht berechenbar** | S, E oder C fehlt bei 42 von 43 Hebeln, damit entfallen auch alle Domain-Ø. Bis 2026-12-19: 0,90. `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md` |
+| Hebel mit berechenbarem SEC-J | **1** | C11 0,69 (bis 2026-12-20: 0,88). D16, K01, K02 und K04 hatten bis dahin 0,85 / 0,83 / 0,70 / 0,69; ihr S ist nicht belegt, bei K02 auch C. K02 und K04 tragen mit E = 0,00 weiter den Flag INEFFIZIENT (E < 0,40), nur auf das Ziel CO₂ bezogen |
+| Belegte Einzelwerte | **S 5 · E 5 · C 12** von 43 | S: C11, C12, D19, H32, I35 · E: C11, D16, K01, K02, K04 · C: B08, B11, B13, C11, C12, D16, D18, D19, H30, J01, K01, K04. `?` heißt „nicht belegt“, nicht „schlecht“. Dazu F22, G28, G29 ohne je vergebene Werte; die fünf Community-Einträge stehen auf `?` |
 | J-Veto-Auslösungen | **0** | kein Hebel `J < 0.50` |
 | Natur-Tor, geprüfte Hebel | **4 von 49** | KI-Ersteinschätzung 2026-12-19: C11, C12, K03 bestanden mit Auflage, D19 nicht berührt. B12 nicht bestimmbar (Herkunft der Biomasse fehlt). Für die übrigen 44 keine Aussage. `studies/NATUR_TOR_2026-12-19/REPORT.md` |
 | J-Warnschwellen (`J < 0.80`) | **3** | B09 (0,72) · B11 (0,78) · B12 (0,75) — Auflagen in impact_master.yaml. (C12 mit J = 0,82 liegt über der Schwelle; sein Lieferketten-Hinweis bleibt als Auflage erhalten, zählt aber nicht als Warnschwelle. Korrigiert 2026-12-12.) |
@@ -92,15 +92,15 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 |---|---|
 | `canon/data/co2_master.yaml` v1.10 | ✅ CURRENT — CO₂-SSoT (v1.7 = D18-Drift-Resolution, −58,6 → −57,05; v1.8 = Baseline 57,7 Gt; v1.9 = D19/K03-Flächenrechnung, −57,05 → −56,56; v1.10 = K01/K02/K04 hergeleitet, −56,56 → −56,20) |
 | `canon/data/overlap_matrix.yaml` v1.1 | ✅ CURRENT — maschinenlesbare Doppelzählungs-Bereinigung (Hebel-Gruppen B/C/D + CO₂eq-↔-Gas-Schicht); geprüft durch Check 11 |
-| `canon/data/impact_master.yaml` v2.16 | ✅ CURRENT — Multi-Impact-SSoT (inkl. SEC-J-Scores); v2.7: GWP100 auf IPCC AR6 korrigiert (CH₄ −7,38 · N₂O −5,77 Gt CO₂eq/a); v2.12: Querschnitts-Auflage Just Transition (keine Wertänderung) |
+| `canon/data/impact_master.yaml` v2.17 | ✅ CURRENT — Multi-Impact-SSoT (inkl. SEC-J-Scores); v2.7: GWP100 auf IPCC AR6 korrigiert (CH₄ −7,38 · N₂O −5,77 Gt CO₂eq/a); v2.12: Querschnitts-Auflage Just Transition (keine Wertänderung); v2.17: S und C nur mit Beleg |
 | `canon/de/04_Band4_Anwendungen_v4.2.md` | ✅ CURRENT — Anwendungs-Kanon |
-| `canon/de/HEBEL_KATALOG_v1.0.md` (v1.20) | ✅ CURRENT — Hebel-Index |
+| `canon/de/HEBEL_KATALOG_v1.0.md` (v1.21) | ✅ CURRENT — Hebel-Index |
 | `canon/de/06_framework_extensions_v2.0_SECJ.md` | ✅ CURRENT — autoritative SEC-J-Spec |
 | `canon/METHOD_POSITIONING.md` | ✅ CURRENT (Entwurf) — Reviewer-Supplement: Einordnung ggü. MCDA/IAM/RDM (LIMITATIONS #14) |
 | `canon/LEVER_SELECTION.md` | ✅ CURRENT (Entwurf) — Reviewer-Supplement: Hebel-Aufnahme-/Ausschluss-Kriterien (LIMITATIONS #15) |
 | `studies/SENSITIVITY_2026-05-30/` | ⚠️ Stand impact v2.14 (E-Werte vor der Neubewertung vom 2026-12-19) — Gewichts-Sensitivitätsanalyse (reproduzierbar, seed=42); adressiert LIMITATIONS #5/#12 |
 | `studies/INPUT_SENSITIVITY_2026-10-14/` | ✅ CURRENT — Input-Sensitivität pro Hebel (Tornado + Varianz-Zerlegung, seed 42, identische Draws wie Headline): Treiber Umsetzungsrate > Schicht 3 > Rebound > Overlap B > B07 > C11; B07+C11 = 75 % der Hebel-Unsicherheit. Roadmap Paket 1 |
-| `studies/SECJ_INDEPENDENT_TEST_2026-10-14/` | ⏳ GEPLANT — Protokoll für einen unabhängigen SEC-J-Test (12 verblindete Hebel, Bewertungsskala mit Ankerpunkten, vorab festgelegte Auswertung und Entscheidungsregel). **Noch keine Daten.** Roadmap Paket 2 |
+| `studies/SECJ_INDEPENDENT_TEST_2026-10-14/` | ⏳ GEPLANT — Protokoll 2.0 für einen unabhängigen SEC-J-Test (12 verblindete Hebel und 4 schwache Vergleichsfälle; entscheidend sind Übereinstimmung der Externen und Trennschärfe, Autorenwerte nur zum Vergleich; `canon/decisions/DEC_2026-12-20_unabhaengiger_test_optionen.md`). **Noch keine Daten.** Roadmap Paket 2 |
 | `studies/NATUR_TOR_2026-12-19/` | ✅ CURRENT (KI-Ersteinschätzung, kein unabhängiges Review) — Natur-Tor für C11, C12, B12, D19, K03; nannte als Nebenbefund die CO₂-Werte von D19 und K03 (am selben Tag korrigiert, `DEC_2026-12-19_d19_k03_flaechenrechnung`) |
 | `studies/ILLUSTRATIVE_CASES_2026-05-30/` | ✅ CURRENT (**Proof-of-Concept, KEINE Validierung**; N=7, Skala 0,085–0,94) — illustrative retrospektive Konkordanz-Probe + Failure-Mode-Lokalisierung (Großer Sprung · PKW-Maut · Open-House-Masken · ASFINAG · Apollo · Währungsreform); nicht verblindet/nicht powered, Validierungs-Roadmap im Report §7; adressiert LIMITATIONS #13 |
 | `studies/CONSISTENCY_MATRIX_2026-05-30/` | ✅ CURRENT (Erst-Entwurf) — 44×44 Hebel-Konsistenz-/Konflikt-Matrix (121 Kanten, C-Achse auditierbar); adressiert LIMITATIONS #16 |
@@ -116,7 +116,7 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 | `canon/en/CORRIGENDUM_2026-05-30.md` | ✅ gültig für v0.1 → v1.5 (n/Domänen/SEC-J-Ø); CO₂-Zahlen fortgeschrieben durch 2026-10-14 |
 | `canon/en/CORRIGENDUM_2026-12-19.md` | ✅ CURRENT (Summen ersetzt durch `CORRIGENDUM_2026-12-20`) — D19/K03-Flächenrechnung (−57,05 → −56,56; netto −42,2 → −41,9; alle Treibhausgase netto −51,2 → −50,9) |
 | `canon/en/CORRIGENDUM_2026-12-20.md` | ✅ CURRENT — K01/K02/K04 hergeleitet (−56,56 → −56,20; netto −41,9 → −41,6; alle Treibhausgase netto −50,9 → −50,7) |
-| `canon/en/CORRIGENDUM_2026-12-20_E_SCORES.md` | ✅ CURRENT — E nur noch mit Beleg, SEC-Ø 0,914 und SEC-J-Ø 0,90 nicht mehr berechenbar, Just-Transition-Auflage |
+| `canon/en/CORRIGENDUM_2026-12-20_E_SCORES.md` | ✅ CURRENT — S, E und C nur noch mit Beleg, SEC-Ø 0,914 und SEC-J-Ø 0,90 nicht mehr berechenbar, Just-Transition-Auflage |
 | `canon/en/CORRIGENDUM_2026-12-12.md` | ✅ gültig für die Baseline 55 → 57,7 Gt; Prozentwerte durch 2026-12-19 fortgeschrieben (Schicht 1 = 98,9 %, Gesamtpotenzial 148,3 %) |
 | `canon/en/CORRIGENDUM_2026-10-14.md` | ✅ gültig für Werte; Prozentwerte durch 2026-12-12 fortgeschrieben; v1.5 → v2.3: D18-Drift-Resolution (−58,6 → −57,05; netto −43,2 → −42,2), GWP100 AR6, all-GHG-Werte |
 | `manuscript/JOURNAL_SUBMISSION_PACKAGE.md` | ⚠️ Ziel-Journal revidiert (Nature → ESG) |

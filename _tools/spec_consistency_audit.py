@@ -231,14 +231,14 @@ def check_band4_secj_sync(repo: Path) -> int:
     band4_text = band4.read_text(encoding="utf-8", errors="ignore")
     yaml_text = yaml_file.read_text(encoding="utf-8", errors="ignore")
 
-    def _num(x):  # "?" / "nicht berechenbar" / null = E nicht belegt → -1 (sortierbar)
+    def _num(x):  # "?" / "nicht berechenbar" / null = nicht belegt → -1 (sortierbar)
         return -1.0 if x in ("?", "nicht berechenbar", "null") else float(x.replace(",", "."))
 
     # Tolerant gegenüber Markdown-fett (**SEC-J-Score: 0.93**)
     band4_pattern = re.compile(
         r"SEC-J-Score:\s*(\d+[.,]\d+|nicht berechenbar)\s*\*{0,2}\s*"
-        r"\(S:\s*(\d+[.,]\d+),\s*E:\s*(\d+[.,]\d+|\?),"
-        r"\s*C:\s*(\d+[.,]\d+),\s*J:\s*(\d+[.,]\d+)"
+        r"\(S:\s*(\d+[.,]\d+|\?),\s*E:\s*(\d+[.,]\d+|\?),"
+        r"\s*C:\s*(\d+[.,]\d+|\?),\s*J:\s*(\d+[.,]\d+)"
     )
 
     band4_values = set()
@@ -247,7 +247,7 @@ def check_band4_secj_sync(repo: Path) -> int:
         band4_values.add((s, e, c, j, secj))
 
     yaml_pattern = re.compile(
-        r"s:\s*(\d\.\d+),\s*e:\s*(\d\.\d+|null),\s*c:\s*(\d\.\d+),"
+        r"\bs:\s*(\d\.\d+|null),\s*e:\s*(\d\.\d+|null),\s*c:\s*(\d\.\d+|null),"
         r"\s*j:\s*(\d\.\d+),\s*sec_j:\s*(\d\.\d+|null)"
     )
 
@@ -469,6 +469,14 @@ def check_ghg(imp) -> int:
     return issues
 
 
+def _check_anker(key, k, v) -> int:
+    if v[k] is None:
+        return 0 if f"{k}_beleg" not in v else _fail(f"{key}: {k}_beleg ohne Wert")
+    if v[k] not in (0.0, 0.25, 0.5, 0.75, 1.0) or not v.get(f"{k}_beleg"):
+        return _fail(f"{key}: {k.upper()}={v[k]} ist kein Ankerwert der Skala oder hat kein {k}_beleg")
+    return 0
+
+
 def check_secj(imp) -> int:
     banner("CHECK 9: SEC-J — Formel, Veto, Warnschwelle")
     issues = 0
@@ -476,7 +484,7 @@ def check_secj(imp) -> int:
     veto, warn = s["meta"]["veto_threshold"], s["meta"]["warning_threshold"]
     constraints = s.get("implementation_constraints") or {}
     n = n_ohne = 0
-    ohne_e = set()  # Domänen, in denen mindestens einem Hebel E fehlt
+    ohne_e = set()  # Domänen, in denen mindestens einem Hebel S, E oder C fehlt
     for key, v in s["individual_calculated"].items():
         if not isinstance(v, dict) or not all(x in v for x in ("s", "e", "c", "j", "sec_j")):
             continue
@@ -486,29 +494,32 @@ def check_secj(imp) -> int:
             if v["sec_j"] is not None:
                 issues += _fail(f"{key}: J={j} < {veto} → SEC-J muss null sein (Veto), ist {v['sec_j']}")
             continue
-        # E-Methode (DEC_2026-12-19_E_methode): ohne Beleg kein E und kein SEC-J; mit E nur Ankerwerte samt Beleg
-        if v["e"] is None:
+        # Belegpflicht (DEC_2026-12-19_E_methode, DEC_2026-12-20_s_c_belege_pruefung):
+        # S, E, C nur als Ankerwert samt Beleg, sonst null; fehlt einer der drei, ist SEC-J null
+        for k in ("s", "e", "c"):
+            issues += _check_anker(key, k, v)
+        if None in (v["s"], v["e"], v["c"]):
             ohne_e.add(key[0])
             n_ohne += 1
             if v["sec_j"] is not None:
-                issues += _fail(f"{key}: E nicht belegt → SEC-J muss null sein, ist {v['sec_j']}")
+                issues += _fail(f"{key}: S, E oder C nicht belegt → SEC-J muss null sein, ist {v['sec_j']}")
             if j is not None and j < warn and "warning" not in v and key.split("_")[0] not in constraints:
                 issues += _fail(f"{key}: J={j} < {warn} ohne warning/implementation_constraint")
             continue
-        if v["e"] not in (0.0, 0.25, 0.5, 0.75, 1.0) or not v.get("e_beleg"):
-            issues += _fail(f"{key}: E={v['e']} ist kein Ankerwert der Skala oder hat kein e_beleg")
         if v["sec_j"] is None:
-            issues += _fail(f"{key}: E belegt, aber SEC-J null")
+            issues += _fail(f"{key}: S, E und C belegt, aber SEC-J null")
             continue
         calc = 0.30 * v["s"] + 0.25 * v["e"] + 0.30 * v["c"] + 0.15 * v["j"]
         if abs(calc - v["sec_j"]) > 0.011:
             issues += _fail(f"{key}: SEC-J {v['sec_j']} ≠ STANDARD-Formel {calc:.3f}")
         if j is not None and j < warn and "warning" not in v and key.split("_")[0] not in constraints:
             issues += _fail(f"{key}: J={j} < {warn} ohne warning/implementation_constraint")
-    # E nicht belegt → kein Hebel-Score, kein Domain-Ø; Gesamt-Ø aus den verbleibenden Werten
+    # Nicht belegt → kein Hebel-Score, kein Domain-Ø; Gesamt-Ø aus den verbleibenden Werten
     missing = (s.get("e_nicht_belegt") or {}).get("hebel") or {}
     for lid, v in missing.items():
         ohne_e.add(lid[0])
+        for k in ("s", "c"):
+            issues += _check_anker(lid, k, v)
         if v["e"] is not None or v["sec"] is not None:
             issues += _fail(f"{lid}: in e_nicht_belegt, aber e/sec nicht null")
         for key, b in s["domain_batch"].items():
@@ -516,11 +527,11 @@ def check_secj(imp) -> int:
                 issues += _fail(f"{key}: mean_sec_j trotz nicht belegtem E bei {lid}")
     for dom, mean in (s["aggregate"].get("domain_means_individual") or {}).items():
         if dom in ohne_e and mean is not None:
-            issues += _fail(f"domain_means_individual.{dom}={mean} trotz Hebel ohne belegtes E")
+            issues += _fail(f"domain_means_individual.{dom}={mean} trotz Hebel ohne belegtes S, E oder C")
     agg = s["aggregate"]["gesamt_durchschnitt_sec_j"]
     if ohne_e:
         if agg is not None:
-            issues += _fail(f"gesamt_durchschnitt_sec_j {agg} trotz Hebeln ohne belegtes E (muss null sein)")
+            issues += _fail(f"gesamt_durchschnitt_sec_j {agg} trotz Hebeln ohne belegtes S, E oder C (muss null sein)")
     else:
         vals = [v["sec_j"] for v in s["individual_calculated"].values() if isinstance(v, dict) and v.get("sec_j") is not None]
         vals += [b["mean_sec_j"] for b in s["domain_batch"].values() if b["mean_sec_j"] is not None]
@@ -528,7 +539,7 @@ def check_secj(imp) -> int:
             issues += _fail(f"gesamt_durchschnitt_sec_j {agg} ≠ {sum(vals) / len(vals):.4f}")
     if issues == 0:
         print(f"  ✅ {n} individuell geführte Hebel: Formel, Veto und Warnschwelle konsistent; "
-              f"{n_ohne + len(missing)} Hebel ohne belegtes E, {n - n_ohne} mit Beleg")
+              f"{n_ohne + len(missing)} Hebel ohne vollständigen Beleg für S, E und C, {n - n_ohne} mit Beleg")
     return issues
 
 
@@ -718,15 +729,18 @@ def check_secj_test_packets(repo: Path, imp=None) -> int:
                 continue
             for k in ("s", "e", "c", "j", "sec_j"):
                 # Autoren-Werte des Tests sind der dokumentierte Stand v2.14 (PROTOCOL.md, Hinweis 2026-12-19)
-                soll = e.get(f"{k}_bis_v2_14", e[k])
+                soll = e.get(f"{k}_bis_v2_14", e.get(f"{k}_bis_v2_16", e[k]))
                 if not _close(float(r[k]), soll, 0.005):
                     issues += _fail(f"{d.name}/author_scores.csv {r['code']} {r['hebel']}.{k} {r[k]} ≠ impact_master {soll}"
                                     " (nach Einfrieren: Versions-Update dokumentieren, nicht stillschweigend ändern)")
     test_codes = {p.stem for p in packets if p.stem.startswith("F")}
-    if sealed != test_codes:
-        issues += _fail(f"{d.name}: Testfälle {sorted(test_codes)} ≠ versiegelte Autoren-Scores {sorted(sealed)}")
+    with open(d / "cases.csv", encoding="utf-8") as f:
+        rollen = {r["code"]: r["rolle"] for r in csv.DictReader(f)}
+    vergleich = {c for c, r in rollen.items() if r == "vergleich"}  # schwache Vergleichsfälle ohne Autorenwerte
+    if sealed & vergleich or sealed | vergleich != test_codes:
+        issues += _fail(f"{d.name}: Testfälle {sorted(test_codes)} ≠ Autoren-Scores {sorted(sealed)} + Vergleichsfälle {sorted(vergleich)}")
     if issues == 0:
-        print(f"  ✅ {d.name}: {len(packets)} Fallmappen ohne Autoren-Bewertungen; {len(sealed)} Testfälle versiegelt; Scores = impact_master Stand v2.14")
+        print(f"  ✅ {d.name}: {len(packets)} Fallmappen ohne Autoren-Bewertungen; {len(sealed)} Testfälle mit Autorenwerten, {len(vergleich)} Vergleichsfälle; Scores = impact_master Stand v2.14")
     return issues
 
 

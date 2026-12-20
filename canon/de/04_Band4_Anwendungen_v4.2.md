@@ -12,9 +12,9 @@ Band 4 dokumentiert **n kanonische Provolution-Hebel** (aktuell **49 Hebel im Ka
 
 **Kernaussage:** Die n kanonischen Hebel bilden ein vollständiges, konsistentes System zur systematischen Klimatransformation. Bei voller Implementation reduzieren sie CO₂-Emissionen um **-56.20 Gt/Jahr** (97,4 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; gescreentes Potenzial, keine Prognose — realistischer Netto-Median −41,6 Gt/Jahr, siehe canon/STATUS.md §2).
 
-**Basis:** Alle Hebel werden nach dem **SEC-Prinzip** (Band 1) geprüft. Einen belegten E-Wert haben seit 2026-12-19 nur fünf Hebel: C11, D16, K01, K02 und K04. Für alle übrigen ist kein Score berechenbar, ein Durchschnitt entfällt (`canon/decisions/DEC_2026-12-19_E_methode.md`).
+**Basis:** Alle Hebel werden nach dem **SEC-Prinzip** (Band 1) geprüft. S, E und C zählen nur mit Beleg. Alle drei belegt sind seit 2026-12-20 nur bei C11, deshalb hat nur C11 einen Score; ein Durchschnitt entfällt (`canon/decisions/DEC_2026-12-19_E_methode.md`, `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`).
 
-> **E-Werte und Effizienz-Angaben:** E ist ein Experten-Urteil auf einer festen Skala im Vergleich mit realistischen Alternativen. `?` heißt „nicht belegt“, nicht „ineffizient“. Die Punkte „Effizient“ in den einzelnen Nachweisen sind Angaben des Frameworks und für sich kein Beleg.
+> **S-, E- und C-Werte:** Alle drei sind Experten-Urteile auf einer festen Skala mit fünf Stufen, E im Vergleich mit realistischen Alternativen. `?` heißt „nicht belegt“, nicht „schlecht“. Die Punkte „Sufficient“, „Effizient“ und „Konsistent“ in den einzelnen Nachweisen samt Häkchen sind Angaben des Frameworks und für sich kein Beleg.
 
 ---
 
@@ -75,7 +75,7 @@ Jeder Hebel folgt **7-Sektionen-Template:**
 
 ### A01: SEC-PRIORISIERUNG
 
-**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 1, 5
+**SEC-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 1, 5
 
 #### 1. DEFINITION
 Objektives Bewertungssystem für Klimaschutz-Maßnahmen basierend auf SEC-Kriterien. Ermöglicht quantitative Priorisierung bei begrenzten Ressourcen.
@@ -88,7 +88,7 @@ Objektives Bewertungssystem für Klimaschutz-Maßnahmen basierend auf SEC-Kriter
 - **Sufficient:** Objektivität +55% (von 40% auf 95%), W_min 50% ✅
 - **Efficient:** 25x effizienter als manuelle Diskussion (1h vs. 10h pro Maßnahme) ✅
 - **Consistent:** Basiert auf SEC-Framework, mathematisch konsistent ✅
-- **SEC-Score: nicht berechenbar** (S:0.95, E:?, C:0.95)
+- **SEC-Score: nicht berechenbar** (S:?, E:?, C:?)
 
 #### 3. WIRKUNG
 - **Primär:** Objektivität +55%, Entscheidungszeit -96% (10h→0.4h), Konsens +70%
@@ -120,7 +120,7 @@ Datenextraktion & Preprocessing (α₁=0.90): Automatisches Parsen von Projekt-D
 S: Wirksamkeits-Verstärkung +12% durch systematische Vollständigkeits-Prüfung, AI detektiert übersehene Co-Benefits. E: Zeitersparnis τ_manual=60min → τ_agentic=5min (Faktor β=12), Kostensenkung ΔC=-92%. C: Fehlerreduktion ε_human=8% → ε_agentic=1.2% (Faktor 6.7), automatische Updates bei App-Änderungen.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0.95 → 1.00)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-19: 0.95 → 1.00)
 
 **Kritische Constraints:**
 Human-in-the-loop für Entscheidungen >€500k und ethische Trade-offs. Automatische Warnung bei sozialen Konflikten. Alle AI-Entscheidungen protokolliert, 48h Review-Frist.
@@ -134,7 +134,7 @@ Human-in-the-loop für Entscheidungen >€500k und ethische Trade-offs. Automati
 
 ### A02: ENTSCHEIDUNGSKARTE
 
-**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 2
+**SEC-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 2
 
 #### 1. DEFINITION
 Visuelles Tool zur Abbildung komplexer Entscheidungssituationen mit Knoten, Verzweigungen, Wahrscheinlichkeiten und Konsequenzen. Zeigt Entscheidungslogik transparent.
@@ -147,7 +147,7 @@ Visuelles Tool zur Abbildung komplexer Entscheidungssituationen mit Knoten, Verz
 - **Sufficient:** Transparenz +45% (40%→85%), W_min 30% ✅
 - **Efficient:** €50k Entwicklung vs. €200k manuelle Workshops, 10x effizienter ✅
 - **Consistent:** Basiert auf SEC-Framework, keine Widersprüche ✅
-- **SEC-Score: nicht berechenbar** (S:0.90, E:?, C:1.00)
+- **SEC-Score: nicht berechenbar** (S:?, E:?, C:?)
 
 #### 3. WIRKUNG
 - **Primär:** Entscheidungstransparenz +45%, Konsensfindung -30% Zeit
@@ -179,7 +179,7 @@ Automatische Entscheidungsbaum-Generierung (α₁=0.87): ML-Extraktion von Entsc
 S: Transparenz von 85% auf 91% durch automatische Visualisierung aller Entscheidungspfade (+6.5%). E: Entscheidungszeit von 4 Monaten auf 1.4 Monate (340% Durchsatz). C: Konsistenz-Prüfung über alle Stakeholder automatisiert, Fehlerrate -75%.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0.92 → 0.98)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-19: 0.92 → 0.98)
 
 **Kritische Constraints:**
 Human-in-the-loop für strategische Weichenstellungen. Stakeholder-Konsultation bei politischen Trade-offs obligatorisch. Alle AI-Visualisierungen menschlich geprüft.
@@ -193,7 +193,7 @@ Human-in-the-loop für strategische Weichenstellungen. Stakeholder-Konsultation 
 
 ### A03: RISIKOABSCHÄTZUNG
 
-**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 5
+**SEC-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 5
 
 #### 1. DEFINITION
 Systematisches Framework zur Identifikation, Quantifizierung und Priorisierung von Risiken bei Klimaschutz-Maßnahmen. Nutzt Monte-Carlo-Simulation und Sensitivitäts-Analyse.
@@ -206,7 +206,7 @@ Systematisches Framework zur Identifikation, Quantifizierung und Priorisierung v
 - **Sufficient:** Risiko-Transparenz +60% (30%→90%), Fehlschläge -40%, W_min 50% ✅
 - **Efficient:** €80k Tool vs. €300k externe Consultants, 4x effizienter ✅
 - **Consistent:** Integriert mit A01 (Consistent-Bewertung), A02 (Risiken visualisiert) ✅
-- **SEC-Score: nicht berechenbar** (S:0.85, E:?, C:0.90)
+- **SEC-Score: nicht berechenbar** (S:?, E:?, C:?)
 
 #### 3. WIRKUNG
 - **Primär:** Fehlschläge -40% (25%→15%), Risiko-Transparenz +60%
@@ -238,7 +238,7 @@ Monte-Carlo-Simulation (α₁=0.90): Automatisierte Risiko-Quantifizierung mit 1
 S: Risiko-Transparenz von 90% auf 97% durch vollständige Szenarien-Abdeckung (+7.9%). E: Analyse-Zeit von 4 Wochen auf 3 Tage (93% Zeitersparnis). C: Automatische Integration aller n kanonischen Hebel, Cross-Risk-Korrelationen erkannt.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0.88 → 0.96)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-19: 0.88 → 0.96)
 
 **Kritische Constraints:**
 Human-Review für Risiken >€10M Impact. Katastrophen-Szenarien human-validiert. Versicherungs-Bewertungen durch Experten geprüft.
@@ -252,7 +252,7 @@ Human-Review für Risiken >€10M Impact. Katastrophen-Szenarien human-validiert
 
 ### A04: SZENARIEN-VERGLEICH
 
-**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 2
+**SEC-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 2
 
 #### 1. DEFINITION
 Tool zum quantitativen Vergleich alternativer Zukunfts-Szenarien. Zeigt Trade-offs, Unsicherheiten und Pfadabhängigkeiten für Klima-Strategien.
@@ -265,7 +265,7 @@ Tool zum quantitativen Vergleich alternativer Zukunfts-Szenarien. Zeigt Trade-of
 - **Sufficient:** Szenario-Robustheit +50% (40%→90%), Überraschungen -35%, W_min 60% ✅
 - **Efficient:** €40k Tool vs. €150k Consulting, 4x effizienter ✅
 - **Consistent:** Basiert auf Probatio Bifurkations-Theorie, kompatibel mit A02 ✅
-- **SEC-Score: nicht berechenbar** (S:0.83, E:?, C:0.85)
+- **SEC-Score: nicht berechenbar** (S:?, E:?, C:?)
 
 #### 3. WIRKUNG
 - **Primär:** Strategie-Robustheit +50%, Anpassungs-Fähigkeit +40%
@@ -297,7 +297,7 @@ Szenario-Generierung (α₁=0.83): ML-Algorithmen für alternative Zukunftspfade
 S: Szenario-Robustheit von 90% auf 97% durch systematisches Testen aller Annahmen (+8.0%). E: Vergleichszeit von 6 Wochen auf 4 Tage (91% Zeitersparnis). C: Konsistenz über alle Szenarien durch einheitliche Framework-Basis.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0.85 → 0.94)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-19: 0.85 → 0.94)
 
 **Kritische Constraints:**
 Strategische Szenario-Auswahl human-entschieden. Politische Sensitivität berücksichtigt. Black-Swan-Events human-definiert.
@@ -311,7 +311,7 @@ Strategische Szenario-Auswahl human-entschieden. Politische Sensitivität berüc
 
 ### A05: PILOTPROJEKT-FRAMEWORK
 
-**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4
+**SEC-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4
 
 #### 1. DEFINITION
 Strukturiertes Rahmenwerk zur Planung, Durchführung und Evaluation von Pilotprojekten. Definiert Erfolgs-Kriterien, Abbruch-Bedingungen, Skalierungs-Pfade.
@@ -324,7 +324,7 @@ Strukturiertes Rahmenwerk zur Planung, Durchführung und Evaluation von Pilotpro
 - **Sufficient:** Pilot-Erfolgsrate +55% (40%→95%), Lernrate +80%, W_min 70% ✅
 - **Efficient:** €30k Framework vs. €200k Trial-and-Error, 7x effizienter ✅
 - **Consistent:** Basiert auf SEC-Prinzipien, kompatibel mit A06 ✅
-- **SEC-Score: nicht berechenbar** (S:0.90, E:?, C:0.90)
+- **SEC-Score: nicht berechenbar** (S:?, E:?, C:?)
 
 #### 3. WIRKUNG
 - **Primär:** Pilot-Erfolgsrate +55%, Time-to-Scale -40% (5→3 Jahre)
@@ -356,7 +356,7 @@ Pilot-Design-Optimierung (α₁=0.80): ML-Empfehlungen für optimale Pilot-Param
 S: Pilot-Erfolgsrate von 95% durch datengetriebene Design-Optimierung (+8.2%). E: Setup-Zeit von 3 Monaten auf 3 Wochen (77% Zeitersparnis). C: Standardisierte Evaluation über alle Piloten, vergleichbar.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0.91 → 0.99)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-19: 0.91 → 0.99)
 
 **Kritische Constraints:**
 Abbruch-Entscheidungen human-getroffen. Ethische Pilot-Kriterien human-definiert. Stakeholder-Kommunikation menschlich.
@@ -370,7 +370,7 @@ Abbruch-Entscheidungen human-getroffen. Ethische Pilot-Kriterien human-definiert
 
 ### A06: SKALIERUNGS-PROTOKOLL
 
-**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4
+**SEC-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4
 
 #### 1. DEFINITION
 Standardisiertes Protokoll zur systematischen Skalierung erfolgreicher Pilotprojekte von lokal über regional zu global. Definiert Phasen-Gates, Metriken, Abbruch-Bedingungen.
@@ -383,7 +383,7 @@ Standardisiertes Protokoll zur systematischen Skalierung erfolgreicher Pilotproj
 - **Sufficient:** Skalierungs-Erfolgsrate +65% (30%→95%), Time-to-Global -50%, W_min 60% ✅
 - **Efficient:** €50k Protokoll vs. €500k Trial-and-Error, 10x effizienter ✅
 - **Consistent:** Kompatibel mit A05, alle Hebel nutzen 3-Phasen-Modell ✅
-- **SEC-Score: nicht berechenbar** (S:0.88, E:?, C:0.88)
+- **SEC-Score: nicht berechenbar** (S:?, E:?, C:?)
 
 #### 3. WIRKUNG
 - **Primär:** Skalierungs-Erfolgsrate +65%, Time-to-Global -50% (10→5 Jahre)
@@ -415,7 +415,7 @@ Skalierungs-Readiness-Assessment (α₁=0.82): ML-Bewertung ob Pilot bereit für
 S: Skalierungs-Erfolgsrate von 95% durch präzise Readiness-Bewertung (+8.4%). E: Planungszeit von 2 Monaten auf 2 Wochen (75% Zeitersparnis). C: Konsistente Skalierungs-Protokolle über alle Hebel.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0.89 → 0.97)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-19: 0.89 → 0.97)
 
 **Kritische Constraints:**
 Go/No-Go-Entscheidungen human-getroffen. Risiko-Akzeptanz human-definiert. Stakeholder-Buy-in menschlich validiert.
@@ -438,7 +438,7 @@ Go/No-Go-Entscheidungen human-getroffen. Risiko-Akzeptanz human-definiert. Stake
 
 ### B07: KREISLAUFWIRTSCHAFT
 
-**SEC-J-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4 | **CO₂:** -23 Gt/Jahr
+**SEC-J-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4 | **CO₂:** -23 Gt/Jahr
 
 #### 1. DEFINITION
 Systemischer Ansatz zur Transformation linearer Produktions-Systeme (Take-Make-Waste) zu zirkulären Kreisläufen. Materialien bleiben in Nutzung durch Re-Use, Repair, Refurbish, Recycle.
@@ -452,7 +452,7 @@ Systemischer Ansatz zur Transformation linearer Produktions-Systeme (Take-Make-W
 - **Efficient:** ROI 3-5 Jahre, Material-Kosten -40%, Energie -30%, hocheffizient ✅
 - **Consistent:** Kompatibel mit B08 (Biopolymere), B09 (Materialfluss), B10 (Abfall-Ressource) ✅
 - **Just:** +5M Jobs Reparatur-/Refurbish-Sektor (Entry-Level/Handwerk) stärken lokale Wirtschaftskreisläufe; Reduktion der globalen Müll-Last (-45% CO₂, -70% Ressourcen) trifft historisch überproportional Globalen Süden (J3 Verteilung, J4 Vulnerabilität) ✅
-- **SEC-J-Score: nicht berechenbar** (S:0.95, E:?, C:0.92, J:0.90 — PS-U 2.0 Nachrüstung 2026-05-28)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.90 — J aus PS-U 2.0 Nachrüstung 2026-05-28)
 
 #### 3. WIRKUNG
 - **Primär:** Ressourcen-Verschwendung -70%, CO₂-Emissionen -45% (23 Gt/Jahr)
@@ -484,7 +484,7 @@ Material-Flow-Tracking (α₁=0.87): IoT- und Digital-Twin-basierte Verfolgung v
 S: Ressourcen-Effizienz von 93% auf 98% durch vollständige Material-Transparenz (+5.4%). E: Reverse-Logistics-Kosten -35% durch intelligente Routen-Planung. C: Einheitliche Circularity-Bewertung über Produktkategorien und Branchen.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0.93 → 0.98)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-19: 0.93 → 0.98)
 
 **Kritische Constraints:**
 Material-Deklaration und Circularity-Claims human-auditiert. Menschliche Entscheidung bei Downcycling vs. Recycling. Produkthaftung bei refurbished Goods klar geregelt.
@@ -498,7 +498,7 @@ Material-Deklaration und Circularity-Claims human-auditiert. Menschliche Entsche
 
 ### B08: BIOPOLYMERE (HANF)
 
-**SEC-J-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4 | **CO₂:** -1.5 Gt/Jahr
+**SEC-J-Score:** nicht berechenbar (S und E nicht belegt) | **Band:** 4 | **CO₂:** -1.5 Gt/Jahr
 
 #### 1. DEFINITION
 Ersatz petrochemischer Polymere durch biobasierte Alternativen aus nachwachsenden Rohstoffen. Fokus auf Hanf wegen hoher CO₂-Bindung, schnellem Wachstum, Multi-Nutzbarkeit.
@@ -512,7 +512,7 @@ Ersatz petrochemischer Polymere durch biobasierte Alternativen aus nachwachsende
 - **Efficient:** Hanf 3.7 t CO₂/ha gebunden, kostenneutral bei Scale ✅
 - **Consistent:** Kompatibel mit B07 (Kreislauf), D17 (Hanf-Anbau) ✅
 - **Just:** Stärkt ländliche Strukturen (100k FTE Farmer) gegenüber globalen Petrochemie-Konzernen (J3 Verteilung). Constraint: DIN EN 13432- und THC-Zertifizierung darf keine Markteintrittsbarriere für Kleinbauern werden ⚠️
-- **SEC-J-Score: nicht berechenbar** (S:0.92, E:?, C:0.92, J:0.85 — PS-U 2.0 Nachrüstung 2026-05-28)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:0.50, J:0.85 — J aus PS-U 2.0 Nachrüstung 2026-05-28)
 
 #### 3. WIRKUNG
 - **Primär:** CO₂-Reduktion 1.5 Gt/Jahr, Plastik-Abfall -60%
@@ -544,7 +544,7 @@ Polymer-Design-Optimization (α₁=0.83): ML-Entwicklung bio-basierter Rezepture
 S: Material-Performance von 90% auf 95% durch optimierte Polymer-Formulierung (+5.6%). E: Entwicklungs-Zeit -40%, Produktionskosten -25% durch ML-geführtes Design-of-Experiments. C: Standardisierte Bio-Qualität über Chargen, Anbauregionen und Anwender.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0.90 → 0.95)
+SEC-Score nicht berechenbar, weil S und E nicht belegt sind (Stand bis 2026-12-19: 0.90 → 0.95)
 
 **Kritische Constraints:**
 Food-Contact- und Medizinprodukte-Zulassung human-geprüft. Abbaubarkeits-Zertifizierung (DIN EN 13432) durch akkreditierte Labore. THC-Nachweis bei Hanf-Rohstoff dokumentiert.
@@ -558,7 +558,7 @@ Food-Contact- und Medizinprodukte-Zulassung human-geprüft. Abbaubarkeits-Zertif
 
 ### B09: MATERIALFLUSS-STEUERUNG
 
-**SEC-J-Score:** nicht berechenbar (E nicht belegt) | **Band:** 5
+**SEC-J-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 5
 
 #### 1. DEFINITION
 Digital-Twin-basiertes System zur Real-Time-Steuerung von Materialflüssen. Optimiert Ressourcen-Nutzung, minimiert Verschwendung, erhöht Transparenz.
@@ -572,7 +572,7 @@ Digital-Twin-basiertes System zur Real-Time-Steuerung von Materialflüssen. Opti
 - **Efficient:** €200k vs. €2M Verschwendung/Jahr, ROI 1.2 Monate (!), extrem effizient ✅
 - **Consistent:** Kompatibel mit B07 (Kreislauf), B10 (Abfall-Tracking), G27 (Monitoring) ✅
 - **Just:** ⚠️ **Warnschwelle J<0,80** — Digital-Twin-Modell birgt Machtasymmetrien (Algorithmisches Management, IoT-Überwachung von Belegschaften). Implementierungs-Auflage: zwingender Einschluss von Arbeitnehmervertretungen beim Design der Tracking-Systeme; Datenschutz-Compliance als kritischer Fail-Safe ⚠️
-- **SEC-J-Score: nicht berechenbar** (S:0.85, E:?, C:0.82, J:0.72 — PS-U 2.0 Nachrüstung 2026-05-28; **niedrigster J-Wert der Domain B**)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.72 — J aus PS-U 2.0 Nachrüstung 2026-05-28; **niedrigster J-Wert der Domain B**)
 
 #### 3. WIRKUNG
 - **Primär:** Material-Verschwendung -25%, Lagerkosten -40%, Lead-Time -30%
@@ -604,7 +604,7 @@ Digital-Twin-Synchronisation (α₁=0.90): IoT-Sensor-Daten fließen in Echtzeit
 S: Material-Effizienz von 87% auf 94% durch präzise Flow-Steuerung (+8.0%). E: Lager-Kosten -40%, Fehlmengen -80%, Lead-Time -30%. C: Einheitliche Steuerungs-Standards über Produktionsstätten und Supply-Chain-Tiers.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0.87 → 0.94)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-19: 0.87 → 0.94)
 
 **Kritische Constraints:**
 Menschliche Freigabe bei Supplier-Wechsel >€100k. Datenschutz bei Supply-Chain-Daten (Wettbewerbs-sensitiv). Cyber-Security für Digital-Twin mit Sensor-Kette.
@@ -618,7 +618,7 @@ Menschliche Freigabe bei Supplier-Wechsel >€100k. Datenschutz bei Supply-Chain
 
 ### B10: ABFALL-ZU-RESSOURCE
 
-**SEC-J-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4 | **CO₂:** -2 Gt CO₂eq/Jahr
+**SEC-J-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4 | **CO₂:** -2 Gt CO₂eq/Jahr
 
 #### 1. DEFINITION
 Systematische Transformation von Abfallströmen zu wertvollen Ressourcen durch Sortierung, Verarbeitung, Up-Cycling. "Waste = Food" Prinzip.
@@ -632,7 +632,7 @@ Systematische Transformation von Abfallströmen zu wertvollen Ressourcen durch S
 - **Efficient:** ROI 3 Jahre, Material-Verkauf +€400 Mrd/Jahr, profitabel ✅
 - **Consistent:** Kompatibel mit B07 (Kreislauf), B08 (Bio), B09 (Tracking) ✅
 - **Just:** Beendet Kontamination von "Fence-line Communities" (Anwohner von Deponien/Verbrennungsanlagen, J4 Vulnerabilität); 200k FTE im Sortiersektor mit Arbeitsschutz-Constraint abgesichert (J3 Verteilung) ✅
-- **SEC-J-Score: nicht berechenbar** (S:0.93, E:?, C:0.90, J:0.88 — PS-U 2.0 Nachrüstung 2026-05-28)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.88 — J aus PS-U 2.0 Nachrüstung 2026-05-28)
 
 #### 3. WIRKUNG
 - **Primär:** Abfall -80%, Ressourcen-Recovery €400 Mrd/Jahr
@@ -664,7 +664,7 @@ AI-Sorting-Robotics (α₁=0.91): Computer-Vision-gesteuerte Trennung von Kunsts
 S: Recovery-Rate von 91% auf 96% durch präzise Sortierung (+5.5%). E: Sortier-Kosten -50%, Material-Erlöse +25% durch höhere Reinheit. C: Einheitliche Qualitäts-Standards über Recycling-Anlagen und Sekundärrohstoff-Spezifikationen.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0.91 → 0.96)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-19: 0.91 → 0.96)
 
 **Kritische Constraints:**
 Gefahrstoff-Detektion (Batterien, Chemikalien) mit menschlicher Bestätigung. Schadstoff-Grenzwerte für Sekundärrohstoffe rechtlich vorgegeben. Arbeitsschutz bei Restmanuel-Sortierung.
@@ -678,7 +678,7 @@ Gefahrstoff-Detektion (Batterien, Chemikalien) mit menschlicher Bestätigung. Sc
 
 ### B13: LOKALE ON-DEMAND-FERTIGUNG
 
-**SEC-J-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4 | **CO₂:** -0.2 bis -0.5 Gt/Jahr | **Integriert:** 2026-05-27 (aus Lesbare-Form-Erzählarbeit) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29)
+**SEC-J-Score:** nicht berechenbar (S und E nicht belegt) | **Band:** 4 | **CO₂:** -0.2 bis -0.5 Gt/Jahr | **Integriert:** 2026-05-27 (aus Lesbare-Form-Erzählarbeit) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29)
 
 #### 1. DEFINITION
 Verlagerung industrieller Fertigung von zentralen Massenproduktions-Anlagen mit globalen Lieferketten zu **regionalen Cluster-Fabriken mit bedarfsgerechter (On-Demand-) Produktion**. Zentrale Komponenten: lokal verfügbares Bio-Filament (insbesondere aus Hanf-Cellulose, vgl. B08/D17), 3D-Druck als Hauptfertigungstechnologie, digitale Bestell- und Distributions-Plattformen.
@@ -692,7 +692,7 @@ Verlagerung industrieller Fertigung von zentralen Massenproduktions-Anlagen mit 
 - **Efficient:** Cluster-Investition €1–10 Mio. (vs. €100M+ für klassische Mass-Production-Anlage). Bedarfsgerechte Auslastung statt Überproduktion → ROI 5–8 Jahre ✅
 - **Consistent:** Vollständig systemkonform: nutzt B08 (Biopolymere als Material), B07 (Kreislauf als Logistik-Prinzip), D17 (Hanf als Faserquelle), G27 (MRV für Bedarfssteuerung) ✅
 - **Just:** Demokratisiert Produktionsmittel — regionale Cluster-Fertigung und On-Demand-Ersatzteile verlagern Wertschöpfung (~€100 Mrd/Jahr) in die Fläche, stärken Reparierbarkeit und Resilienz gegen globale Lieferketten-Asymmetrien ✅
-- **SEC-J-Score: nicht berechenbar** (S:0.88, E:?, C:0.95, J:0.92 — PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:0.50, J:0.92 — J aus PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
 
 #### 3. WIRKUNG
 - **Primär:** Container-Transport-CO₂ -12 bis -36 Mt/Jahr (5–15% Substitution Standardware), Material-Verschwendung -30% durch On-Demand-Fertigung, Lagerhaltungs-Energie -50%
@@ -726,7 +726,7 @@ Demand-Prediction (α₁=0.86): ML-basierte Vorhersage regionaler Bedarfsspitzen
 S: Material-Effizienz von 84% auf 92% durch präzise Bedarfsprognose (+9.5%). E: Cluster-Auslastung von ~60% auf ~85% durch intelligente Auftragsverteilung (+41%). C: Standardisierte Druckparameter und Qualitäts-Metriken über alle Cluster-Standorte.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0.84 → 0.91)
+SEC-Score nicht berechenbar, weil S und E nicht belegt sind (Stand bis 2026-12-19: 0.84 → 0.91)
 
 **Kritische Constraints:**
 Datenschutz bei kundenspezifischen Bestellungen (DSGVO). Sicherheits- und Zulassungs-Standards für technische Bauteile (CE, TÜV) bei dezentraler Fertigung. Cyber-Security der Cluster-Vernetzung. Material-Traceability für regulierte Anwendungen (Medizin, Lebensmittel-Kontakt).
@@ -756,7 +756,7 @@ Datenschutz bei kundenspezifischen Bestellungen (DSGVO). Sicherheits- und Zulass
 
 ### C11: ERNEUERBARE INTEGRATION
 
-**SEC-J-Score:** 0.88 | **Band:** 4 | **CO₂:** -15 Gt/Jahr
+**SEC-J-Score:** 0.69 | **Band:** 4 | **CO₂:** -15 Gt/Jahr
 
 #### 1. DEFINITION
 Systematische Integration erneuerbarer Energien (Solar, Wind, Wasser) in bestehende Stromnetze. Löst Intermittenz durch Smart-Grid, Demand-Response, Speicher-Kombination.
@@ -770,7 +770,7 @@ Systematische Integration erneuerbarer Energien (Solar, Wind, Wasser) in bestehe
 - **Efficient:** LCOE Solar/Wind €30-40/MWh vs. Kohle €60-100/MWh, 50% günstiger ✅
 - **Consistent:** Kompatibel mit C12 (Speicherung), C13 (Smart Grids), C14 (Dezentral) ✅
 - **Just:** Schaffung von ~40 Mio. neuen EE-Arbeitsplätzen wird durch Just-Transition-Komponenten an Schutz der ~15 Mio. fossilen Sektor-Jobs gekoppelt (J3 Verteilung); lokale Luftverschmutzung -60% kommt überproportional marginalisierten Gruppen zugute (J4 Vulnerabilität) ✅
-- **SEC-J-Score: 0.88** (S:0.95, E:0.75, C:0.92, J:0.85 — PS-U 2.0 Nachrüstung 2026-05-28)
+- **SEC-J-Score: 0.69** (S:0.75, E:0.75, C:0.50, J:0.85 — J aus PS-U 2.0 Nachrüstung 2026-05-28)
 - **Natur-Tor:** bestanden mit Auflage (Ersteinschätzung 2026-12-19). Keine neuen Anlagen in Schutzgebieten, Key Biodiversity Areas oder Wildnis; keine neuen Staudämme an frei fließenden Flüssen; Standortprüfung und Abschaltregeln bei Windkraft; keine Rohstoffe aus Tiefseebergbau. Bericht: `studies/NATUR_TOR_2026-12-19/REPORT.md`
 
 #### 3. WIRKUNG
@@ -805,7 +805,7 @@ Erzeugungs-Prognose (α₁=0.89): ML-basierte Vorhersage von Solar-/Wind-Output 
 S: Erneuerbare-Nutzung von 94% auf 99% durch präzise Prognose und Curtailment-Reduktion (+5.3%). E: Netzanschluss-Kosten -20% durch intelligente Einspeise-Steuerung. C: Konsistente Integration über verschiedene Netz-Ebenen und Operatoren.
 
 **SEC-Score-Impact:**
-Mit dem neuen E nicht neu berechnet (Stand bis 2026-12-19: 0.94 → 0.99)
+Mit den neuen Werten nicht neu berechnet (Stand bis 2026-12-19: 0.94 → 0.99)
 
 **Kritische Constraints:**
 Netzstabilitäts-Entscheidungen bleiben bei Grid-Operatoren. Blackout-Risiko-Schwellen human-definiert. Redundante Backup-Systeme für Ausfall-Szenarien.
@@ -833,7 +833,7 @@ Multi-Technologie-Portfolio für Energie-Speicherung: Batterien, Pumpspeicher, W
 - **Efficient:** Battery-Cost €300→€50/kWh (2030), Pumpspeicher €20/kWh, effizient ✅
 - **Consistent:** Kompatibel mit C11 (Integration), C13 (Smart Dispatch), D16 (H₂) ✅
 - **Just:** ⚠️ J=0,82 — J3 (Verteilungswirkung) als Nadelöhr: Li-Ion-Rohstoffgewinnung birgt strukturelle Ausbeutungsrisiken im Globalen Süden. Tragfähigkeit nur durch harte C-Bindungen (Recycling-Compliance, EU Battery Regulation) + Diversifizierung (Pumpspeicher, Thermal) gesichert ⚠️
-- **SEC-J-Score: nicht berechenbar** (S:0.88, E:?, C:0.90, J:0.82 — PS-U 2.0 Nachrüstung 2026-05-28; J ≥ 0,80, **keine Warnschwelle**, aber Lieferketten-Hinweis Li/Co-Abbau)
+- **SEC-J-Score: nicht berechenbar** (S:0.25, E:?, C:0.50, J:0.82 — J aus PS-U 2.0 Nachrüstung 2026-05-28; J ≥ 0,80, **keine Warnschwelle**, aber Lieferketten-Hinweis Li/Co-Abbau)
 - **Natur-Tor:** bestanden mit Auflage (Ersteinschätzung 2026-12-19). Kein Lithium aus Salzseen mit bedrohten Arten ohne nachgewiesene Wasserbilanz; Pumpspeicher nur im geschlossenen Kreislauf und außerhalb von Schutzgebieten. Bericht: `studies/NATUR_TOR_2026-12-19/REPORT.md`
 
 #### 3. WIRKUNG
@@ -880,7 +880,7 @@ Thermische Überwachung mit Notabschaltung. Brandschutz-Systeme human-überwacht
 
 ### C13: SMART GRIDS
 
-**SEC-J-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4
+**SEC-J-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4
 
 #### 1. DEFINITION
 Intelligente Stromnetze mit bidirektionaler Kommunikation, Real-Time-Monitoring, automatischer Laststeuerung. Optimiert Angebot/Nachfrage, integriert Erneuerbare+Speicher+E-Mobility.
@@ -894,7 +894,7 @@ Intelligente Stromnetze mit bidirektionaler Kommunikation, Real-Time-Monitoring,
 - **Efficient:** €300 Mrd Investment, €100 Mrd/Jahr Einsparung, ROI 3 Jahre ✅
 - **Consistent:** Kompatibel mit C11 (Erneuerbare), C12 (Speicher-Dispatch), C14 (Mikro-Grids) ✅
 - **Just:** Blackout-Risiko -60% schützt primär vulnerable Bevölkerungsgruppen (Krankenhäuser, Pflege; J1 Zugang); Datenschutz-Risiken bei Smart-Meters durch dokumentierte Lerneffekte (Pacific Gas) mitigiert (J4) ✅
-- **SEC-J-Score: nicht berechenbar** (S:0.90, E:?, C:0.90, J:0.88 — PS-U 2.0 Nachrüstung 2026-05-28)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.88 — J aus PS-U 2.0 Nachrüstung 2026-05-28)
 
 #### 3. WIRKUNG
 - **Primär:** Grid-Effizienz +15%, Verluste 10%→5%, Peak-Load -20%
@@ -926,7 +926,7 @@ Load-Balancing mit Edge-AI (α₁=0.94): Millisekunden-schnelle Lastverteilung d
 S: Grid-Stabilität von 91% auf 96% durch proaktive Störungs-Prävention und Selbstheilungs-Mechanismen (+5.5%). E: Netzverluste -25% durch optimierte Spannungsregelung und reaktive Leistungs-Kompensation. C: Einheitliche Netz-Standards durch AI-koordinierte Multi-Operator-Systeme.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0.91 → 0.96)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-19: 0.91 → 0.96)
 
 **Kritische Constraints:**
 Grid-Code-Konformität für alle AI-Entscheidungen. Menschliche Override-Befugnis bei systemkritischen Zuständen. Cyber-Security mit Air-Gap für Primär-Schutz.
@@ -940,7 +940,7 @@ Grid-Code-Konformität für alle AI-Entscheidungen. Menschliche Override-Befugni
 
 ### C14: DEZENTRALE VERSORGUNG
 
-**SEC-J-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4
+**SEC-J-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4
 
 #### 1. DEFINITION
 Shift von zentralen Großkraftwerken zu dezentralen Mikro-Grids und Prosumern. Solar auf Dächern, lokale Batterien, Community-Energy-Systeme.
@@ -954,7 +954,7 @@ Shift von zentralen Großkraftwerken zu dezentralen Mikro-Grids und Prosumern. S
 - **Efficient:** Mikro-Grid €60/MWh vs. Grid-Extension €200/MWh (remote), 3x günstiger ✅
 - **Consistent:** Kompatibel mit C11 (Erneuerbare), C12 (Local Storage), C13 (Bidirektional) ✅
 - **Just:** Exzellente Verteilungswirkung (J3 = 0,95) — ermöglicht 1 Mrd. Menschen Energie-Zugang (Off-grid/Developing); bricht Single-Point-of-Failure-Zentralisierung auf; etabliert Community-Ownership (+50%) ✅
-- **SEC-J-Score: nicht berechenbar** (S:0.90, E:?, C:0.86, J:0.95 — PS-U 2.0 Nachrüstung 2026-05-28)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.95 — J aus PS-U 2.0 Nachrüstung 2026-05-28)
 
 #### 3. WIRKUNG
 - **Primär:** Energy-Access +1 Mrd, Grid-Resilience +70%, Community-Ownership +50%
@@ -986,7 +986,7 @@ Microgrid-Dispatch (α₁=0.87): Optimale Steuerung lokaler Erzeugung, Speicher 
 S: Resilience und Energy-Access von 88% auf 94% durch intelligente Microgrid-Steuerung (+6.8%). E: Energie-Kosten -25% durch lokale Optimierung und Peer-Trading. C: Einheitliche Microgrid-Standards über Community-Größen und Technologie-Mixe.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0.88 → 0.94)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-19: 0.88 → 0.94)
 
 **Kritische Constraints:**
 Community-Governance und Ownership-Modelle human-entschieden. Netzsynchronisation-Sicherheit bei Grid-Reconnect. Billing und Abrechnung DSGVO-konform.
@@ -1009,7 +1009,7 @@ Community-Governance und Ownership-Modelle human-entschieden. Netzsynchronisatio
 
 ### D15: REGENERATIVE LANDWIRTSCHAFT
 
-**SEC-J-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4 | **CO₂:** -4 Gt/Jahr
+**SEC-J-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4 | **CO₂:** -4 Gt/Jahr
 
 #### 1. DEFINITION
 Landwirtschafts-System das Boden regeneriert statt degradiert. Praktiken: No-Till, Cover-Crops, Crop-Rotation, Composting, Mob-Grazing. Erhöht Boden-Kohlenstoff, Biodiversität, Wasser-Retention.
@@ -1023,7 +1023,7 @@ Landwirtschafts-System das Boden regeneriert statt degradiert. Praktiken: No-Til
 - **Efficient:** Yields konstant/+10%, Input-Kosten -30%, profitabel ✅
 - **Consistent:** Kompatibel mit D16 (CO₂-Senken), D17 (Hanf-Rotation), B07 (Kreislauf) ✅
 - **Just:** Input-Kosten-Senkung (Dünger/Pestizide -30%) sichert kleine Farmen ökonomisch (J3 Verteilung); Schutz der Existenzgrundlage Boden für kommende Generationen (J4 Vulnerabilität) ✅
-- **SEC-J-Score: nicht berechenbar** (S:0.93, E:?, C:0.91, J:0.90 — PS-U 2.0 Nachrüstung 2026-05-28)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.90 — J aus PS-U 2.0 Nachrüstung 2026-05-28)
 
 #### 3. WIRKUNG
 - **Primär:** CO₂-Sequestrierung 4 Gt/Jahr, Boden-Gesundheit +60%, Erosion -80%
@@ -1055,7 +1055,7 @@ Precision-Agriculture durch Satellite-Data (α₁=0.84): Kontinuierliche Überwa
 S: Sequestrations-Rate von 92% auf 97% durch optimierte Praktiken (+5.4%). E: Input-Kosten -20% bei gleichbleibenden Erträgen durch präzise Düngung und Bewässerung. C: Einheitliche Nachhaltigkeits-Bewertung über Farmen und Regionen.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0.92 → 0.97)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-19: 0.92 → 0.97)
 
 **Kritische Constraints:**
 Organic-Standards human-zertifiziert. Farmer-Akzeptanz und lokales Wissen prioritär. Biodiversitäts-Schutz vor Produktivitäts-Maximierung.
@@ -1069,12 +1069,12 @@ Organic-Standards human-zertifiziert. Farmer-Akzeptanz und lokales Wissen priori
 
 ### D16: CO₂-SENKEN (BODEN)
 
-**SEC-J-Score:** 0.85 | **Band:** 4 | **CO₂:** -5 Gt/Jahr + 200 Gt kumulativ
+**SEC-J-Score:** nicht berechenbar (S nicht belegt) | **Band:** 4 | **CO₂:** -5 Gt/Jahr + 200 Gt kumulativ
 
 #### 1. DEFINITION
 Systematische Nutzung von Böden als CO₂-Senken durch erhöhten organischen Kohlenstoff-Aufbau. Kombiniert Regenerative Ag, Aufforstung, Biochar, Wetland-Restoration.
 
-**Problem:** Böden haben 2500 Gt C verloren, Potential 200-300 Gt wieder aufzunehmen, aktuell ungenutzt.
+**Problem:** Böden haben durch Landnutzung rund 133 Gt C verloren (obere 2 m, Sanderman et al. 2017); ein Teil davon lässt sich wieder aufnehmen, aktuell ungenutzt.
 
 **Zielgruppe:** Farmer, Forst-Manager, Carbon-Offset-Käufer, Regierungen
 
@@ -1083,10 +1083,10 @@ Systematische Nutzung von Böden als CO₂-Senken durch erhöhten organischen Ko
 - **Efficient:** Cost €10-50/t CO₂ vs. DAC €300/t, 6-30x kosteneffizienter ✅
 - **Consistent:** Kompatibel mit D15 (Regen-Ag), D17 (Hanf-Anbau), C11 (Biomasse) ✅
 - **Just:** Priorisiert explizit indigene Landrechte als kritischen Constraint; Verteilung von Carbon-Payments (€100 Mrd/Jahr) direkt an 500M Farmer stärkt J3 massiv. Constraint: G27-Monitoring erforderlich, sonst landen Gelder bei Agrarkonzernen statt lokalen Farmen ✅
-- **SEC-J-Score: 0.85** (S:0.92, E:0.75, C:0.86, J:0.88 — PS-U 2.0 Nachrüstung 2026-05-28)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:0.75, C:0.50, J:0.88 — J aus PS-U 2.0 Nachrüstung 2026-05-28)
 
 #### 3. WIRKUNG
-- **Primär:** CO₂-Sequestrierung 5 Gt/Jahr, Boden-C +200-300 Gt (kumulativ 50 Jahre)
+- **Primär:** CO₂-Sequestrierung 5 Gt/Jahr, kumulativ 200-300 Gt CO₂ in 50 Jahren (55-82 Gt C)
 - **Sekundär:** Boden-Fruchtbarkeit +50%, Wasser-Retention +40%, Erosion -70%
 - **Indikatoren:** SOC 1%→3% (50 Jahre), Sequestration 5 Gt/Jahr, Cumulative 200 Gt
 
@@ -1115,7 +1115,7 @@ Soil-Carbon-Monitoring (α₁=0.85): Satelliten- und Sensor-basierte SOC-Schätz
 S: Sequestrations-Genauigkeit von 90% auf 95% durch kontinuierliches MRV (+5.6%). E: MRV-Kosten -60% pro Tonne CO₂, Credit-Preis-Premium durch höhere Verifikations-Tiefe. C: Einheitliche Messmethodik über Biome, Länder und Projekt-Typen.
 
 **SEC-Score-Impact:**
-Mit dem neuen E nicht neu berechnet (Stand bis 2026-12-19: 0.90 → 0.95)
+SEC-Score nicht berechenbar, weil S nicht belegt ist (Stand bis 2026-12-19: 0.90 → 0.95)
 
 **Kritische Constraints:**
 Additionalität und Permanenz human-validiert (kein Double-Counting). Indigene Landrechte bei Aufforstungs-Projekten prioritär. Monokultur-Vermeidung durch Biodiversitäts-Kriterien.
@@ -1129,7 +1129,7 @@ Additionalität und Permanenz human-validiert (kein Double-Counting). Indigene L
 
 ### D17: HANF-ANBAU (NUTZPFLANZE)
 
-**SEC-J-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4 | **CO₂:** -0.2 Gt/Jahr (185 Mt)
+**SEC-J-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4 | **CO₂:** -0.2 Gt/Jahr (185 Mt)
 
 #### 1. DEFINITION
 Kultivierung von Industrie-Hanf für Multi-Use: Fasern (B08), Samen (Protein/Öl), Biomasse (Energie), Boden-Regeneration. Schnelles Wachstum (4 Monate), 3.7 t CO₂/ha Bindung.
@@ -1143,7 +1143,7 @@ Kultivierung von Industrie-Hanf für Multi-Use: Fasern (B08), Samen (Protein/Öl
 - **Efficient:** Yields 10 t/ha/Jahr, Input minimal, Water-Use 50 % vs. Baumwolle (Hanf ca. 2 000–3 000 L/kg vs. Baumwolle 7 000–10 000 L/kg); regionale Substitution entkoppelt zusätzlich von der konventionellen Textil-Transportkette (Anbau Zentralasien/Indien → Verarbeitung Bangladesch → EU-Markt), vermeidet 0,5–1,0 kg CO₂/kg Stoff an Logistik-Emissionen ✅
 - **Consistent:** Kompatibel mit B08 (Biopolymere), D15 (Rotation-Crop), D16 (CO₂-Senke) ✅
 - **Just:** Saatgut zugänglich, keine Patentmonopole wie bei Hochleistungs-Mais/Soja (J1 Zugang); ersetzt Monokulturen, reduziert Pestizid-Einsatz auf 0% und schützt Landwirte vor Verschuldungsspiralen (J3); stärkt Resilienz des globalen Südens durch anspruchslose Kultivierung und regionale Verarbeitung (J4) ✅
-- **SEC-J-Score: nicht berechenbar** (S:0.95, E:?, C:0.91, J:0.92 — PS-U 2.0 Nachrüstung 2026-05-28)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.92 — J aus PS-U 2.0 Nachrüstung 2026-05-28)
 
 #### 3. WIRKUNG
 - **Primär:** CO₂-Bindung 185 Mt/Jahr, Hanf-Faser 10 Mt/Jahr, Protein 5 Mt/Jahr
@@ -1175,7 +1175,7 @@ Anbau-Optimierung durch Precision Agriculture (α₁=0.81): Sensor-gestützte Ü
 S: Hanf-Faserqualität von 93% auf 98% durch optimierte Erntezeitpunkte und Trocknungsverfahren (+5.4%). E: Verarbeitungskosten -30% durch automatisierte Sortierung und Waste-Minimierung. C: Standardisierte Bio-Qualität über verschiedene Anbau-Regionen durch einheitliches AI-Monitoring.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0.93 → 0.98)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-19: 0.93 → 0.98)
 
 **Kritische Constraints:**
 THC-Grenzwerte (<0.3%) kontinuierlich überwacht. Organic-Certification human-validiert. Saatgut-Rückverfolgbarkeit für Compliance.
@@ -1245,7 +1245,7 @@ THC-Grenzwerte (<0.3%) kontinuierlich überwacht. Organic-Certification human-va
 
 ### D18: URBANE LANDWIRTSCHAFT
 
-**SEC-J-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4
+**SEC-J-Score:** nicht berechenbar (S und E nicht belegt) | **Band:** 4
 
 #### 1. DEFINITION
 Nahrungsmittel-Produktion in Städten: Vertical-Farms, Rooftop-Gardens, Community-Gardens, Aquaponics. Reduziert Transport, erhöht Frische, stärkt Urban-Resilience.
@@ -1259,7 +1259,7 @@ Nahrungsmittel-Produktion in Städten: Vertical-Farms, Rooftop-Gardens, Communit
 - **Efficient:** Yield/m² 10x vs. Rural (Vertical), aber Energy-Intensiv (LED), Break-Even komplex ✅
 - **Consistent:** Kompatibel mit D15 (Organisch), B07 (Food-Waste-Compost), C14 (Dezentral-Energie) ✅
 - **Just:** Adressiert gezielt das Problem der "Food Deserts" (Lebensmittelwüsten, -40%) in marginalisierten Stadtgebieten (J1 Zugang); fördert Community-Building (+60%) und sichert den direkten Zugang zu frischer Nahrung für urbane Armuts-Milieus ✅
-- **SEC-J-Score: nicht berechenbar** (S:0.85, E:?, C:0.92, J:0.94 — PS-U 2.0 Nachrüstung 2026-05-28; **höchstes J Domain D**)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:0.50, J:0.94 — J aus PS-U 2.0 Nachrüstung 2026-05-28; **höchstes J Domain D**)
 
 #### 3. WIRKUNG
 - **Primär:** Urban-Food-Production 0%→5%, Transport-CO₂ -50 Mt/Jahr, Food-Miles -80%
@@ -1291,7 +1291,7 @@ Climate-Control (α₁=0.88): Optimierung von LED-Spektrum, Temperatur, CO₂ un
 S: Yield/m² von 86% auf 92% durch optimierte Wachstums-Bedingungen (+7.0%). E: Energie-Verbrauch -30% durch dynamisches LED-Dimmen in Bedarfs-Phasen. C: Standardisierte Anbau-Protokolle über Vertical-Farm-Standorte.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0.86 → 0.92)
+SEC-Score nicht berechenbar, weil S und E nicht belegt sind (Stand bis 2026-12-19: 0.86 → 0.92)
 
 **Kritische Constraints:**
 Lebensmittel-Sicherheit (HACCP) menschlich überwacht. Energie-Footprint muss durch Erneuerbare gedeckt werden (sonst nicht CO₂-negativ). Community-Gardens-Kultur nicht durch Tech-Dominanz verdrängen.
@@ -1319,7 +1319,7 @@ Industrielle CO₂-Fixierung und Biomasse-Produktion durch Mikroalgen in Photobi
 - **Efficient:** PBR-Invest hoch (€2–5 Mio/ha), ROI 7–10 Jahre; rentabel nur am Standort Industrie-Abwärme + EE-Stromüberschuss + Hochwert-Co-Produkte ✅
 - **Consistent:** Komplementär zu D17 (Hanf-Acker → Faser) und D18 (Stadt-Garten → Frische), B07 (Industrie-Abgase als Input statt Abfall), B12 (alternative Biomasse), C11 (PBR-Beleuchtung mit EE) ✅
 - **Just:** Erzeugt +50 Mio t/Jahr hochwertiges Eiweiß ohne Flächenkonkurrenz zum Lebensmittel-Ackerbau (verhindert "Food vs Fuel"-Preistreiberei auf dem Weltmarkt); bindet sich an Industrieabgase und schützt potenziell Industriestandorte/Jobs im Strukturwandel ✅
-- **SEC-J-Score: nicht berechenbar** (S:0.85, E:?, C:0.86, J:0.85 — PS-U 2.0 Nachrüstung 2026-05-28)
+- **SEC-J-Score: nicht berechenbar** (S:0.00, E:?, C:0.25, J:0.85 — J aus PS-U 2.0 Nachrüstung 2026-05-28)
 - **Natur-Tor:** nicht berührt (Ersteinschätzung 2026-12-19), gilt für geschlossene Anlagen auf Industrieflächen im beschriebenen Umfang. Bericht: `studies/NATUR_TOR_2026-12-19/REPORT.md`
 
 #### 3. WIRKUNG
@@ -1378,7 +1378,7 @@ HACCP-Standards bei Lebensmittel-/Futter-Output menschlich überwacht. Bio-Siche
 
 ### E19: BEWUSSTSEINSBILDUNG
 
-**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4
+**SEC-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4
 
 #### 1. DEFINITION
 Systematische Bildungs-Programme zu Klimakrise, Systemdenken, Provolution-Prinzipien. Zielgruppen: Schulen, Universitäten, Öffentlichkeit, Entscheidungsträger. Ziel: Bewusstsein → Aktion.
@@ -1391,7 +1391,7 @@ Systematische Bildungs-Programme zu Klimakrise, Systemdenken, Provolution-Prinzi
 - **Sufficient:** Bewusstsein 30%→70%, Aktions-Rate 20%→50%, W_min 50% ✅
 - **Efficient:** €10 Mrd Programm erreicht 1 Mrd Menschen, €10/Person, sehr effizient ✅
 - **Consistent:** Kompatibel mit allen Hebeln (Bewusstsein ist Fundament), E20 (Partizipation) ✅
-- **SEC-Score: nicht berechenbar** (S:0.88, E:?, C:0.83)
+- **SEC-Score: nicht berechenbar** (S:?, E:?, C:?)
 
 #### 3. WIRKUNG
 - **Primär:** Bewusstsein +40pp (30%→70%), Aktions-Rate +30pp (20%→50%)
@@ -1423,7 +1423,7 @@ Personalisierung von Lerninhalten (α₁=0.76): Adaptive Learning mit individuel
 S: Verhaltensänderung von 87% auf 92% durch personalisierte Bewusstseins-Programme (+5.7%). E: Bildungs-Kosten -40% durch skalierbare Lern-Plattformen. C: Konsistente Curriculum-Qualität über Länder und Sprachen.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0.87 → 0.92)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-19: 0.87 → 0.92)
 
 **Kritische Constraints:**
 Pädagogische Überprüfung neuer Module obligatorisch. Menschliche Betreuung bei Lernschwierigkeiten. Altersgerechte Content-Kontrolle und Bias-Prüfung.
@@ -1437,7 +1437,7 @@ Pädagogische Überprüfung neuer Module obligatorisch. Menschliche Betreuung be
 
 ### E20: PARTIZIPATION
 
-**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4
+**SEC-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4
 
 #### 1. DEFINITION
 Strukturierte Einbindung von Bürgern in Klima-Entscheidungen: Bürger-Räte, Participatory-Budgeting, Co-Design von Policies. Demokratisiert Klima-Governance.
@@ -1450,7 +1450,7 @@ Strukturierte Einbindung von Bürgern in Klima-Entscheidungen: Bürger-Räte, Pa
 - **Sufficient:** Policy-Akzeptanz +50% (60%→90%), Implementation-Erfolg +40%, W_min 30% ✅
 - **Efficient:** Hypothese, nicht belegt: Bürger-Räte (Szenario-Annahme €5 Mrd) vermeiden Widerstands-Kosten, die sie übersteigen. Ein Faktor ist nicht bestimmt; systematische Verfahren zur Wirkungsmessung von Klima-Räten sind noch selten ([Skarzauskiene et al. 2025](https://www.frontiersin.org/articles/10.3389/fclim.2025.1680125)).
 - **Consistent:** Kompatibel mit A02 (Transparenz), E19 (Bewusstsein), E21 (Gerechtigkeit) ✅
-- **SEC-Score: nicht berechenbar** (S:0.85, E:?, C:0.82)
+- **SEC-Score: nicht berechenbar** (S:?, E:?, C:?)
 
 #### 3. WIRKUNG
 - **Primär:** Policy-Akzeptanz +50%, Implementation-Erfolg +40%, Citizen-Trust +45%
@@ -1482,7 +1482,7 @@ Kategorisierung von Bürgerfeedback mit NLP (α₁=0.78): Clustering großer Inp
 S: Partizipations-Qualität von 85% auf 90% durch systematische Auswertung aller Beiträge (+5.9%). E: Feedback-Kapazität 30%→70%, Moderations-Kosten -50%. C: Einheitliche Auswertungs-Standards über Bürger-Räte und digitale Plattformen.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-18: 0.85 → 0.90)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-18: 0.85 → 0.90)
 
 **Kritische Constraints:**
 Menschliche Moderation öffentlicher Kommentare obligatorisch. DSGVO-Compliance bei allen Verarbeitungen. Expertinnen-Verifikation bei komplexen Sachverhalten.
@@ -1496,7 +1496,7 @@ Menschliche Moderation öffentlicher Kommentare obligatorisch. DSGVO-Compliance 
 
 ### E21: GERECHTIGKEITS-MECHANISMEN
 
-**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4
+**SEC-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4
 
 #### 1. DEFINITION
 Systematische Mechanismen zur gerechten Verteilung von Klima-Lasten und -Nutzen. Adressiert Climate-Justice, Just-Transition, Loss-and-Damage. Prinzip: Verursacher zahlen, Vulnerable werden geschützt.
@@ -1509,7 +1509,7 @@ Systematische Mechanismen zur gerechten Verteilung von Klima-Lasten und -Nutzen.
 - **Sufficient:** Gerechtigkeits-Index +50% (40%→90%), Soziale-Akzeptanz +60%, W_min 30% ✅
 - **Efficient:** Hypothese, nicht belegt: Ein Just-Transition-Fund (Szenario-Annahme €100 Mrd) vermeidet soziale Kosten, die ihn übersteigen. Ein Faktor ist nicht bestimmt.
 - **Consistent:** Kompatibel mit E20 (Partizipation), H30 (Finanzierung), alle Hebel ✅
-- **SEC-Score: nicht berechenbar** (S:0.85, E:?, C:0.83)
+- **SEC-Score: nicht berechenbar** (S:?, E:?, C:?)
 
 #### 3. WIRKUNG
 - **Primär:** Gerechtigkeits-Index +50%, Soziale-Akzeptanz +60%, Widerstands-Kosten -70%
@@ -1542,7 +1542,7 @@ Vulnerability-Mapping durch Satellite-Data (α₁=0.77): Identifikation betroffe
 S: Gerechtigkeits-Index von 86% auf 91% durch datengetriebene Bedarfs-Erkennung (+5.8%). E: Programm-Effizienz +40% durch zielgenauere Allokation. C: Einheitliche Gerechtigkeits-Kriterien über Regionen und Sektoren.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-18: 0.86 → 0.91)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-18: 0.86 → 0.91)
 
 **Kritische Constraints:**
 Community-Selbstbestimmung absolute Priorität. Kulturelle Sensitivität human-überwacht. Anti-Diskriminierungs-Safeguards bei allen Allokations-Algorithmen.
@@ -1584,7 +1584,7 @@ Community-Selbstbestimmung absolute Priorität. Kulturelle Sensitivität human-�
 
 ### E22: KULTUR-TRANSFORMATION
 
-**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4
+**SEC-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4
 
 #### 1. DEFINITION
 Tiefgreifende Transformation kultureller Normen von Konsum/Wachstum zu Nachhaltigkeit/Suffizienz. Methoden: Storytelling, Arts, Media-Campaigns, Role-Models. Ziel: Werte-Wandel.
@@ -1597,7 +1597,7 @@ Tiefgreifende Transformation kultureller Normen von Konsum/Wachstum zu Nachhalti
 - **Sufficient:** Kultur-Index +40% (30%→70% Nachhaltigkeits-Werte), Konsum -20%, W_min 30% ✅
 - **Efficient:** €10 Mrd Campaigns erreichen 2 Mrd Menschen, €5/Person, effizient ✅
 - **Consistent:** Kompatibel mit E19 (Bewusstsein), E20 (Partizipation), B07 (Konsum-Reduktion) ✅
-- **SEC-Score: nicht berechenbar** (S:0.83, E:?, C:0.81)
+- **SEC-Score: nicht berechenbar** (S:?, E:?, C:?)
 
 #### 3. WIRKUNG
 - **Primär:** Kultur-Index +40%, Konsum-Verhalten -20%, Suffizienz-Akzeptanz +50%
@@ -1629,7 +1629,7 @@ Narrative-Resonance-Analysis (α₁=0.75): Sentiment- und Engagement-Analyse auf
 S: Kultur-Index-Wirkung von 84% auf 89% durch resonante Narrativ-Auswahl (+6.0%). E: Campaign-Reichweite +300% bei gleichen Kosten durch zielgruppen-präzise Ausspielung. C: Konsistenz der Kern-Narrative über Medien, Arts und Communities.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0.84 → 0.89)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-19: 0.84 → 0.89)
 
 **Kritische Constraints:**
 Kulturelle Autonomie von Künstler:innen strikt respektiert. Keine Manipulation demokratischer Diskurse (Propaganda-Risiko). Diversität und Anti-Greenwashing human-kuratiert.
@@ -1651,7 +1651,7 @@ Kulturelle Autonomie von Künstler:innen strikt respektiert. Keine Manipulation 
 
 ### F23: FORSCHUNGS-PRIORISIERUNG
 
-**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 5
+**SEC-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 5
 
 #### 1. DEFINITION
 SEC-basierte Priorisierung von Klima-Forschungs-Projekten. Maximiert Wirkung pro €-Forschung durch systematische Bewertung. Fokus auf High-Impact, High-Feasibility-Technologien.
@@ -1664,7 +1664,7 @@ SEC-basierte Priorisierung von Klima-Forschungs-Projekten. Maximiert Wirkung pro
 - **Sufficient:** Impact/€ +60%, Breakthrough-Wahrscheinlichkeit +40%, W_min 40% ✅
 - **Efficient:** Hypothese für die Priorisierung selbst, kein Faktor bestimmt (Szenario-Annahme €1 Mrd Reallokation). Belegt ist nur der Nutzen evaluierter Energieforschung: Sechs Studien zu US-Programmen ergeben zusammen ein Nutzen-Kosten-Verhältnis von 11:1 bei 7 % Diskontierung ([US DOE 2017](https://www.energy.gov/sites/prod/files/2017/11/f46/Aggregate%20ROI%20impact%20for%20EERE%20RD%20-%2010-31-17%20%28002%29%20-%2011-17%20%28optimized%29.pdf)). Das misst ausgewählte Programme, nicht die Umverteilung nach SEC.
 - **Consistent:** Basiert auf A01 (SEC-Priorisierung), kompatibel mit F24-F26 ✅
-- **SEC-Score: nicht berechenbar** (S:0.90, E:?, C:0.88)
+- **SEC-Score: nicht berechenbar** (S:?, E:?, C:?)
 
 #### 3. WIRKUNG
 - **Primär:** Impact/€ +60%, Breakthrough-Rate +40%, Time-to-Market -30%
@@ -1696,7 +1696,7 @@ Impact-Forecasting (α₁=0.83): ML-Schätzung des CO₂-/SEC-Impacts geplanter 
 S: Impact/€ von 90% auf 95% durch bessere Priorisierung (+5.6%). E: Review-Zeit -60% bei Funding-Entscheidungen, Duplicate-Vermeidung spart €-Mrd. C: Einheitliche Bewertungs-Methodik über Förderer und Länder.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-18: 0.90 → 0.95)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-18: 0.90 → 0.95)
 
 **Kritische Constraints:**
 Peer-Review als Gold-Standard human-geleitet. Grundlagenforschung darf nicht durch kurzfristige Impact-Metriken verdrängt werden. Diversität (Geografie, Career-Stage) als Neben-Bedingung.
@@ -1710,7 +1710,7 @@ Peer-Review als Gold-Standard human-geleitet. Grundlagenforschung darf nicht dur
 
 ### F24: TECH-TRANSFER
 
-**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4
+**SEC-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4
 
 #### 1. DEFINITION
 Systematischer Transfer von Klima-Technologien von Entwicklung zu Markt und von reichen zu armen Ländern. Adressiert Valley-of-Death (Lab→Market), Nord-Süd-Gap.
@@ -1723,7 +1723,7 @@ Systematischer Transfer von Klima-Technologien von Entwicklung zu Markt und von 
 - **Sufficient:** Kommerzialisierungs-Rate +50% (10%→60%), Global-Access +40%, W_min 30% ✅
 - **Efficient:** Hypothese, nicht belegt: Transfer-Programme (Szenario-Annahme €5 Mrd) vermeiden Doppelentwicklung, die mehr kostet als sie. Ein Faktor ist nicht bestimmt.
 - **Consistent:** Kompatibel mit F23 (Forschung), F25 (Open-Source), F26 (Acceleration) ✅
-- **SEC-Score: nicht berechenbar** (S:0.87, E:?, C:0.87)
+- **SEC-Score: nicht berechenbar** (S:?, E:?, C:?)
 
 #### 3. WIRKUNG
 - **Primär:** Kommerzialisierungs-Rate +50%, Tech-Diffusion-Speed +60%, Global-Access +40%
@@ -1755,7 +1755,7 @@ Technology-Readiness-Assessment (α₁=0.82): TRL-Bewertung durch ML-Analyse von
 S: Kommerzialisierungs-Rate von 88% auf 94% durch präzises Market-Matching (+6.8%). E: Time-to-Market -40%, Transfer-Kosten -30% durch automatisierte IP-Due-Diligence. C: Einheitliche TRL-Bewertung über Technologie-Felder und Länder.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-18: 0.88 → 0.94)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-18: 0.88 → 0.94)
 
 **Kritische Constraints:**
 IP-Verhandlungen durch Legal-Experten final entschieden. Nord-Süd-Gerechtigkeit: Transfer-Bedingungen nicht ausbeuterisch. Menschliche Prüfung bei Dual-Use-Technologien.
@@ -1769,7 +1769,7 @@ IP-Verhandlungen durch Legal-Experten final entschieden. Nord-Süd-Gerechtigkeit
 
 ### F25: OPEN-SOURCE-INFRASTRUKTUR
 
-**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4
+**SEC-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4
 
 #### 1. DEFINITION
 Systematischer Aufbau von Open-Source-Klima-Technologien und -Daten-Infrastrukturen. Vermeidet Patent-Monopole, beschleunigt Innovation, ermöglicht globalen Zugang.
@@ -1782,7 +1782,7 @@ Systematischer Aufbau von Open-Source-Klima-Technologien und -Daten-Infrastruktu
 - **Sufficient:** Innovation-Speed +70%, Global-Access +80%, Costs -50%, W_min 50% ✅
 - **Efficient:** Hypothese für Klima-Technologien, kein Faktor bestimmt (Szenario-Annahme €2 Mrd). Vergleich aus der Software: Rund €1 Mrd Investitionen von Unternehmen in der EU (2018) stehen €65–95 Mrd geschätzter Wirkung auf die europäische Wirtschaft gegenüber ([EU-Kommission 2021](https://digital-strategy.ec.europa.eu/en/news/commission-publishes-study-impact-open-source-european-economy)). Eingesparte Lizenzkosten sind das nicht.
 - **Consistent:** Kompatibel mit F23 (Forschung), F24 (Transfer), F26 (Acceleration) ✅
-- **SEC-Score: nicht berechenbar** (S:0.92, E:?, C:0.88)
+- **SEC-Score: nicht berechenbar** (S:?, E:?, C:?)
 
 #### 3. WIRKUNG
 - **Primär:** Innovation-Speed +70%, Global-Access +80%, Tech-Costs -50%
@@ -1814,7 +1814,7 @@ Code-Review und Vulnerability-Scanning (α₁=0.85): AI-Analyse von Pull-Request
 S: Innovation-Speed von 91% auf 98% durch parallele Code-Review und automatisierte Qualitäts-Gates (+7.7%). E: Keine Lizenzgebühren für die offene Technologie selbst, Entwickler-Produktivität +50%. C: Einheitliche Standards über Repos, Sprachen und Communities.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-18: 0.91 → 0.98)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-18: 0.91 → 0.98)
 
 **Kritische Constraints:**
 Security-Audit vor jedem Major-Release human-geprüft. Lizenz-Compliance durch Legal-Review. Community-Governance und Code-of-Conduct human-moderiert.
@@ -1828,7 +1828,7 @@ Security-Audit vor jedem Major-Release human-geprüft. Lizenz-Compliance durch L
 
 ### F26: INNOVATION-BESCHLEUNIGUNG
 
-**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4
+**SEC-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4
 
 #### 1. DEFINITION
 Multi-Tool-Ansatz zur Beschleunigung von Klima-Innovation: Moonshot-Programmes, Prize-Competitions, Regulatory-Sandboxes, Fast-Track-Approvals, Venture-Capital-Funds.
@@ -1841,7 +1841,7 @@ Multi-Tool-Ansatz zur Beschleunigung von Klima-Innovation: Moonshot-Programmes, 
 - **Sufficient:** Time-to-Market -50% (15→7 Jahre), Breakthrough-Rate +60%, W_min 40% ✅
 - **Efficient:** Hypothese, kein Hebelfaktor bestimmt (Szenario-Annahme €10 Mrd Fonds). Beobachtete Verhältnisse von privatem zu öffentlichem Geld liegen meist deutlich unter 10: bei Entwicklungsbanken 0,37 bis 1,06 je nach Ländergruppe ([Attridge & Engen 2019, zitiert nach CGD](https://www.cgdev.org/sites/default/files/PP156-Kenny-Marginal-Not-Transformational.pdf)), bei geprüften Energiewende-Projekten des Green Climate Fund im Mittel 2,5 ([EIA 2026](https://eia-international.org/wp-content/uploads/EIA_Study-on-the-GCF-Private-Co-Finance-Mobilisation-for-Energy-Transitions_June-2026.pdf)). Beim EU-Fonds EFSI waren 15x Gesamtinvestition das Ziel; der Rechnungshof hält die gemeldeten Werte teils für überhöht ([ECA 2019](https://op.europa.eu/webpub/eca/special-reports/efsi-3-2019/en/index.html)). Ein Hebelfaktor misst Kapital, nicht Kosteneffizienz.
 - **Consistent:** Kompatibel mit F23-F25, H31 (Regulation), H30 (Financing) ✅
-- **SEC-Score: nicht berechenbar** (S:0.88, E:?, C:0.87)
+- **SEC-Score: nicht berechenbar** (S:?, E:?, C:?)
 
 #### 3. WIRKUNG
 - **Primär:** Time-to-Market -50%, Breakthrough-Rate +60%, Funding-Volume +400%
@@ -1873,7 +1873,7 @@ Startup-Screening (α₁=0.84): ML-Scoring von Pitch-Decks und Teams auf Erfolgs
 S: Time-to-Market von 89% auf 95% durch beschleunigte Programm-Prozesse (+6.7%). E: Screening-Kosten -50%, Fund-Deployment +100% durch automatisierte Pipelines. C: Einheitliche Acceleration-Standards über Fonds, Inkubatoren und Länder.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0.89 → 0.95)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-19: 0.89 → 0.95)
 
 **Kritische Constraints:**
 Investitions-Entscheidungen human-geprüft (Fiduciary Duty). Risk-Selection-Bias-Audits obligatorisch (Solyndra-Lessons). Menschliche Auswahl bei Moonshot-Zielen zur Vermeidung von Tunnelblick.
@@ -1895,7 +1895,7 @@ Investitions-Entscheidungen human-geprüft (Fiduciary Duty). Risk-Selection-Bias
 
 ### G27: MESS-INFRASTRUKTUR
 
-**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 5
+**SEC-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 5
 
 #### 1. DEFINITION
 Umfassendes Monitoring-System für alle Provolution-Hebel: Real-Time-CO₂-Tracking, Ressourcen-Nutzung, Wirkung-vs-Ziel. Ermöglicht adaptive Steuerung, frühzeitige Korrekturen.
@@ -1908,7 +1908,7 @@ Umfassendes Monitoring-System für alle Provolution-Hebel: Real-Time-CO₂-Track
 - **Sufficient:** Monitoring-Granularität +95% (Länder→Projekte), Data-Latency 1 Jahr→Real-Time, W_min 80% ✅
 - **Efficient:** Hypothese für CO₂-Monitoring, kein Faktor bestimmt (Szenario-Annahme €50 Mrd). Vergleich aus der Wetterbeobachtung: Nutzen-Kosten-Verhältnis über 25 für bessere Messnetze in ärmsten Ländern und kleinen Inselstaaten ([WMO 2021](https://wmo.int/node/13697)). Auf Emissionsmessung ist das nicht übertragbar, ohne es zu prüfen.
 - **Consistent:** Fundamental für alle übrigen kanonischen Hebel (Measurement = Steuerung), A01-F26 ✅
-- **SEC-Score: nicht berechenbar** (S:0.93, E:?, C:0.91)
+- **SEC-Score: nicht berechenbar** (S:?, E:?, C:?)
 
 #### 3. WIRKUNG
 - **Primär:** Monitoring-Coverage 20%→95%, Data-Latency 12 Monate→Real-Time, Granularität +95%
@@ -1940,7 +1940,7 @@ Satellite/IoT-Integration (α₁=0.89): Fusion von Satelliten-, Sensor- und Meld
 S: Monitoring-Genauigkeit von 92% auf 97% durch Multi-Source-Fusion (+5.4%). E: Monitoring-Kosten -60% durch Automatisierung der Datenverarbeitung. C: Einheitliche Metrik über alle übrigen kanonischen Hebel und Länder.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-18: 0.92 → 0.97)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-18: 0.92 → 0.97)
 
 **Kritische Constraints:**
 Daten-Souveränität und Privacy-Schutz (nationale Regelwerke). Wissenschaftliche Peer-Review für neue Indikatoren. Open-Data-Standard wo rechtlich möglich.
@@ -1962,7 +1962,7 @@ Daten-Souveränität und Privacy-Schutz (nationale Regelwerke). Wissenschaftlich
 
 ### H30: FINANZIERUNGS-MECHANISMEN
 
-**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 5
+**SEC-Score:** nicht berechenbar (S und E nicht belegt) | **Band:** 5
 
 #### 1. DEFINITION
 Portfolio von Finanzierungs-Mechanismen für Provolution: Carbon-Pricing (€50-200/t CO₂), Green-Bonds, Subsidy-Shifts, Multilateral-Funds, Private-Capital-Mobilization.
@@ -1975,7 +1975,7 @@ Portfolio von Finanzierungs-Mechanismen für Provolution: Carbon-Pricing (€50-
 - **Sufficient:** Finanzierung €500 Mrd→€5 Billion/Jahr (10x), Fossil-Subsidies €500→0 Mrd, W_min €3 Billion ✅
 - **Efficient:** Carbon-Pricing generiert €2 Billion/Jahr, selbstfinanzierend, hocheffizient ✅
 - **Consistent:** Finanziert alle übrigen kanonischen Hebel, E21 (Just-Transition), H31 (Regulation) ✅
-- **SEC-Score: nicht berechenbar** (S:0.95, E:?, C:0.90)
+- **SEC-Score: nicht berechenbar** (S:?, E:?, C:0.50)
 
 #### 3. WIRKUNG
 - **Primär:** Finanzierung +10x (€500 Mrd→€5 Billion/Jahr), Fossil-Subsidies -100%
@@ -2007,7 +2007,7 @@ ESG-Klassifizierung und Greenwashing-Detection (α₁=0.84): ML-Analyse von Unte
 S: Transparenz von 93% auf 98% durch lückenlose Mittel-Verwendung (+5.4%). E: Due-Diligence-Zeit -60%, Trading-Kosten -45% durch automatisiertes Carbon-Market-Clearing. C: Einheitliche ESG-Standards über Investoren und Jurisdiktionen.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0.93 → 0.98)
+SEC-Score nicht berechenbar, weil S und E nicht belegt sind (Stand bis 2026-12-19: 0.93 → 0.98)
 
 **Kritische Constraints:**
 Audit kritischer Investitionen durch Finanzexperten. Manuelle Verifikation bei ESG-Daten-Unklarheiten. Anti-Money-Laundering- und EU-Taxonomy-Compliance human-überprüft.
@@ -2021,7 +2021,7 @@ Audit kritischer Investitionen durch Finanzexperten. Manuelle Verifikation bei E
 
 ### H31: REGULIERUNGS-FRAMEWORK
 
-**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 5
+**SEC-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 5
 
 #### 1. DEFINITION
 Kohärentes Regulierungs-Framework für alle Provolution-Hebel: Standards, Mandates, Bans, Incentives. Schafft Level-Playing-Field, erzwingt Internalisierung von Externalitäten.
@@ -2034,7 +2034,7 @@ Kohärentes Regulierungs-Framework für alle Provolution-Hebel: Standards, Manda
 - **Sufficient:** Regulation-Coherence +70%, Compliance-Rate +50%, Loopholes -80%, W_min 50% ✅
 - **Efficient:** Hypothese, nicht belegt: Ein einheitliches Regelwerk (Szenario-Annahme €10 Mrd) spart Befolgungskosten, die es übersteigen. Ein Faktor ist nicht bestimmt.
 - **Consistent:** Enables alle übrigen kanonischen Hebel, H30 (Carbon-Pricing = Regulation), H32 (Global-Coordination) ✅
-- **SEC-Score: nicht berechenbar** (S:0.90, E:?, C:0.88)
+- **SEC-Score: nicht berechenbar** (S:?, E:?, C:?)
 
 #### 3. WIRKUNG
 - **Primär:** Regulation-Coherence +70%, Compliance-Rate +50%, Innovation-Barriers -60%
@@ -2066,7 +2066,7 @@ Regulatory-Impact-Assessment (α₁=0.81): ML-Analyse vorgeschlagener Standards 
 S: Regulation-Coherence von 91% auf 96% durch systematische Arbitrage-Erkennung (+5.5%). E: Compliance-Kosten -45%, Regulatory-Review-Zeit -60% durch automatisiertes Standards-Matching. C: Einheitliche Regelwerke über Sektoren, ISO-/IEC-Standards harmonisiert.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-18: 0.91 → 0.96)
+SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-18: 0.91 → 0.96)
 
 **Kritische Constraints:**
 Regulatorische Oberhoheit bei Behörden. Marktmanipulations-Schutz und Anti-Money-Laundering-Compliance. Menschliche Letzt-Entscheidung bei Sanktions- und Enforcement-Fragen.
@@ -2080,7 +2080,7 @@ Regulatorische Oberhoheit bei Behörden. Marktmanipulations-Schutz und Anti-Mone
 
 ### H32: GLOBALE KOORDINATION
 
-**SEC-Score:** nicht berechenbar (E nicht belegt) | **Band:** 5
+**SEC-Score:** nicht berechenbar (E und C nicht belegt) | **Band:** 5
 
 #### 1. DEFINITION
 Globales Koordinations-System für Provolution-Implementation: UN-Koordination, Multi-Lateral-Agreements, Knowledge-Sharing-Platforms, Dispute-Resolution. Verhindert Trittbrettfahrer, ermöglicht Synergien.
@@ -2093,7 +2093,7 @@ Globales Koordinations-System für Provolution-Implementation: UN-Koordination, 
 - **Sufficient:** Global-Coordination-Index +60%, Free-Riding -70%, Synergies +80%, W_min 50% ✅
 - **Efficient:** Hypothese für die UN-Koordination, kein Faktor bestimmt (Szenario-Annahme €20 Mrd). Modellrechnung zum Vergleich: Kooperation nach Artikel 6 des Pariser Abkommens könnte die Kosten der nationalen Klimaziele 2030 um rund $250 Mrd pro Jahr senken ([IETA/CPLC 2019](https://www.ieta.org/initiatives/modelling-the-economic-benefits-of-article-6/), Modell GCAM, von Unternehmen und Staaten mitfinanziert). Das ist ein Potenzial, kein beobachteter Effekt.
 - **Consistent:** Koordiniert alle übrigen kanonischen Hebel global, H30 (Finance), H31 (Regulation) ✅
-- **SEC-Score: nicht berechenbar** (S:0.90, E:?, C:0.88)
+- **SEC-Score: nicht berechenbar** (S:0.25, E:?, C:?)
 
 #### 3. WIRKUNG
 - **Primär:** Global-Coordination +60%, Free-Riding -70%, Knowledge-Sharing +80%
@@ -2125,7 +2125,7 @@ Diplomatic-Support-Analytics (α₁=0.72): Analyse nationaler Klima-Positionen, 
 S: Koordinations-Effektivität von 90% auf 95% durch datengetriebene Verhandlungs-Vorbereitung (+5.6%). E: Implementation-Geschwindigkeit +50% durch automatisierten Knowledge-Transfer. C: Einheitliche Coordination-Standards über alle 195 Vertragsstaaten.
 
 **SEC-Score-Impact:**
-SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-18: 0.90 → 0.95)
+SEC-Score nicht berechenbar, weil E und C nicht belegt sind (Stand bis 2026-12-18: 0.90 → 0.95)
 
 **Kritische Constraints:**
 Diplomatische Entscheidungen ausschließlich human. Nationale Souveränität strikt respektiert. Vertraulichkeit bei Verhandlungs-Positionen top-prioritär.
@@ -2148,7 +2148,7 @@ Diplomatische Entscheidungen ausschließlich human. Nationale Souveränität str
 
 ### I33: KREISLAUF-AUTO
 
-**SEC-J-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4 | **CO₂:** -1.0 Gt/Jahr (global; -36 Mt/Jahr für DE bei 49 Mio. PKW) | **Promoted:** 2026-05-28 (aus STUB → band4-canonical) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29)
+**SEC-J-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4 | **CO₂:** -1.0 Gt/Jahr (global; -36 Mt/Jahr für DE bei 49 Mio. PKW) | **Promoted:** 2026-05-28 (aus STUB → band4-canonical) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29)
 
 #### 1. DEFINITION
 Dekonstruktion des Automobils von einer linearen Zerstörungsmaschine zu einem zirkulären Fortbewegungsmittel. Ein modulares System aus fünf Bausteinen, von denen jeder eigenständigen Wert hat und die in Kombination ökonomisch und systemisch optimal wirken — aber nicht physikalisch voneinander abhängen (Motorsport-Belege zeigen: Naturfaser-Composites funktionieren auch unter Extrembedingungen):
@@ -2170,7 +2170,7 @@ Das Fahrzeug wird vom CO₂-Emittenten zum strukturellen Kohlenstoffspeicher (Ca
 - **Efficient:** Hardware-Drossel auf 130 km/h spart ~300 kg Fahrzeugmasse pro Auto durch Wegfall von Über-Engineering (Hochleistungsbremsen, Schwerlastreifen, versteifte Crash-Strukturen, überdimensionierte Kühlung); Bio-Composite-Karosserie nochmal ~150 kg. Gesamtreduktion ca. 450 kg. Tempolimit-Effekt (UBA 2024): 6,6–6,7 Mt CO₂/Jahr DE durch geringeren Kraftstoffverbrauch, Routenwahl- und Nachfrageeffekte. ✅
 - **Consistent:** Vollständig systemkonform: nutzt B07 (Kreislauf), B08 (Biopolymere), B13 (lokale On-Demand-Fertigung für Ersatzteile), C11–C14 (Erneuerbare Energie für BEV-Antrieb), D17 (Hanf-Anbau mit D17a Mehrfachernte + D17b Faser-Gleis), Komplement zu J01 (Kreislauf-Gebäude, gleiche Kaskaden-Logik) ✅
 - **Just:** Lasten tragen primär Premium-Industrie und Top-Einkommen — durch Vmax-Drosselung verlieren sie das implizite Privileg, Verkehrsregeln technisch übertreten zu können. Nutzen (Lärm-, Feinstaub-, Unfallreduktion, günstige Mobilität durch längere Batterie-Lebensdauer und kleinere Fahrzeuge) fließt Mehrheit und vulnerablen Gruppen zu ✅
-- **SEC-J-Score: nicht berechenbar** (S:0.95, E:?, C:0.90, J:0.88 — PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.88 — J aus PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
 
 #### 3. WIRKUNG
 - **Primär:** CO₂-Einsparung ~1,0 Gt/Jahr global. DE-Aggregat (49 Mio. PKW): Tempolimit-Effekt 6,7 Mt + Betriebs-Einsparung durch Massenreduktion ~22 Mt + Produktions-Vorteil durch Hanf-Sink statt Stahl ~7 Mt (bei 2,8 Mio. Neuzulassungen). Fahrzeugmasse -450 kg im Schnitt.
@@ -2229,7 +2229,7 @@ Demand-Forecasting (α₁=0.84): ML-basierte Vorhersage regionaler PKW-Ersatzbed
 **SEC-Optimierung durch KI-Agenten:**
 S: Material-Effizienz von 95% auf 98% durch präzise Bedarfsprognose und Cluster-Auslastungs-Optimierung (+3.2%). E: Verkehrsfluss-Verlust durch Phantomstaus von ~15% auf ~5% reduziert. C: Standardisierte Bio-Composite-Qualität über alle regionalen Cluster.
 
-**SEC-Score-Impact:** SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0.95 → 0.98)
+**SEC-Score-Impact:** SEC-Score nicht berechenbar, weil S, E und C nicht belegt sind (Stand bis 2026-12-19: 0.95 → 0.98)
 
 **Kritische Constraints:** Verkehrsteilnehmer-Datenschutz (DSGVO). Sicherheits- und Zulassungs-Standards für tragende Bauteile (CE, FIA-/StVZO-Compliance). Cyber-Security der V2X-Vernetzung. Open-Source-Bio-Harz-Rezepturen zur Patent-Monopol-Vermeidung.
 
@@ -2328,7 +2328,7 @@ Ozeane sind die größte aktive CO₂-Senke des Erdsystems (~8–10 Gt CO₂/Jah
 
 ### K01: MANGROVEN-WIEDERHERSTELLUNG
 
-**SEC-J-Score:** 0.83 | **Band:** 4 | **CO₂:** -0,60 Gt CO₂eq/Jahr (Bandbreite -0,36 bis -0,88; bis 2026-12-19: -0,75 ohne Herleitung) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29)
+**SEC-J-Score:** nicht berechenbar (S nicht belegt) | **Band:** 4 | **CO₂:** -0,60 Gt CO₂eq/Jahr (Bandbreite -0,36 bis -0,88; bis 2026-12-19: -0,75 ohne Herleitung) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29)
 
 #### 1. DEFINITION
 Wiederherstellung und Schutz tropischer Mangrovenwälder als Küsten-Ökosysteme mit höchster CO₂-Bindungs- und Sediment-Speicher-Leistung pro Hektar. Mangroven binden 5–10 t CO₂/ha/yr in der Wachstumsphase und speichern darüber hinaus erhebliche Mengen in den anoxischen Küsten-Sedimenten über Jahrhunderte.
@@ -2342,7 +2342,7 @@ Wiederherstellung und Schutz tropischer Mangrovenwälder als Küsten-Ökosysteme
 - **Efficient:** Pflanz-Kosten €500–2000/ha (sehr niedrig im Vergleich zu technischen CO₂-Senken), Ko-Benefits (Küstenschutz, Fischzucht) zahlen sich finanziell aus, ROI < 5 Jahre ✅
 - **Consistent:** Komplementär zu D15 (regenerative Praktiken, weniger Pestizid-Eintrag in Mangrovenzonen), D17 (Hanf-Faser-Alternative zu Mangrovenholz-Nutzung), K02/K04 (Verbund-Restoration ganzer Küstenabschnitte) ✅
 - **Just:** Schützt vulnerable tropische Küstengemeinden (Wellenenergie-Dämpfung -50–66%) und sichert Fischerei-Einkommen via Silvofishery; Nutzen fließt überwiegend dem Globalen Süden zu ✅
-- **SEC-J-Score: 0.83** (S:0.95, E:0.50, C:0.95, J:0.92 — PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:0.50, C:0.50, J:0.92 — J aus PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
 
 #### 3. WIRKUNG
 - **Primär:** rund -0,60 Gt/Jahr global: Schutz der Bestände -0,13 Gt plus Wiederherstellung -0,47 Gt (7–10 Mio ha, gerechnet mit 8,5 Mio ha × 55,7 t CO₂/ha/Jahr; davon 23,5 t Bindung und 32,3 t vermiedener Abbau des alten Sedimentspeichers, letzterer nur rund 20 Jahre lang). Voller Wert erst, wenn die ganze Fläche wiederhergestellt ist. Raten: [Griscom et al. 2017](https://doi.org/10.1073/pnas.1710465114), Anhang Tabelle S1; Herleitung: `canon/decisions/DEC_2026-12-20_k01_k02_k04_herleitung.md`
@@ -2370,7 +2370,7 @@ Wiederherstellung und Schutz tropischer Mangrovenwälder als Küsten-Ökosysteme
 
 ### K02: SEEGRAS-RESTAURATION
 
-**SEC-J-Score:** 0.70 | **Band:** 4 | **CO₂:** -0,26 Gt CO₂eq/Jahr (Bandbreite -0,10 bis -0,41; bis 2026-12-19: -0,35 ohne Herleitung) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29)
+**SEC-J-Score:** nicht berechenbar (S und C nicht belegt) | **Band:** 4 | **CO₂:** -0,26 Gt CO₂eq/Jahr (Bandbreite -0,10 bis -0,41; bis 2026-12-19: -0,35 ohne Herleitung) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29)
 
 #### 1. DEFINITION
 Wiederherstellung von Seegrasflächen in temperaten und tropischen Küstenmeeren. Seegras (z.B. Zostera marina, Posidonia oceanica) bindet 2–3 t CO₂/ha/yr in lebender Biomasse und speichert erhebliche zusätzliche Mengen in den Sedimenten über Jahrtausende.
@@ -2384,7 +2384,7 @@ Wiederherstellung von Seegrasflächen in temperaten und tropischen Küstenmeeren
 - **Efficient:** Pflanzung sehr arbeitsintensiv (€5000–15000/ha bei manueller Pflanzung); neuere Saatgut-/Sprossen-Methoden günstiger; Ko-Benefits (Wasserklarheit, Fischerei-Restoration) zahlen sich aus ✅
 - **Consistent:** Komplementär zu D15 (weniger Pestizid-Eintrag), K01/K04 (Verbund-Restoration), J01 (kein Hafen-Ausbau über Seegrasflächen), C13 (Smart-Grid reduziert Hafenflächen-Bedarf für fossile Logistik) ✅
 - **Just:** Restauriert maritime Kinderstuben (+100% Fischbestand) und stärkt Ernährungssouveränität und Existenzen der Küstenfischerei ✅
-- **SEC-J-Score: 0.70** (S:0.92, E:0.00, C:0.95, J:0.90 — PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:0.00, C:?, J:0.90 — J aus PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
 
 #### 3. WIRKUNG
 - **Primär:** rund -0,26 Gt/Jahr: Schutz der Bestände -0,13 Gt plus Wiederherstellung -0,12 Gt (10 Mio ha × 12,5 t CO₂/ha/Jahr; davon 5,1 t Bindung und 7,3 t vermiedener Abbau des alten Sedimentspeichers, letzterer nur rund 20 Jahre lang). Raten: [Griscom et al. 2017](https://doi.org/10.1073/pnas.1710465114), Anhang Tabelle S1; Herleitung: `canon/decisions/DEC_2026-12-20_k01_k02_k04_herleitung.md`
@@ -2411,7 +2411,7 @@ Wiederherstellung von Seegrasflächen in temperaten und tropischen Küstenmeeren
 
 ### K03: KELP-WÄLDER-WIEDERAUFBAU
 
-**SEC-J-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4 | **CO₂:** -0,01 Gt CO₂eq/Jahr (rund 10 Mt; Bandbreite -0,005 bis -0,016; bis 2026-12-19: -0,20 ohne Herleitung) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29; K03 Kelp)
+**SEC-J-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4 | **CO₂:** -0,01 Gt CO₂eq/Jahr (rund 10 Mt; Bandbreite -0,005 bis -0,016; bis 2026-12-19: -0,20 ohne Herleitung) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29; K03 Kelp)
 
 #### 1. DEFINITION
 Wiederherstellung temperater Kelp-Wälder (Macrocystis pyrifera, Laminaria sp., Ecklonia sp.) in Küstenmeeren. Kelp wächst sehr schnell (bis 50 cm/Tag in der Hauptwachstumsphase), bindet 1–2 t CO₂/ha/yr und exportiert große Mengen Detritus in die Tiefsee (biologische Pumpe).
@@ -2425,7 +2425,7 @@ Wiederherstellung temperater Kelp-Wälder (Macrocystis pyrifera, Laminaria sp., 
 - **Efficient:** Seeigel-Ernte als Kombinations-Hebel (Restoration + Lebensmittel-Co-Produkt Uni-Roe), Aquakultur-Synergie mit GreenWave-Modell; Pflanzung mittel-teuer (€3000–8000/ha) ✅
 - **Consistent:** Komplementär zu K01/K02/K04 (Verbund-Restoration temperate Küsten), D17 (Naturfaser-Quelle erweitert um Algen-Faser), B07 (Kelp als Biokunststoff-Vorstufe), I33 (Kelp-Bio-Verbund als Karosserie-Material erforscht) ✅
 - **Just:** Schafft dezentrale Aquakultur-Einkommen (GreenWave-Modell, Seeigel- und Kelp-Co-Produkte) für Küstengemeinden statt industrieller Konzentration ✅
-- **SEC-J-Score: nicht berechenbar** (S:0.90, E:?, C:0.90, J:0.88 — PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.88 — J aus PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
 - **Natur-Tor:** bestanden mit Auflage (Ersteinschätzung 2026-12-19). Seeigel nur bis zum historischen Bestand entnehmen und Fressfeinde mit fördern; Kulturen nur mit heimischem Material, stufenweise und mit Monitoring. Bericht: `studies/NATUR_TOR_2026-12-19/REPORT.md`
 
 #### 3. WIRKUNG
@@ -2454,7 +2454,7 @@ Wiederherstellung temperater Kelp-Wälder (Macrocystis pyrifera, Laminaria sp., 
 
 ### K04: SALZMARSCHEN-SCHUTZ UND RESTORATION
 
-**SEC-J-Score:** 0.69 | **Band:** 4 | **CO₂:** -0,08 Gt CO₂eq/Jahr (Bandbreite -0,02 bis -0,16; bis 2026-12-19: -0,20 ohne Herleitung) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29; K04 Salzmarschen)
+**SEC-J-Score:** nicht berechenbar (S nicht belegt) | **Band:** 4 | **CO₂:** -0,08 Gt CO₂eq/Jahr (Bandbreite -0,02 bis -0,16; bis 2026-12-19: -0,20 ohne Herleitung) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29; K04 Salzmarschen)
 
 #### 1. DEFINITION
 Schutz und Restoration von Salzmarschen — temperate und tropische Gezeiten-Lebensräume mit der höchsten CO₂-Bindungsrate pro Hektar aller Küstenökosysteme (6–8 t CO₂/ha/yr). Salzmarschen speichern Kohlenstoff in tiefen, anoxischen Torf-Sedimenten über Jahrtausende.
@@ -2468,7 +2468,7 @@ Schutz und Restoration von Salzmarschen — temperate und tropische Gezeiten-Leb
 - **Efficient:** Schutz-Kosten gering (Ausweisung Schutzgebiete, kein Hafen-Ausbau in Salzmarschen-Zonen) — quasi negative Kosten durch vermiedene Investitionen; Restoration mittel-teuer (€2000–5000/ha) ✅
 - **Consistent:** Komplementär zu K01/K02/K03 (Verbund-Restoration), J01 (Bauverbot in Salzmarschen-Zonen analog zur Klimaschutz-Auflage für Neubau), D15 (regenerative LW reduziert Sediment-Eintrag durch Bodenerhalt) ✅
 - **Just:** Hochwasser- und Sturmflutschutz für Küsteninfrastruktur plus Stickstoff-Filterung; Managed Realignment verteilt Anpassungslasten gerecht statt Deich-Wettrüsten ✅
-- **SEC-J-Score: 0.69** (S:0.90, E:0.00, C:0.95, J:0.90 — PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:0.00, C:0.50, J:0.90 — J aus PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
 
 #### 3. WIRKUNG
 - **Primär:** rund -0,08 Gt/Jahr: Schutz-CO₂-Erhalt -0,042 Gt (vermiedener Sediment-C-Verlust durch Eindeichungs-/Bauverzicht) plus Restoration -0,036 Gt (2 Mio ha, Bandbreite 0,2 bis 3,2). Werte: [Griscom et al. 2017](https://doi.org/10.1073/pnas.1710465114), Anhang Tabelle S1; Herleitung: `canon/decisions/DEC_2026-12-20_k01_k02_k04_herleitung.md`
@@ -2549,7 +2549,7 @@ Carbon Sink:             Gebäude speichert CO₂ für 50–100+ Jahre im Tragwe
 
 ### J01: KREISLAUF-GEBÄUDE
 
-**SEC-J-Score:** nicht berechenbar (E nicht belegt) | **Band:** 4 | **CO₂:** -3.0 Gt/Jahr (global; ~21 % der Sektoral-Emissionen Gebäude) | **Promoted:** 2026-05-29 (aus STUB → band4-canonical) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29)
+**SEC-J-Score:** nicht berechenbar (S und E nicht belegt) | **Band:** 4 | **CO₂:** -3.0 Gt/Jahr (global; ~21 % der Sektoral-Emissionen Gebäude) | **Promoted:** 2026-05-29 (aus STUB → band4-canonical) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29)
 
 #### 1. DEFINITION
 
@@ -2569,11 +2569,11 @@ Das Gebäude wird vom CO₂-Emittenten zum strukturellen Carbon Sink und gleichz
 
 #### 2. SEC-J-NACHWEIS
 
-- **Sufficient (S = 0,90):** CO₂-Einsparung ~3,0 Gt/Jahr global bei vollständiger Umsetzung auf Neubau + Kernsanierung; Passivhaus-Standard + Embodied-Carbon-Limit als regulatorischer Hebel ist politisch in EU bereits im Gang (EPBD-2024-Recast). Schwellwert W_min 0,5 Gt deutlich überschritten. ✅
-- **Efficient (E = 0,92):** Hempcrete und CLT industriell erprobt; Massivholzbau in Europa etabliert; CO₂-Speicherung wissenschaftlich belegt (Hempcrete netto-negativ ~110 kg CO₂/m³); Hanfbast-Bewehrung in BasEcoCrete-Pilotprodukten validiert (CO₂-Reduktion Beton ~64 %); Hanffaser-Dämmung als Standard-Bauprodukt verfügbar (U-Wert vergleichbar mit Mineralwolle). ✅
-- **Consistent (C = 1,00):** Vollständig systemkonform: nutzt D17 (Hanf-Anbau, D17a Mehrfachernte, D17b Faser-Gleis), B07 (Kreislauf für Material-End-of-Life via Material-Pässe), B08 (Biopolymere für Dichtungen/Folien/Fensterrahmen), B13 (Lokale On-Demand-Fertigung von Hempcrete-Modulen), C11–C14 (Erneuerbare Energie für Betrieb komplementär), I33 (Kreislauf-Auto, gleiche Kaskaden-Architektur). Domain K (Marine) komplementär für küstennahe Klimaresilienz. ✅
+- **Sufficient (Angabe des Frameworks, S nicht belegt):** CO₂-Einsparung ~3,0 Gt/Jahr global bei vollständiger Umsetzung auf Neubau + Kernsanierung; Passivhaus-Standard + Embodied-Carbon-Limit als regulatorischer Hebel ist politisch in EU bereits im Gang (EPBD-2024-Recast). Schwellwert W_min 0,5 Gt deutlich überschritten. ✅
+- **Efficient (Angabe des Frameworks, E nicht belegt):** Hempcrete und CLT industriell erprobt; Massivholzbau in Europa etabliert; CO₂-Speicherung wissenschaftlich belegt (Hempcrete netto-negativ ~110 kg CO₂/m³); Hanfbast-Bewehrung in BasEcoCrete-Pilotprodukten validiert (CO₂-Reduktion Beton ~64 %); Hanffaser-Dämmung als Standard-Bauprodukt verfügbar (U-Wert vergleichbar mit Mineralwolle). ✅
+- **Consistent (Angabe des Frameworks; C = 0,50 wegen des Flächenbedarfs von Holzbau, Mishra et al. 2022):** Vollständig systemkonform: nutzt D17 (Hanf-Anbau, D17a Mehrfachernte, D17b Faser-Gleis), B07 (Kreislauf für Material-End-of-Life via Material-Pässe), B08 (Biopolymere für Dichtungen/Folien/Fensterrahmen), B13 (Lokale On-Demand-Fertigung von Hempcrete-Modulen), C11–C14 (Erneuerbare Energie für Betrieb komplementär), I33 (Kreislauf-Auto, gleiche Kaskaden-Architektur). Domain K (Marine) komplementär für küstennahe Klimaresilienz. ✅
 - **Just (J = 0,85):** Senkt Bau- und Betriebskosten → **leistbarer Wohnraum** als direkter Just-Effekt (J1 Verteilungsgerechtigkeit, J3 Verfahrensgerechtigkeit über Genossenschafts- und Sozialwohnbau-Vehikel). **Schutz vor toxischen Baustoffen** für vulnerable Gruppen (Kinder, Allergiker, chemisch sensible Personen — J4 Anerkennungsgerechtigkeit). Kein Land-Grabbing-Risiko (Hanf-Anbau auf regenerativen Flächen, nicht Nahrungs-Konkurrenz). Verbleibendes J-Defizit (0,15) durch implizite Verfügbarkeit von Bauland und Eigentums-Frage strukturell limitiert (nicht durch Hebel selbst lösbar). ✅
-- **SEC-J-Score: nicht berechenbar** (S:0.90, E:?, C:1.00, J:0.85 — PS-U 2.0 STANDARD; E seit 2026-12-19 nicht belegt, bis dahin 0,92 und SEC-J 0,93). Kein J-Veto (J ≥ 0,50), keine Warnschwelle (J ≥ 0,80). Quelle: PF-Audit PR #13, 2026-05-29.
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:0.50, J:0.85 — J aus PS-U 2.0 STANDARD; E seit 2026-12-19, S seit 2026-12-20 nicht belegt; bis 2026-12-19 E 0,92 und SEC-J 0,93). Kein J-Veto (J ≥ 0,50), keine Warnschwelle (J ≥ 0,80). Quelle: PF-Audit PR #13, 2026-05-29.
 
 #### 3. WIRKUNG
 
@@ -2646,7 +2646,7 @@ LCA-Pflicht-Berechnung pro Bauantrag (α₁=0,88): KI-basierte Embodied-Carbon-K
 
 **SEC-J-Optimierung durch KI-Agenten:** S: präzisere Material-Mengen → ~3–5 % weniger Über-Dimensionierung. E: Hempcrete-Cluster-Auslastung von ~60 % auf ~85 % → bessere CO₂-/Energie-Bilanz pro Modul. C: Material-Pässe-Vereinheitlichung → besserer Kreislaufschluss bei späterem Rückbau. J: ML-empfohlene Sanierungs-Pfade reduzieren Komplexität für Eigentümer → senkt Schwelle für Sozialwohnbau-Träger.
 
-**SEC-J-Score-Impact:** SEC-Score nicht berechenbar, weil E nicht belegt ist (Stand bis 2026-12-19: 0,93 → 0,95)
+**SEC-J-Score-Impact:** SEC-Score nicht berechenbar, weil S und E nicht belegt sind (Stand bis 2026-12-19: 0,93 → 0,95)
 
 **Kritische Constraints:** Datenschutz (Gebäude-Eigentums-Daten, Energie-Verbrauchs-Profile als DSGVO-relevant); Material-Pässe-Standardisierung (EU-weit kompatibles Schema; ISO 22057 als Anker); statische Verantwortung bleibt bei Tragwerks-Planer (KI als Assistent, nicht Entscheider bei tragenden Elementen); Bias-Vermeidung bei Sanierungs-Pfad-Empfehlungen (keine sozial-räumliche Diskriminierung).
 
@@ -2789,14 +2789,10 @@ Die n kanonischen Hebel bilden ein **vernetztes System** mit drei Ebenen:
 
 ### 11.3 Metriken-Zusammenfassung
 
-**Hebel mit berechenbarem SEC-J-Score (5):**
-1. C11 Erneuerbare Integration - 0.88
-2. D16 CO₂-Senken Boden - 0.85
-3. K01 Mangroven - 0.83
-4. K02 Seegras - 0.70
-5. K04 Salzmarschen - 0.69
+**Hebel mit berechenbarem SEC-J-Score (1):**
+1. C11 Erneuerbare Integration - 0.69
 
-Alle übrigen Hebel: nicht berechenbar, weil E nicht belegt ist. Das ist keine Rangliste aller Hebel und kein Urteil über die übrigen (`canon/decisions/DEC_2026-12-19_E_methode.md`).
+Alle übrigen Hebel: nicht berechenbar, weil S, E oder C nicht belegt ist. Bis 2026-12-20 hatten auch D16 (0.85), K01 (0.83), K02 (0.70) und K04 (0.69) einen Score. Das ist kein Urteil über die übrigen Hebel (`canon/decisions/DEC_2026-12-19_E_methode.md`, `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`).
 
 ---
 
@@ -2838,7 +2834,7 @@ Alle übrigen Hebel: nicht berechenbar, weil E nicht belegt ist. Das ist keine R
 | **Hebel gesamt (Band 4 band4-canonical)** | 38 (Stand 2026-05-29 v1.5: +D19 + K01–K04 + J01 promoviert; vorher 32) |
 | **Hebel im Kanon insgesamt** | 49 (Domain A–K + Communities; inkl. D19, K01–K04, J01 band4-canonical, I34 STUB, yaml-only, community-integrated) |
 | **Domänen** | 11 (A–I band4-canonical, J band4-canonical Konstruktion v1.5, K band4-canonical Marine & Küste v1.5) |
-| **Durchschnittlicher SEC-J-Score (PS-U 2.0)** | nicht berechenbar (E bei 38 Hebeln nicht belegt; bis 2026-12-19: 0,90; siehe SEC-J-Master-Übersicht in `canon/de/HEBEL_KATALOG_v1.0.md` v1.19) |
+| **Durchschnittlicher SEC-J-Score (PS-U 2.0)** | nicht berechenbar (S, E oder C bei 42 von 43 Hebeln nicht belegt; bis 2026-12-19: 0,90; siehe SEC-J-Master-Übersicht in `canon/de/HEBEL_KATALOG_v1.0.md` v1.21) |
 | **Domain-Ø SEC-J** | für alle Domänen nicht berechenbar (bis 2026-12-19: A 0,92 · B 0,884 · C 0,90 · D 0,894 · I 0,913 · J 0,93 · K 0,913; E, F, G, H schon seit 2026-12-18) |
 | **SEC-J Warnschwellen (J < 0,80)** | **3 Hebel:** B09 J=0,72 (Algorithmisches-Management) · **B11 J=0,78** (H2-Just-Transition, PR #13) · **B12 J=0,75** (Tank-oder-Teller, PR #13) — Implementierungs-Auflagen in `impact_master.yaml` v2.4 `sec_j_scores.implementation_constraints` |
 | **J-Veto-Auslösungen (J < 0,50)** | 0 (keine) |

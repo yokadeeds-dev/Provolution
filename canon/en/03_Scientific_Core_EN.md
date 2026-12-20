@@ -502,7 +502,7 @@ Probatio(M) requires: S(M) = 1.0
 
 ## CHAPTER 5: EFFICIENT (ECONOMIC) - COMPLETE FORMALIZATION
 
-> **E value, authoritative since 2026-12-19:** E is not computed. It is an expert judgement on a fixed scale (0.00 to 1.00 in five anchor steps, relative to realistic alternatives for the same goal), given only with evidence, otherwise `?`. Rule: `canon/decisions/DEC_2026-12-19_E_methode.md`, scale: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`. The formulas below are historical and describe the underlying idea; they do not determine E values.
+> **E value, authoritative since 2026-12-19:** E is not computed. It is an expert judgement on a fixed scale (0.00 to 1.00 in five anchor steps, relative to realistic alternatives for the same goal), given only with evidence, otherwise `?`. Rule: `canon/decisions/DEC_2026-12-19_E_methode.md`, scale: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`. The formulas below are historical and describe the underlying idea; they do not determine E values. Since 2026-12-20 the same applies to S and C: `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`.
 
 ### 5.0 Introduction
 
@@ -2349,7 +2349,7 @@ S(M) = { 1.0  if Actual_Impact ≥ Required_Impact
 
 ## B.3 EFFICIENT (ECONOMIC)
 
-> **E value, authoritative since 2026-12-19:** E is not computed. It is an expert judgement on a fixed scale (0.00 to 1.00 in five anchor steps, relative to realistic alternatives for the same goal), given only with evidence, otherwise `?`. Rule: `canon/decisions/DEC_2026-12-19_E_methode.md`, scale: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`. The formulas below are historical and describe the underlying idea; they do not determine E values.
+> **E value, authoritative since 2026-12-19:** E is not computed. It is an expert judgement on a fixed scale (0.00 to 1.00 in five anchor steps, relative to realistic alternatives for the same goal), given only with evidence, otherwise `?`. Rule: `canon/decisions/DEC_2026-12-19_E_methode.md`, scale: `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md`. The formulas below are historical and describe the underlying idea; they do not determine E values. Since 2026-12-20 the same applies to S and C: `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`.
 
 ### E1: NPV-based Efficiency
 
