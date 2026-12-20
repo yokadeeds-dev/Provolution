@@ -1,17 +1,17 @@
 # Provolution CO₂-Bilanz — Abbildungslegenden (submission-ready)
 
 Monte-Carlo-Unsicherheitsstudie, n = 10 000 Iterationen pro Szenario, seed = 42.
-Datengrundlage: `co2_master.yaml` v1.11 (Schicht 1 = −43,00 Gt, live gelesen) + Bilanz-Studie §6. Stand 2026-12-20 (indirekte Domänen A, E bis H nicht addiert).
+Datengrundlage: `co2_master.yaml` v1.11 (Schicht 1 = −40,32 Gt, live gelesen) + Bilanz-Studie §6. Stand 2026-12-20 (indirekte Domänen A, E bis H nicht addiert, D17 Hanf vorläufig −0,12).
 Globale Baseline: UNEP Emissions Gap Report 2025 (Jahr 2024) = 57,7 Gt CO₂eq/yr; live aus `canon/data/co2_master.yaml`.
 
 Szenarien:
 
 | Kürzel | Szenario | impl | rebound | Median (Gt CO₂eq/yr) | 90 % KI | % Baseline |
 |---|---|---|---|---|---|---|
-| **S** | Stresstest 50 %-Umsetzung | 50 % | 30 % | −9,4 | [−13,8; −5,6] | 16,3 % |
-| **A** | konservativ-realistisch | 70 % | 20 % | −22,6 | [−28,5; −17,3] | 39,2 % |
-| **B** | mittel-realistisch (Erwartungswert) | 75 % | 15 % | −33,3 | [−40,9; −26,5] | 57,6 % |
-| **C** | optimistisch-realistisch | 85 % | 8 % | −48,9 | [−58,9; −39,9] | 84,8 % |
+| **S** | Stresstest 50 %-Umsetzung | 50 % | 30 % | −8,5 | [−12,6; −4,8] | 14,7 % |
+| **A** | konservativ-realistisch | 70 % | 20 % | −21,1 | [−26,7; −16,1] | 36,6 % |
+| **B** | mittel-realistisch (Erwartungswert) | 75 % | 15 % | −31,6 | [−38,8; −25,1] | 54,7 % |
+| **C** | optimistisch-realistisch | 85 % | 8 % | −46,8 | [−56,4; −38,1] | 81,2 % |
 
 Negative Werte = Netto-Reduktion. Alle Kennzahlen sind reproduzierbar aus
 `monte_carlo.py` (Single Source of Truth); die Figuren-Skripte importieren das
@@ -29,7 +29,7 @@ die vier Szenarien S/A/B/C. Pro Szenario überlagert: Median (weißer Punkt),
 (−57,7 Gt CO₂eq/yr = vollständige Kompensation der globalen Baseline). Median-
 Beschriftungen geben den prozentualen Anteil an der Baseline an. Kein Szenario
 erreicht im Median die Net-Zero-Schwelle. Szenario C (optimistisch-realistisch)
-liegt mit 85 % auf dem Klima-positiv-Pfad (ab 60 %), Szenario B mit 58 % knapp darunter.
+liegt mit 81 % auf dem Klima-positiv-Pfad (ab 60 %), Szenario B mit 55 % knapp darunter.
 
 ## Figure 2 — Sensitivitätsanalyse
 **Datei:** `Figure2_Sensitivity.png` / `.svg` · Daten: `variance_contributions.csv`
@@ -39,7 +39,7 @@ getrennt nach Szenario. Berechnet als First-Order-Kovarianz-Zerlegung
 Var(netto) = Σᵢ Cov(Xᵢ, netto), gültig, weil die Netto-Bilanz die exakte Summe
 ihrer Komponenten ist; die Anteile summieren sich pro Szenario auf 100 %
 (`sum_check`-Spalte). Schicht 1 (direkte Hebelwirkung, gekoppelt an die
-Umsetzungsrate) dominiert die Unsicherheit in allen Szenarien (55–110 %). Der
+Umsetzungsrate) dominiert die Unsicherheit in allen Szenarien (52–108 %). Der
 **negative** Rebound-Beitrag (−27 % bis 0 %) ist kein Artefakt: Rebound ist
 antikorreliert zur Netto-Reduktion und **dämpft** daher die Varianz; sein Betrag
 sinkt von Szenario S (hohe Rebound-Rate) zu C (niedrige Rate). Material-Engpässe
@@ -71,14 +71,14 @@ Tabelle gibt die Zielerreichungs-Wahrscheinlichkeiten an:
 | Szenario | P(klima-positiv) | P(Net-Zero) |
 |---|---|---|
 | S · Stresstest 50 % | 0,0 % | 0,0 % |
-| A · konservativ | 0,1 % | 0,0 % |
-| B · Erwartungswert | 37,9 % | 0,0 % |
-| C · optimistisch | 99,7 % | 7,4 % |
+| A · konservativ | 0,0 % | 0,0 % |
+| B · Erwartungswert | 23,7 % | 0,0 % |
+| C · optimistisch | 99,1 % | 3,2 % |
 
 Diese Übersetzung der Verteilung in Entscheidungs-Wahrscheinlichkeiten adressiert
 direkt die Frage der Robustheit: Im Erwartungswert-Szenario B wird der
-Klima-positiv-Pfad nur mit 37,9 % erreicht, unter optimistischen Annahmen (C) mit
-99,7 %. Vollständiges Net-Zero bleibt auch dort unwahrscheinlich (7,4 %).
+Klima-positiv-Pfad nur mit 23,7 % erreicht, unter optimistischen Annahmen (C) mit
+99,1 %. Vollständiges Net-Zero bleibt auch dort unwahrscheinlich (3,2 %).
 
 ## Figure 5 — Konvergenzdiagnose
 **Datei:** `Figure5_Convergence.png` / `.svg`

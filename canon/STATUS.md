@@ -1,6 +1,6 @@
 # Provolution — Autoritativer Status & Werte-Glossar
 
-**Stand:** 2026-12-20 (nach Release v2.4: Querschnitts-Auflage Just Transition; S, E und C nur mit Beleg, SEC-J nur für C11 berechenbar; Natur-Tor als eigenes Veto; indirekte Domänen A, E bis H nicht mehr addiert; D19/K03-Flächenrechnung; Werte-YAMLs co2 v1.11 / impact v2.18) · **Charakter:** eingefrorener Status-Snapshot (living document)
+**Stand:** 2026-12-20 (nach Release v2.4: Querschnitts-Auflage Just Transition; S, E und C nur mit Beleg, SEC-J nur für C11 berechenbar; Natur-Tor als eigenes Veto; indirekte Domänen A, E bis H nicht mehr addiert; D17 Hanf vorläufig −0,12; D19/K03-Flächenrechnung; Werte-YAMLs co2 v1.11 / impact v2.18) · **Charakter:** eingefrorener Status-Snapshot (living document)
 **Zweck:** Eine einzige autoritative Quelle dafür, *welche* Methode, *welche* Kennzahlen und *welche* Dokumente aktuell gültig sind — und welche historisch/überholt sind.
 
 > **Note for external readers (EN):** This file is the single authoritative status snapshot. Headline totals appearing elsewhere in this repository may be historical. Whenever a number conflicts, **this file and the CANON data files (`canon/data/*.yaml`) take precedence.** All mitigation totals are *screened technical/systemic potential under stated assumptions* — **not forecasts** and **not immediately realizable annual reductions.**
@@ -35,15 +35,15 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 
 | Wert | Bedeutung | Status | Quelle |
 |---:|---|---|---|
-| **−43,00 Gt/a** | CO₂-Schicht 1 (direkt, „reduktion_hart“), gescreentes Brutto-Potenzial vor Rebound | ✅ **CURRENT** (v1.11, 2026-12-20: indirekte Domänen A, E bis H mit zusammen −13,2 Gt ausgewiesen, aber nicht addiert; D17 Hanf mit −2,8 in Prüfung) | `canon/data/co2_master.yaml` v1.11 `gesamt.reduktion_hart` |
-| **−71,50 Gt/a** | CO₂-Gesamtpotenzial (hart −43,00 + weich/vermieden −28,5) | ✅ **CURRENT** | co2_master.yaml `gesamt.total_potenzial` |
-| **0,745 (74,5 %)** | Anteil von Schicht 1 an der globalen Baseline (57,7 Gt CO₂eq, 2024, UNEP EGR 2025); das Gesamtpotenzial (−71,50) entspricht 124 %. Potenzial, keine Prognose. Seit 2026-12-12 (vorher 1,037 bei 55 Gt, ohne Quelle; `DEC_2026-12-12_baseline_global_emissions`) | ✅ **CURRENT** | co2_master.yaml `gesamt.anteil_global_emissions` |
-| **−33,3 Gt/a** | Realistischer **CO₂-Netto-Erwartungswert** (Monte-Carlo Szenario B, Median) [90 %-KI −40,9…−26,5] | ✅ **CURRENT** (realistische Lesart) | `studies/CO2_BILANZ_2026-05-28/monte_carlo.py` |
-| **−9,4 Gt/a** | CO₂-Netto bei **50 %-Umsetzungs-Stresstest** (Szenario S, Median) [−13,8…−5,6] | ✅ **CURRENT** (konservativ) | ebd. |
-| **−54,85 Gt CO₂eq/a** | **all-GHG** (CO₂+CH₄+N₂O+F-Gase, GWP100 AR6), Brutto-Potenzial nach quellenweiser Overlap-Zuordnung (nur belegte Overlaps). Grenzfälle: −43,00 (volle) … −56,85 (keine Überlappung) | ✅ **CURRENT** | `canon/data/impact_master.yaml` `ghg_total` · `canon/data/overlap_matrix.yaml` |
-| **−42,3 Gt CO₂eq/a** | **all-GHG netto** (nach Umsetzung, Verlusten, Rebound) — Monte-Carlo Szenario B, Median [90 %-KI −50,2…−35,4]; ≈ 73 % der 57,7-Gt-Baseline (die Baseline ist all-GHG → passender Vergleich) | ✅ **CURRENT** | `studies/CO2_BILANZ_2026-05-28/ghg_monte_carlo.py` · `canon/decisions/DEC_2026-10-14_ghg_monte_carlo.md` |
+| **−40,32 Gt/a** | CO₂-Schicht 1 (direkt, „reduktion_hart“), gescreentes Brutto-Potenzial vor Rebound | ✅ **CURRENT** (v1.11, 2026-12-20: indirekte Domänen A, E bis H mit zusammen −13,2 Gt ausgewiesen, aber nicht addiert; D17 Hanf −2,8 → −0,12, vorläufig, nur aus der Zusammenfassung belegt) | `canon/data/co2_master.yaml` v1.11 `gesamt.reduktion_hart` |
+| **−68,82 Gt/a** | CO₂-Gesamtpotenzial (hart −40,32 + weich/vermieden −28,5) | ✅ **CURRENT** | co2_master.yaml `gesamt.total_potenzial` |
+| **0,699 (69,9 %)** | Anteil von Schicht 1 an der globalen Baseline (57,7 Gt CO₂eq, 2024, UNEP EGR 2025); das Gesamtpotenzial (−68,82) entspricht 119 %. Potenzial, keine Prognose. Seit 2026-12-12 (vorher 1,037 bei 55 Gt, ohne Quelle; `DEC_2026-12-12_baseline_global_emissions`) | ✅ **CURRENT** | co2_master.yaml `gesamt.anteil_global_emissions` |
+| **−31,6 Gt/a** | Realistischer **CO₂-Netto-Erwartungswert** (Monte-Carlo Szenario B, Median) [90 %-KI −38,8…−25,1] | ✅ **CURRENT** (realistische Lesart) | `studies/CO2_BILANZ_2026-05-28/monte_carlo.py` |
+| **−8,5 Gt/a** | CO₂-Netto bei **50 %-Umsetzungs-Stresstest** (Szenario S, Median) [−12,6…−4,8] | ✅ **CURRENT** (konservativ) | ebd. |
+| **−52,17 Gt CO₂eq/a** | **all-GHG** (CO₂+CH₄+N₂O+F-Gase, GWP100 AR6), Brutto-Potenzial nach quellenweiser Overlap-Zuordnung (nur belegte Overlaps). Grenzfälle: −40,32 (volle) … −54,17 (keine Überlappung) | ✅ **CURRENT** | `canon/data/impact_master.yaml` `ghg_total` · `canon/data/overlap_matrix.yaml` |
+| **−40,6 Gt CO₂eq/a** | **all-GHG netto** (nach Umsetzung, Verlusten, Rebound) — Monte-Carlo Szenario B, Median [90 %-KI −48,1…−33,9]; ≈ 70 % der 57,7-Gt-Baseline (die Baseline ist all-GHG → passender Vergleich) | ✅ **CURRENT** | `studies/CO2_BILANZ_2026-05-28/ghg_monte_carlo.py` · `canon/decisions/DEC_2026-10-14_ghg_monte_carlo.md` |
 | ~~−58,6 / −87,1 / 1,065 / −43,2 / −14,9~~ | Werte vor der D18-Drift-Resolution (D18 trug −1,6 ohne Herleitung; Band 4: Urbane Landwirtschaft −0,05) | ❌ **SUPERSEDED** 2026-10-14 (Release v2.2 und älter) | `canon/decisions/DEC_2026-10-14_d18_band4_canonical.md` · `canon/en/CORRIGENDUM_2026-10-14.md` |
-| ~~−56,20 / −84,70 / 0,974 / −41,6 / −14,0 / −68,05 / −50,7~~ | Werte, solange die indirekten Domänen A, E, F, G und H (−13,2 Gt) mitaddiert wurden | ❌ **SUPERSEDED** 2026-12-20 (Zwischenstand, kein Release) | `canon/decisions/DEC_2026-12-20_d17_enabler_co2_vorschlag.md` · `canon/en/CORRIGENDUM_2026-12-20_INDIRECT_DOMAINS.md` |
+| ~~−56,20 / −84,70 / 0,974 / −41,6 / −14,0 / −68,05 / −50,7~~ | Werte, solange die indirekten Domänen A, E, F, G und H (−13,2 Gt) mitaddiert wurden und D17 Hanf mit −2,8 Gt geführt war | ❌ **SUPERSEDED** 2026-12-20 (Zwischenstand, kein Release) | `canon/decisions/DEC_2026-12-20_d17_enabler_co2_vorschlag.md` · `canon/en/CORRIGENDUM_2026-12-20_INDIRECT_DOMAINS.md` |
 | ~~−56,56 / −85,06 / 0,980 / −41,9 / −14,2 / −68,41 / −50,9~~ | Werte vor der Herleitung von K01, K02 und K04 (STUB-Mittelwerte −0,75 / −0,35 / −0,20) | ❌ **SUPERSEDED** 2026-12-20 (Zwischenstand 2026-12-19, kein Release) | `canon/decisions/DEC_2026-12-20_k01_k02_k04_herleitung.md` · `canon/en/CORRIGENDUM_2026-12-20.md` |
 | ~~−57,05 / −85,55 / 0,989 / −42,2 / −14,3 / −68,90 / −51,2~~ | Werte vor der D19/K03-Flächenrechnung (D19 trug −0,3 und K03 −0,20 ohne Herleitung; Band 4 ergibt −0,0003 und −0,01) | ❌ **SUPERSEDED** 2026-12-19 (Release v2.4 und älter) | `canon/decisions/DEC_2026-12-19_d19_k03_flaechenrechnung.md` · `canon/en/CORRIGENDUM_2026-12-19.md` |
 | ~~−68,85 / −51,6~~ | all-GHG-Werte vor der D18-Drift-Resolution | ❌ **SUPERSEDED** 2026-10-14 | ebd. |
@@ -52,7 +52,7 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 | ~~−58,0 Gt/a~~ | Vor-Drift-Resolution-Wert (B09/B10, 2026-05-28) | ❌ **SUPERSEDED** | alte README/GitHub-Description-Stände |
 | ~~−32,3 Gt/a~~ | „Rebound-adjustiert“ (Pauschal-Rebound 50 % auf das nie bereinigte −64,5) | ❌ **DEPRECATED** 2026-10-14 — Rebound nur noch in Monte-Carlo | `canon/decisions/DEC_2026-10-14_rebound_single_source.md` |
 
-**Defensive Lesart aller Potenzial-Werte:** Es sind *gescreente technisch/systemische Potenziale unter definierten Annahmen* — keine Prognosen, keine sofort realisierbaren Jahres-Reduktionen. Sie enthalten Overlaps, Constraints und Unsicherheitsbänder. Die realistischen Netto-Größen sind die Monte-Carlo-Mediane (CO₂: −33,3 Szenario B / −9,4 Stresstest S; all-GHG: −42,3 Szenario B).
+**Defensive Lesart aller Potenzial-Werte:** Es sind *gescreente technisch/systemische Potenziale unter definierten Annahmen* — keine Prognosen, keine sofort realisierbaren Jahres-Reduktionen. Sie enthalten Overlaps, Constraints und Unsicherheitsbänder. Die realistischen Netto-Größen sind die Monte-Carlo-Mediane (CO₂: −31,6 Szenario B / −8,5 Stresstest S; all-GHG: −40,6 Szenario B).
 
 ---
 
@@ -91,7 +91,7 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 
 | Dokument | Status |
 |---|---|
-| `canon/data/co2_master.yaml` v1.11 | ✅ CURRENT — CO₂-SSoT (v1.7 = D18-Drift-Resolution, −58,6 → −57,05; v1.8 = Baseline 57,7 Gt; v1.9 = D19/K03-Flächenrechnung, −57,05 → −56,56; v1.10 = K01/K02/K04 hergeleitet, −56,56 → −56,20; v1.11 = indirekte Domänen nicht addiert, −56,20 → −43,00) |
+| `canon/data/co2_master.yaml` v1.11 | ✅ CURRENT — CO₂-SSoT (v1.7 = D18-Drift-Resolution, −58,6 → −57,05; v1.8 = Baseline 57,7 Gt; v1.9 = D19/K03-Flächenrechnung, −57,05 → −56,56; v1.10 = K01/K02/K04 hergeleitet, −56,56 → −56,20; v1.11 = indirekte Domänen nicht addiert und D17 −0,12, −56,20 → −40,32) |
 | `canon/data/overlap_matrix.yaml` v1.1 | ✅ CURRENT — maschinenlesbare Doppelzählungs-Bereinigung (Hebel-Gruppen B/C/D + CO₂eq-↔-Gas-Schicht); geprüft durch Check 11 |
 | `canon/data/impact_master.yaml` v2.18 | ✅ CURRENT — Multi-Impact-SSoT (inkl. SEC-J-Scores); v2.7: GWP100 auf IPCC AR6 korrigiert (CH₄ −7,38 · N₂O −5,77 Gt CO₂eq/a); v2.12: Querschnitts-Auflage Just Transition (keine Wertänderung); v2.17: S und C nur mit Beleg; v2.18: Sync mit co2_master v1.11 |
 | `canon/de/04_Band4_Anwendungen_v4.2.md` | ✅ CURRENT — Anwendungs-Kanon |
@@ -105,7 +105,7 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 | `studies/NATUR_TOR_2026-12-19/` | ✅ CURRENT (KI-Ersteinschätzung, kein unabhängiges Review) — Natur-Tor für C11, C12, B12, D19, K03; nannte als Nebenbefund die CO₂-Werte von D19 und K03 (am selben Tag korrigiert, `DEC_2026-12-19_d19_k03_flaechenrechnung`) |
 | `studies/ILLUSTRATIVE_CASES_2026-05-30/` | ✅ CURRENT (**Proof-of-Concept, KEINE Validierung**; N=7, Skala 0,085–0,94) — illustrative retrospektive Konkordanz-Probe + Failure-Mode-Lokalisierung (Großer Sprung · PKW-Maut · Open-House-Masken · ASFINAG · Apollo · Währungsreform); nicht verblindet/nicht powered, Validierungs-Roadmap im Report §7; adressiert LIMITATIONS #13 |
 | `studies/CONSISTENCY_MATRIX_2026-05-30/` | ✅ CURRENT (Erst-Entwurf) — 44×44 Hebel-Konsistenz-/Konflikt-Matrix (121 Kanten, C-Achse auditierbar); adressiert LIMITATIONS #16 |
-| `studies/CARBON_FLOW_2026-05-30/` | ✅ CURRENT — Carbon-Flow-Sankey (Brutto −71,50/−43,00 → Netto-Median −33,3, Overlaps bereinigt; aktualisiert 2026-12-20); adressiert LIMITATIONS #2/#16, Q4 |
+| `studies/CARBON_FLOW_2026-05-30/` | ✅ CURRENT — Carbon-Flow-Sankey (Brutto −68,82/−40,32 → Netto-Median −31,6, Overlaps bereinigt; aktualisiert 2026-12-20); adressiert LIMITATIONS #2/#16, Q4 |
 | `studies/PV_DEMO_2026-05-30/` | ✅ CURRENT (Methodik-Demo) — PV-Claim-Detektion + Modul-Routing (Blüm, Weidel); Behauptungs-Ebene, ≠ Maßnahmen-OoS |
 | `canon/de/SECJ_SPEC_v1.0.md` | ❌ DEPRECATED (Header gesetzt) |
 | `manuscript/peer_reviews/GEM_SYSTEM_PROMPT_PS_Universal_v1.1.md` | ⚠️ NICHT-KANONISCHES PARADIGMA — W_min-Hart-Gate-Screening-Gem (2026-03-29); Repo-Kanon nutzt PS-U-2.0-**Summenformel**. Paradigma-Hinweis im Header gesetzt; eigenständiges Screening-/Debug-Werkzeug, **keine** kanonischen SEC-J-Scores. *(Drift vom `spec_consistency_audit.py` derzeit nicht erfasst — Paradigma-Check ist offener Linter-Punkt.)* |
@@ -117,7 +117,7 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 | `canon/en/CORRIGENDUM_2026-05-30.md` | ✅ gültig für v0.1 → v1.5 (n/Domänen/SEC-J-Ø); CO₂-Zahlen fortgeschrieben durch 2026-10-14 |
 | `canon/en/CORRIGENDUM_2026-12-19.md` | ✅ CURRENT (Summen ersetzt durch `CORRIGENDUM_2026-12-20`) — D19/K03-Flächenrechnung (−57,05 → −56,56; netto −42,2 → −41,9; alle Treibhausgase netto −51,2 → −50,9) |
 | `canon/en/CORRIGENDUM_2026-12-20.md` | ✅ CURRENT (Summen ersetzt durch `CORRIGENDUM_2026-12-20_INDIRECT_DOMAINS`) — K01/K02/K04 hergeleitet (−56,56 → −56,20; netto −41,9 → −41,6; alle Treibhausgase netto −50,9 → −50,7) |
-| `canon/en/CORRIGENDUM_2026-12-20_INDIRECT_DOMAINS.md` | ✅ CURRENT — indirekte Domänen A, E bis H nicht mehr addiert (−56,20 → −43,00; netto −41,6 → −33,3; alle Treibhausgase netto −50,7 → −42,3) |
+| `canon/en/CORRIGENDUM_2026-12-20_INDIRECT_DOMAINS.md` | ✅ CURRENT — indirekte Domänen A, E bis H nicht mehr addiert, D17 Hanf −0,12 vorläufig (−56,20 → −40,32; netto −41,6 → −31,6; alle Treibhausgase netto −50,7 → −40,6) |
 | `canon/en/CORRIGENDUM_2026-12-20_E_SCORES.md` | ✅ CURRENT — S, E und C nur noch mit Beleg, SEC-Ø 0,914 und SEC-J-Ø 0,90 nicht mehr berechenbar, Just-Transition-Auflage |
 | `canon/en/CORRIGENDUM_2026-12-12.md` | ✅ gültig für die Baseline 55 → 57,7 Gt; Prozentwerte durch 2026-12-19 fortgeschrieben (Schicht 1 = 98,9 %, Gesamtpotenzial 148,3 %) |
 | `canon/en/CORRIGENDUM_2026-10-14.md` | ✅ gültig für Werte; Prozentwerte durch 2026-12-12 fortgeschrieben; v1.5 → v2.3: D18-Drift-Resolution (−58,6 → −57,05; netto −43,2 → −42,2), GWP100 AR6, all-GHG-Werte |

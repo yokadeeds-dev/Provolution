@@ -1,6 +1,6 @@
 # Input-Sensitivität pro Hebel (Roadmap Paket 1)
 
-**Stand:** 2026-10-14, Werte neu gerechnet 2026-12-20 (co2_master v1.11, ohne die indirekten Domänen A, E bis H) · **Charakter:** Studie (reproduzierbar, seed 42) · **Roadmap:** [`canon/decisions/DEC_2026-10-14_roadmap_external_validation.md`](../../canon/decisions/DEC_2026-10-14_roadmap_external_validation.md) Paket 1
+**Stand:** 2026-10-14, Werte neu gerechnet 2026-12-20 (co2_master v1.11, ohne die indirekten Domänen A, E bis H, D17 vorläufig −0,12) · **Charakter:** Studie (reproduzierbar, seed 42) · **Roadmap:** [`canon/decisions/DEC_2026-10-14_roadmap_external_validation.md`](../../canon/decisions/DEC_2026-10-14_roadmap_external_validation.md) Paket 1
 **Reproduzierbar:** `python studies/INPUT_SENSITIVITY_2026-10-14/input_sensitivity.py` → `results.txt`, `tornado_co2_ghg.csv`, `variance_levers.csv`, `Figure_Tornado(.png/.svg)`, `Figure_Tornado_EN(.png/.svg)`
 
 > **Note for external readers (EN):** One-at-a-time tornado analysis of all model inputs (24 lever values; the 17 levers of the indirect domains A and E to H are not part of layer 1; 3 overlap amounts, 6 scenario parameters, 3 gas amounts) on the scenario-B net median, using the same Monte-Carlo draws as the headline (seed 42), plus a variance decomposition of layer-1 input uncertainty per lever. All inputs are read from `canon/data/*.yaml`; nothing is hard-coded. Ranges come from the data files or a documented default (±25 %).
@@ -9,7 +9,7 @@
 
 ## 1. Frage
 
-Welche Eingangswerte treiben die Netto-Ergebnisse (CO₂ netto −33,3 Gt/a; alle Treibhausgase netto −42,3 Gt CO₂eq/a, jeweils Szenario B) am stärksten? Daraus folgt, wo externe Belege (Pakete 2–4) am meisten bewirken.
+Welche Eingangswerte treiben die Netto-Ergebnisse (CO₂ netto −31,6 Gt/a; alle Treibhausgase netto −40,6 Gt CO₂eq/a, jeweils Szenario B) am stärksten? Daraus folgt, wo externe Belege (Pakete 2–4) am meisten bewirken.
 
 ## 2. Methode
 
@@ -30,10 +30,10 @@ Welche Eingangswerte treiben die Netto-Ergebnisse (CO₂ netto −33,3 Gt/a; all
 
 | Rang | Eingang | Art | CO₂ netto | alle THG netto |
 |---:|---|---|---:|---:|
-| 1 | Umsetzungsrate (70 % ↔ 85 %) | Szenario | **7,4** | **9,2** |
-| 2 | Schicht 3 Folgewirkungen | Szenario | **7,4** | 7,4 |
+| 1 | Schicht 3 Folgewirkungen | Szenario | **7,4** | 7,4 |
+| 2 | Umsetzungsrate (70 % ↔ 85 %) | Szenario | **7,1** | **8,9** |
 | 3 | **Overlap Domäne B** (17,0 ± 25 %) | Daten | **5,4** | 5,4 |
-| 4 | Rebound-Rate (20 % ↔ 8 %) | Szenario | **4,4** | 4,4 |
+| 4 | Rebound-Rate (20 % ↔ 8 %) | Szenario | **4,2** | 4,2 |
 | 5 | B07 Kreislaufwirtschaft | Hebel | 3,3 | 3,3 |
 | 6 | Schicht 2 Kaskaden | Szenario | 3,1 | 3,1 |
 | 7 | C11 Erneuerbare | Hebel | 2,9 | 2,9 |
@@ -48,21 +48,21 @@ Vollständige Tabelle: `tornado_co2_ghg.csv` (36 Eingänge).
 
 | Hebel | Anteil |
 |---|---:|
-| B07 Kreislaufwirtschaft | 45,5 % |
-| C11 Erneuerbare | 34,7 % |
-| J01 Kreislauf-Gebäude | 3,7 % |
-| C-2026-008 Präzisionsfermentation | 3,7 % |
-| D17 Hanf-Ökosystem | 3,2 % |
-| D16 CO₂-Senken Boden | 3,2 % |
-| **Top 3 zusammen** | **83,8 %** |
+| B07 Kreislaufwirtschaft | 47,0 % |
+| C11 Erneuerbare | 35,8 % |
+| J01 Kreislauf-Gebäude | 3,8 % |
+| C-2026-008 Präzisionsfermentation | 3,8 % |
+| D16 CO₂-Senken Boden | 3,3 % |
+| D15 Regenerative Landwirtschaft | 2,1 % |
+| **Top 3 zusammen** | **86,6 %** |
 
 ## 4. Befunde
 
-1. **Annahmen über die Umsetzung schlagen jeden Datenwert.** Umsetzungsrate und Folgewirkungen (Schicht 3) bewegen das Ergebnis um 7–9 Gt, der Rebound um gut 4 Gt. Sie sind Szenario-Annahmen und keine Messwerte. Damit ist die größte Unsicherheit eine Frage der Umsetzung, nicht der Hebel-Physik.
+1. **Annahmen über die Umsetzung schlagen jeden Datenwert.** Umsetzungsrate und Folgewirkungen (Schicht 3) bewegen das Ergebnis um 7–9 Gt, der Rebound um rund 4 Gt. Sie sind Szenario-Annahmen und keine Messwerte. Damit ist die größte Unsicherheit eine Frage der Umsetzung, nicht der Hebel-Physik.
 2. **Der größte einzelne Daten-Eingang ist ein Overlap, kein Hebel.** Die Doppelzählungs-Bereinigung in Domäne B (17,0 Gt) bewegt das Ergebnis stärker (5,4) als jeder Hebel. Für sie gibt es keine belegten Paar-Koeffizienten (`not_sourced`).
-3. **Zwei Hebel tragen vier Fünftel der Hebel-Unsicherheit:** B07 Kreislaufwirtschaft und C11 Erneuerbare (zusammen 80 %).
-4. **Schicht 3 (Folgewirkungen) ist der zweitstärkste Treiber**, gleichzeitig aber der am wenigsten belegte Teil (Bilanz-Studie §4.6, ±30 %).
-5. **Die pauschale Schicht-1-Unsicherheit in `monte_carlo.py` (±10 %) ist eher vorsichtig.** Unabhängig kombinierte Hebel-Bandbreiten ergeben nur σ ≈ 3,7 %. Sind die Fehler der Hebel korreliert (gemeinsame Annahmen), liegt die echte Streuung dazwischen. Die ±10 % bleiben deshalb als konservative Wahl.
+3. **Zwei Hebel tragen vier Fünftel der Hebel-Unsicherheit:** B07 Kreislaufwirtschaft und C11 Erneuerbare (zusammen 83 %).
+4. **Schicht 3 (Folgewirkungen) ist beim CO₂ der stärkste Treiber** (über alle Treibhausgase der zweitstärkste), gleichzeitig aber der am wenigsten belegte Teil (Bilanz-Studie §4.6, ±30 %).
+5. **Die pauschale Schicht-1-Unsicherheit in `monte_carlo.py` (±10 %) ist eher vorsichtig.** Unabhängig kombinierte Hebel-Bandbreiten ergeben nur σ ≈ 3,9 %. Sind die Fehler der Hebel korreliert (gemeinsame Annahmen), liegt die echte Streuung dazwischen. Die ±10 % bleiben deshalb als konservative Wahl.
 
 ## 5. Folgen für die Roadmap
 

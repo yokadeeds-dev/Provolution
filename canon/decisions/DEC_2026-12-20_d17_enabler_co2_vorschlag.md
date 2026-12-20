@@ -1,7 +1,7 @@
 # DEC 2026-12-20: CO₂-Wert D17 Hanf und die indirekten Domänen A, E bis H
 
 **Datum:** 2026-12-20
-**Status:** ENTSCHIEDEN, Option A (Yoka, Entscheidungskarte „Hanf berichtigen, A/E–H nicht addieren“, 2026-12-20). Der Teil zu A und E bis H ist umgesetzt und gilt mit dem Merge durch Yoka. Der Hanf-Wert ist **noch nicht geändert**, weil der Volltext nicht lesbar war, siehe Abschnitt 0.
+**Status:** ENTSCHIEDEN, Option A (Yoka, Entscheidungskarte „Hanf berichtigen, A/E–H nicht addieren“, 2026-12-20). Für Hanf gilt der zweite Entscheid vom selben Tag: „−0,12 Gt, vorläufig“, weil der Volltext der Quelle nicht lesbar war (Abschnitt 0). Beides ist umgesetzt und gilt mit dem Merge durch Yoka.
 **Auftrag:** Yoka, Entscheidungskarte „Ja, alle drei (1A 2A 3A)“, 2026-12-20
 **Betrifft:** `canon/data/co2_master.yaml` v1.11, `impact_master.yaml` v2.18, `canon/STATUS.md`, Monte-Carlo-Skripte
 
@@ -9,19 +9,24 @@
 
 | Kennzahl (Gt pro Jahr) | vorher | **jetzt** |
 |---|---:|---:|
-| direkte Summe, brutto | −56,20 | **−43,00** |
-| Anteil an 57,7 Gt | 97,4 % | **74,5 %** |
-| mit weichen Vermeidungen (−28,5) | −84,70 | **−71,50** |
-| realistisch netto, Szenario B | −41,6 [−51,0 bis −33,4] | **−33,3 [−40,9 bis −26,5]** |
-| Stresstest, halbe Umsetzung | −14,0 | **−9,4** |
-| alle Treibhausgase, brutto | −68,05 | **−54,85** |
-| alle Treibhausgase, netto B | −50,7 [−60,2 bis −42,2] | **−42,3 [−50,2 bis −35,4]** |
+| direkte Summe, brutto | −56,20 | **−40,32** |
+| Anteil an 57,7 Gt | 97,4 % | **69,9 %** |
+| mit weichen Vermeidungen (−28,5) | −84,70 | **−68,82** |
+| realistisch netto, Szenario B | −41,6 [−51,0 bis −33,4] | **−31,6 [−38,8 bis −25,1]** |
+| Stresstest, halbe Umsetzung | −14,0 | **−8,5** |
+| alle Treibhausgase, brutto | −68,05 | **−52,17** |
+| alle Treibhausgase, netto B | −50,7 [−60,2 bis −42,2] | **−40,6 [−48,1 bis −33,9]** |
 
 - **A, E, F, G, H:** Werte unverändert ausgewiesen. Neues Feld `zaehlt_in_summe: false` in `co2_master.yaml`, dazu `gesamt.indirekt_nicht_addiert: -13.2`. Das Prüfskript rechnet beides nach.
-- **Folge für die Szenarien:** Beim CO₂ erreicht im Median kein Szenario mehr die Netto-Null (C: 84,8 %, vorher 102,7 %). Über alle Treibhausgase erreicht C 102,6 %.
+- **Folge für die Szenarien:** Beim CO₂ erreicht im Median kein Szenario mehr die Netto-Null (C: 81,2 %, vorher 102,7 %). Auch über alle Treibhausgase fehlt knapp etwas (C: 98,9 %).
 - **Korrekturnotiz:** `canon/en/CORRIGENDUM_2026-12-20_INDIRECT_DOMAINS.md`.
 
-**D17 Hanf, Stand der Prüfung:** Der Verlag sperrt den automatischen Abruf des Volltexts von Deng et al. 2026, eine freie Kopie wurde nicht gefunden. Gelesen ist nur das Abstract. Dort passen die Zahlen nicht ohne Weiteres zusammen: Von brutto 9 bis 24,75 t auf netto 2,46 t müssten 6,5 bis 22 t Anbau-Emissionen je Hektar abgehen. Vermutlich stammt die 2,46 aus einer einzelnen Studie mit anderer Grundlage. Das klärt nur der Volltext. Fest steht, dass −2,8 Gt zu hoch sind: 56 t je Hektar liegen über dem höchsten Bruttowert in Band 4. Bis zur Klärung bleibt D17 mit −2,8 Gt in der Summe und ist als „in Prüfung“ markiert. Mit −0,12 Gt läge die direkte Summe bei −40,32 Gt (69,9 %).
+**D17 Hanf: −0,12 Gt, vorläufig, nur aus der Zusammenfassung belegt** ([Deng et al. 2026](https://doi.org/10.1016/j.indcrop.2026.124623)). Rechnung: 50 Mio. ha × 2,46 t CO₂/ha = 0,123 Gt.
+
+- **Volltext nicht gelesen:** Der Verlag sperrt den automatischen Abruf, eine freie Kopie wurde nicht gefunden.
+- **Ungeklärt:** Von brutto 9 bis 24,75 t auf netto 2,46 t müssten 6,5 bis 22 t Anbau-Emissionen je Hektar abgehen. Das ist auffällig viel. Die Zusammenfassung erklärt es nicht.
+- **Warum trotzdem ersetzt:** −2,8 Gt entsprächen 56 t je Hektar, mehr als der höchste Bruttowert in Band 4 (45 t).
+- **Nächster Schritt:** Volltext lesen, dann den Wert bestätigen oder ändern.
 
 Die folgenden Abschnitte sind der Vorschlag, wie er zur Entscheidung vorlag.
 

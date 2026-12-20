@@ -2,18 +2,18 @@
 
 **Stand:** 2026-05-30 · **Charakter:** Reviewer-Supplement (Hälfte 2 von Punkt 4) · **Companion zu:** [`canon/STATUS.md`](../../canon/STATUS.md) §2, [`canon/LIMITATIONS.md`](../../canon/LIMITATIONS.md) #2/#16
 
-Visualisiert für Reviewer-Q4 (Double-Counting / „−43,00 Gt = Überclaiming?"), dass die Headline-Potenziale **gescreente Ceilings, keine Prognosen** sind — und wo die Reduktion zwischen Brutto-Potenzial und realistischem Netto-Median liegt.
+Visualisiert für Reviewer-Q4 (Double-Counting / „−40,32 Gt = Überclaiming?"), dass die Headline-Potenziale **gescreente Ceilings, keine Prognosen** sind — und wo die Reduktion zwischen Brutto-Potenzial und realistischem Netto-Median liegt.
 
 ![Carbon-Flow-Sankey](carbon_flow_sankey.png)
 
 ## Was die Figur zeigt
 
-- **Brutto-Gesamt −71,50 Gt** spaltet in **Hard-CO₂ −43,00** (Schicht 1, direkt) + **Soft/vermieden −28,5** (Schicht 2, vermiedene Emissionen).
-- **Hard-CO₂ −43,00** spaltet in den **realistischen Netto-Median −33,3** (Monte-Carlo Szen. B) + **Umsetzungs-/Unsicherheits-Abschlag −9,7**.
+- **Brutto-Gesamt −68,82 Gt** spaltet in **Hard-CO₂ −40,32** (Schicht 1, direkt) + **Soft/vermieden −28,5** (Schicht 2, vermiedene Emissionen).
+- **Hard-CO₂ −40,32** spaltet in den **realistischen Netto-Median −31,6** (Monte-Carlo Szen. B) + **Umsetzungs-/Unsicherheits-Abschlag −8,7**.
 - **Nicht enthalten:** die indirekten Domänen A, E bis H (−13,2 Gt). Sie wirken über andere, schon gezählte Hebel (seit 2026-12-20).
-- **Annotation:** 50 %-Umsetzungs-Stresstest (Szen. S) → Netto **−9,4**; Overlap-Beispiel **B07–B12 brutto −31,3 → −14,3** (Doppelzählung bereits in den Domain-Totalen entfernt).
+- **Annotation:** 50 %-Umsetzungs-Stresstest (Szen. S) → Netto **−8,5**; Overlap-Beispiel **B07–B12 brutto −31,3 → −14,3** (Doppelzählung bereits in den Domain-Totalen entfernt).
 
-**Kernbotschaft:** Die −43,00/−71,50 sind Potenzial-Obergrenzen unter Annahmen; der **kommunizierbare realistische Wert ist der Monte-Carlo-Median −33,3 Gt** (bzw. −9,4 im Stresstest). Overlaps sind bereits bereinigt — kein Double-Counting auf Domain-Ebene.
+**Kernbotschaft:** Die −40,32/−68,82 sind Potenzial-Obergrenzen unter Annahmen; der **kommunizierbare realistische Wert ist der Monte-Carlo-Median −31,6 Gt** (bzw. −8,5 im Stresstest). Overlaps sind bereits bereinigt — kein Double-Counting auf Domain-Ebene.
 
 ## Reproduktion
 
@@ -21,7 +21,7 @@ Visualisiert für Reviewer-Q4 (Double-Counting / „−43,00 Gt = Überclaiming?
 python studies/CARBON_FLOW_2026-05-30/build_carbon_flow_sankey.py
 ```
 
-Brutto-Werte (−71,50 / −43,00 / −28,5) werden **live aus `canon/data/co2_master.yaml`** gelesen; die Monte-Carlo-Netto-Werte (−33,3 / −9,4) stammen seit 2026-10-14 live aus `percentiles.csv` (vorher dokumentierte Konstante aus der Bilanz-Studie (`studies/CO2_BILANZ_2026-05-28/`, `monte_carlo.py`)). Output: `carbon_flow_sankey.png` + `.svg`.
+Brutto-Werte (−68,82 / −40,32 / −28,5) werden **live aus `canon/data/co2_master.yaml`** gelesen; die Monte-Carlo-Netto-Werte (−31,6 / −8,5) stammen seit 2026-10-14 live aus `percentiles.csv` (vorher dokumentierte Konstante aus der Bilanz-Studie (`studies/CO2_BILANZ_2026-05-28/`, `monte_carlo.py`)). Output: `carbon_flow_sankey.png` + `.svg`.
 
 ## Grenzen
 
