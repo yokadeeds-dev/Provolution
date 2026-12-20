@@ -168,7 +168,7 @@ Alle Platzhalter in allen Dokumenten werden automatisch aktualisiert:
 domains:
   D_food_land:
     apps:
-      D17_hanf_oekosystem: -2.8  # Neu
+      D17_hanf_oekosystem: -0.12  # Neu
 ```
 
 ### 2. Platzhalter-Mapping ergänzen

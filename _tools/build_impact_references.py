@@ -274,7 +274,8 @@ def validate_consistency(co2_data: Dict) -> List[str]:
                             logs.append(f"⚠️  {domain_key}: Prüfen empfohlen")
         
         # Prüfe Gesamt (community-aware, Commit C)
-        domain_sum = sum(d.get('total', 0) for d in co2_data.get('domains', {}).values() if isinstance(d, dict))
+        domain_sum = round(sum(d.get('total', 0) for d in co2_data.get('domains', {}).values()
+                               if isinstance(d, dict) and d.get('zaehlt_in_summe', True)), 2)
         community_total = co2_data.get('community_integrations', {}).get('total', 0)
         total_sum = domain_sum + community_total
         expected = co2_data.get('gesamt', {}).get('reduktion_hart', 0)

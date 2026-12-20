@@ -12,6 +12,8 @@ Volume 4 documents **n canonical Provolution levers** (currently **49 levers acr
 
 **Core Statement:** The n canonical levers form a complete, consistent system for systematic climate transformation. At full implementation, they reduce CO₂ emissions by **-50.7 Gt/year** (92% of global emissions).
 
+> ⚠️ **Historical values.** The −50.7 Gt/year and 92% in this translation date from January 2026. Current: **−40.32 Gt/year** screened direct potential (69.9% of 57.7 Gt CO₂eq), realistic net median −31.6 Gt CO₂/year. The indirect domains A and E to H (−13.2 Gt) are listed but no longer summed; D17 hemp is provisionally −0.12 Gt. See [`canon/STATUS.md`](../STATUS.md) §2.
+
 **Foundation:** All levers are assessed by the **SEC Principle** (Volume 1). S, E and C count only with evidence. Since 2026-12-20 all three are evidenced for C11 only, so only C11 has a score, and there is no average (`canon/decisions/DEC_2026-12-19_E_methode.md`, `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`).
 
 > **S, E and C values:** All three are expert judgements on a fixed five-step scale, E relative to realistic alternatives. `?` means "not evidenced", not "poor". The "Sufficient", "Efficient" and "Consistent" items in the individual sections, including check marks, are statements of the framework and not evidence in themselves.
@@ -509,7 +511,7 @@ Replacement of petrochemical polymers with bio-based alternatives from renewable
 
 #### 2. SEC PROOF
 - **Sufficient:** CO₂ reduction 1.5 Gt/year (50% substitution), plastic waste -60%, W_min 1 Gt ✅
-- **Efficient:** Hemp sequesters 3.7 t CO₂/ha, cost-neutral at scale ✅
+- **Efficient:** Hemp sequesters about 2.46 t CO₂/ha net (provisional, see D17), cost-neutral at scale ✅
 - **Consistent:** Compatible with B07 (circular), D17 (hemp cultivation) ✅
 - **SEC Score: not calculable** (S:?, E:?, C:0.50)
 
@@ -1049,23 +1051,23 @@ Additionality and permanence human-validated (no double counting). Indigenous la
 
 ### D17: HEMP CULTIVATION (INDUSTRIAL CROP)
 
-**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 4 | **CO₂:** -0.2 Gt/year (185 Mt)
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 4 | **CO₂:** -0.12 Gt/year (provisional, supported by the abstract only ([Deng et al. 2026](https://doi.org/10.1016/j.indcrop.2026.124623)); until 2026-12-20: 185 Mt, −2.8 Gt in the data set)
 
 #### 1. DEFINITION
-Cultivation of industrial hemp for multi-use: fibers (B08), seeds (protein/oil), biomass (energy), soil regeneration. Fast growth (4 months), 3.7 t CO₂/ha sequestration.
+Cultivation of industrial hemp for multi-use: fibers (B08), seeds (protein/oil), biomass (energy), soil regeneration. Fast growth (4 months), about 2.46 t CO₂/ha net per season (provisional).
 
 **Problem:** Hemp cultivation illegal/heavily regulated (despite <0.3% THC), massive opportunity unused for materials/food/CO₂ sinks.
 
 **Target group:** Farmers, agricultural industry, policy-makers (legalization)
 
 #### 2. SEC PROOF
-- **Sufficient:** CO₂ sequestration 185 Mt/year (50 Mha), protein for +50M people, W_min 100 Mt ✅
+- **Sufficient:** CO₂ sequestration about 120 Mt/year (50 Mha, provisional), protein for +50M people, W_min 100 Mt ✅
 - **Efficient:** Yields 10 t/ha/year, minimal inputs, water use 50% less than cotton (hemp approx. 2,000–3,000 L/kg vs. cotton 7,000–10,000 L/kg); regional substitution additionally decouples from conventional textile transport chains (cultivation in Central Asia/India → processing in Bangladesh → EU market), avoids 0.5–1.0 kg CO₂/kg fabric in logistics emissions ✅
 - **Consistent:** Compatible with B08 (biopolymers), D15 (rotation crop), D16 (CO₂ sink) ✅
 - **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
-- **Primary:** CO₂ sequestration 185 Mt/year, hemp fiber 10 Mt/year, protein 5 Mt/year
+- **Primary:** CO₂ sequestration about 120 Mt/year net of cultivation (provisional), hemp fiber 10 Mt/year, protein 5 Mt/year
 - **Secondary:** Soil regeneration (deep roots), pesticide use -100%, water use -50%; when substituting ~10% of global cotton (~2.5 Mt/year) with regionally grown hemp: transport emissions avoided 1.25–2.5 Mt CO₂/year + water savings ~20–25B L/year
 - **Indicators:** Hemp cultivation 0.5→50 Mha (20 years), fiber output 10 Mt
 

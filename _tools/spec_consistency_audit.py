@@ -333,7 +333,12 @@ def check_co2_aggregates(co2) -> int:
                 issues += _fail(f"{key}: overlap-bereinigtes total {d['total']} größer als Summe apps {s:.2f}")
         elif not _close(s, d["total"]):
             issues += _fail(f"{key}: Summe apps {s:.2f} ≠ total {d['total']}")
-    dom_sum = sum(d["total"] for d in domains.values())
+    # Domänen mit zaehlt_in_summe: false (indirekte Wirkung) sind ausgewiesen, aber nicht Teil der Summe.
+    direct = {k: d for k, d in domains.items() if d.get("zaehlt_in_summe", True)}
+    dom_sum = sum(d["total"] for d in direct.values())
+    ind_sum = sum(d["total"] for k, d in domains.items() if k not in direct)
+    if not _close(ind_sum, co2["gesamt"].get("indirekt_nicht_addiert", 0.0)):
+        issues += _fail(f"gesamt.indirekt_nicht_addiert ≠ Summe der nicht gezählten Domänen ({ind_sum:.2f})")
     comm = co2["community_integrations"]
     comm_sum = sum(i["co2_impact_gt_per_year"] for i in comm["integrations"].values())
     if not _close(comm_sum, comm["total"]):
@@ -351,7 +356,7 @@ def check_co2_aggregates(co2) -> int:
     if not _close(abs(g["reduktion_hart"]) / base, g["anteil_global_emissions"], 0.005):
         issues += _fail(f"anteil_global_emissions {g['anteil_global_emissions']} ≠ |reduktion_hart|/{base}")
     if issues == 0:
-        print(f"  ✅ Domains {dom_sum:.1f} + Communities {comm['total']} = {g['reduktion_hart']} Gt; "
+        print(f"  ✅ Domains {dom_sum:.1f} + Communities {comm['total']} = {g['reduktion_hart']} Gt; nicht addiert {ind_sum:.1f}; "
               f"Potenzial {g['total_potenzial']}; Anteil {g['anteil_global_emissions']}")
     return issues
 
@@ -678,7 +683,8 @@ def check_input_sensitivity(repo: Path, co2) -> int:
         print("  ℹ️  Keine Input-Sensitivitäts-Studie vorhanden.")
         return 0
     d = studies[-1]
-    expected = {k for dom in co2["domains"].values() for k in (dom.get("apps") or {})}
+    expected = {k for dom in co2["domains"].values() if dom.get("zaehlt_in_summe", True)
+                for k in (dom.get("apps") or {})}
     expected |= set(co2["community_integrations"]["integrations"])
     with open(d / "variance_levers.csv", encoding="utf-8") as f:
         var = {r["hebel"]: float(r["varianz_anteil_pct"]) for r in csv.DictReader(f)}
