@@ -63,7 +63,7 @@ A **mathematically rigorous framework** for systematic climate transformation ba
 
 **Agentic Integration** adds systematic automation:
 
-- **SEC Score Improvement:** +8.7% average
+- **SEC Score Improvement:** no average given (the earlier figure was withdrawn on 2026-12-20 because it cannot be reproduced from Band 4)
 - **Efficiency Gain:** 8x faster implementation
 - **Cost Reduction:** 84%
 - **Ethical Standard:** Human-in-the-loop for all critical decisions

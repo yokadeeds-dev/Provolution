@@ -64,11 +64,11 @@ Dies ist **kein** Versuch, die Komplexität für ein breites Publikum zu glätte
 
 **Antwort:** Der Bezug ist **konkret operationalisiert**, nicht nur metaphorisch: das **J-Veto** ist der harte Mechanismus (J<0,50 → nicht zulässig), der Legitimitätsstress in eine Steuerungs-Schranke übersetzt. Der Anspruch ist eng gefasst — „Verteilungs-Backlash als Systeminformation" — mit empirischen Ankern (Gelbwesten, US-Kohleausstieg ohne Just Transition). Keine Behauptung universeller Antifragilität über das hinaus, was das Veto leistet.
 
-## 10. „AI-Agent-Enhancement (+8,7 % SEC) ist spekulativ"
+## 10. „AI-Agent-Enhancement ist spekulativ"
 
 **Einwand:** Der KI-Verbesserungs-Layer ist nicht empirisch belegt.
 
-**Antwort:** Als **Potenzial** markiert, nicht als Messung — mit konservativen Automatisierungs-Konfidenzfaktoren (α ∈ [0,70, 0,95]). Wo Werte projiziert statt gemessen sind, ist das gekennzeichnet. Empirische Fundierung ist ein offener Punkt, kein behaupteter Stand.
+**Antwort:** Als **Potenzial** markiert, nicht als Messung — mit konservativen Automatisierungs-Konfidenzfaktoren (α ∈ [0,70, 0,95]). Wo Werte projiziert statt gemessen sind, ist das gekennzeichnet. Empirische Fundierung ist ein offener Punkt, kein behaupteter Stand. Der früher genannte Mittelwert (+8,7 % SEC) ist seit 2026-12-20 zurückgezogen: Er stammt aus einem älteren Stand mit 30 Anwendungen und lässt sich aus den Einzelwerten in Band 4 nicht nachrechnen.
 
 ## 11. „Potenzial ≠ Umsetzung — fehlende reale Pilotdaten"
 
