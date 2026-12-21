@@ -1,5 +1,5 @@
 # Overlap-Matrix — maschinenlesbare Doppelzählungs-Bereinigung
-# Provolution Framework · Version 1.1 · Datum 2026-10-14
+# Provolution Framework · Version 1.2 · Datum 2026-12-21
 # Alle Werte in Gt CO₂eq/Jahr als positive Beträge (Overlap = abgezogene Menge)
 #
 # Zweck: Macht die bisher nur als Fließtext dokumentierte Doppelzählungs-Bereinigung
@@ -12,8 +12,8 @@
 # Entscheidung: canon/decisions/DEC_2026-10-14_overlap_matrix_ghg_point.md
 
 meta:
-  version: "1.1"
-  last_updated: "2026-10-14"
+  version: "1.2"
+  last_updated: "2026-12-21"
   basis_co2: "canon/data/co2_master.yaml v1.7"
   basis_gases: "canon/data/impact_master.yaml v2.10 (GWP100 IPCC AR6)"
 
@@ -23,16 +23,16 @@ meta:
 # ─────────────────────────────────────────────────────────────────────────────
 lever_overlaps:
   B_production:
-    group: [B07_kreislaufwirtschaft, B08_bio_polymere, B09_materialfluss_steuerung, B10_abfall_zu_ressource, B11_transformation, B12_biomasse]
+    group: [B07_kreislaufwirtschaft, B09_materialfluss_steuerung, B10_abfall_zu_ressource]
     absorber: B07_kreislaufwirtschaft
-    gross_sum: 31.3
-    net: 14.3
-    overlap: 17.0
-    additive: [B13_lokale_on_demand_fertigung]  # nach der Gruppen-Bereinigung ergänzt (2026-05-28), konservativ additiv
-    rule: "B07 Kreislaufwirtschaft schluckt B08–B12; B07-Brutto (−23) enthält Material- und Abfallströme, die B08–B12 einzeln ausweisen"
-    source: "studies/CO2_BILANZ_2026-05-28/CO2_BILANZ_KOMPLETT.md §2 (Tabelle Schicht 1); co2_master.yaml methodology.double_counting_prevention"
-    pair_coefficients: not_sourced  # Recherche 2026-10-14: Band 4 B07 nennt B08–B10 nur als 'kompatibel', ohne Mengenaufteilung; Archiv/Historie ohne Paar-Werte
-    history: "v1.3 (2026-05-28): B09 −2.8 → −0.5 und B10 −1.2 → −2.0 wurden additiv auf das Gruppen-Netto angerechnet (−16.1 → −14.6); Overlap-Betrag blieb dadurch 17.0"
+    gross_sum: 6.2
+    net: 3.7
+    overlap: 2.5
+    additive: [B08_bio_polymere, B11_transformation, B12_biomasse, B13_lokale_on_demand_fertigung]
+    rule: "v1.2 (2026-12-21, DEC_2026-12-21_co2_posten_vorschlag, Option A): B07 = -3.7 (EMF 2019, Kreislaufstrategien Zement/Stahl/Kunststoff/Aluminium) schließt das Material-Recycling von B10 ein; B09 Materialfluss-Steuerung wirkt indirekt über andere Hebel (Regel wie Domänen A, E-H). B08, B11, B12, B13 additiv (Werte nicht geprüft)"
+    source: "canon/decisions/DEC_2026-12-21_co2_posten_vorschlag.md §1; Ellen MacArthur Foundation 2019, Completing the Picture, S. 24-25"
+    pair_coefficients: not_sourced
+    history: "bis v1.1: group B07-B12, absorber B07 (-23), gross 31.3, net 14.3, overlap 17.0, additive B13; der Overlap-Betrag war nie gerechnet (Bilanz-Studie §2 nennt nur das Ergebnis)"
 
   C_energy:
     group: [C11_erneuerbare, C12_speicher, C13_smart_grid, C14_dezentral]
@@ -66,10 +66,10 @@ lever_overlaps:
 gas_layer_overlaps:
   ch4_B_production:
     gas_total: 2.70
-    overlap_with_co2_layer: 2.0
+    overlap_with_co2_layer: 0.0
     co2_lever: B10_abfall_zu_ressource
     evidence: "belegt"
-    rationale: "Band 4 v4.2 B10: 'CO₂: -2 Gt CO₂eq/Jahr' und 'Sekundär: … Methan -2 Gt CO₂eq/Jahr' — der B10-Wert der CO₂-Schicht IST die vermiedene Deponie-Methanmenge. Rest 0.70 (B12 vermiedene Deponierung) zusätzlich"
+    rationale: "v1.2 (2026-12-21): B10 zählt nicht mehr in der CO₂-Summe (Domäne B -9.8, DEC_2026-12-21_co2_posten_vorschlag) → Overlap 0, die Deponie-Methanmenge steht nur noch hier. Bis v1.1 Overlap 2.0: Band 4 v4.2 B10: 'CO₂: -2 Gt CO₂eq/Jahr' und 'Sekundär: … Methan -2 Gt CO₂eq/Jahr' — der B10-Wert der CO₂-Schicht IST die vermiedene Deponie-Methanmenge. Rest 0.70 (B12 vermiedene Deponierung) zusätzlich"
   ch4_C_energy:
     gas_total: 1.60
     overlap_with_co2_layer: 0.0
@@ -102,6 +102,6 @@ gas_layer_overlaps:
     rationale: "Kältemittel (Wärmepumpen) und SF₆-Ersatz — kein CO₂-Schicht-Hebel deckt F-Gase ab"
 
   summary:
-    overlap_total: 2.0       # nur B10 (v1.0: 3.6 inkl. D18-Annahme 1.6)
-    overlap_belegt: 2.0
+    overlap_total: 0.0       # v1.2: B10 nicht mehr in der CO₂-Summe (v1.1: 2.0 nur B10; v1.0: 3.6 inkl. D18-Annahme 1.6)
+    overlap_belegt: 0.0
     overlap_angenommen: 0.0

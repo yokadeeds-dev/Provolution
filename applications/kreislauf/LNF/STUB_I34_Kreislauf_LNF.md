@@ -50,7 +50,7 @@ Carbon Sink:             Fahrzeugkarosserie speichert CO₂ für 10–15 Jahre F
 ## CO₂-Potenzial (Schätzung)
 
 - DE-Flotte: ~3 Mio. LNF, Ø-Emissions-Delta geringer als PKW (bereits niedrigere Geschwindigkeit)
-- Global: ~10% der PKW-Effekte realistisch → ~0.3 Gt CO₂/Jahr
+- Global: ~10% der PKW-Effekte realistisch → ~0.3 Gt CO₂/Jahr. **Berichtigt 2026-12-21:** 10 % von I33 (−1,0) sind −0,1, nicht −0,3; I33 selbst ist nicht hergeleitet. CO₂-Wert im Kanon deshalb `?` (`canon/decisions/DEC_2026-12-21_co2_posten_vorschlag.md`)
 - Zusatz: Hanf-Aufbauten als Kurzzeit-Kohlenstoffspeicher (weniger als PKW-Karosserie, aber signifikant)
 
 ---

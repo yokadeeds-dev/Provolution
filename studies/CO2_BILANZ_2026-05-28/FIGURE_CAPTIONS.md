@@ -1,17 +1,17 @@
 # Provolution CO₂-Bilanz — Abbildungslegenden (submission-ready)
 
 Monte-Carlo-Unsicherheitsstudie, n = 10 000 Iterationen pro Szenario, seed = 42.
-Datengrundlage: `co2_master.yaml` v1.11 (Schicht 1 = −40,32 Gt, live gelesen) + Bilanz-Studie §6. Stand 2026-12-20 (indirekte Domänen A, E bis H nicht addiert, D17 Hanf vorläufig −0,12).
+Datengrundlage: `co2_master.yaml` v1.12 (Schicht 1 = −29,22 Gt, live gelesen) + Bilanz-Studie §6, Schicht 2/3 bereinigt. Stand 2026-12-21 (`canon/decisions/DEC_2026-12-21_co2_posten_vorschlag.md`).
 Globale Baseline: UNEP Emissions Gap Report 2025 (Jahr 2024) = 57,7 Gt CO₂eq/yr; live aus `canon/data/co2_master.yaml`.
 
 Szenarien:
 
 | Kürzel | Szenario | impl | rebound | Median (Gt CO₂eq/yr) | 90 % KI | % Baseline |
 |---|---|---|---|---|---|---|
-| **S** | Stresstest 50 %-Umsetzung | 50 % | 30 % | −8,5 | [−12,6; −4,8] | 14,7 % |
-| **A** | konservativ-realistisch | 70 % | 20 % | −21,1 | [−26,7; −16,1] | 36,6 % |
-| **B** | mittel-realistisch (Erwartungswert) | 75 % | 15 % | −31,6 | [−38,8; −25,1] | 54,7 % |
-| **C** | optimistisch-realistisch | 85 % | 8 % | −46,8 | [−56,4; −38,1] | 81,2 % |
+| **S** | Stresstest 50 %-Umsetzung | 50 % | 30 % | −2,35 | [−5,2; +0,2] | 4,1 % |
+| **A** | konservativ-realistisch | 70 % | 20 % | −11,6 | [−15,3; −8,1] | 20,0 % |
+| **B** | mittel-realistisch (Erwartungswert) | 75 % | 15 % | −15,6 | [−19,9; −11,7] | 27,1 % |
+| **C** | optimistisch-realistisch | 85 % | 8 % | −22,3 | [−27,1; −17,8] | 38,6 % |
 
 Negative Werte = Netto-Reduktion. Alle Kennzahlen sind reproduzierbar aus
 `monte_carlo.py` (Single Source of Truth); die Figuren-Skripte importieren das
@@ -39,11 +39,11 @@ getrennt nach Szenario. Berechnet als First-Order-Kovarianz-Zerlegung
 Var(netto) = Σᵢ Cov(Xᵢ, netto), gültig, weil die Netto-Bilanz die exakte Summe
 ihrer Komponenten ist; die Anteile summieren sich pro Szenario auf 100 %
 (`sum_check`-Spalte). Schicht 1 (direkte Hebelwirkung, gekoppelt an die
-Umsetzungsrate) dominiert die Unsicherheit in allen Szenarien (52–108 %). Der
+Umsetzungsrate) dominiert die Unsicherheit in allen Szenarien (95–113 %, Stand 2026-12-21). Der
 **negative** Rebound-Beitrag (−27 % bis 0 %) ist kein Artefakt: Rebound ist
 antikorreliert zur Netto-Reduktion und **dämpft** daher die Varianz; sein Betrag
 sinkt von Szenario S (hohe Rebound-Rate) zu C (niedrige Rate). Material-Engpässe
-und klimatische Verschlechterung tragen durchweg < 5 % bei — die additive
+und klimatische Verschlechterung tragen bis auf Szenario S (9 %) < 6 % bei — die additive
 Eingangsunsicherheit dieser Verlustterme ist gegenüber der multiplikativen
 Umsetzungsunsicherheit vernachlässigbar.
 
@@ -54,11 +54,10 @@ Additive Herleitung der Netto-CO₂-Bilanz aus den Modellschichten, Mittelwerte 
 Schicht. Reduktionen (Schicht 1 direkt, Schicht 2 Kaskaden, Schicht 3
 Folgewirkungen) wirken nach unten; Verlustterme (Rebound, Material-Engpässe,
 klimatische Verschlechterung) nach oben. Der schwarze Endbalken zeigt die
-Netto-Median-Bilanz; die rote Linie markiert Net-Zero. Sichtbar wird der
-Strukturwandel über die Szenarien: in C (optimistisch) gewinnt Schicht 3
-(Folgewirkungen, −12,6 Gt) deutlich an Gewicht und der Rebound-Verlust
-schrumpft, während in S (Stresstest) der hohe Rebound einen großen Teil der
-direkten Reduktion zunichtemacht.
+Netto-Median-Bilanz; die rote Linie markiert Net-Zero. Seit 2026-12-21 ist
+Schicht 3 null und Schicht 2 klein (−0,5 / −0,9 / −1,25 Gt); die Netto-Bilanz
+hängt fast nur an Schicht 1. In S (Stresstest) macht der hohe Rebound einen
+großen Teil der direkten Reduktion zunichte.
 
 ## Figure 4 — Exceedance-Kurven
 **Datei:** `Figure4_Exceedance.png` / `.svg`

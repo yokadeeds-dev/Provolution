@@ -326,21 +326,30 @@ def check_co2_aggregates(co2) -> int:
     banner("CHECK 5: CO₂-Aggregate (co2_master.yaml)")
     issues = 0
     domains = co2["domains"]
+    # null = nicht belegt (DEC_2026-12-21_co2_posten_vorschlag): ausgewiesen, nicht addiert
     for key, d in domains.items():
-        s = sum((d.get("apps") or {}).values())
+        s = sum(v for v in (d.get("apps") or {}).values() if v is not None)
         if key in OVERLAP_DOMAINS:
             if abs(d["total"]) > abs(s) + TOL:
                 issues += _fail(f"{key}: overlap-bereinigtes total {d['total']} größer als Summe apps {s:.2f}")
+        elif d["total"] is None:
+            if any(v is not None for v in (d.get("apps") or {}).values()) or d.get("zaehlt_in_summe", True):
+                issues += _fail(f"{key}: total null, aber belegte apps oder zaehlt_in_summe nicht false")
         elif not _close(s, d["total"]):
             issues += _fail(f"{key}: Summe apps {s:.2f} ≠ total {d['total']}")
     # Domänen mit zaehlt_in_summe: false (indirekte Wirkung) sind ausgewiesen, aber nicht Teil der Summe.
     direct = {k: d for k, d in domains.items() if d.get("zaehlt_in_summe", True)}
     dom_sum = sum(d["total"] for d in direct.values())
-    ind_sum = sum(d["total"] for k, d in domains.items() if k not in direct)
+    ind_sum = sum(d["total"] for k, d in domains.items()
+                  if k not in direct and d["total"] is not None and d.get("grund_nicht_addiert", "indirekt") == "indirekt")
+    unbelegt = sorted([k for d in domains.values() for k, v in (d.get("apps") or {}).items() if v is None]
+                      + [c for c, i in co2["community_integrations"]["integrations"].items() if i["co2_impact_gt_per_year"] is None])
+    if sorted(co2["gesamt"].get("unbelegt_nicht_addiert") or []) != unbelegt:
+        issues += _fail(f"gesamt.unbelegt_nicht_addiert ≠ Hebel mit CO₂-Wert null ({unbelegt})")
     if not _close(ind_sum, co2["gesamt"].get("indirekt_nicht_addiert", 0.0)):
         issues += _fail(f"gesamt.indirekt_nicht_addiert ≠ Summe der nicht gezählten Domänen ({ind_sum:.2f})")
     comm = co2["community_integrations"]
-    comm_sum = sum(i["co2_impact_gt_per_year"] for i in comm["integrations"].values())
+    comm_sum = sum(i["co2_impact_gt_per_year"] for i in comm["integrations"].values() if i["co2_impact_gt_per_year"] is not None)
     if not _close(comm_sum, comm["total"]):
         issues += _fail(f"community_integrations: Summe {comm_sum} ≠ total {comm['total']}")
     g = co2["gesamt"]
@@ -378,7 +387,7 @@ def check_derived_counters(co2) -> int:
     dupes = sorted({i for i in ids if ids.count(i) > 1})
     if dupes:
         issues += _fail(f"doppelte Hebel-IDs: {dupes}")
-    top_key, top_val = min(apps.items(), key=lambda x: x[1])
+    top_key, top_val = min(((k, v) for k, v in apps.items() if v is not None), key=lambda x: x[1])
     h = m["hoechste_einzelanwendung"]
     if h["wert"] != top_val or not top_key.startswith(h["id"]):
         issues += _fail(f"hoechste_einzelanwendung {h['id']} ({h['wert']}) ≠ {top_key} ({top_val})")
@@ -624,7 +633,7 @@ def check_overlap_matrix(co2, imp, ovl) -> int:
         lever = s.get("co2_lever")
         if o > 0:
             lever_val = next((abs(d["apps"][lever]) for d in co2["domains"].values()
-                              if lever in (d.get("apps") or {})), None)
+                              if lever in (d.get("apps") or {}) and d["apps"][lever] is not None), None)
             if lever_val is None or o > lever_val + 0.01:
                 issues += _fail(f"{skey}: overlap {o} > CO₂-Schicht-Wert von {lever}")
         tot += o
@@ -684,8 +693,8 @@ def check_input_sensitivity(repo: Path, co2) -> int:
         return 0
     d = studies[-1]
     expected = {k for dom in co2["domains"].values() if dom.get("zaehlt_in_summe", True)
-                for k in (dom.get("apps") or {})}
-    expected |= set(co2["community_integrations"]["integrations"])
+                for k, v in (dom.get("apps") or {}).items() if v is not None}
+    expected |= {c for c, i in co2["community_integrations"]["integrations"].items() if i["co2_impact_gt_per_year"] is not None}
     with open(d / "variance_levers.csv", encoding="utf-8") as f:
         var = {r["hebel"]: float(r["varianz_anteil_pct"]) for r in csv.DictReader(f)}
     with open(d / "tornado_co2_ghg.csv", encoding="utf-8") as f:

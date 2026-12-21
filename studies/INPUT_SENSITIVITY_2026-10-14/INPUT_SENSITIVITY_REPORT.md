@@ -3,13 +3,15 @@
 **Stand:** 2026-10-14, Werte neu gerechnet 2026-12-20 (co2_master v1.11, ohne die indirekten Domänen A, E bis H, D17 vorläufig −0,12) · **Charakter:** Studie (reproduzierbar, seed 42) · **Roadmap:** [`canon/decisions/DEC_2026-10-14_roadmap_external_validation.md`](../../canon/decisions/DEC_2026-10-14_roadmap_external_validation.md) Paket 1
 **Reproduzierbar:** `python studies/INPUT_SENSITIVITY_2026-10-14/input_sensitivity.py` → `results.txt`, `tornado_co2_ghg.csv`, `variance_levers.csv`, `Figure_Tornado(.png/.svg)`, `Figure_Tornado_EN(.png/.svg)`
 
-> **Note for external readers (EN):** One-at-a-time tornado analysis of all model inputs (24 lever values; the 17 levers of the indirect domains A and E to H are not part of layer 1; 3 overlap amounts, 6 scenario parameters, 3 gas amounts) on the scenario-B net median, using the same Monte-Carlo draws as the headline (seed 42), plus a variance decomposition of layer-1 input uncertainty per lever. All inputs are read from `canon/data/*.yaml`; nothing is hard-coded. Ranges come from the data files or a documented default (±25 %).
+> **Note for external readers (EN):** One-at-a-time tornado analysis of all model inputs (21 lever values since 2026-12-21, J01, I34 and C-2026-008 have no evidenced value; the 17 levers of the indirect domains A and E to H are not part of layer 1; 3 overlap amounts, 6 scenario parameters, 3 gas amounts) on the scenario-B net median, using the same Monte-Carlo draws as the headline (seed 42), plus a variance decomposition of layer-1 input uncertainty per lever. All inputs are read from `canon/data/*.yaml`; nothing is hard-coded. Ranges come from the data files or a documented default (±25 %).
+
+> ⚠️ **Neu gerechnet 2026-12-21** (co2_master v1.12, Schicht 2/3 bereinigt, `canon/decisions/DEC_2026-12-21_co2_posten_vorschlag.md`). Maßgeblich sind jetzt `results.txt`, die CSV-Dateien und die Figuren. Basis: CO₂ netto −15,6, alle Treibhausgase netto −26,2 Gt (Szenario B). Größte Treiber beim CO₂: Umsetzungsrate (Swing 3,8) > C11 (2,9) > Rebound (2,7) > Overlap C (2,5) > Material-Engpässe (2,0). Schicht 3 ist null und fällt als Treiber weg; B07 trägt nur noch 4 % der Hebel-Unsicherheit, C11 69 %. Tabellen und Befunde in §2–4 unten sind der Stand vom 2026-12-20.
 
 ![Tornado](Figure_Tornado.png)
 
 ## 1. Frage
 
-Welche Eingangswerte treiben die Netto-Ergebnisse (CO₂ netto −31,6 Gt/a; alle Treibhausgase netto −40,6 Gt CO₂eq/a, jeweils Szenario B) am stärksten? Daraus folgt, wo externe Belege (Pakete 2–4) am meisten bewirken.
+Welche Eingangswerte treiben die Netto-Ergebnisse (CO₂ netto −15,6 Gt/a; alle Treibhausgase netto −26,2 Gt CO₂eq/a, jeweils Szenario B; bis 2026-12-20: −31,6 / −40,6) am stärksten? Daraus folgt, wo externe Belege (Pakete 2–4) am meisten bewirken.
 
 ## 2. Methode
 

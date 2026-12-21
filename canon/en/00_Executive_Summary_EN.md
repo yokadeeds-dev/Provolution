@@ -2,7 +2,7 @@
 **Systematic Climate Transformation Framework**
 **Version 4.2 | January 2026**
 
-> ⚠️ **Snapshot (Jan 2026).** Some figures in this summary predate the current canon (e.g. n=30 applications across domains A–H, −58.0/−50.7 Gt). **Authoritative status & values: [`canon/STATUS.md`](../STATUS.md)** — currently **49 levers across 11 domains (A–K), 38 band4-canonical**, CO₂-hard mitigation potential **−40.32 Gt/yr** (screened potential, not a forecast).
+> ⚠️ **Snapshot (Jan 2026).** Some figures in this summary predate the current canon (e.g. n=30 applications across domains A–H, −58.0/−50.7 Gt). **Authoritative status & values: [`canon/STATUS.md`](../STATUS.md)** — currently **49 levers across 11 domains (A–K), 38 band4-canonical**, CO₂-hard mitigation potential **−29.22 Gt/yr** (screened potential, not a forecast).
 
 ---
 
@@ -67,8 +67,6 @@ A **mathematically rigorous framework** for systematic climate transformation ba
 - **Efficiency Gain:** 8x faster implementation
 - **Cost Reduction:** 84%
 - **Ethical Standard:** Human-in-the-loop for all critical decisions
-
-Top performers: Circular Economy (+19.2%), Green Hydrogen (+22.2%), Renewable Integration (+9.1%)
 
 ---
 

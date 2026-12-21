@@ -41,16 +41,21 @@ GLOBAL_EMISSIONS = float(_co2_master()["validation"]["global_emissions_baseline"
 S1_BRUTTO_UNCERTAINTY = 0.10  # ±10% Methodik-Unsicherheit (YAML validation_approach)
 
 # Schicht 2: Kaskaden (Vermeidung Material-Vorketten, Klimaanlagen etc.)
-# Quelle: Bilanz-Studie §3.10 (konservativ / mittel / optimistisch)
-S2_KONSERV = -3.2
-S2_MITTEL = -6.0
-S2_OPTIMIST = -8.0
+# Quelle: Bilanz-Studie §3.10, bereinigt 2026-12-21 (DEC_2026-12-21_co2_posten_vorschlag §5, Option A):
+# nur noch 3.4 Containerschiffe + 3.6 Agrochemie-Vorketten + 3.7 Plastik-Verbrennung.
+# Gestrichen als doppelt oder ohne Rechnung: 3.1, 3.2, 3.3, 3.5, 3.8, 3.9.
+# Bis 2026-12-20: -3.2 / -6.0 / -8.0
+S2_KONSERV = -0.5
+S2_MITTEL = -0.9
+S2_OPTIMIST = -1.25
 
 # Schicht 3: Folgewirkungen (Wald, Mikroklima, Gesundheit, Verhalten)
-# Quelle: Bilanz-Studie §4.6
-S3_KONSERV = -2.7
-S3_MITTEL = -7.6
-S3_OPTIMIST = -12.6
+# Quelle: Bilanz-Studie §4.6; seit 2026-12-21 = 0 (DEC_2026-12-21_co2_posten_vorschlag §5):
+# 4.1/4.2 ohne Quelle, 4.3/4.5 rechnen Geld in CO2 um, 4.4 zählt Domäne E doppelt.
+# Bis 2026-12-20: -2.7 / -7.6 / -12.6
+S3_KONSERV = 0.0
+S3_MITTEL = 0.0
+S3_OPTIMIST = 0.0
 
 # Verluste-Parameter (positiv = entgegen Reduktion)
 # Quelle: Bilanz-Studie §5
