@@ -1,0 +1,10 @@
+# Auszug: Deng, Pasbakhsh, Zhang, Sofi, Gupta, Lumantarna (2026): Unlocking the carbon sink potential of industrial hemp.
+# Industrial Crops & Products 253, 124623. https://doi.org/10.1016/j.indcrop.2026.124623
+# PDF von Yoka (ScienceDirect-Export), 2026-12-21. SHA-256 fe35d4cd173c63327eae27378b1dab3415d2f5406761a797426a24c6a6eb45e4
+# Nur kurze Zitate (Paywall, öffentliches Repo).
+
+[S. 1, Abstract]
+Net sequestration after deducting fertilisation, tillage, and transport is approximately 2.46 t CO₂/ha per growing season
+
+[S. 7, Fließtext]
+The one available net sequestration value for hemp is approximately 2.46 t CO₂/ha per growing season (Pervaiz and Sain, 2003).

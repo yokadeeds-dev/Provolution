@@ -30,9 +30,12 @@ quellen:
     pdf_sha256: "852c10f807741bb929d8876d70f0f63d8b2b4372be84430dbb0e17f2e399d8ec"  # PDF von Yoka, 2026-12-21
     pdf_geprueft: "2026-12-21: alle Zitate mit --pdf (pypdf) im PDF gefunden"
   deng2026:
-    titel: "Deng et al. (2026), Industrial Crops and Products, Abstract"
+    titel: "Deng et al. (2026): Unlocking the carbon sink potential of industrial hemp. Industrial Crops & Products 253, 124623"
     url: "https://doi.org/10.1016/j.indcrop.2026.124623"
-    typ: ausstehend
+    typ: auszug
+    datei: canon/belege/auszuege/deng2026.txt
+    pdf_sha256: "fe35d4cd173c63327eae27378b1dab3415d2f5406761a797426a24c6a6eb45e4"  # PDF von Yoka, 2026-12-21
+    pdf_geprueft: "2026-12-21: alle Zitate mit --pdf (pypdf) im PDF gefunden"
 
 belege:
   - id: B07
@@ -66,7 +69,10 @@ belege:
         einheit: "t CO2/ha"
         bedeutung: rate
         quelle: deng2026
+        seite: "7"
+        zitat: "The one available net sequestration value for hemp is approximately 2.46 t CO₂/ha per growing season (Pervaiz and Sain, 2003)."
     rechnung: "-(flaeche_mio_ha * rate_netto) / 1000"
+    hinweis: "Netto-Rate beruht laut Deng (S. 7, Tab. 1) auf einer einzigen Studie (Pervaiz und Sain 2003: 0,67 t C/ha x 3,67), nicht auf Brutto minus Anbau-Emissionen; pro Saison, nicht pro Jahr"
 
   - id: K01
     ziel: co2_master.yaml#domains.K_marine.apps.K01_mangroven
