@@ -1051,7 +1051,7 @@ Additionality and permanence human-validated (no double counting). Indigenous la
 
 ### D17: HEMP CULTIVATION (INDUSTRIAL CROP)
 
-**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 4 | **CO₂:** -0.12 Gt/year (provisional, supported by the abstract only ([Deng et al. 2026](https://doi.org/10.1016/j.indcrop.2026.124623)); until 2026-12-20: 185 Mt, −2.8 Gt in the data set)
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 4 | **CO₂:** -0.12 Gt/year (provisional, single study [Pervaiz and Sain 2003](https://doi.org/10.1016/S0921-3449(02)00173-8), cited in [Deng et al. 2026](https://doi.org/10.1016/j.indcrop.2026.124623), p. 7; until 2026-12-20: 185 Mt, −2.8 Gt in the data set)
 
 #### 1. DEFINITION
 Cultivation of industrial hemp for multi-use: fibers (B08), seeds (protein/oil), biomass (energy), soil regeneration. Fast growth (4 months), about 2.46 t CO₂/ha net per season (provisional).

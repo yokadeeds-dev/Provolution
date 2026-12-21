@@ -1129,7 +1129,7 @@ Additionalität und Permanenz human-validiert (kein Double-Counting). Indigene L
 
 ### D17: HANF-ANBAU (NUTZPFLANZE)
 
-**SEC-J-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4 | **CO₂:** -0,12 Gt/Jahr (vorläufig, nur aus der Zusammenfassung belegt ([Deng et al. 2026](https://doi.org/10.1016/j.indcrop.2026.124623)); bis 2026-12-20: 185 Mt, im Datensatz -2,8 Gt)
+**SEC-J-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4 | **CO₂:** -0,12 Gt/Jahr (vorläufig, Einzelstudie [Pervaiz und Sain 2003](https://doi.org/10.1016/S0921-3449(02)00173-8), zitiert in [Deng et al. 2026](https://doi.org/10.1016/j.indcrop.2026.124623), S. 7; bis 2026-12-20: 185 Mt, im Datensatz -2,8 Gt)
 
 #### 1. DEFINITION
 Kultivierung von Industrie-Hanf für Multi-Use: Fasern (B08), Samen (Protein/Öl), Biomasse (Energie), Boden-Regeneration. Schnelles Wachstum (4 Monate), netto rund 2,46 t CO₂/ha je Saison (vorläufig).
@@ -1146,7 +1146,7 @@ Kultivierung von Industrie-Hanf für Multi-Use: Fasern (B08), Samen (Protein/Öl
 - **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:? — J quellengeprüft 2026-12-21, nicht belegt: Veto ungeprüft, bis dahin 0.92)
 
 #### 3. WIRKUNG
-- **Primär:** CO₂-Bindung rund 120 Mt/Jahr netto nach Anbau (50 Mio. ha × 2,46 t CO₂/ha; vorläufig, nur aus der Zusammenfassung belegt ([Deng et al. 2026](https://doi.org/10.1016/j.indcrop.2026.124623)); Herleitung: `canon/decisions/DEC_2026-12-20_d17_enabler_co2_vorschlag.md`), Hanf-Faser 10 Mt/Jahr, Protein 5 Mt/Jahr
+- **Primär:** CO₂-Bindung rund 120 Mt/Jahr netto (50 Mio. ha × 2,46 t CO₂/ha; vorläufig, Einzelstudie [Pervaiz und Sain 2003](https://doi.org/10.1016/S0921-3449(02)00173-8), zitiert in [Deng et al. 2026](https://doi.org/10.1016/j.indcrop.2026.124623), S. 7; Herleitung: `canon/decisions/DEC_2026-12-20_d17_enabler_co2_vorschlag.md`), Hanf-Faser 10 Mt/Jahr, Protein 5 Mt/Jahr
 - **Sekundär:** Boden-Regeneration (Deep-Roots), Pestizid-Use -100 %, Water-Use -50 %; bei Substitution von ~10 % globaler Baumwolle (≈ 2,5 Mt/Jahr) durch regional angebauten Hanf: Transport-Emissions-Vermeidung 1,25–2,5 Mt CO₂/Jahr + Wasser-Einsparung ~20–25 Mrd L/Jahr
 - **Indikatoren:** Hanf-Anbau 0.5→50 Mha (20 Jahre), Faser-Output 10 Mt
 
