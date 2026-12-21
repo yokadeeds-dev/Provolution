@@ -5,7 +5,7 @@
 
 > **Hinweis:** Stand 2026-12-12: Das Manuskript wurde bei ESG per Desk Rejection abgelehnt (2026-06-22, vor dem Peer Review), es gibt keine laufende Response. Die Datei dient als Vorlage für künftige Reviews; eine finale Response ist auf **Englisch** zu verfassen. Dies ist die deutsche Arbeitsfassung der Argumente; bei den Reviews adaptieren/übersetzen.
 
-> **Zahlen-Hinweis (2026-10-14):** Werte in diesem Arbeitsdokument sind teils Stand v1.5 (−58,6 / −43,2 / −14,9). Für Antworten gelten die Werte vom 2026-12-21 aus [`canon/STATUS.md`](../canon/STATUS.md) §2 (−29,22 / −15,6 / −2,4; alle Treibhausgase −43,07 brutto, −26,2 netto) — siehe [`canon/en/CORRIGENDUM_2026-12-21_FURTHER_CO2_ITEMS.md`](../canon/en/CORRIGENDUM_2026-12-21_FURTHER_CO2_ITEMS.md).
+> **Zahlen-Hinweis (2026-10-14):** Werte in diesem Arbeitsdokument sind teils Stand v1.5 (−58,6 / −43,2 / −14,9). Für Antworten gelten die Werte vom 2026-12-21 aus [`canon/STATUS.md`](../canon/STATUS.md) §2 (−30,88 / −16,7 / −2,9; alle Treibhausgase −44,73 brutto, −27,2 netto) — siehe [`canon/en/CORRIGENDUM_2026-12-21_FURTHER_CO2_ITEMS.md`](../canon/en/CORRIGENDUM_2026-12-21_FURTHER_CO2_ITEMS.md).
 
 **Status-Legende:** ✅ adressiert (im Repo belegt) · ⏳ offen, geplant (echte wissenschaftliche Arbeit) · 📋 wird in der Revision/Corrigendum geliefert
 
@@ -41,7 +41,7 @@
 **Vorbereitete Antwort:** Die tabellarische Einordnung gegenüber AHP/ELECTRE/PROMETHEE (MCDA), DICE/FUND/PAGE (IAM) und Lempert et al. (RDM) liegt als Supplement vor: `canon/METHOD_POSITIONING.md`. Kern-Differenzierung — **ohne Neuheits-Alleinanspruch** (ELECTRE und lexikografische Verfahren kennen Veto-Schwellen): nicht die Existenz eines Vetos, sondern die **Kombination** ist neu — fixe universelle Gewichte (statt elicitierter Präferenzen), **eine** normativ verankerte Gerechtigkeits-Sperrschwelle (J-Veto aus dem Antifragilitäts-Prinzip, nicht paarweises Outranking), **Cross-Domain-Konsistenz als gescorte First-Class-Achse** und Screening statt Optimierung (komplementär zu IAM).
 **Status:** ✅ Entwurf vorhanden (`canon/METHOD_POSITIONING.md`) · ✅ Gewichts-Sensitivität liegt vor (`studies/SENSITIVITY_2026-05-30/`) · 📋 AHP/SMART-Abgleich, S/E/C/J-Score-Variation und EN-Übertragung offen · **Beleg:** LIMITATIONS #12, #14.
 
-## 7. „Warum genau diese 49 Hebel? Was wurde ausgeschlossen?"
+## 7. „Warum genau diese 50 Hebel? Was wurde ausgeschlossen?"
 
 **Vorbereitete Antwort:** Die Selektions-Logik (Aufnahme-Kriterien K1–K5, Ausschluss-Begründungen) ist jetzt dokumentiert: `canon/LEVER_SELECTION.md`. Kern: K1 (technisch/systemisch realisierbar, Großserien-Reife *kein* Kriterium) öffnet das Feld; K2/K3 (SEC-J-tragfähig + kein J-Veto + keine ungelösten Just-/Konsistenz-Konflikte) filtern. Bewusst zurückgestellt: Kernkraft, BECCS/DAC, SRM-Geoengineering — kriteriengeleitet begründet (E/J/C), als challenge-bare Wertung markiert; Biokraftstoffe (Antrieb) sind im Kanon bereits explizit ausgeschlossen (Band 4 I33 §12). Die Menge ist offen/erweiterbar (AUTO-INTEGRATE-Pipeline).
 **Status:** ✅ Entwurf vorhanden (`canon/LEVER_SELECTION.md`) · ⏳ systematisches PS-U-Scoring der Ausschlüsse + deduktive Herleitung offen · **Beleg:** LIMITATIONS #15.

@@ -1,6 +1,6 @@
 # Belege für Kanon-Zahlen (Stufe 1: Skript gegen Quelle)
 # Geprüft von _tools/check_belege.py (CI: data-consistency). Schema: canon/belege/README.md
-# Version 0.1 (Pilot, 2026-12-21): 7 Werte belegt, übrige unter "offen".
+# Version 0.1 (Pilot, 2026-12-21): 7 Werte belegt, übrige unter "offen". 2026-12-21: D16, D20 aus Griscom 2017 SI Tab. S4.
 
 version: "0.1"
 
@@ -62,6 +62,7 @@ belege:
         wert: 50
         einheit: "Mio ha"
         bedeutung: flaeche
+        art: annahme  # Zielfläche von Provolution, keine Messgröße
         quelle: band4
         zitat: "50 Mio. ha × 2,46 t CO₂/ha"
       rate_netto:
@@ -90,14 +91,18 @@ belege:
         wert: 7
         einheit: "Mio ha"
         bedeutung: flaeche
+        art: annahme
         quelle: band4
         zitat: "Wiederherstellungs-Potenzial ~7–10 Mio ha über 30 Jahre"
+        obergrenze: {quelle: griscom2017_si, wert: 13, seite: "11", zitat: "Mangrove 11 Mha 9 - 13 8.80 MgCe ha-1yr-1 6.4 12.0 - 18.4"}
       flaeche_max:
         wert: 10
         einheit: "Mio ha"
         bedeutung: flaeche
+        art: annahme
         quelle: band4
         zitat: "Wiederherstellungs-Potenzial ~7–10 Mio ha über 30 Jahre"
+        obergrenze: {quelle: griscom2017_si, wert: 13, seite: "11", zitat: "Mangrove 11 Mha 9 - 13 8.80 MgCe ha-1yr-1 6.4 12.0 - 18.4"}
       abbau_c:
         wert: 8.80
         einheit: "t C/ha/Jahr"
@@ -130,8 +135,10 @@ belege:
         wert: 10
         einheit: "Mio ha"
         bedeutung: flaeche
+        art: annahme
         quelle: band4
         zitat: "Wiederherstellungs-Potenzial bei ~10 Mio ha realistisch"
+        obergrenze: {quelle: griscom2017_si, wert: 25.4, seite: "11", zitat: "Seagrass 17 Mha 8.3 - 25.4 2.00 MgCe ha-1yr-1 1.4 1.87 - 4.89"}
       abbau_c:
         wert: 2.00
         einheit: "t C/ha/Jahr"
@@ -153,10 +160,10 @@ belege:
     wert: -0.01
     rolle: einsparung
     zahlen:
-      flaeche_min: {wert: 5, einheit: "Mio ha", bedeutung: flaeche, quelle: band4, zitat: "5–8 Mio ha × 1–2 t CO₂/ha = 5–16 Mt"}
-      flaeche_max: {wert: 8, einheit: "Mio ha", bedeutung: flaeche, quelle: band4, zitat: "5–8 Mio ha × 1–2 t CO₂/ha = 5–16 Mt"}
-      rate_min: {wert: 1, einheit: "t CO2/ha/Jahr", bedeutung: rate, quelle: band4, zitat: "5–8 Mio ha × 1–2 t CO₂/ha = 5–16 Mt"}
-      rate_max: {wert: 2, einheit: "t CO2/ha/Jahr", bedeutung: rate, quelle: band4, zitat: "5–8 Mio ha × 1–2 t CO₂/ha = 5–16 Mt"}
+      flaeche_min: {art: annahme, wert: 5, einheit: "Mio ha", bedeutung: flaeche, quelle: band4, zitat: "5–8 Mio ha × 1–2 t CO₂/ha = 5–16 Mt"}
+      flaeche_max: {art: annahme, wert: 8, einheit: "Mio ha", bedeutung: flaeche, quelle: band4, zitat: "5–8 Mio ha × 1–2 t CO₂/ha = 5–16 Mt"}
+      rate_min: {art: ohne_quelle, wert: 1, einheit: "t CO2/ha/Jahr", bedeutung: rate, quelle: band4, zitat: "5–8 Mio ha × 1–2 t CO₂/ha = 5–16 Mt"}
+      rate_max: {art: ohne_quelle, wert: 2, einheit: "t CO2/ha/Jahr", bedeutung: rate, quelle: band4, zitat: "5–8 Mio ha × 1–2 t CO₂/ha = 5–16 Mt"}
     rechnung: "-mitte(flaeche_min, flaeche_max) * mitte(rate_min, rate_max) / 1000"
     hinweis: "Rate 1-2 t CO2/ha steht nur in Band 4, ohne Primärquelle"
 
@@ -182,42 +189,80 @@ belege:
         zitat: "57.7 gigatons of CO2 equivalent in 2024"
     rechnung: "emissionen_2024"
 
-# Kanon-Zahlen ohne Beleg (noch nicht bearbeitet). Eine Kanon-Zahl, die weder
-# oben noch hier steht, macht die CI rot. Ein Eintrag hier, den es im Kanon
-# nicht mehr gibt, ebenfalls.
+  - id: D18
+    ziel: co2_master.yaml#domains.D_food_land.apps.D18_urbane_landwirtschaft
+    wert: -0.05
+    rolle: einsparung
+    zahlen:
+      transport_mt: {wert: 50, einheit: "Mt CO2/Jahr", bedeutung: einsparung, art: ohne_quelle, quelle: band4, zitat: "Transport-CO₂ -50 Mt/Jahr"}
+    rechnung: "-transport_mt / 1000"
+    hinweis: "Zielwert aus Band 4 ohne Rechnung und ohne Primärquelle"
+
+  - id: D19
+    ziel: co2_master.yaml#domains.D_food_land.apps.D19_algen_bioraffinerie
+    wert: -0.0003
+    rolle: einsparung
+    zahlen:
+      flaeche_ha: {wert: 5000, einheit: "ha", bedeutung: flaeche, art: annahme, quelle: band4, zitat: "bei 5.000 ha, 30 t/ha/Jahr und 1,8 t CO₂/t Biomasse"}
+      ertrag_t: {wert: 30, einheit: "t/ha/Jahr", bedeutung: rate, art: ohne_quelle, quelle: band4, zitat: "bei 5.000 ha, 30 t/ha/Jahr und 1,8 t CO₂/t Biomasse"}
+      co2_je_t: {wert: 1.8, einheit: "t CO2/t", bedeutung: rate, art: ohne_quelle, quelle: band4, zitat: "bei 5.000 ha, 30 t/ha/Jahr und 1,8 t CO₂/t Biomasse"}
+    rechnung: "-flaeche_ha * ertrag_t * co2_je_t / 1e9"
+    hinweis: "Brutto-Fixierung; Verbleib des CO2 nicht belegt (DEC_2026-12-19_d19_k03_flaechenrechnung)"
+
+  - id: D16
+    ziel: co2_master.yaml#domains.D_food_land.apps.D16_co2_senken_boden
+    wert: -3.762
+    rolle: einsparung
+    zahlen:
+      wiederbewaldung_tg: {wert: 3037, einheit: "Tg CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "23", zitat: "All 10,124 2,727 – 17,867 30% 3,037 0% 0"}
+      biochar_tg: {wert: 331, einheit: "Tg CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "24", zitat: "All 1,102 642 – 1,455 30% 331 0% 0"}
+      moor_restoration_tg: {wert: 394, einheit: "Tg CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "27", zitat: "All 815 705 – 2,471 48% 394 18% 149"}
+    rechnung: "-(wiederbewaldung_tg + biochar_tg + moor_restoration_tg) / 1000"
+    hinweis: "Tab. S4, Spalte <2°C Mitigation (kosteneffizient < 100 USD/t), Bezugsjahr 2030. Die drei Pfade, die Band 4 für D16 nennt (Aufforstung, Biochar, Wetland-Restoration); Küsten-Feuchtgebiete stehen in K (DEC_2026-12-21_entwaldungsstopp_d16)"
+
+  - id: D20
+    ziel: co2_master.yaml#domains.D_food_land.apps.D20_entwaldungsstopp
+    wert: -2.897
+    rolle: einsparung
+    zahlen:
+      kosteneffizient_tg: {wert: 2897, einheit: "Tg CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "23", zitat: "All 3,603 2,999 – 4,209 80% 2,897 50% 1,816"}
+    rechnung: "-kosteneffizient_tg / 1000"
+    hinweis: "Avoided Forest Conversion, Tab. S4, Spalte <2°C Mitigation (80 % des Maximums 3.603), Bezugsjahr 2030; ohne Mangroven, Moore und bewirtschaftete Wälder (Tab. S2)"
+
+# Kanon-Zahlen ohne Beleg, mit Grund. Eine Kanon-Zahl, die weder unter belege
+# noch hier steht, macht die CI rot; ein Eintrag hier, den es im Kanon nicht
+# mehr gibt, ebenfalls. Gründe: indirekt_nicht_addiert, null_nicht_belegt,
+# in_anderem_wert_enthalten, summenwirksam_ohne_herleitung.
 offen:
-  - co2_master.yaml#domains.A_governance.apps.A01_sec_priorisierung
-  - co2_master.yaml#domains.A_governance.apps.A02_entscheidungskarte
-  - co2_master.yaml#domains.A_governance.apps.A03_risikoabschaetzung
-  - co2_master.yaml#domains.A_governance.apps.A04_szenarien_vergleich
-  - co2_master.yaml#domains.A_governance.apps.A05_pilotprojekt_framework
-  - co2_master.yaml#domains.A_governance.apps.A06_skalierungs_protokoll
-  - co2_master.yaml#domains.B_production.apps.B08_bio_polymere
-  - co2_master.yaml#domains.B_production.apps.B09_materialfluss_steuerung
-  - co2_master.yaml#domains.B_production.apps.B10_abfall_zu_ressource
-  - co2_master.yaml#domains.B_production.apps.B11_transformation
-  - co2_master.yaml#domains.B_production.apps.B12_biomasse
-  - co2_master.yaml#domains.B_production.apps.B13_lokale_on_demand_fertigung
-  - co2_master.yaml#domains.C_energy.apps.C11_erneuerbare
-  - co2_master.yaml#domains.C_energy.apps.C12_speicher
-  - co2_master.yaml#domains.C_energy.apps.C13_smart_grid
-  - co2_master.yaml#domains.C_energy.apps.C14_dezentral
-  - co2_master.yaml#domains.D_food_land.apps.D15_regen_landwirtschaft
-  - co2_master.yaml#domains.D_food_land.apps.D16_co2_senken_boden
-  - co2_master.yaml#domains.D_food_land.apps.D18_urbane_landwirtschaft
-  - co2_master.yaml#domains.D_food_land.apps.D19_algen_bioraffinerie
-  - co2_master.yaml#domains.E_education.apps.E19_sec_literacy
-  - co2_master.yaml#domains.E_education.apps.E20_partizipation
-  - co2_master.yaml#domains.E_education.apps.E21_gerechtigkeits_mechanismen
-  - co2_master.yaml#domains.F_technology.apps.F22_open_innovation
-  - co2_master.yaml#domains.F_technology.apps.F23_forschungs_priorisierung
-  - co2_master.yaml#domains.G_monitoring.apps.G27_mrv_system
-  - co2_master.yaml#domains.G_monitoring.apps.G28_ki_monitoring
-  - co2_master.yaml#domains.G_monitoring.apps.G29_blockchain_tracking
-  - co2_master.yaml#domains.H_meta.apps.H30_finanzierung
-  - co2_master.yaml#domains.H_meta.apps.H31_regulierung
-  - co2_master.yaml#domains.H_meta.apps.H32_koordination
-  - co2_master.yaml#domains.I_mobilitaet.apps.I33_kreislauf_auto
-  - co2_master.yaml#domains.I_mobilitaet.apps.I34_kreislauf_lnf
-  - co2_master.yaml#domains.J_konstruktion.apps.J01_kreislauf_gebaeude
-  - co2_master.yaml#community_integrations.integrations.C-2026-008.co2_impact_gt_per_year
+  - {ziel: "co2_master.yaml#domains.A_governance.apps.A01_sec_priorisierung", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.A_governance.apps.A02_entscheidungskarte", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.A_governance.apps.A03_risikoabschaetzung", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.A_governance.apps.A04_szenarien_vergleich", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.A_governance.apps.A05_pilotprojekt_framework", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.A_governance.apps.A06_skalierungs_protokoll", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.B_production.apps.B08_bio_polymere", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.B_production.apps.B09_materialfluss_steuerung", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.B_production.apps.B10_abfall_zu_ressource", grund: in_anderem_wert_enthalten}
+  - {ziel: "co2_master.yaml#domains.B_production.apps.B11_transformation", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.B_production.apps.B12_biomasse", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.B_production.apps.B13_lokale_on_demand_fertigung", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.C_energy.apps.C11_erneuerbare", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.C_energy.apps.C12_speicher", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.C_energy.apps.C13_smart_grid", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.C_energy.apps.C14_dezentral", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.D_food_land.apps.D15_regen_landwirtschaft", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.E_education.apps.E19_sec_literacy", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.E_education.apps.E20_partizipation", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.E_education.apps.E21_gerechtigkeits_mechanismen", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.F_technology.apps.F22_open_innovation", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.F_technology.apps.F23_forschungs_priorisierung", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.G_monitoring.apps.G27_mrv_system", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.G_monitoring.apps.G28_ki_monitoring", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.G_monitoring.apps.G29_blockchain_tracking", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.H_meta.apps.H30_finanzierung", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.H_meta.apps.H31_regulierung", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.H_meta.apps.H32_koordination", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.I_mobilitaet.apps.I33_kreislauf_auto", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.I_mobilitaet.apps.I34_kreislauf_lnf", grund: null_nicht_belegt}
+  - {ziel: "co2_master.yaml#domains.J_konstruktion.apps.J01_kreislauf_gebaeude", grund: null_nicht_belegt}
+  - {ziel: "co2_master.yaml#community_integrations.integrations.C-2026-008.co2_impact_gt_per_year", grund: null_nicht_belegt}

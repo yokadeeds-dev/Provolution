@@ -19,7 +19,13 @@ Fehlercodes (jeder macht die CI rot):
   RECHNUNG          Rechnung ergibt nicht den Kanon-Wert (Rundung auf dessen Stellen)
   BEDEUTUNG         Rolle des Kanon-Werts passt nicht zur Bedeutung der Quellzahlen
                     (z. B. ein Anteil trägt eine Einsparung: EMF-45-%-Fall)
+  GRENZE            Annahme liegt über der belegten Obergrenze aus einer Quelle
   SCHEMA            Pflichtfeld fehlt oder hat einen unbekannten Wert
+
+Zahlen mit art: annahme sind Setzungen von Provolution (z. B. Zielfläche).
+Sie werden gezählt und, wo vorhanden, gegen obergrenze {quelle, wert, zitat} geprüft.
+Zahlen mit art: ohne_quelle sind Messgrößen (z. B. Raten), für die keine Primärquelle
+vorliegt. Sie werden gezählt und im Bericht ausgewiesen.
 
 Aufrufe:
   python _tools/check_belege.py              Prüfung + Bericht
@@ -160,7 +166,7 @@ def namen_in(ausdruck: str) -> set[str]:
 
 def pruefe(belege: dict, kanon: dict[str, dict], root: Path = ROOT) -> tuple[list[tuple[str, str, str]], dict]:
     fehler: list[tuple[str, str, str]] = []
-    stat = {"belegt": 0, "zitate_geprueft": 0, "zitate_intern": 0, "zitate_ausstehend": 0, "zitate_auszug_unbestaetigt": 0, "offen": 0}
+    stat = {"belegt": 0, "ohne_quelle": 0, "annahmen": 0, "annahmen_mit_grenze": 0, "zitate_geprueft": 0, "zitate_intern": 0, "zitate_ausstehend": 0, "zitate_auszug_unbestaetigt": 0, "offen": 0}
 
     def f(code, wo, text):
         fehler.append((code, wo, text))
@@ -212,6 +218,24 @@ def pruefe(belege: dict, kanon: dict[str, dict], root: Path = ROOT) -> tuple[lis
             if z.get("bedeutung") not in BEDEUTUNGEN:
                 f("SCHEMA", wo, f"Bedeutung {z.get('bedeutung')!r} unbekannt")
             werte[zn] = float(z.get("wert"))
+            if z.get("art") not in (None, "annahme", "ohne_quelle"):
+                f("SCHEMA", wo, f"art {z.get('art')!r} unbekannt")
+            if z.get("art") == "ohne_quelle":
+                stat["ohne_quelle"] += 1
+            if z.get("art") == "annahme":
+                stat["annahmen"] += 1
+                og = z.get("obergrenze")
+                if og:
+                    stat["annahmen_mit_grenze"] += 1
+                    gq, gz, gw = og.get("quelle"), og.get("zitat"), og.get("wert")
+                    if gq not in quellen or quellen[gq].get("typ") == "ausstehend" or not gz or gw is None:
+                        f("SCHEMA", wo, "obergrenze braucht abgelegte quelle, wert und zitat")
+                    elif gq in texte and norm(gz) not in texte[gq]:
+                        f("ZITAT_NICHT_IN_QUELLE", wo, f"Obergrenze {gz!r} nicht in {quellen[gq].get('datei')}")
+                    elif not any(math.isclose(v, float(gw), rel_tol=1e-9) for v in zahlen_im_text(norm(gz))):
+                        f("ZAHL_NICHT_IM_ZITAT", wo, f"Obergrenze {gw} nicht in {gz!r}")
+                    elif abs(werte[zn]) > float(gw) + 1e-12:
+                        f("GRENZE", wo, f"Annahme {z.get('wert')} über Obergrenze {gw} ({gq})")
             qid = z.get("quelle")
             if qid not in quellen:
                 f("QUELLE_UNBEKANNT", wo, str(qid))
@@ -263,7 +287,17 @@ def pruefe(belege: dict, kanon: dict[str, dict], root: Path = ROOT) -> tuple[lis
             f("BEDEUTUNG", bid, f"Bestand braucht eine Bestandszahl, hat {sorted(bed)}")
         stat["belegt"] += 1
 
-    for ziel in belege.get("offen") or []:
+    gruende = {"indirekt_nicht_addiert", "null_nicht_belegt", "in_anderem_wert_enthalten",
+               "summenwirksam_ohne_herleitung"}
+    stat["offen_nach_grund"] = {}
+    for eintrag in belege.get("offen") or []:
+        ziel = eintrag.get("ziel") if isinstance(eintrag, dict) else eintrag
+        grund = eintrag.get("grund") if isinstance(eintrag, dict) else None
+        if grund not in gruende:
+            f("SCHEMA", str(ziel), f"Grund {grund!r} unbekannt")
+        stat["offen_nach_grund"][grund] = stat["offen_nach_grund"].get(grund, 0) + 1
+        if grund == "null_nicht_belegt" and ziel in alle and alle[ziel] is not None:
+            f("SCHEMA", str(ziel), f"Grund null_nicht_belegt, Kanon-Wert ist aber {alle[ziel]}")
         if ziel in gesehen:
             f("DOPPELT", ziel, "zugleich belegt und offen")
         gesehen.setdefault(ziel, "offen")
@@ -349,7 +383,11 @@ def main() -> int:
     fehler, s = pruefe(belege, lade_kanon())
     for code, wo, text in fehler:
         print(f"❌ {code} {wo}: {text}")
-    print(f"\nBelegt: {s['belegt']} Werte · offen: {s['offen']}")
+    print(f"\nBelegt: {s['belegt']} Werte · offen: {s['offen']} · "
+          f"Annahmen: {s['annahmen']} (davon {s['annahmen_mit_grenze']} mit Obergrenze aus Quelle) · "
+          f"Messgrößen ohne Primärquelle: {s['ohne_quelle']}")
+    for g, n in sorted(s["offen_nach_grund"].items(), key=lambda x: str(x[0])):
+        print(f"  offen, {g}: {n}")
     print(f"Zitate: {s['zitate_geprueft']} gegen Primärquelle (PDF-Hash) · "
           f"{s['zitate_intern']} nur gegen Repo-Text (keine Primärquelle) · "
           f"{s['zitate_auszug_unbestaetigt']} nur gegen Auszug (PDF-Abgleich fehlt) · "
