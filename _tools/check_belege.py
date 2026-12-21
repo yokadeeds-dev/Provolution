@@ -287,7 +287,17 @@ def pruefe(belege: dict, kanon: dict[str, dict], root: Path = ROOT) -> tuple[lis
             f("BEDEUTUNG", bid, f"Bestand braucht eine Bestandszahl, hat {sorted(bed)}")
         stat["belegt"] += 1
 
-    for ziel in belege.get("offen") or []:
+    gruende = {"indirekt_nicht_addiert", "null_nicht_belegt", "in_anderem_wert_enthalten",
+               "summenwirksam_ohne_herleitung"}
+    stat["offen_nach_grund"] = {}
+    for eintrag in belege.get("offen") or []:
+        ziel = eintrag.get("ziel") if isinstance(eintrag, dict) else eintrag
+        grund = eintrag.get("grund") if isinstance(eintrag, dict) else None
+        if grund not in gruende:
+            f("SCHEMA", str(ziel), f"Grund {grund!r} unbekannt")
+        stat["offen_nach_grund"][grund] = stat["offen_nach_grund"].get(grund, 0) + 1
+        if grund == "null_nicht_belegt" and ziel in alle and alle[ziel] is not None:
+            f("SCHEMA", str(ziel), f"Grund null_nicht_belegt, Kanon-Wert ist aber {alle[ziel]}")
         if ziel in gesehen:
             f("DOPPELT", ziel, "zugleich belegt und offen")
         gesehen.setdefault(ziel, "offen")
@@ -376,6 +386,8 @@ def main() -> int:
     print(f"\nBelegt: {s['belegt']} Werte · offen: {s['offen']} · "
           f"Annahmen: {s['annahmen']} (davon {s['annahmen_mit_grenze']} mit Obergrenze aus Quelle) · "
           f"Messgrößen ohne Primärquelle: {s['ohne_quelle']}")
+    for g, n in sorted(s["offen_nach_grund"].items(), key=lambda x: str(x[0])):
+        print(f"  offen, {g}: {n}")
     print(f"Zitate: {s['zitate_geprueft']} gegen Primärquelle (PDF-Hash) · "
           f"{s['zitate_intern']} nur gegen Repo-Text (keine Primärquelle) · "
           f"{s['zitate_auszug_unbestaetigt']} nur gegen Auszug (PDF-Abgleich fehlt) · "
