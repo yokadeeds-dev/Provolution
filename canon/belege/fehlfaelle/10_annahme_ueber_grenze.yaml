@@ -1,0 +1,15 @@
+# Annahme größer als das, was die Quelle überhaupt für möglich hält.
+erwartet: GRENZE
+beleg:
+  id: K02
+  ziel: co2_master.yaml#domains.K_marine.apps.K02_seegras
+  wert: -0.26
+  rolle: einsparung
+  zahlen:
+    schutz_mt: {wert: 132, einheit: "Mt CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, zitat: "Seagrass 132 90% 119 60% 79"}
+    flaeche: {wert: 30, einheit: "Mio ha", bedeutung: flaeche, art: annahme, quelle: griscom2017_si,
+      zitat: "Seagrass 17 Mha 8.3 - 25.4 2.00 MgCe ha-1yr-1 1.4 1.87 - 4.89",
+      obergrenze: {quelle: griscom2017_si, wert: 25.4, zitat: "Seagrass 17 Mha 8.3 - 25.4 2.00 MgCe ha-1yr-1 1.4 1.87 - 4.89"}}
+    abbau_c: {wert: 2.00, einheit: "t C/ha/Jahr", bedeutung: rate, quelle: griscom2017_si, zitat: "Seagrass 17 Mha 8.3 - 25.4 2.00 MgCe ha-1yr-1 1.4 1.87 - 4.89"}
+    bindung_c: {wert: 1.4, einheit: "t C/ha/Jahr", bedeutung: rate, quelle: griscom2017_si, zitat: "Seagrass 17 Mha 8.3 - 25.4 2.00 MgCe ha-1yr-1 1.4 1.87 - 4.89"}
+  rechnung: "-(schutz_mt + flaeche * (abbau_c + bindung_c) * C_ZU_CO2) / 1000"
