@@ -1,0 +1,13 @@
+# Ein Minderungsanteil trägt nur zusammen mit einem Bestand (Anteil × Bestand).
+# Hier steht er neben einer Rate: Das ergibt keine Einsparung.
+erwartet: BEDEUTUNG
+beleg:
+  id: C11
+  ziel: co2_master.yaml#domains.C_energy.apps.C11_erneuerbare
+  wert: -11.04
+  rolle: einsparung
+  zahlen:
+    strom_mt: {wert: 13800, einheit: "Mt CO2/Jahr", bedeutung: rate, quelle: iea2025_electricity,
+      zitat: "At about 13 800 million tonnes of CO2 in 2024, emissions from electricity generation remain the highest of any sector."}
+    ee_anteil: {wert: 80, einheit: "%", bedeutung: minderungsanteil, art: annahme, quelle: band4, zitat: "Erneuerbare 20%→80%"}
+  rechnung: "-strom_mt * ee_anteil / 100 / 1000"

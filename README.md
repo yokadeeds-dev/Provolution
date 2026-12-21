@@ -26,7 +26,7 @@ Provolution ist explizit als *living document* konzipiert: methodische Justierun
 
 ## Zentrale Ergebnisse
 
-- **Stand-Snapshot:** 50 Hebel über 11 Domänen (A–K), davon 38 band4-canonical · CO₂-Reduktion: **−16,7 Gt/Jahr** realistischer Netto-Erwartungswert (Monte-Carlo-Median, Szenario B) · **−30,88 Gt/Jahr** gescreentes Potenzial-Ceiling · alle Treibhausgase netto **−27,2 Gt CO₂eq/Jahr** (Szenario B) — alles *keine* Prognose; Werte-Glossar autoritativ in [`canon/STATUS.md`](canon/STATUS.md) §2
+- **Stand-Snapshot:** 50 Hebel über 11 Domänen (A–K), davon 38 band4-canonical · CO₂-Reduktion: **−15,9 Gt/Jahr** realistischer Netto-Erwartungswert (Monte-Carlo-Median, Szenario B) · **−29,62 Gt/Jahr** gescreentes Potenzial-Ceiling · alle Treibhausgase netto **−26,4 Gt CO₂eq/Jahr** (Szenario B) — alles *keine* Prognose; Werte-Glossar autoritativ in [`canon/STATUS.md`](canon/STATUS.md) §2
 - Hebel über elf Domänen (A–K) SEC-J-bewertet
 - Multi-Impact Framework v2.0 über sechs Impact-Dimensionen
 - J-Veto bei J < 0.50 (Antifragility-begründet)

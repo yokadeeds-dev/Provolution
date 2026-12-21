@@ -18,6 +18,12 @@ quellen:
     typ: auszug
     datei: canon/belege/auszuege/unep2025_pm.txt
     pdf_sha256: null
+  iea2025_electricity:
+    titel: "IEA (2025): Electricity 2025. Analysis and forecast to 2027, Kapitel Emissions"
+    url: "https://www.iea.org/reports/electricity-2025/emissions"
+    typ: auszug
+    datei: canon/belege/auszuege/iea2025_electricity.txt
+    pdf_sha256: null
   band4:
     titel: "Provolution Band 4 v4.2 (intern, keine Primärquelle)"
     typ: intern
@@ -229,6 +235,17 @@ belege:
     rechnung: "-kosteneffizient_tg / 1000"
     hinweis: "Avoided Forest Conversion, Tab. S4, Spalte <2°C Mitigation (80 % des Maximums 3.603), Bezugsjahr 2030; ohne Mangroven, Moore und bewirtschaftete Wälder (Tab. S2)"
 
+  - id: C11
+    ziel: co2_master.yaml#domains.C_energy.apps.C11_erneuerbare
+    wert: -11.04
+    rolle: einsparung
+    zahlen:
+      strom_mt: {wert: 13800, einheit: "Mt CO2/Jahr", bedeutung: bestand, quelle: iea2025_electricity,
+        zitat: "At about 13 800 million tonnes of CO2 in 2024, emissions from electricity generation remain the highest of any sector."}
+      ee_anteil: {wert: 80, einheit: "%", bedeutung: minderungsanteil, art: annahme, quelle: band4, zitat: "Erneuerbare 20%→80%"}
+    rechnung: "-strom_mt * ee_anteil / 100 / 1000"
+    hinweis: "Strom-Deckel (DEC_2026-12-21_c11_strom_deckel, Option A, Entscheidung Yoka): höchstens der ganze Stromsektor. Die 80 % sind Band 4s Ziel-Anteil der Erneuerbaren, hier als wegfallender Anteil des Strom-CO2 gesetzt (Annahme; physikalisch fällt bei 20 → 80 % nur der fossile Rest von 80 auf 20 %, also 75 %; Nachfragewachstum nicht berücksichtigt)"
+
 # Kanon-Zahlen ohne Beleg, mit Grund. Eine Kanon-Zahl, die weder unter belege
 # noch hier steht, macht die CI rot; ein Eintrag hier, den es im Kanon nicht
 # mehr gibt, ebenfalls. Gründe: indirekt_nicht_addiert, null_nicht_belegt,
@@ -246,7 +263,6 @@ offen:
   - {ziel: "co2_master.yaml#domains.B_production.apps.B11_transformation", grund: summenwirksam_ohne_herleitung}
   - {ziel: "co2_master.yaml#domains.B_production.apps.B12_biomasse", grund: summenwirksam_ohne_herleitung}
   - {ziel: "co2_master.yaml#domains.B_production.apps.B13_lokale_on_demand_fertigung", grund: summenwirksam_ohne_herleitung}
-  - {ziel: "co2_master.yaml#domains.C_energy.apps.C11_erneuerbare", grund: summenwirksam_ohne_herleitung}
   - {ziel: "co2_master.yaml#domains.C_energy.apps.C12_speicher", grund: summenwirksam_ohne_herleitung}
   - {ziel: "co2_master.yaml#domains.C_energy.apps.C13_smart_grid", grund: summenwirksam_ohne_herleitung}
   - {ziel: "co2_master.yaml#domains.C_energy.apps.C14_dezentral", grund: summenwirksam_ohne_herleitung}

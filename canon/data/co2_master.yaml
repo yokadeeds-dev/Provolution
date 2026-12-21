@@ -9,7 +9,7 @@
 # Diese YAML-Datei ist das CO2-quantifizierte Subset davon.
 
 meta:
-  version: "1.13"
+  version: "1.14"
   last_updated: "2026-12-21"
   description: "Zentrale CO₂-Bilanz aller Provolution-Hebel + Community-Integrations"
   source: "Band 5, Kapitel 5.5 - Gesamtbilanz"
@@ -23,6 +23,7 @@ meta:
   changelog_v1_10: "K01/K02/K04 hergeleitet 2026-12-20 (DEC_2026-12-20_k01_k02_k04_herleitung): Schutz + Wiederherstellung, Raten aus Griscom et al. 2017 (SI Table S1), Flächen aus Band 4. K01 -0.75 → -0.60, K02 -0.35 → -0.26, K04 -0.20 → -0.08; Domain K -1.31 → -0.95; reduktion_hart -56.56 → -56.20; total_potenzial -85.06 → -84.70; Anteil 0.980 → 0.974"
   changelog_v1_11: "Indirekte Domänen 2026-12-20 (DEC_2026-12-20_d17_enabler_co2_vorschlag, Entscheidung Yoka): A, E, F, G und H (zusammen -13.2 Gt) bleiben mit ihren Werten ausgewiesen, zählen aber nicht mehr in reduktion_hart (neues Feld zaehlt_in_summe: false), weil sie über andere, schon gezählte Hebel wirken. D17 Hanf -2.8 → -0.12 (50 Mio ha x 2,46 t CO₂/ha, vorläufig, nur aus der Zusammenfassung belegt (doi 10.1016/j.indcrop.2026.124623)); Domain D -7.85 → -5.17. Zusammen: reduktion_hart -56.20 → -40.32, total_potenzial -84.70 → -68.82, anteil 0.974 → 0.699. Kein weiterer Einzelwert geändert."
   changelog_v1_12: "Weitere CO₂-Posten 2026-12-21 (DEC_2026-12-21_co2_posten_vorschlag, Option A, Entscheidung Yoka): B07 -23.0 → -3.7 (EMF 2019, Materialteil Zement/Stahl/Kunststoff/Aluminium 2050); Domäne B -14.6 → -9.8 (B09 indirekt, B10 in B07 enthalten); J01 -3.0 → null (nicht belegt, Domäne J nicht addiert); I34 -0.3 → null (Rechenfehler im Stub, nicht belegt); C-2026-008 -3.0 → null (nicht belegt, Methan doppelt mit CH4-Schicht); vermeidung_weich -28.5 → 0 (ohne Herleitung seit v1.1). Zusammen: reduktion_hart -40.32 → -29.22, total_potenzial -68.82 → -29.22, anteil 0.699 → 0.506. null = nicht belegt, nicht 0."
+  changelog_v1_14: "Strom-Deckel C11 2026-12-21 (DEC_2026-12-21_c11_strom_deckel, Option A, Entscheidung Yoka): C11 Erneuerbare -15.0 → -11.04 = 80 % (Band 4: Erneuerbare 20 % → 80 %) × 13,8 Gt CO2 Stromerzeugung 2024 (IEA Electricity 2025). Vorher lag C11 allein über dem ganzen Stromsektor. Domäne C (Absorber C11) -12.3 → -11.04; reduktion_hart -30.88 → -29.62; total_potenzial ebenso; anteil 0.535 → 0.513. D-Teil von Option A (D15+D16 ≤ 4,1 Gt, IPCC AR6 SPM C.9.1) ohne Änderung: D-Gruppe netto seit v1.13 3.762 < 4,1"
   changelog_v1_13: "Entwaldungsstopp und D16-Herleitung 2026-12-21 (DEC_2026-12-21_entwaldungsstopp_d16, Entscheidung Yoka nach Lückensuche): neuer Hebel D20 Entwaldungsstopp -2.897 (Griscom et al. 2017, SI Tab. S4, Avoided Forest Conversion, kosteneffizient < 100 USD/t, Bezugsjahr 2030); D16 -5.0 → -3.762 (Wiederbewaldung 3.037 + Biochar 0.331 + Moor-Wiederherstellung 0.394, dieselbe Tabelle; vorher ohne Herleitung). Overlap D15/D16 bleibt 4.0 (D15 unbelegt, zählt weiter nicht zusätzlich). Domäne D -5.17 → -6.83; reduktion_hart -29.22 → -30.88; total_potenzial -29.22 → -30.88; anteil 0.506 → 0.535"
   changelog_v1_6: "Datenhygiene 2026-10-14 (externes YAML-Review): keine CO₂-Wert-Änderung. metrics.anzahl_anwendungen 36 → 41 und anzahl_domains 10 → 11 (jetzt aus der YAML-Struktur abgeleitet und per _tools/spec_consistency_audit.py geprüft; 41 = CO₂-quantifiziertes Subset, Kanon-Gesamtzahl 49 laut canon/STATUS.md §3); veraltete Kommentarwerte korrigiert (B-Domain -15.8 → -14.6, Domain-Summe -55.0/-58.0 → -55.6/-58.6); C-2026-008 hash PENDING → SHA-256 der Quelldatei, toter Dossier-Pfad (nie generiert) durch source_ref ersetzt."
 
@@ -129,13 +130,13 @@ methodology:
     internal: "SEC-Score correlation with CO₂ impact (r=0.94)"
     external: "Comparison with sectoral deep-dive studies (IEA, McKinsey, Project Drawdown)"
     sensitivity: "Key parameter variation ±20% changes total by <±15%"
-    plausibility: "Total -30.88 Gt/year = 53.5% of global emissions (57.7 Gt baseline, UNEP 2024; indirect domains A, E-H with -13.2 Gt not summed; J01, I34 and C-2026-008 not evidenced and not summed; soft avoidance no longer added) (screened potential, not a forecast)"
+    plausibility: "Total -29.62 Gt/year = 51.3% of global emissions (57.7 Gt baseline, UNEP 2024; indirect domains A, E-H with -13.2 Gt not summed; J01, I34 and C-2026-008 not evidenced and not summed; soft avoidance no longer added) (screened potential, not a forecast)"
 
 gesamt:
-  reduktion_hart: -30.88  # v1.13 2026-12-21: -29.22 + 1.238 (D16 -5.0 → -3.762) - 2.897 (D20 Entwaldungsstopp neu) (DEC_2026-12-21_entwaldungsstopp_d16). v1.12 2026-12-21: -40.32 + 4.8 (Domäne B -14.6 → -9.8) + 3.0 (J01 nicht belegt) + 0.3 (I34 nicht belegt) + 3.0 (C-2026-008 nicht belegt) (DEC_2026-12-21_co2_posten_vorschlag). v1.11 2026-12-20: -56.20 + 13.2 (Domänen A, E-H nicht mehr addiert) + 2.68 (D17 -2.8 → -0.12). v1.10 2026-12-20: -56.56 + 0.36 (K01/K02/K04 hergeleitet, DEC_2026-12-20_k01_k02_k04_herleitung). v1.9 2026-12-19: -57.05 + D19 (+0.30) + K03 (+0.19) = -56.56 (DEC_2026-12-19_d19_k03_flaechenrechnung). v1.7 2026-10-14: -58.6 + D18-Drift-Resolution (+1.55) = -57.05. Historie: v1.3 -59.8 + B09/B10 (+1.5) + D19 (-0.3) = -58.6
+  reduktion_hart: -29.62  # v1.14 2026-12-21: -30.88 + 1.26 (C11/Domäne C -12.3 → -11.04, Strom-Deckel IEA) (DEC_2026-12-21_c11_strom_deckel). v1.13 2026-12-21: -29.22 + 1.238 (D16 -5.0 → -3.762) - 2.897 (D20 Entwaldungsstopp neu) (DEC_2026-12-21_entwaldungsstopp_d16). v1.12 2026-12-21: -40.32 + 4.8 (Domäne B -14.6 → -9.8) + 3.0 (J01 nicht belegt) + 0.3 (I34 nicht belegt) + 3.0 (C-2026-008 nicht belegt) (DEC_2026-12-21_co2_posten_vorschlag). v1.11 2026-12-20: -56.20 + 13.2 (Domänen A, E-H nicht mehr addiert) + 2.68 (D17 -2.8 → -0.12). v1.10 2026-12-20: -56.56 + 0.36 (K01/K02/K04 hergeleitet, DEC_2026-12-20_k01_k02_k04_herleitung). v1.9 2026-12-19: -57.05 + D19 (+0.30) + K03 (+0.19) = -56.56 (DEC_2026-12-19_d19_k03_flaechenrechnung). v1.7 2026-10-14: -58.6 + D18-Drift-Resolution (+1.55) = -57.05. Historie: v1.3 -59.8 + B09/B10 (+1.5) + D19 (-0.3) = -58.6
   vermeidung_weich: 0.0  # v1.12 2026-12-21: gestrichen, vorher -28.5 seit v1.1 (2026-01-24) ohne Herleitung; nicht Teil der Netto-Rechnung (Schicht 2/3 stehen in monte_carlo.py)
-  total_potenzial: -30.88  # v1.13: = reduktion_hart; v1.12: = reduktion_hart (weiche Vermeidung gestrichen); v1.11: -40.32 + -28.5; v1.10: -56.20 + -28.5; v1.9: -56.56 + -28.5 = -85.06; v1.7: -57.05 + -28.5 = -85.55 (v1.3: -87.1)
-  anteil_global_emissions: 0.535  # v1.13: 30,88 / 57,7 = 53,5 %; v1.12: 29,22 / 57,7 = 50,6 %; v1.11: 40,32 / 57,7 = 69,9 %; v1.10: 56,20 / 57,7 = 97,4 %; v1.9: 56,56 / 57,7 = 98,0 %. Baseline-Entscheidung 2026-12-12: 98,9 % der globalen Emissionen (57,7 Gt, UNEP 2024); v1.7: 1.037 (55 Gt); v1.3: 1.065
+  total_potenzial: -29.62  # v1.14: = reduktion_hart; v1.13: = reduktion_hart; v1.12: = reduktion_hart (weiche Vermeidung gestrichen); v1.11: -40.32 + -28.5; v1.10: -56.20 + -28.5; v1.9: -56.56 + -28.5 = -85.06; v1.7: -57.05 + -28.5 = -85.55 (v1.3: -87.1)
+  anteil_global_emissions: 0.513  # v1.14: 29,62 / 57,7 = 51,3 %; v1.13: 30,88 / 57,7 = 53,5 %; v1.12: 29,22 / 57,7 = 50,6 %; v1.11: 40,32 / 57,7 = 69,9 %; v1.10: 56,20 / 57,7 = 97,4 %; v1.9: 56,56 / 57,7 = 98,0 %. Baseline-Entscheidung 2026-12-12: 98,9 % der globalen Emissionen (57,7 Gt, UNEP 2024); v1.7: 1.037 (55 Gt); v1.3: 1.065
   indirekt_nicht_addiert: -13.2  # Domänen A, E, F, G, H: Wirkung über andere Hebel, nur ausgewiesen
   unbelegt_nicht_addiert: [J01_kreislauf_gebaeude, I34_kreislauf_lnf, C-2026-008]  # v1.12: CO₂-Wert null = nicht belegt (DEC_2026-12-21_co2_posten_vorschlag)
   korrelation_theorie_praxis: 0.94  # Mathematische Validierung (intern, Theorie↔Praxis r=0,94; keine externe Begutachtung — vgl. methodology.validation_approach.internal)
@@ -171,10 +172,10 @@ domains:
       
   C_energy:
     name: "Energie & Infrastruktur"
-    total: -12.3
+    total: -11.04  # v1.14 2026-12-21: = C11 (Absorber der Gruppe C11-C14); vorher -12.3 ohne Herleitung
     beschreibung: "Erneuerbare Energie, Speicher, Smart Grids"
     apps:
-      C11_erneuerbare: -15.0  # Baseline-Potenzial
+      C11_erneuerbare: -11.04  # v1.14 2026-12-21: 80 % (Band 4: Erneuerbare 20 % → 80 %) × 13,8 Gt CO2 aus Stromerzeugung 2024 (IEA Electricity 2025); Obergrenze = ganzer Stromsektor. Vorher -15.0 ohne Herleitung, über dem ganzen Sektor (DEC_2026-12-21_c11_strom_deckel)
       C12_speicher: -2.1  # Ermöglicht höhere EE-Penetration
       C13_smart_grid: -1.8  # Netz-Effizienz
       C14_dezentral: -1.2  # Lokale Resilienz
@@ -290,7 +291,7 @@ metrics:
   hoechste_einzelanwendung: 
     id: "C11"
     name: "Erneuerbare"
-    wert: -15.0  # v1.12: vorher B07 -23.0
+    wert: -11.04  # v1.14: vorher -15.0; v1.12: vorher B07 -23.0
   zeithorizont_net_zero: "2040-2050"
   
 # Validierung

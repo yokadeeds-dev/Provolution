@@ -9,7 +9,7 @@ Prüfer: `_tools/check_belege.py` · Daten: `canon/data/belege.yaml` · CI: `dat
 | `ziel` | Pfad der Kanon-Zahl, z. B. `co2_master.yaml#domains.B_production.apps.B07_kreislaufwirtschaft` |
 | `wert` | Kanon-Wert, muss mit dem YAML übereinstimmen |
 | `rolle` | `einsparung` oder `bestand`: was der Kanon-Wert bedeutet |
-| `zahlen.<name>` | `wert`, `einheit`, `bedeutung` (`einsparung`, `anteil`, `bestand`, `rate`, `flaeche`), `quelle`, `zitat` |
+| `zahlen.<name>` | `wert`, `einheit`, `bedeutung` (`einsparung`, `anteil`, `minderungsanteil`, `bestand`, `rate`, `flaeche`; `anteil` = Anteil an etwas, trägt nie einen Kanon-Wert; `minderungsanteil` = wegfallender Anteil eines Bestands in %, höchstens 100, nur zusammen mit einem `bestand`), `quelle`, `zitat` |
 | `zahlen.<name>.art` | leer = Messgröße aus der Quelle · `annahme` = Setzung von Provolution (z. B. Zielfläche), optional mit `obergrenze` {quelle, wert, zitat} · `ohne_quelle` = Messgröße ohne Primärquelle |
 | `rechnung` | Ausdruck aus den Namen unter `zahlen`; erlaubt: `+ - * /`, `mitte(a, b)`, `C_ZU_CO2` (44/12) |
 

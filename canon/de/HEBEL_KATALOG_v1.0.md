@@ -57,7 +57,7 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
-| C11 | ERNEUERBARE INTEGRATION | erneuerbare | band4-canonical | -15.0 | konsistent |
+| C11 | ERNEUERBARE INTEGRATION | erneuerbare | band4-canonical | -11.04 | konsistent |
 | C12 | ENERGIE-SPEICHERUNG | speicher | band4-canonical | -2.1 | konsistent |
 | C13 | SMART GRIDS | smart_grid | band4-canonical | -1.8 | konsistent |
 | C14 | DEZENTRALE VERSORGUNG | dezentral | band4-canonical | -1.2 | konsistent |
@@ -173,7 +173,7 @@ Plus verwandter Hebel **D19 Algen-Bioraffinerie** (AUTO_INTEGRATE Kategorie B Ka
 | **n_total_kanonisch** | **50** | v1.24: +D20 Entwaldungsstopp (=49+1); v1.5: +D19 (=48+1) |
 | **n_domains** | **11** | A–K (Domain K voll-integriert 2026-05-28 v1.5) |
 | **n_yaml_quantified** | 42 | YAML SSOT (41 apps + 1 community; abgeleitet, CI-geprüft seit 2026-10-14) — **Subset** des Katalogs |
-| CO2-Reduktion (YAML, hart) | -30.88 Gt/yr | v1.13: D16 -3.762 (Griscom 2017), D20 Entwaldungsstopp -2.897 neu (vorher v1.12 -29.22). v1.12, ohne die indirekten Domänen A, E bis H (-13.2 Gt) und ohne die nicht belegten J01, I34, C-2026-008; B07 -3.7, Domäne B -9.8 (vorher v1.11 -40.32; v1.10 -56.20; v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
+| CO2-Reduktion (YAML, hart) | -29.62 Gt/yr | v1.14: C11 -15.0 → -11.04 (Strom-Deckel, IEA) (vorher v1.13 -30.88). v1.13: D16 -3.762 (Griscom 2017), D20 Entwaldungsstopp -2.897 neu (vorher v1.12 -29.22). v1.12, ohne die indirekten Domänen A, E bis H (-13.2 Gt) und ohne die nicht belegten J01, I34, C-2026-008; B07 -3.7, Domäne B -9.8 (vorher v1.11 -40.32; v1.10 -56.20; v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
 
 ---
 
@@ -305,6 +305,9 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 ---
 
 ## Versions-History
+
+**v1.25 (2026-12-21, Strom-Deckel C11):**
+- C11 Erneuerbare -15.0 → -11.04 = 80 % (Band 4: Erneuerbare 20 % → 80 %) × 13,8 Gt CO₂ aus Stromerzeugung 2024 (IEA Electricity 2025). Vorher lag C11 allein über dem ganzen Stromsektor. Domäne C -12.3 → -11.04; reduktion_hart -30.88 → -29.62. Hebel-Anzahl, S, E, C, J und SEC-J unverändert. `canon/decisions/DEC_2026-12-21_c11_strom_deckel.md`
 
 **v1.24 (2026-12-21, Entwaldungsstopp und D16-Herleitung):**
 - Neuer Hebel D20 Entwaldungsstopp -2.897 Gt/yr (yaml-only, Griscom et al. 2017, SI Tab. S4, Avoided Forest Conversion, kosteneffizient, 2030). D16 -5.0 → -3.762 aus denselben Tabellen (Wiederbewaldung, Biochar, Moor-Wiederherstellung). reduktion_hart -29.22 → -30.88. Hebel-Anzahl 49 → 50. SEC-J unverändert, D20 nicht bewertet. Entscheidung: `canon/decisions/DEC_2026-12-21_entwaldungsstopp_d16.md`

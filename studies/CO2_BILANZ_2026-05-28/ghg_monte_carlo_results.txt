@@ -6,19 +6,19 @@ Gas-Punktwerte (AR6): CH₄ -7.38 · N₂O -5.77 · F-Gase -0.7 Gt CO₂eq/yr; O
 
 Szenario                                          CO₂ Median  GHG Median         GHG 90% KI
 ──────────────────────────────────────────────────────────────────────────────
-A · konservativ-realistisch                            -12.5       -22.3     [-26.6, -18.3]
-B · mittel-realistisch (Erwartungswert)                -16.7       -27.2     [-32.0, -22.8]
-C · optimistisch-realistisch                           -23.6       -35.6     [-41.0, -30.6]
-S · Stresstest 50%-Umsetzung (PF-E7-Adressierung)        -2.9       -10.0      [-13.2, -6.9]
+A · konservativ-realistisch                            -11.8       -21.6     [-25.8, -17.8]
+B · mittel-realistisch (Erwartungswert)                -15.9       -26.4     [-31.1, -22.2]
+C · optimistisch-realistisch                           -22.6       -34.6     [-39.8, -29.7]
+S · Stresstest 50%-Umsetzung (PF-E7-Adressierung)        -2.5        -9.5      [-12.7, -6.6]
 
 Sensitivität · Rebound auch auf Gas-Schicht:
-  A · konservativ-realistisch                    GHG-Median -20.3 (Δ +2.0)
-  B · mittel-realistisch (Erwartungswert)        GHG-Median -25.7 (Δ +1.6)
-  C · optimistisch-realistisch                   GHG-Median -34.6 (Δ +1.0)
-  S · Stresstest 50%-Umsetzung (PF-E7-Adressierung) GHG-Median -7.9 (Δ +2.1)
+  A · konservativ-realistisch                    GHG-Median -19.6 (Δ +2.0)
+  B · mittel-realistisch (Erwartungswert)        GHG-Median -24.9 (Δ +1.6)
+  C · optimistisch-realistisch                   GHG-Median -33.6 (Δ +1.0)
+  S · Stresstest 50%-Umsetzung (PF-E7-Adressierung) GHG-Median -7.4 (Δ +2.1)
 
 Anteil an globaler Baseline (57.7 Gt CO₂eq/yr), GHG-Median:
-  A · konservativ-realistisch                     38.6 %
-  B · mittel-realistisch (Erwartungswert)         47.2 %
-  C · optimistisch-realistisch                    61.6 %
-  S · Stresstest 50%-Umsetzung (PF-E7-Adressierung)  17.3 %
+  A · konservativ-realistisch                     37.4 %
+  B · mittel-realistisch (Erwartungswert)         45.8 %
+  C · optimistisch-realistisch                    59.9 %
+  S · Stresstest 50%-Umsetzung (PF-E7-Adressierung)  16.5 %

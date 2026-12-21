@@ -54,7 +54,9 @@ FEHLFAELLE = ROOT / "canon/belege/fehlfaelle"
 KANON = {"co2_master.yaml": ROOT / "canon/data/co2_master.yaml"}
 
 QUELLTYPEN = {"intern", "auszug", "ausstehend"}
-BEDEUTUNGEN = {"einsparung", "anteil", "bestand", "rate", "flaeche"}
+BEDEUTUNGEN = {"einsparung", "anteil", "minderungsanteil", "bestand", "rate", "flaeche"}
+# anteil           = Anteil an etwas (z. B. "45 % der Emissionen stammen aus Material"): trägt nie einen Kanon-Wert
+# minderungsanteil = Anteil eines Bestands, der wegfällt (in %, höchstens 100): Einsparung = minderungsanteil × bestand
 ROLLEN = {"einsparung", "bestand"}
 KONSTANTEN = {"C_ZU_CO2": 44 / 12}
 
@@ -126,6 +128,9 @@ def zahlen_im_text(text: str) -> list[float]:
                 werte.append(float(k))
             except ValueError:
                 pass
+    # Tausender mit Leerzeichen ("13 800 million tonnes", IEA-Schreibweise)
+    for tok in re.findall(r"(?<![\d.,])\d{1,3}(?: \d{3})+(?![\d.,])", text):
+        werte.append(float(tok.replace(" ", "")))
     return werte
 
 
@@ -218,6 +223,8 @@ def pruefe(belege: dict, kanon: dict[str, dict], root: Path = ROOT) -> tuple[lis
             if z.get("bedeutung") not in BEDEUTUNGEN:
                 f("SCHEMA", wo, f"Bedeutung {z.get('bedeutung')!r} unbekannt")
             werte[zn] = float(z.get("wert"))
+            if z.get("bedeutung") == "minderungsanteil" and not (0 < werte[zn] <= 100 and z.get("einheit") == "%"):
+                f("SCHEMA", wo, "minderungsanteil braucht einheit % und einen Wert über 0 bis 100")
             if z.get("art") not in (None, "annahme", "ohne_quelle"):
                 f("SCHEMA", wo, f"art {z.get('art')!r} unbekannt")
             if z.get("art") == "ohne_quelle":
@@ -281,8 +288,9 @@ def pruefe(belege: dict, kanon: dict[str, dict], root: Path = ROOT) -> tuple[lis
         bed = {zahlen[n].get("bedeutung") for n in benutzt if n in zahlen}
         if "anteil" in bed:
             f("BEDEUTUNG", bid, "ein Anteil trägt keinen absoluten Kanon-Wert")
-        elif rolle == "einsparung" and "einsparung" not in bed and not {"rate", "flaeche"} <= bed:
-            f("BEDEUTUNG", bid, f"Einsparung braucht eine Einsparung oder Rate × Fläche, hat {sorted(bed)}")
+        elif rolle == "einsparung" and "einsparung" not in bed and not {"rate", "flaeche"} <= bed \
+                and not {"minderungsanteil", "bestand"} <= bed:
+            f("BEDEUTUNG", bid, f"Einsparung braucht eine Einsparung, Rate × Fläche oder Minderungsanteil × Bestand, hat {sorted(bed)}")
         elif rolle == "bestand" and "bestand" not in bed:
             f("BEDEUTUNG", bid, f"Bestand braucht eine Bestandszahl, hat {sorted(bed)}")
         stat["belegt"] += 1
