@@ -12,3 +12,13 @@ Seagrass 17 Mha 8.3 - 25.4 2.00 MgCe ha-1yr-1 1.4 1.87 - 4.89 -124 51 209
 Mangrove 130 90% 117 60% 78
 Salt Marsh 42 90% 38 60% 25
 Seagrass 132 90% 119 60% 79
+
+[Tabelle S4, S. 23, Avoided Forest Conversion und Reforestation, Zeile "All": Maximum, 95-%-Spanne, <2°C-Ziel (% des Maximums), <2°C-Minderung, Low-Cost-Ziel, Low-Cost-Minderung (TgCO2e yr-1)]
+All 3,603 2,999 – 4,209 80% 2,897 50% 1,816
+All 10,124 2,727 – 17,867 30% 3,037 0% 0
+
+[Tabelle S4, S. 24, Biochar, Zeile "All"]
+All 1,102 642 – 1,455 30% 331 0% 0
+
+[Tabelle S4, S. 27, Peatland Restoration, Zeile "All"]
+All 815 705 – 2,471 48% 394 18% 149

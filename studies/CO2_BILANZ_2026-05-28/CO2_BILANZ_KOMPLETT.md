@@ -7,6 +7,8 @@
 **Hinweis 2026-12-12:** Datierter Stand v1.5. Die Baseline (55 Gt) ist seither durch 57,7 Gt (UNEP 2024) ersetzt (`canon/decisions/DEC_2026-12-12_baseline_global_emissions.md`), aktuelle Werte stehen in `canon/STATUS.md` und `canon/data/*.yaml`. Die Prozentwerte unten gelten für 55 Gt.
 **Zweck:** ehrliche Gesamtbilanz aller Provolution-Hebel inkl. Effekte 2./3. Ordnung, mit klar dokumentierten Annahmen, Unsicherheiten und Quellen.
 
+> ⚠️ **Update 2026-12-21 (Wald):** Neuer Hebel D20 Entwaldungsstopp (−2,897 Gt), D16 aus Griscom et al. 2017 hergeleitet (−5,0 → −3,762 Gt; `canon/decisions/DEC_2026-12-21_entwaldungsstopp_d16.md`). Aktuell: Schicht 1 −30,88 Gt (53,5 %), netto Szenario B −16,7 Gt (28,9 %), alle Treibhausgase netto −27,2 Gt CO₂eq. Diese Werte ersetzen die im folgenden Hinweis.
+>
 > ⚠️ **Update 2026-12-21:** Schicht 2 und 3 dieser Studie sind bereinigt (`canon/decisions/DEC_2026-12-21_co2_posten_vorschlag.md` §5). Gestrichen als doppelt gezählt oder ohne Rechnung: §3.1, 3.2, 3.3, 3.5, 3.8, 3.9 und ganz Schicht 3 (§4.1–4.5; §4.3 und 4.5 rechnen Geld in CO₂ um, §4.4 zählt die Domäne E doppelt). Schicht 2 neu −0,5 / −0,9 / −1,25 Gt (§3.4 + 3.6 + 3.7), Schicht 3 = 0. Außerdem: B07 −3,7 statt −23, J01, I34 und C-2026-008 nicht belegt. Aktuell: Schicht 1 −29,22 Gt, netto Szenario B −15,6 Gt (27,1 %). Die Tabellen unten sind der alte Stand.
 >
 > ⚠️ **Update 2026-12-20 (2):** Die indirekten Domänen A, E, F, G und H (−13,2 Gt) werden nicht mehr addiert, D17 Hanf steht vorläufig auf −0,12 statt −2,8 Gt (`canon/decisions/DEC_2026-12-20_d17_enabler_co2_vorschlag.md`). Aktuell: Schicht 1 −40,32 Gt, netto Szenario B −31,6 Gt. Im Median erreicht kein Szenario mehr Net-Zero beim CO₂ (C: 81,2 %). Diese Werte ersetzen alle folgenden.
