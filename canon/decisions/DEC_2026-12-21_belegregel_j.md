@@ -1,6 +1,6 @@
 # DEC 2026-12-21: Belegregel auch für J
 
-**Status:** ✅ ENTSCHIEDEN am 2026-12-21 (Yoka, „nach Empfehlung“ auf die offenen Punkte von Paper A). **Umsetzung offen:** Die Quellenprüfung der J-Werte ist ein eigener Auftrag. Kein Wert ist mit dieser Entscheidung geändert.
+**Status:** ✅ ENTSCHIEDEN am 2026-12-21 (Yoka, „nach Empfehlung“ auf die offenen Punkte von Paper A). **Umgesetzt** am 2026-12-21: `DEC_2026-12-21_j_belege_pruefung.md`, `impact_master.yaml` v2.21. Veto-Umgang mit `?` (Punkt 2): „Veto ungeprüft“ (Yoka, Entscheidungskarte 2026-12-21).
 **Anlass:** Paper A (Protokollpaper, `manuscript/paper_a/`) beschreibt die Belegregel als Kern. Seit `DEC_2026-12-19_E_methode` und `DEC_2026-12-20_s_c_belege_pruefung` gilt sie für S, E und C, nicht für J. Ein Gutachter würde fragen, warum ausgerechnet die Achse mit Veto ohne Beleg bleibt.
 
 ## Entscheidung

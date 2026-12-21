@@ -21,7 +21,7 @@ Contact: yokadeeds-dev@provolution.org
 
 ## Abstract
 
-Current climate mitigation strategies suffer from fragmentation, inconsistency, and a lack of systematic, cross-domain verification. We present **Probatio Systemica**, a mathematically grounded framework for the systemic verification of climate measures, and its normative application **Provolution**, comprising 44 climate transformation levers across eleven domains (A–K) plus 5 community integrations (n = 50). The framework is built on the **SEC Principle** — every measure must be Sufficient (W(M) ≥ W_min), Efficient (min R(M) subject to W(M) ≥ W_min), and Consistent (¬∃ M_i ⊥ M_j) — extended by a Justice dimension (J) that acts primarily as a veto (J < 0.50 excludes a measure). It is operationalized through the composite score SEC-J(M) = 0.30·S(M) + 0.25·E(M) + 0.30·C(M) + 0.15·J(M). The levers span governance, circular economy, energy, food and land, social enablement, innovation, monitoring, meta-framework, mobility, construction, and marine and coastal domains. Values for S, E and C are assigned only where a source supports them. All three are evidenced for one lever only (C11, SEC-J 0.69); for the others SEC-J is not calculable, and no mean is reported. No lever triggers the J-veto, and three levers (B09, B11, B12) carry a justice warning (J < 0.80). The screened gross CO₂ mitigation potential is −30.88 Gt/year (53.5% of the 57.7 Gt CO₂eq/year baseline of 2024 [14]); lever values without supporting evidence are shown as not evidenced and are not summed. This is a potential under stated assumptions, not a forecast. A Monte-Carlo simulation gives a realistic net CO₂ expectation of −16.7 Gt/year (scenario B median, 90% interval −21.2 to −12.6) and −2.9 Gt/year under a 50% implementation stress test. For all greenhouse gases (GWP100, IPCC AR6) the screened gross potential is −44.73 Gt CO₂eq/year and the simulated net median −27.2 Gt CO₂eq/year. The scores are graded expert judgements, not computed quantities, and have not yet been tested by independent raters. An optional agentic layer is described; its enhancement estimates were computed under the earlier three-axis score and have not been recomputed under SEC-J. The framework is explicitly falsifiable, fully documented, and available as open source. It offers a unified, domain-spanning methodology for prioritizing, validating, and scaling climate measures under resource constraints. This version has not been externally peer-reviewed.
+Current climate mitigation strategies suffer from fragmentation, inconsistency, and a lack of systematic, cross-domain verification. We present **Probatio Systemica**, a mathematically grounded framework for the systemic verification of climate measures, and its normative application **Provolution**, comprising 44 climate transformation levers across eleven domains (A–K) plus 5 community integrations (n = 50). The framework is built on the **SEC Principle** — every measure must be Sufficient (W(M) ≥ W_min), Efficient (min R(M) subject to W(M) ≥ W_min), and Consistent (¬∃ M_i ⊥ M_j) — extended by a Justice dimension (J) that acts primarily as a veto (J < 0.50 excludes a measure). It is operationalized through the composite score SEC-J(M) = 0.30·S(M) + 0.25·E(M) + 0.30·C(M) + 0.15·J(M). The levers span governance, circular economy, energy, food and land, social enablement, innovation, monitoring, meta-framework, mobility, construction, and marine and coastal domains. Values for S, E and C are assigned only where a source supports them. All four axes are evidenced for one lever only (C11, SEC-J 0.64); for the others SEC-J is not calculable, and no mean is reported. J is evidenced for 11 of 25 individually rated levers; none of these triggers the J-veto, all eleven lie below the warning threshold of 0.80, and for the other 14 the veto is not checked. The screened gross CO₂ mitigation potential is −30.88 Gt/year (53.5% of the 57.7 Gt CO₂eq/year baseline of 2024 [14]); lever values without supporting evidence are shown as not evidenced and are not summed. This is a potential under stated assumptions, not a forecast. A Monte-Carlo simulation gives a realistic net CO₂ expectation of −16.7 Gt/year (scenario B median, 90% interval −21.2 to −12.6) and −2.9 Gt/year under a 50% implementation stress test. For all greenhouse gases (GWP100, IPCC AR6) the screened gross potential is −44.73 Gt CO₂eq/year and the simulated net median −27.2 Gt CO₂eq/year. The scores are graded expert judgements, not computed quantities, and have not yet been tested by independent raters. An optional agentic layer is described; its enhancement estimates were computed under the earlier three-axis score and have not been recomputed under SEC-J. The framework is explicitly falsifiable, fully documented, and available as open source. It offers a unified, domain-spanning methodology for prioritizing, validating, and scaling climate measures under resource constraints. This version has not been externally peer-reviewed.
 
 **Keywords:** climate transformation, SEC principle, systems framework, climate policy, decision support, circular economy, renewable energy, agentic AI, quantified climate action
 
@@ -313,22 +313,22 @@ Table 1 presents the levers with their current SEC-J scores and CO₂ impact. Ta
 | A04 | Scenario Comparison | Governance | n/c | — | −1.2 † |
 | A05 | Pilot Project Framework | Governance | n/c | — | −0.9 † |
 | A06 | Scaling Protocol | Governance | n/c | — | −0.8 † |
-| B07 | Circular Economy | Production | n/c | 0.90 | −3.7 |
-| B08 | Biopolymers (Hemp) | Production | n/c | 0.85 | −1.5 |
-| B09 | Material Flow Control | Production | n/c | 0.72 ⚠ | −0.5 |
-| B10 | Waste-to-Resource | Production | n/c | 0.88 | −2 |
-| B11 | Industrial Transformation | Production | n/c | 0.78 ⚠ | −1.8 |
-| B12 | Sustainable Biomass | Production | n/c | 0.75 ⚠ | −2.5 |
-| B13 | Local On-Demand Manufacturing | Production | n/c | 0.92 | −0.3 |
-| C11 | Renewable Integration | Energy | 0.69 | 0.85 | −15 |
-| C12 | Energy Storage | Energy | n/c | 0.82 | −2.1 |
-| C13 | Smart Grids | Energy | n/c | 0.88 | −1.8 |
-| C14 | Decentralized Supply | Energy | n/c | 0.95 | −1.2 |
-| D15 | Regenerative Agriculture | Food & Land | n/c | 0.90 | −4 |
-| D16 | CO₂ Sinks (Soil) | Food & Land | n/c | 0.88 | −3.762 |
-| D17 | Hemp Cultivation | Food & Land | n/c | 0.92 | −0.12 |
-| D18 | Urban Agriculture | Food & Land | n/c | 0.94 | −0.05 |
-| D19 | Algae Biorefinery | Food & Land | n/c | 0.85 | −0.0003 |
+| B07 | Circular Economy | Production | n/c | 0.50 ⚠ | −3.7 |
+| B08 | Biopolymers (Hemp) | Production | n/c | ? | −1.5 |
+| B09 | Material Flow Control | Production | n/c | ? | −0.5 |
+| B10 | Waste-to-Resource | Production | n/c | 0.50 ⚠ | −2 |
+| B11 | Industrial Transformation | Production | n/c | ? | −1.8 |
+| B12 | Sustainable Biomass | Production | n/c | ? | −2.5 |
+| B13 | Local On-Demand Manufacturing | Production | n/c | ? | −0.3 |
+| C11 | Renewable Integration | Energy | 0.64 | 0.50 ⚠ | −15 |
+| C12 | Energy Storage | Energy | n/c | 0.50 ⚠ | −2.1 |
+| C13 | Smart Grids | Energy | n/c | 0.50 ⚠ | −1.8 |
+| C14 | Decentralized Supply | Energy | n/c | 0.50 ⚠ | −1.2 |
+| D15 | Regenerative Agriculture | Food & Land | n/c | 0.50 ⚠ | −4 |
+| D16 | CO₂ Sinks (Soil) | Food & Land | n/c | 0.50 ⚠ | −3.762 |
+| D17 | Hemp Cultivation | Food & Land | n/c | ? | −0.12 |
+| D18 | Urban Agriculture | Food & Land | n/c | 0.50 ⚠ | −0.05 |
+| D19 | Algae Biorefinery | Food & Land | n/c | ? | −0.0003 |
 | D20 | Halting Deforestation | Food & Land | n/a | — | −2.897 |
 | E19 | Awareness Building | Education | n/c | — | −0.8 † |
 | E20 | Participation | Education | n/c | — | −0.6 † |
@@ -345,13 +345,13 @@ Table 1 presents the levers with their current SEC-J scores and CO₂ impact. Ta
 | H30 | Financing Mechanisms | Meta-Framework | n/c | — | −0.3 † |
 | H31 | Regulatory Framework | Meta-Framework | n/c | — | −0.2 † |
 | H32 | Global Coordination | Meta-Framework | n/c | — | 0 † |
-| I33 | Circular Automotive | Mobility | n/c | 0.88 | −1 |
-| I34 | Circular LCV | Mobility | n/c | 0.85 | ? |
-| J01 | Circular Buildings | Construction | n/c | 0.85 | ? † |
-| K01 | Mangroves | Marine & Coastal | n/c | 0.92 | −0.6 |
-| K02 | Seagrass | Marine & Coastal | n/c | 0.90 | −0.26 |
-| K03 | Kelp | Marine & Coastal | n/c | 0.88 | −0.01 |
-| K04 | Salt Marshes | Marine & Coastal | n/c | 0.90 | −0.08 |
+| I33 | Circular Automotive | Mobility | n/c | ? | −1 |
+| I34 | Circular LCV | Mobility | n/c | ? | ? |
+| J01 | Circular Buildings | Construction | n/c | ? | ? † |
+| K01 | Mangroves | Marine & Coastal | n/c | 0.50 ⚠ | −0.6 |
+| K02 | Seagrass | Marine & Coastal | n/c | ? | −0.26 |
+| K03 | Kelp | Marine & Coastal | n/c | ? | −0.01 |
+| K04 | Salt Marshes | Marine & Coastal | n/c | ? | −0.08 |
 | C-2026-001 | PV water disinfection | Community | n/a | — | n/q |
 | C-2026-003 | Rainwater storage silos | Community | n/a | — | n/q |
 | C-2026-004 | Rainwater floats | Community | n/a | — | n/q |
@@ -362,8 +362,8 @@ Table 1 presents the levers with their current SEC-J scores and CO₂ impact. Ta
 
 | ID | Lever | Domain | SEC-J | J | CO₂ (Gt/year) |
 |----|-------|--------|-------|---|---------------|
-| I35 | Active Speed Regulation | Mobility | n/c | 0.82 | n/q |
-| I36 | Circular Heavy Commercial Vehicles | Mobility | n/c | 0.88 | n/q |
+| I35 | Active Speed Regulation | Mobility | n/c | 0.75 ⚠ | n/q |
+| I36 | Circular Heavy Commercial Vehicles | Mobility | n/c | ? | n/q |
 
 **Table 2 (current): Domain-level summary** *(same sources; SEC-J = mean of the domain, only if S, E and C are evidenced for every lever; CO₂ = domain total from co2_master)*
 
@@ -432,7 +432,7 @@ Table 1 presents the levers with their current SEC-J scores and CO₂ impact. Ta
 
 **Aggregate statistics:**
 - Legacy snapshot of Table 1 (Draft v0.1, three-axis SEC), as stated there: mean 0.914 (SD = 0.028), range 0.88–1.00, 29 of 40 applications ≥ 0.90. These figures mix two bases. Recomputed from Table 1a: for its 36 rows mean 0.917 (SD 0.028), range 0.88–1.00, 29 of 36 ≥ 0.90; without the community row (n = 35) mean 0.914 (SD 0.025), range 0.88–0.99, 28 of 35 ≥ 0.90 (`canon/en/CORRIGENDUM_2026-12-21.md`). These values are historical.
-- Current (SEC-J, n = 50): SEC-J calculable for one lever (C11 0.69); no mean is reported, because S, E or C is not evidenced for the others (S evidenced for 5, E for 5, C for 12 of 43 rated levers; `canon/decisions/DEC_2026-12-19_E_methode.md`, `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`); K02 and K04 carry E = 0.00 with respect to CO₂ only, coastal protection and fisheries not included; J-veto triggers: 0; J warnings (J < 0.80): 3 (B09, B11, B12).
+- Current (SEC-J, n = 50): SEC-J calculable for one lever (C11 0.64; J evidenced for 11 of 25 rated levers, `canon/decisions/DEC_2026-12-21_j_belege_pruefung.md`); no mean is reported, because S, E or C is not evidenced for the others (S evidenced for 5, E for 5, C for 12 of 43 rated levers; `canon/decisions/DEC_2026-12-19_E_methode.md`, `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`); K02 and K04 carry E = 0.00 with respect to CO₂ only, coastal protection and fisheries not included; J-veto triggers: 0 of 11 checked (14 not checked); J warnings (J < 0.80): 11.
 - Screened gross CO₂ mitigation potential (layer 1): **−30.88 Gt/year** (53.5% of the 57.7 Gt CO₂eq baseline of 2024 [14]). An earlier "soft avoidance" of −28.5 Gt/year had no derivation and was removed on 2026-12-21. B07 circular economy is −3.7 Gt/year (circular strategies for cement, steel, plastics and aluminium in 2050 [10]); J01 buildings, I34 light commercial vehicles and the community entry C-2026-008 (precision fermentation) have no evidenced CO₂ value and are not summed. Halting deforestation (D20, −2.897 Gt/year) was added on 2026-12-21, and D16 soil and land sinks is now derived from three natural climate solution pathways (reforestation, biochar, peatland restoration; −3.762 Gt/year instead of −5.0), both cost-effective at <100 USD/t CO₂eq in 2030 [20] (SI Table S4). A potential under stated assumptions, not a forecast. The enabling domains A and E to H (governance, education, innovation, monitoring, finance; together −13.2 Gt/year) are listed but not summed, because they act through levers that are already counted. The value for D17 hemp (−0.12 Gt/year) is provisional: it rests on a single study (Pervaiz and Sain 2003, https://doi.org/10.1016/S0921-3449(02)00173-8), which a 2026 review names as the only available net value (https://doi.org/10.1016/j.indcrop.2026.124623).
 - Realistic net CO₂ (Monte-Carlo, scenario B median): **−16.7 Gt/year** (90% interval −21.2 to −12.6); under a 50% implementation stress test −2.9 Gt/year (−5.9 to −0.3). Cascade effects (layer 2) are limited to three items without overlap with layer 1 (−0.9 Gt/year in scenario B); follow-on effects (layer 3) are set to zero because they were either unsourced, converted monetary costs into CO₂, or counted the enabling domain E a second time.
 - All greenhouse gases (GWP100, IPCC AR6): −44.73 Gt CO₂eq/year gross (no remaining documented overlap; bounds −30.88 to −44.73), −27.2 Gt CO₂eq/year net (scenario B median, 90% interval −32.0 to −22.8).
@@ -528,7 +528,7 @@ Draft v0.1 also stated that the meta-application H30 (carbon pricing at €80/t,
 
 **4. Agentic integration uncertainty.** The automation confidence factors (αₖ) are based on current (2025) AI capability assessments. Rapid advances in AI capability could make these estimates conservative within 2–3 years; conversely, AI capability stagnation or safety-driven deployment restrictions could make them optimistic.
 
-**5. Normative transparency and score provenance.** The Provolution weighting (0.30·S + 0.25·E + 0.30·C + 0.15·J) encodes normative priorities — sufficiency and consistency first, justice through the veto — that are debatable. A weight-sensitivity analysis (20,000 Monte-Carlo weight vectors, seed 42; `studies/SENSITIVITY_2026-05-30/`) shows that within ±0.10 of the baseline weights the mean SEC-J changes by less than 0.5 percentage points and no verdict class changes; the J-veto is independent of the weights (minimum J = 0.72). This analysis covers the weights only. Open are a comparison with preference-elicitation methods (AHP/SMART) and a variation of the S/E/C/J scores themselves. The scores are graded expert judgements by the author, J derived partly from legacy values; S, E and C were re-rated on an anchored scale in December 2026 and are kept only where a source supports them (S for 5, E for 5, C for 12 of 43 rated levers; all three for C11 only). These ratings are the framework's own. The sensitivity analysis uses the 25 levers with their earlier S, E and C values and therefore describes the previous state. C is not computed from the consistency matrix, and no independent rater test has yet been run (a protocol exists, `studies/SECJ_INDEPENDENT_TEST_2026-10-14/`, status: planned, no data). We regard transparency about the normative structure as a feature, not a limitation.
+**5. Normative transparency and score provenance.** The Provolution weighting (0.30·S + 0.25·E + 0.30·C + 0.15·J) encodes normative priorities — sufficiency and consistency first, justice through the veto — that are debatable. A weight-sensitivity analysis (20,000 Monte-Carlo weight vectors, seed 42; `studies/SENSITIVITY_2026-05-30/`) shows that within ±0.10 of the baseline weights the mean SEC-J changes by less than 0.5 percentage points and no verdict class changes; the J-veto is independent of the weights (minimum J = 0.72 in the earlier, unaudited J values; since 2026-12-21 the minimum evidenced J is 0.50). This analysis covers the weights only. Open are a comparison with preference-elicitation methods (AHP/SMART) and a variation of the S/E/C/J scores themselves. The scores are graded expert judgements by the author, J derived partly from legacy values; S, E and C were re-rated on an anchored scale in December 2026 and are kept only where a source supports them (S for 5, E for 5, C for 12 of 43 rated levers; all three for C11 only). These ratings are the framework's own. The sensitivity analysis uses the 25 levers with their earlier S, E and C values and therefore describes the previous state. C is not computed from the consistency matrix, and no independent rater test has yet been run (a protocol exists, `studies/SECJ_INDEPENDENT_TEST_2026-10-14/`, status: planned, no data). We regard transparency about the normative structure as a feature, not a limitation.
 
 ### 6.2 Comparison to Existing Frameworks
 
@@ -558,7 +558,7 @@ Draft v0.1 also stated that the meta-application H30 (carbon pricing at €80/t,
 
 **4. Longitudinal validation.** As Provolution applications enter real-world implementation, empirical SEC scores should be tracked and compared against the pre-implementation estimates. This will allow iterative recalibration of the framework's predictive accuracy.
 
-**5. SEC-J dimension.** The justice extension is canonical since 2026-05-10 (PS-U 2.0). STANDARD mode: SEC-J = 0.30·S + 0.25·E + 0.30·C + 0.15·J; JUSTICE mode: 0.25·S + 0.15·E + 0.20·C + 0.40·J; J-veto at J < 0.50, flag "social inconsistency" at J < 0.40, warning with implementation obligations at J < 0.80 (currently B09, B11, B12). Draft v0.1 described this extension as under development with the formula 0.5·S + 0.3·E + 0.1·C + 0.1·J; that formula and the intermediate SECJ_SPEC v1.0 weights (0.40/0.25/0.15/0.20) are superseded (`canon/en/CORRIGENDUM_2026-04-27.md`, `canon/en/CORRIGENDUM_2026-05-28.md`). Specification: `canon/de/06_framework_extensions_v2.0_SECJ.md`.
+**5. SEC-J dimension.** The justice extension is canonical since 2026-05-10 (PS-U 2.0). STANDARD mode: SEC-J = 0.30·S + 0.25·E + 0.30·C + 0.15·J; JUSTICE mode: 0.25·S + 0.15·E + 0.20·C + 0.40·J; J-veto at J < 0.50, flag "social inconsistency" at J < 0.40, warning with implementation obligations at J < 0.80 (currently all eleven levers with an evidenced J; J is not evidenced for 14 of 25). Draft v0.1 described this extension as under development with the formula 0.5·S + 0.3·E + 0.1·C + 0.1·J; that formula and the intermediate SECJ_SPEC v1.0 weights (0.40/0.25/0.15/0.20) are superseded (`canon/en/CORRIGENDUM_2026-04-27.md`, `canon/en/CORRIGENDUM_2026-05-28.md`). Specification: `canon/de/06_framework_extensions_v2.0_SECJ.md`.
 
 ---
 
