@@ -89,7 +89,10 @@ def norm(text: str) -> str:
     for a, b in (("\u2212", "-"), ("\u2013", "-"), ("\u2014", "-"), ("\u2019", "'"), ("\u2018", "'"),
                  ("\u201c", '"'), ("\u201d", '"'), ("\u201e", '"'), ("\u00a0", " "), ("\u202f", " ")):
         t = t.replace(a, b)
-    return re.sub(r"\s+", " ", t).strip()
+    t = re.sub(r"\s+", " ", t).strip()
+    # Tiefgestellte Ziffern trennt die PDF-Extraktion oft ab: "CO 2 e" -> "CO2e"
+    t = re.sub(r"\b(CO|CH|N) ?([24]) ?(e|eq)\b", r"\1\2\3", t)
+    return re.sub(r"\b(CO|CH) ([24])\b", r"\1\2", t)
 
 
 def zahlen_im_text(text: str) -> list[float]:

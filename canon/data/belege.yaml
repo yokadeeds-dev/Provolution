@@ -10,7 +10,8 @@ quellen:
     url: "https://circulareconomy.europa.eu/platform/sites/default/files/emf_completing_the_picture.pdf"
     typ: auszug
     datei: canon/belege/auszuege/emf2019.txt
-    pdf_sha256: null  # wird gesetzt, sobald der Auszug gegen das PDF geprüft ist (--pdf)
+    pdf_sha256: "2e8c9b24a5cad7d8026404b68bc4cab1c4c1dd1f4bd3effcb90dec3f6cf07905"  # 2.043.349 Bytes, geladen 2026-12-21 von der URL oben
+    pdf_geprueft: "2026-12-21: Text aus den PDF-Bytes extrahiert (ToUnicode), alle 3 Zitate des Auszugs gefunden, S. 24 bestätigt"
   unep2025_pm:
     titel: "UNEP (2025): Pressemitteilung zum Emissions Gap Report 2025, 4. November 2025"
     url: "https://www.unep.org/en/news-and-stories/press-release/new-climate-pledges-only-slightly-lower-dangerous-global-warming"
@@ -24,7 +25,7 @@ quellen:
   griscom2017_si:
     titel: "Griscom et al. (2017): Natural climate solutions. PNAS 114(44), SI Appendix, Tabelle S1"
     url: "https://doi.org/10.1073/pnas.1710465114"
-    typ: ausstehend  # Zitat noch nicht abgelegt
+    typ: ausstehend  # Zitat noch nicht abgelegt; Abruf 2026-12-21 bei pnas.org und PMC an Bot-Prüfung gescheitert, PDF von Yoka nötig
   deng2026:
     titel: "Deng et al. (2026), Industrial Crops and Products, Abstract"
     url: "https://doi.org/10.1016/j.indcrop.2026.124623"
