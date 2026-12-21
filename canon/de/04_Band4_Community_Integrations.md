@@ -169,8 +169,8 @@ Risiken/Nebenwirkungen:
 - Evidence_Level: 2
 - PS-Verdict: zurückgestellt, bis S, E und C belegt sind (bis 2026-12-20: BESTANDEN, E1–E8 alle ✅, PS:FULL)
 - Domäne: Klima / Ernährung / Materialien / Governance
-- CO₂-Impact: ~−3,0 Gt CO₂eq/Jahr (PF-Protein −2,0 + Hanf-Kaskade additive −1,0; additive zu B08/D17)
-- Hinweis zum CO₂-Wert: Die −2,0 Gt liegen über den Emissionen des gesamten Milchsektors (rund 1,71 Gt CO₂eq im Jahr 2015, FAO/GDP). Der Wert ist nicht belegt und noch nicht geändert; er wird mit den übrigen CO₂-Werten geprüft (`canon/decisions/DEC_2026-12-20_d17_enabler_co2_vorschlag.md`)
+- CO₂-Impact: ? (nicht belegt, nicht addiert seit 2026-12-21; vorher ~−3,0 Gt CO₂eq/Jahr = PF-Protein −2,0 + Hanf-Kaskade −1,0)
+- Hinweis zum CO₂-Wert (berichtigt 2026-12-21): Die −2,0 Gt lagen über den Emissionen des gesamten Milchviehsektors (1.711,8 Mt CO₂eq im Jahr 2015, FAO/GDP 2018). Diese Emissionen sind überwiegend Methan und Lachgas (Tierhaltung insgesamt: 44 % CH₄, 29 % N₂O, 27 % CO₂, FAO 2013); die Methan-Minderung aus weniger Tierhaltung zählt schon in der CH₄-Schicht. Eine Ökobilanz 2026 (Int J LCA, doi 10.1007/s11367-026-02765-3) fand für ein PF-Getränk im EU-Strommix 40 % weniger Emissionen als Kuhmilch. Die Hanf-Kaskade (−1,0) hat keine Rechnung und überlappt D17, B08 und J01. Entscheidung: `canon/decisions/DEC_2026-12-21_co2_posten_vorschlag.md`
 
 Kurzbeschreibung:
 Zweigliedriges System: (1) Präzisionsfermentation (PF) substituiert tierische Milch- und Spezialproteine durch Bioreaktoren (K. phaffii, S. cerevisiae) mit >95 % Qualitätskonformität. (2) „Great Land Liberation" — die freiwerdenden Weideflächen (bis 100 Mio. ha) werden durch eine 3–5-jährige Nutzhanf-Interphase regeneriert: Phytoremediation nitratbelasteter Böden, CO₂-Sequestrierung (9–22 t/ha/Saison), Bodenstrukturverbesserung und sofortige Einkommensalternative für ehemalige Milchbauern als Faser- und Schill-Zulieferer. Hanf fungiert als „Transitional Crop", der die soziökonomische Brücke zwischen Tierhaltung und neuer Bioökonomie schlägt, und als Rohstoffquelle für biobasierte Werkstoffe (Hempcrete, Biokunststoffe, Verbundmaterialien).

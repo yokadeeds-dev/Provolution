@@ -1,10 +1,29 @@
 # DEC 2026-12-21: Weitere CO₂-Posten (B07 Kreislauf, J01 Gebäude, C-2026-008 Präzisionsfermentation, I34, weiche Vermeidungen)
 
 **Datum:** 2026-12-21
-**Status:** VORSCHLAG, nicht entschieden. Kein Kanon-Wert ist geändert. Umsetzung erst nach Yokas Wahl.
+**Status:** ENTSCHIEDEN, Option A (Yoka, Entscheidungskarte „A: Streng, nur Belegtes zählt“, 2026-12-21). Umgesetzt im selben PR; gilt mit dem Merge durch Yoka.
 **Auftrag:** Yoka, „dann prüfe weitere CO2 Posten“, 2026-12-21 (offene Posten laut `canon/en/CORRIGENDUM_2026-12-20_INDIRECT_DOMAINS.md` §3)
 **Betrifft:** `canon/data/co2_master.yaml` v1.11, `impact_master.yaml`, `studies/CO2_BILANZ_2026-05-28/monte_carlo.py` (Schicht 2/3), `canon/STATUS.md`
 **Nachrechnung:** `studies/CO2_POSTEN_2026-12-21/mc_varianten.py` (gleiche Methode und Zufallsfolge wie `monte_carlo.py`; die Kontrollzeile gibt die heutigen Werte exakt wieder)
+
+## 0. Umsetzung
+
+| Kennzahl (Gt pro Jahr) | vorher | **jetzt** |
+|---|---:|---:|
+| direkte Summe, brutto | −40,32 | **−29,22** |
+| Anteil an 57,7 Gt | 69,9 % | **50,6 %** |
+| Gesamtpotenzial (mit weicher Vermeidung) | −68,82 | **−29,22** |
+| realistisch netto, Szenario B | −31,6 [−38,8 bis −25,1] | **−15,6 [−19,9 bis −11,7]** |
+| Stresstest, halbe Umsetzung | −8,5 | **−2,35** |
+| alle Treibhausgase, brutto | −52,17 | **−43,07** |
+| alle Treibhausgase, netto B | −40,6 [−48,1 bis −33,9] | **−26,2 [−30,8 bis −22,0]** |
+
+- **Daten:** `co2_master.yaml` v1.12, `impact_master.yaml` v2.19, `overlap_matrix.yaml` v1.2. Nicht belegte CO₂-Werte stehen als `null` (J01, I34, C-2026-008) und in `gesamt.unbelegt_nicht_addiert`; Domäne J hat `zaehlt_in_summe: false`, `grund_nicht_addiert: unbelegt`. Das Prüfskript rechnet das nach.
+- **Korrektur gegenüber dem Vorschlag (B10):** Der B10-Wert (−2,0) ist laut Band 4 und `overlap_matrix.yaml` vermiedenes Deponie-Methan, kein Material-CO₂. Er gehört deshalb in die CH₄-Schicht B, wo er schon steht, und nicht in B07. Die CO₂-Zahl von Option A ändert sich dadurch nicht (Domäne B −9,8). Der Gas-Overlap B10 fällt von 2,0 auf 0, die Treibhausgas-Summe bleibt dadurch richtig.
+- **Netto-Modell:** `monte_carlo.py` Schicht 2 = −0,5 / −0,9 / −1,25, Schicht 3 = 0. Alle Figuren, CSV-Tabellen, Input-Sensitivität und Sankey neu erzeugt.
+- **Korrekturnotiz:** `canon/en/CORRIGENDUM_2026-12-21_FURTHER_CO2_ITEMS.md`.
+
+Die folgenden Abschnitte sind der Vorschlag, wie er zur Entscheidung vorlag.
 
 ## Kurz
 
@@ -33,7 +52,7 @@ Folge (Median Szenario B, CO₂ netto): **−31,6 → −15,6 Gt (27,1 % von 57,
 
 **Domäne B:** Die „Bereinigung“ von −31,6 (Summe der Einzelwerte) auf −14,6 ist nirgends gerechnet. Mit B07 −3,7 gilt:
 - **B09 Materialfluss-Steuerung (−0,5):** laut Kanon „indirekt (Tracking enables andere Hebel)“. Nach der Regel vom 20.12. (A, E–H) nicht addieren.
-- **B10 Abfall-zu-Ressource (−2,0):** Recycling von Material liegt im Umfang von EMF 3,7. Nicht zusätzlich addieren.
+- **B10 Abfall-zu-Ressource (−2,0):** Recycling von Material liegt im Umfang von EMF 3,7. Nicht zusätzlich addieren. *(Nachtrag bei der Umsetzung: Der Wert selbst ist Deponie-Methan und steht schon in der CH₄-Schicht, siehe Abschnitt 0.)*
 - Rest: B07 3,7 + B08 1,5 + B11 1,8 + B12 2,5 + B13 0,3 = **−9,8**.
 - **Nicht geprüft:** die Werte von B08, B11, B12 und B13 selbst. B11 und B12 haben in Band 4 v4.2 keinen eigenen Abschnitt.
 

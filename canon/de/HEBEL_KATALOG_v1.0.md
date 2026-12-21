@@ -45,7 +45,7 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
-| B07 | KREISLAUFWIRTSCHAFT | kreislaufwirtschaft | band4-canonical | -23.0 | konsistent |
+| B07 | KREISLAUFWIRTSCHAFT | kreislaufwirtschaft | band4-canonical | -3.7 | v1.23: vorher -23.0 ohne Herleitung; jetzt Materialteil nach Ellen MacArthur Foundation 2019; schließt B10 ein |
 | B08 | BIOPOLYMERE (HANF) | bio_polymere | band4-canonical | -1.5 | konsistent |
 | B09 | MATERIALFLUSS-STEUERUNG | materialfluss_steuerung | band4-canonical | -0.5 | ✅ konsistent (v1.5 Drift-Resolution 2026-05-28: Tag wasserstoff/-2.8 → materialfluss_steuerung/-0.5 nach band4-canonical) |
 | B10 | ABFALL-ZU-RESSOURCE | abfall_zu_ressource | band4-canonical | -2.0 | ✅ konsistent (v1.5 Drift-Resolution 2026-05-28: Tag ccs/-1.2 → abfall_zu_ressource/-2.0 nach band4-canonical) |
@@ -120,13 +120,13 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
 | I33 | KREISLAUF-AUTO | kreislauf_auto | band4-canonical | -1.0 | Promoted 2026-05-28 stub→band4-canonical (Kap. 10 Domäne I in Band 4 v4.2); STUB-File `Kreislauf-Auto/Konzept_Kreislauf-Auto.md` bleibt als ausführliche Konzept-Historie |
-| I34 | — (in eigenem File) | kreislauf_lnf | stub | -0.3 | STUB-File `Kreislauf-LNF/STUB_I34_Kreislauf_LNF.md`; Promotion zu band4-canonical analog I33 als Folge-Aufgabe |
+| I34 | — (in eigenem File) | kreislauf_lnf | stub | ? | v1.23: vorher -0.3, Rechenfehler im Stub (10 % von I33 = -0.1), nicht belegt; STUB-File `Kreislauf-LNF/STUB_I34_Kreislauf_LNF.md`; Promotion zu band4-canonical analog I33 als Folge-Aufgabe |
 
 ### Domain J — Konstruktion (1) · band4-canonical seit 2026-05-29
 
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
-| J01 | KREISLAUF-GEBÄUDE | kreislauf_gebaeude | band4-canonical | -3.0 | ✅ v1.5 STUB → band4-canonical: Vollkonzept Band 4 v4.2 KAPITEL 10c mit 13-Sektionen-Format (Embodied-Carbon-Limit + Hempcrete + Hanfbast-Bewehrung + Hanffaser-Dämmung + Material-Pässe); SEC-J 0,93 (PR #13; seit v1.19 nicht berechenbar) |
+| J01 | KREISLAUF-GEBÄUDE | kreislauf_gebaeude | band4-canonical | ? | v1.23: vorher -3.0, nicht belegt (Obergrenze graue Emissionen Zement+Stahl in Gebäuden ~2,2 Gt, IPCC AR6), nicht addiert; ✅ v1.5 STUB → band4-canonical: Vollkonzept Band 4 v4.2 KAPITEL 10c mit 13-Sektionen-Format (Embodied-Carbon-Limit + Hempcrete + Hanfbast-Bewehrung + Hanffaser-Dämmung + Material-Pässe); SEC-J 0,93 (PR #13; seit v1.19 nicht berechenbar) |
 
 ### Domain K — Marine & Küste (4) · neu 2026-05-28
 
@@ -157,7 +157,7 @@ Plus verwandter Hebel **D19 Algen-Bioraffinerie** (AUTO_INTEGRATE Kategorie B Ka
 | C-2026-003 | Dezentrale Regenwasser-Speicherung (Silos) | community-integration | n/a | 2026-01-22 | `canon/de/04_Band4_Community_Integrations.md` |
 | C-2026-004 | Regenwasser-Speicherung mit Schwimmersystemen | community-integration | n/a | 2026-01-22 | `canon/de/04_Band4_Community_Integrations.md` |
 | C-2026-007 | Globale Energie-Effizienz als Querschnittsprinzip | community-integration | 0.0 (overlap C11-C14) | 2026-04-18 | `canon/de/04_Band4_Community_Integrations.md` |
-| C-2026-008 | Präzisionsfermentation + Hanf-Kaskade | community-integration | -3.0 | 2026-04-18 | `canon/de/04_Band4_Community_Integrations.md` |
+| C-2026-008 | Präzisionsfermentation + Hanf-Kaskade | community-integration | ? (vorher -3.0, nicht belegt) | 2026-04-18 | `canon/de/04_Band4_Community_Integrations.md` |
 
 ---
 
@@ -172,7 +172,7 @@ Plus verwandter Hebel **D19 Algen-Bioraffinerie** (AUTO_INTEGRATE Kategorie B Ka
 | **n_total_kanonisch** | **49** | Hebel-Katalog v1.5: +D19 (=48+1) |
 | **n_domains** | **11** | A–K (Domain K voll-integriert 2026-05-28 v1.5) |
 | **n_yaml_quantified** | 41 | YAML SSOT (40 apps + 1 community; abgeleitet, CI-geprüft seit 2026-10-14) — **Subset** des Katalogs |
-| CO2-Reduktion (YAML, hart) | -40.32 Gt/yr | v1.11, ohne die indirekten Domänen A, E bis H (-13.2 Gt), D17 vorläufig -0.12 (vorher v1.10 -56.20; v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
+| CO2-Reduktion (YAML, hart) | -29.22 Gt/yr | v1.12, ohne die indirekten Domänen A, E bis H (-13.2 Gt) und ohne die nicht belegten J01, I34, C-2026-008; B07 -3.7, Domäne B -9.8 (vorher v1.11 -40.32; v1.10 -56.20; v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
 
 ---
 
@@ -304,6 +304,9 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 ---
 
 ## Versions-History
+
+**v1.23 (2026-12-21, weitere CO₂-Posten):**
+- B07 -23.0 → -3.7 (Ellen MacArthur Foundation 2019, Materialteil), Domäne B -14.6 → -9.8 (B09 indirekt, B10 in B07 und in der CH₄-Schicht). J01, I34 und C-2026-008 nicht belegt (`?`), nicht addiert. Weiche Vermeidung -28.5 gestrichen. reduktion_hart -40.32 → -29.22. Hebel-Anzahl und SEC-J unverändert. Entscheidung: `canon/decisions/DEC_2026-12-21_co2_posten_vorschlag.md`
 
 **v1.22 (2026-12-20, indirekte Domänen nicht addiert, D17 berichtigt):**
 - A, E, F, G und H (zusammen -13.2 Gt/yr) behalten ihre Werte, zählen aber nicht mehr in reduktion_hart. D17 Hanf -2.8 → -0.12, vorläufig, nur aus der Zusammenfassung belegt. reduktion_hart -56.20 → -40.32. Übrige Einzelwerte, Hebel-Anzahl und SEC-J unverändert. Entscheidung: `canon/decisions/DEC_2026-12-20_d17_enabler_co2_vorschlag.md`

@@ -10,7 +10,7 @@
 
 Band 4 dokumentiert **n kanonische Provolution-Hebel** (aktuell **49 Hebel im Kanon über 11 Domänen A–K**, davon **38 band4-canonical** mit Vollkonzept; Stand v1.5 2026-05-29). n wächst dynamisch via AUTO-INTEGRATE. Autoritative Zählung und Werte-Glossar: [`canon/STATUS.md`](../STATUS.md).
 
-**Kernaussage:** Die n kanonischen Hebel bilden ein vollständiges, konsistentes System zur systematischen Klimatransformation. Bei voller Implementation reduzieren sie CO₂-Emissionen um **-40.32 Gt/Jahr** (69,9 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; gescreentes Potenzial, keine Prognose — realistischer Netto-Median −31,6 Gt/Jahr, siehe canon/STATUS.md §2).
+**Kernaussage:** Die n kanonischen Hebel bilden ein vollständiges, konsistentes System zur systematischen Klimatransformation. Bei voller Implementation reduzieren sie CO₂-Emissionen um **-29.22 Gt/Jahr** (50,6 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; gescreentes Potenzial, keine Prognose — realistischer Netto-Median −15,6 Gt/Jahr, siehe canon/STATUS.md §2).
 
 **Basis:** Alle Hebel werden nach dem **SEC-Prinzip** (Band 1) geprüft. S, E und C zählen nur mit Beleg. Alle drei belegt sind seit 2026-12-20 nur bei C11, deshalb hat nur C11 einen Score; ein Durchschnitt entfällt (`canon/decisions/DEC_2026-12-19_E_methode.md`, `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`).
 
@@ -438,7 +438,7 @@ Go/No-Go-Entscheidungen human-getroffen. Risiko-Akzeptanz human-definiert. Stake
 
 ### B07: KREISLAUFWIRTSCHAFT
 
-**SEC-J-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4 | **CO₂:** -23 Gt/Jahr
+**SEC-J-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4 | **CO₂:** -3,7 Gt/Jahr (berichtigt 2026-12-21, vorher -23)
 
 #### 1. DEFINITION
 Systemischer Ansatz zur Transformation linearer Produktions-Systeme (Take-Make-Waste) zu zirkulären Kreisläufen. Materialien bleiben in Nutzung durch Re-Use, Repair, Refurbish, Recycle.
@@ -455,7 +455,7 @@ Systemischer Ansatz zur Transformation linearer Produktions-Systeme (Take-Make-W
 - **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.90 — J aus PS-U 2.0 Nachrüstung 2026-05-28)
 
 #### 3. WIRKUNG
-- **Primär:** Ressourcen-Verschwendung -70%, CO₂-Emissionen -45% (23 Gt/Jahr)
+- **Primär:** Ressourcen-Verschwendung -70%; CO₂ -3,7 Gt/Jahr im Jahr 2050 für Zement, Stahl, Kunststoff und Aluminium (Ellen MacArthur Foundation 2019, Completing the Picture, S. 24–25; berichtigt 2026-12-21: vorher „CO₂-Emissionen -45 % (23 Gt/Jahr)“; 45 % ist laut dieser Quelle der Anteil der Produktherstellung an allen Emissionen, kein Einsparpotenzial)
 - **Sekundär:** Material-Kosten -40%, Jobs +5M, Resiliente Supply Chains
 - **Indikatoren:** Recycling-Rate 10%→70%, Material-Produktivität +60%, Abfall 50→15 Gt (10 Jahre)
 
@@ -2525,7 +2525,7 @@ Schutz und Restoration von Salzmarschen — temperate und tropische Gezeiten-Leb
 **Zweck:** Gebäude und Bauwerke als systemische Hebel-Klasse — vom CO₂-Emittenten zum strukturellen Kohlenstoffspeicher mit dem größten sektoralen Hebel überhaupt (Bauen & Betrieb von Gebäuden verursachen ~38 % der globalen Treibhausgas-Emissionen).
 **Hebel:** 1 (J01) · Promotion zu band4-canonical 2026-05-29 (vorher STUB)
 **Durchschnittlicher SEC-J-Score:** nicht berechenbar (E nicht für alle Hebel belegt, `canon/decisions/DEC_2026-12-19_E_methode.md`)
-**Domain-Total CO₂:** -3,0 Gt/Jahr (konservative Schätzung — adressierbarer Anteil Neubauten + Kernsanierungen)
+**Domain-Total CO₂:** ? (nicht belegt, nicht addiert; berichtigt 2026-12-21, vorher -3,0 Gt/Jahr ohne Rechnung. Obergrenze: graue Emissionen aus Zement und Stahl in Gebäuden rund 2,2 Gt, IPCC AR6 WGIII Kap. 9; überlappt B07 und C11. `canon/decisions/DEC_2026-12-21_co2_posten_vorschlag.md`)
 
 **Kapitel-Numerierung:** Diese Domain wurde 2026-05-29 zwischen Domain K (Marine & Küste) und der Integrations-Roadmap eingefügt. Pragmatische Sub-Numerierung 10c vermeidet Cross-Reference-Drift in nachfolgenden Kapiteln; vollständiges Re-Numbering bei Band 4 v4.3 geplant (logische Reihenfolge dann: I → J → K).
 
@@ -2549,7 +2549,7 @@ Carbon Sink:             Gebäude speichert CO₂ für 50–100+ Jahre im Tragwe
 
 ### J01: KREISLAUF-GEBÄUDE
 
-**SEC-J-Score:** nicht berechenbar (S und E nicht belegt) | **Band:** 4 | **CO₂:** -3.0 Gt/Jahr (global; ~21 % der Sektoral-Emissionen Gebäude) | **Promoted:** 2026-05-29 (aus STUB → band4-canonical) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29)
+**SEC-J-Score:** nicht berechenbar (S und E nicht belegt) | **Band:** 4 | **CO₂:** ? (nicht belegt seit 2026-12-21; vorher -3.0 Gt/Jahr) | **Promoted:** 2026-05-29 (aus STUB → band4-canonical) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29)
 
 #### 1. DEFINITION
 
@@ -2698,7 +2698,7 @@ Beide Anker zeigen: Die Idee, bio-basiert und langlebig zu bauen, ist alt — si
 
 - YAML-Eintrag in `canon/data/co2_master.yaml` aktualisiert (STUB-Hinweis entfernt, Domain-J als band4-canonical)
 - Lesefassungs-Kapitel Domain J (Konstruktion) noch nicht geschrieben — Kreislauf-Gebäude als Hauptthema, Hempcrete-Renaissance-Anker, BasEcoCrete-Pilot-Erzählung
-- Quantifizierung präzisieren: globale CO₂-Wirkung (-3,0 Gt/Jahr ist konservative Schätzung; bei vollständiger Bestands-Sanierungs-Skalierung deutlich höher denkbar; alternative Schätzungen reichen bis -5 Gt/Jahr)
+- Quantifizierung präzisieren: globale CO₂-Wirkung (seit 2026-12-21 „?“: der frühere Wert -3,0 Gt/Jahr lag über den gesamten grauen Emissionen aus Zement und Stahl in Gebäuden, rund 2,2 Gt; nötig ist eine Rechnung für den Zusatzbeitrag zu B07 und C11)
 - J02 Hybrid-Hochbau (Hochhäuser > 8 Stockwerke) als eigene App-Klasse spezifizieren
 - Material-Pass-Standardisierung verbindlich definieren (ISO 22057 + EPBD-Anker)
 - Sozialwohnbau-Pilot in DE (mit kommunalem oder Genossenschafts-Träger) als konkrete Skalierungs-Spur definieren
@@ -2783,7 +2783,7 @@ Die n kanonischen Hebel bilden ein **vernetztes System** mit drei Ebenen:
 - B07, C11, D16 auf voller Kapazität
 - **Net-Zero bis 2040-2050 als Ziel** (rechnerisch erreicht es im Median kein Szenario; am nächsten kommt C mit 98,9 % über alle Treibhausgase)
 
-**Impact:** -40.32 Gt CO₂/Jahr (Potenzial), System vollständig implementiert, Star Trek-Moment
+**Impact:** -29.22 Gt CO₂/Jahr (Potenzial), System vollständig implementiert, Star Trek-Moment
 
 ---
 
@@ -2797,14 +2797,14 @@ Alle übrigen Hebel: nicht berechenbar, weil S, E oder C nicht belegt ist. Bis 2
 ---
 
 **Hebel nach CO₂-Impact (Top 6):**
-1. B07 Kreislaufwirtschaft - -23 Gt/Jahr
-2. C11 Erneuerbare Integration - -15 Gt/Jahr
-3. D16 CO₂-Senken Boden - -5 Gt/Jahr (+ 200 Gt kumulativ über 50 Jahre)
-4. D15 Regen-Landwirtschaft - -4 Gt/Jahr
-5. B10 Abfall-Ressource - -2 Gt CO₂eq/Jahr
-6. B08 Biopolymere Hanf - -1.5 Gt/Jahr
+1. C11 Erneuerbare Integration - -15 Gt/Jahr
+2. D16 CO₂-Senken Boden - -5 Gt/Jahr (+ 200 Gt kumulativ über 50 Jahre)
+3. D15 Regen-Landwirtschaft - -4 Gt/Jahr
+4. B07 Kreislaufwirtschaft - -3,7 Gt/Jahr (bis 2026-12-21: -23)
+5. B12 Biomasse - -2,5 Gt/Jahr
+6. B10 Abfall-Ressource - -2 Gt CO₂eq/Jahr (Deponie-Methan; zählt seit 2026-12-21 in der CH₄-Schicht, nicht in der CO₂-Summe)
 
-**Total CO₂-Impact:** -40.32 Gt/Jahr (69,9 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; Potenzial, keine Prognose)
+**Total CO₂-Impact:** -29.22 Gt/Jahr (50,6 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; Potenzial, keine Prognose)
 
 ---
 
@@ -2838,10 +2838,10 @@ Alle übrigen Hebel: nicht berechenbar, weil S, E oder C nicht belegt ist. Bis 2
 | **Domain-Ø SEC-J** | für alle Domänen nicht berechenbar (bis 2026-12-19: A 0,92 · B 0,884 · C 0,90 · D 0,894 · I 0,913 · J 0,93 · K 0,913; E, F, G, H schon seit 2026-12-18) |
 | **SEC-J Warnschwellen (J < 0,80)** | **3 Hebel:** B09 J=0,72 (Algorithmisches-Management) · **B11 J=0,78** (H2-Just-Transition, PR #13) · **B12 J=0,75** (Tank-oder-Teller, PR #13) — Implementierungs-Auflagen in `impact_master.yaml` v2.4 `sec_j_scores.implementation_constraints` |
 | **J-Veto-Auslösungen (J < 0,50)** | 0 (keine) |
-| **CO₂-Potential Schicht 1 (direkt, Domain B, C, D, I, J, K + Communities)** | **−40,32 Gt/Jahr** (`co2_master.yaml` v1.11, indirekte Domänen A, E bis H mit −13,2 Gt nicht addiert, D17 Hanf vorläufig −0,12; v1.10: −56,20; v1.9: −56,56; v1.8: −57,05; v1.4: −58,6; v1.2: −59,8) |
-| **CO₂-Potential netto Szenario B (Erwartungswert, Monte-Carlo)** | **Median −31,6 Gt/yr [90 %-KI: −38,8, −25,1]** (N=10 000, `monte_carlo.py`) |
-| **alle Treibhausgase netto Szenario B** | **Median −40,6 Gt CO₂eq/yr [90 %-KI: −48,1, −33,9]** (`ghg_monte_carlo.py`) |
-| **CO₂-Potential netto Szenario S (50 %-Stresstest, PF-E7)** | Median −8,5 Gt/yr [90 %-KI: −12,6, −4,8] |
+| **CO₂-Potential Schicht 1 (direkt, Domain B, C, D, I, J, K + Communities)** | **−29,22 Gt/Jahr** (`co2_master.yaml` v1.12: B07 −3,7, Domäne B −9,8; J01, I34, C-2026-008 nicht belegt und nicht addiert; v1.11: −40,32, indirekte Domänen A, E bis H mit −13,2 Gt nicht addiert, D17 Hanf vorläufig −0,12; v1.10: −56,20; v1.9: −56,56; v1.8: −57,05; v1.4: −58,6; v1.2: −59,8) |
+| **CO₂-Potential netto Szenario B (Erwartungswert, Monte-Carlo)** | **Median −15,6 Gt/yr [90 %-KI: −19,9, −11,7]** (N=10 000, `monte_carlo.py`) |
+| **alle Treibhausgase netto Szenario B** | **Median −26,2 Gt CO₂eq/yr [90 %-KI: −30,8, −22,0]** (`ghg_monte_carlo.py`) |
+| **CO₂-Potential netto Szenario S (50 %-Stresstest, PF-E7)** | Median −2,35 Gt/yr [90 %-KI: −5,2, +0,2] |
 | **Finanzierung verfügbar** | €4.5 Billion/Jahr |
 | **Innovation-Beschleunigung** | -50% Time-to-Market |
 | **Fallbeispiele** | 200+ (inkl. Motorsport-Pilote I33; Pilot-Projekt-Register K01–K04 in KAPITEL 10b dokumentiert) |
@@ -2951,7 +2951,7 @@ Siehe `40_WORK/TEMPLATE_ANWENDUNG.md` für vollständiges Template und `40_WORK/
 ### Kernaussagen
 
 **1. Mathematischer Nachweis:**
-Provolution kann Klimakrise lösen. **-40.32 Gt CO₂/Jahr** Potenzial bei voller Implementation = 69,9 % der globalen Emissionen (Baseline 57,7 Gt CO₂eq 2024; realistischer Netto-Median −31,6 Gt CO₂ bzw. −40,6 Gt CO₂eq für alle Treibhausgase).
+Provolution kann Klimakrise lösen. **-29.22 Gt CO₂/Jahr** Potenzial bei voller Implementation = 50,6 % der globalen Emissionen (Baseline 57,7 Gt CO₂eq 2024; realistischer Netto-Median −15,6 Gt CO₂ bzw. −26,2 Gt CO₂eq für alle Treibhausgase).
 
 **2. System-Ansatz ist essentiell:**
 Einzelne Hebel reichen nicht. Die n kanonischen Hebel bilden ein vollständiges, konsistentes System.

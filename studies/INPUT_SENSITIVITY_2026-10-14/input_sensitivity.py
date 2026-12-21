@@ -82,6 +82,8 @@ for dkey, d in co2["domains"].items():
     if not d.get("zaehlt_in_summe", True):
         continue  # indirekte Domänen (A, E-H) sind nicht Teil von Schicht 1
     for key, val in (d.get("apps") or {}).items():
+        if val is None:
+            continue  # nicht belegt, nicht Teil von Schicht 1 (DEC_2026-12-21_co2_posten_vorschlag)
         line = next((l for l in raw_co2.splitlines() if l.strip().startswith(key + ":")), "")
         m = RANGE_RE.search(line)
         if m:
@@ -92,6 +94,8 @@ for dkey, d in co2["domains"].items():
             src = "Standard ±25 %"
         levers.append((key, dkey, abs(val), lo, hi, group_factor.get(key, 1.0), src))
 for cid, c in co2["community_integrations"]["integrations"].items():
+    if c["co2_impact_gt_per_year"] is None:
+        continue  # nicht belegt
     v = abs(c["co2_impact_gt_per_year"])
     levers.append((cid, "Community", v, v * (1 - DEFAULT_REL), v * (1 + DEFAULT_REL), 1.0, "Standard ±25 %"))
 

@@ -42,7 +42,7 @@ Carbon Sink:             Gebäude speichert CO₂ für 50–100+ Jahre im Tragwe
 
 - Gebäude & Bau: ~14 Gt CO₂/Jahr global (Betrieb + Embodied Carbon)
 - Adressierbarer Anteil (Neubauten + Kernsanierungen): ~30% des Sektors
-- Konservative Schätzung J01: **~3.0 Gt CO₂/Jahr** (Embodied Carbon Reduktion + Speicherung)
+- Konservative Schätzung J01: **~3.0 Gt CO₂/Jahr** (Embodied Carbon Reduktion + Speicherung). **Berichtigt 2026-12-21:** nicht belegt, im Kanon `?`. Gebäude 2019: 12 Gt CO₂-eq, davon 18 % Zement und Stahl (≈ 2,2 Gt, IPCC AR6 WGIII Kap. 9); „38 %“ ist ein Anteil an den energie- und prozessbedingten CO₂-Emissionen (`canon/decisions/DEC_2026-12-21_co2_posten_vorschlag.md`)
 - Langfristig kumulativ deutlich höher durch 50–100-jährige Speicherung im Bestand
 
 ---

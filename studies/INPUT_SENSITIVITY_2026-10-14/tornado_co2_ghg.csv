@@ -1,37 +1,34 @@
 kategorie,eingang,wert_unten,wert_oben,d_co2_unten,d_co2_oben,swing_co2,d_ghg_unten,d_ghg_oben,swing_ghg,quelle_bandbreite
-Hebel,B07_kreislaufwirtschaft,-17.250,-28.750,1.669,-1.668,3.337,1.676,-1.656,3.332,"Standard ±25 %, Overlap-Faktor 0.46"
-Hebel,B08_bio_polymere,-1.125,-1.875,0.108,-0.110,0.219,0.109,-0.110,0.218,"Standard ±25 %, Overlap-Faktor 0.46"
-Hebel,B09_materialfluss_steuerung,-0.375,-0.625,0.036,-0.037,0.073,0.037,-0.036,0.073,"Standard ±25 %, Overlap-Faktor 0.46"
-Hebel,B10_abfall_zu_ressource,-1.500,-2.500,0.145,-0.147,0.292,0.146,-0.147,0.293,"Standard ±25 %, Overlap-Faktor 0.46"
-Hebel,B11_transformation,-1.350,-2.250,0.130,-0.132,0.263,0.131,-0.132,0.263,"Standard ±25 %, Overlap-Faktor 0.46"
-Hebel,B12_biomasse,-1.875,-3.125,0.181,-0.183,0.363,0.182,-0.184,0.366,"Standard ±25 %, Overlap-Faktor 0.46"
-Hebel,B13_lokale_on_demand_fertigung,-0.200,-0.500,0.063,-0.129,0.192,0.064,-0.129,0.192,YAML-Bandbreite
-Hebel,C11_erneuerbare,-11.250,-18.750,1.460,-1.457,2.917,1.464,-1.448,2.912,"Standard ±25 %, Overlap-Faktor 0.61"
-Hebel,C12_speicher,-1.575,-2.625,0.204,-0.205,0.409,0.206,-0.206,0.412,"Standard ±25 %, Overlap-Faktor 0.61"
-Hebel,C13_smart_grid,-1.350,-2.250,0.174,-0.176,0.350,0.176,-0.177,0.353,"Standard ±25 %, Overlap-Faktor 0.61"
-Hebel,C14_dezentral,-0.900,-1.500,0.116,-0.118,0.235,0.117,-0.118,0.234,"Standard ±25 %, Overlap-Faktor 0.61"
-Hebel,D15_regen_landwirtschaft,-3.000,-5.000,0.358,-0.357,0.715,0.356,-0.357,0.713,"Standard ±25 %, Overlap-Faktor 0.56"
-Hebel,D16_co2_senken_boden,-3.750,-6.250,0.446,-0.444,0.890,0.444,-0.443,0.888,"Standard ±25 %, Overlap-Faktor 0.56"
-Hebel,D17_hanf_oekosystem,-0.090,-0.150,0.019,-0.020,0.039,0.019,-0.019,0.038,Standard ±25 %
+Hebel,B07_kreislaufwirtschaft,-2.775,-4.625,0.349,-0.352,0.701,0.348,-0.345,0.693,"Standard ±25 %, Overlap-Faktor 0.60"
+Hebel,B08_bio_polymere,-1.125,-1.875,0.236,-0.239,0.475,0.235,-0.234,0.469,Standard ±25 %
+Hebel,B09_materialfluss_steuerung,-0.375,-0.625,0.046,-0.048,0.094,0.047,-0.046,0.093,"Standard ±25 %, Overlap-Faktor 0.60"
+Hebel,B10_abfall_zu_ressource,-1.500,-2.500,0.188,-0.190,0.378,0.187,-0.188,0.375,"Standard ±25 %, Overlap-Faktor 0.60"
+Hebel,B11_transformation,-1.350,-2.250,0.284,-0.287,0.571,0.283,-0.283,0.566,Standard ±25 %
+Hebel,B12_biomasse,-1.875,-3.125,0.395,-0.400,0.795,0.395,-0.388,0.783,Standard ±25 %
+Hebel,B13_lokale_on_demand_fertigung,-0.200,-0.500,0.063,-0.128,0.191,0.063,-0.126,0.189,YAML-Bandbreite
+Hebel,C11_erneuerbare,-11.250,-18.750,1.452,-1.460,2.911,1.458,-1.450,2.909,"Standard ±25 %, Overlap-Faktor 0.61"
+Hebel,C12_speicher,-1.575,-2.625,0.203,-0.204,0.406,0.201,-0.202,0.403,"Standard ±25 %, Overlap-Faktor 0.61"
+Hebel,C13_smart_grid,-1.350,-2.250,0.173,-0.176,0.349,0.172,-0.174,0.346,"Standard ±25 %, Overlap-Faktor 0.61"
+Hebel,C14_dezentral,-0.900,-1.500,0.115,-0.118,0.233,0.115,-0.116,0.231,"Standard ±25 %, Overlap-Faktor 0.61"
+Hebel,D15_regen_landwirtschaft,-3.000,-5.000,0.351,-0.354,0.705,0.350,-0.347,0.698,"Standard ±25 %, Overlap-Faktor 0.56"
+Hebel,D16_co2_senken_boden,-3.750,-6.250,0.439,-0.445,0.885,0.436,-0.432,0.868,"Standard ±25 %, Overlap-Faktor 0.56"
+Hebel,D17_hanf_oekosystem,-0.090,-0.150,0.019,-0.019,0.038,0.019,-0.018,0.037,Standard ±25 %
 Hebel,D18_urbane_landwirtschaft,-0.038,-0.062,0.008,-0.008,0.016,0.008,-0.008,0.016,Standard ±25 %
 Hebel,D19_algen_bioraffinerie,-0.000,-0.000,0.000,-0.000,0.000,0.000,-0.000,0.000,Standard ±25 %
-Hebel,I33_kreislauf_auto,-0.750,-1.250,0.158,-0.161,0.319,0.159,-0.161,0.320,Standard ±25 %
-Hebel,I34_kreislauf_lnf,-0.225,-0.375,0.047,-0.049,0.096,0.048,-0.048,0.096,Standard ±25 %
-Hebel,J01_kreislauf_gebaeude,-2.250,-3.750,0.481,-0.479,0.960,0.480,-0.478,0.958,Standard ±25 %
-Hebel,K01_mangroven,-0.360,-0.880,0.152,-0.179,0.331,0.153,-0.180,0.333,YAML-Bandbreite
-Hebel,K02_seegras,-0.100,-0.410,0.101,-0.096,0.198,0.101,-0.096,0.197,YAML-Bandbreite
+Hebel,I33_kreislauf_auto,-0.750,-1.250,0.157,-0.160,0.317,0.156,-0.158,0.314,Standard ±25 %
+Hebel,K01_mangroven,-0.360,-0.880,0.151,-0.179,0.330,0.150,-0.176,0.326,YAML-Bandbreite
+Hebel,K02_seegras,-0.100,-0.410,0.100,-0.096,0.196,0.100,-0.094,0.194,YAML-Bandbreite
 Hebel,K03_kelp,-0.005,-0.016,0.003,-0.004,0.007,0.003,-0.004,0.007,YAML-Bandbreite
-Hebel,K04_salzmarschen,-0.020,-0.160,0.038,-0.052,0.090,0.038,-0.051,0.089,YAML-Bandbreite
-Hebel,C-2026-008,-2.250,-3.750,0.481,-0.479,0.960,0.480,-0.478,0.958,Standard ±25 %
-Overlap,Overlap B_production,12.750,21.250,-2.690,2.706,5.396,-2.683,2.702,5.385,Standard ±25 %
-Overlap,Overlap C_energy,5.850,9.750,-1.242,1.241,2.483,-1.236,1.243,2.479,Standard ±25 %
-Overlap,Overlap D_food_land,3.000,5.000,-0.636,0.639,1.275,-0.635,0.640,1.275,Standard ±25 %
-Szenario-Parameter,Umsetzungsrate,0.700,0.850,2.360,-4.693,7.053,2.980,-5.914,8.894,Szenario A ↔ C
-Szenario-Parameter,Rebound-Rate,0.200,0.080,1.747,-2.413,4.160,1.742,-2.404,4.146,Szenario A ↔ C
-Szenario-Parameter,Schicht 2 Kaskaden,-3.200,-8.000,1.792,-1.260,3.052,1.792,-1.270,3.063,Szenario A ↔ C
-Szenario-Parameter,Schicht 3 Folgewirkungen,-2.700,-12.600,3.630,-3.728,7.358,3.646,-3.723,7.369,Szenario A ↔ C
+Hebel,K04_salzmarschen,-0.020,-0.160,0.037,-0.051,0.088,0.037,-0.050,0.087,YAML-Bandbreite
+Overlap,Overlap B_production,1.875,3.125,-0.400,0.395,0.795,-0.388,0.395,0.783,Standard ±25 %
+Overlap,Overlap C_energy,5.850,9.750,-1.241,1.237,2.477,-1.231,1.237,2.468,Standard ±25 %
+Overlap,Overlap D_food_land,3.000,5.000,-0.640,0.633,1.273,-0.626,0.633,1.259,Standard ±25 %
+Szenario-Parameter,Umsetzungsrate,0.700,0.850,1.279,-2.564,3.843,1.987,-3.974,5.962,Szenario A ↔ C
+Szenario-Parameter,Rebound-Rate,0.200,0.080,1.121,-1.571,2.693,1.118,-1.566,2.684,Szenario A ↔ C
+Szenario-Parameter,Schicht 2 Kaskaden,-0.500,-1.250,0.241,-0.224,0.465,0.260,-0.226,0.485,Szenario A ↔ C
+Szenario-Parameter,Schicht 3 Folgewirkungen,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,Szenario A ↔ C
 Szenario-Parameter,Material-Engpässe,3.000,1.000,1.000,-1.000,2.000,1.000,-1.000,2.000,Szenario A ↔ C
 Szenario-Parameter,Klima-Verschlechterung,2.000,0.500,0.500,-1.000,1.500,0.500,-1.000,1.500,Szenario A ↔ C
-Gasmenge,CH₄-Menge,-5.710,-9.350,,,,1.270,-1.490,2.761,impact_master Unsicherheitsband
-Gasmenge,N₂O-Menge,-4.430,-7.420,,,,1.040,-1.244,2.285,impact_master Unsicherheitsband
-Gasmenge,F-Gas-Menge,-0.500,-1.000,,,,0.160,-0.237,0.397,impact_master Unsicherheitsband
+Gasmenge,CH₄-Menge,-5.710,-9.350,,,,1.279,-1.503,2.783,impact_master Unsicherheitsband
+Gasmenge,N₂O-Menge,-4.430,-7.420,,,,1.028,-1.256,2.284,impact_master Unsicherheitsband
+Gasmenge,F-Gas-Menge,-0.500,-1.000,,,,0.157,-0.233,0.391,impact_master Unsicherheitsband

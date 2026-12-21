@@ -107,7 +107,7 @@ def main():
     # Annotationen in leere Zonen (oben-links / unten, mit Figur-Rand)
     ax.text(0.01, 0.90,
             f"50 %-Umsetzungs-Stresstest (Szen. S):\nNetto −{net_s:.1f} Gt\n\n"
-            f"Overlap-Beispiel B07–B12: brutto −{b07_gross:.1f} → −{b07_net:.1f} Gt\n(Doppelzählung bereits entfernt)",
+            f"Overlap-Beispiel Gruppe B (B07, B09, B10): brutto −{b07_gross:.1f} → −{b07_net:.1f} Gt\n(Doppelzählung bereits entfernt)",
             transform=ax.transAxes, fontsize=8.5, color="#333333", va="top",
             bbox=dict(boxstyle="round,pad=0.4", fc="#f7f7f7", ec="#cccccc"))
 
