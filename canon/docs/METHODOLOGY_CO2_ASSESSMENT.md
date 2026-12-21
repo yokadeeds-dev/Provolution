@@ -4,7 +4,7 @@
 **Status:** For Peer Review Integration  
 **Datum:** 2026-01-24
 
-> ⚠️ **SNAPSHOT 2026-01-24.** Die Methodik (Scopes, GHG-Protokoll, Unsicherheitsbänder) ist gültig; die Mengen-Angaben („30 Anwendungen", A–H, −50,7 Gt) sind historisch. Aktuell: 50 Hebel / 11 Domänen / −30,88 Gt CO₂-hart (v1.13) — siehe [`canon/STATUS.md`](../STATUS.md).
+> ⚠️ **SNAPSHOT 2026-01-24.** Die Methodik (Scopes, GHG-Protokoll, Unsicherheitsbänder) ist gültig; die Mengen-Angaben („30 Anwendungen", A–H, −50,7 Gt) sind historisch. Aktuell: 50 Hebel / 11 Domänen / −29,62 Gt CO₂-hart (v1.14) — siehe [`canon/STATUS.md`](../STATUS.md).
 
 ---
 

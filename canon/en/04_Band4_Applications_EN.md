@@ -12,7 +12,7 @@ Volume 4 documents **n canonical Provolution levers** (currently **50 levers acr
 
 **Core Statement:** The n canonical levers form a complete, consistent system for systematic climate transformation. At full implementation, they reduce CO₂ emissions by **-50.7 Gt/year** (92% of global emissions).
 
-> ⚠️ **Historical values.** The −50.7 Gt/year and 92% in this translation date from January 2026. Current: **−30.88 Gt/year** screened direct potential (53.5% of 57.7 Gt CO₂eq), realistic net median −16.7 Gt CO₂/year. Since 2026-12-21 (later): new lever D20 halting deforestation (−2.897 Gt) and D16 derived from Griscom et al. 2017 (−5.0 → −3.762). The indirect domains A and E to H (−13.2 Gt) are listed but no longer summed; D17 hemp is provisionally −0.12 Gt. Since 2026-12-21: B07 −3.7 (was −23), J01, I34 and C-2026-008 not evidenced ("?") and not summed. See [`canon/STATUS.md`](../STATUS.md) §2.
+> ⚠️ **Historical values.** The −50.7 Gt/year and 92% in this translation date from January 2026. Current: **−29.62 Gt/year** screened direct potential (51.3% of 57.7 Gt CO₂eq), realistic net median −15.9 Gt CO₂/year. Since 2026-12-21 (later): new lever D20 halting deforestation (−2.897 Gt) and D16 derived from Griscom et al. 2017 (−5.0 → −3.762). The indirect domains A and E to H (−13.2 Gt) are listed but no longer summed; D17 hemp is provisionally −0.12 Gt. Since 2026-12-21: B07 −3.7 (was −23), J01, I34 and C-2026-008 not evidenced ("?") and not summed. See [`canon/STATUS.md`](../STATUS.md) §2.
 
 **Foundation:** All levers are assessed by the **SEC Principle** (Volume 1). S, E and C count only with evidence. Since 2026-12-20 all three are evidenced for C11 only, so only C11 has a score, and there is no average (`canon/decisions/DEC_2026-12-19_E_methode.md`, `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`).
 
@@ -702,7 +702,7 @@ Systematic integration of renewable energies (solar, wind, hydro) into existing 
 - **SEC Score: 0.70** (S:0.75, E:0.75, C:0.50)
 
 #### 3. IMPACT
-- **Primary:** CO₂ reduction 15 Gt/year, renewables 20%→80%
+- **Primary:** CO₂ reduction 11.04 Gt/year (80% × 13.8 Gt CO₂ from power generation 2024, IEA Electricity 2025; until 2026-12-21: 15 Gt without derivation, more than the entire power sector), renewables 20%→80%
 - **Secondary:** Energy costs -30%, air quality +60%, jobs +10M
 - **Indicators:** Capacity 3→30 TW (20 years), fossils 80%→5%
 
@@ -2018,7 +2018,7 @@ All others: not calculable because S, E or C is not evidenced. Until 2026-12-20 
 
 **Levers by CO₂ Impact (Top 6):**
 1. B07 Circular Economy — -23 Gt/year
-2. C11 Renewable Integration — -15 Gt/year
+2. C11 Renewable Integration — -11.04 Gt/year (until 2026-12-21: -15; now capped at 80% of power-sector CO₂, IEA 2025)
 3. D16 CO₂ Sinks Soil — -3.762 Gt/year (until 2026-12-21: -5; now derived from Griscom et al. 2017)
 4. D15 Regenerative Agriculture — -4 Gt/year
 5. B10 Waste-to-Resource — -2 Gt CO₂eq/year

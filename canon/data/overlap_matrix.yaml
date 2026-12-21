@@ -37,9 +37,9 @@ lever_overlaps:
   C_energy:
     group: [C11_erneuerbare, C12_speicher, C13_smart_grid, C14_dezentral]
     absorber: C11_erneuerbare
-    gross_sum: 20.1
-    net: 12.3
-    overlap: 7.8
+    gross_sum: 16.14  # v1.14 2026-12-21: 11.04 + 2.1 + 1.8 + 1.2 (C11 Strom-Deckel); vorher 20.1
+    net: 11.04  # v1.14: = C11; vorher 12.3
+    overlap: 5.1  # v1.14: vorher 7.8
     additive: []
     rule: "C11 Erneuerbare schluckt C12–C14 teilweise; Speicher, Smart Grid und Dezentralisierung sind Voraussetzungen der EE-Penetration, keine zusätzliche Erzeugung"
     source: "studies/CO2_BILANZ_2026-05-28/CO2_BILANZ_KOMPLETT.md §2; co2_master.yaml C_energy.hinweis"

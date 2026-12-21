@@ -1,0 +1,6 @@
+# Auszug: IEA (2025): Electricity 2025. Analysis and forecast to 2027, Kapitel "Emissions".
+# URL: https://www.iea.org/reports/electricity-2025/emissions
+# Abgerufen: 2026-12-21 über einen Web-Abruf (wörtlich angefordert), nicht aus dem PDF kopiert.
+# Wortlaut gegen den PDF-Bericht noch nicht bestätigt.
+
+At about 13 800 million tonnes of CO2 in 2024, emissions from electricity generation remain the highest of any sector.
