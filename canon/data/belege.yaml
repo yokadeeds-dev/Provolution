@@ -62,6 +62,7 @@ belege:
         wert: 50
         einheit: "Mio ha"
         bedeutung: flaeche
+        art: annahme  # Zielfläche von Provolution, keine Messgröße
         quelle: band4
         zitat: "50 Mio. ha × 2,46 t CO₂/ha"
       rate_netto:
@@ -90,14 +91,18 @@ belege:
         wert: 7
         einheit: "Mio ha"
         bedeutung: flaeche
+        art: annahme
         quelle: band4
         zitat: "Wiederherstellungs-Potenzial ~7–10 Mio ha über 30 Jahre"
+        obergrenze: {quelle: griscom2017_si, wert: 13, seite: "11", zitat: "Mangrove 11 Mha 9 - 13 8.80 MgCe ha-1yr-1 6.4 12.0 - 18.4"}
       flaeche_max:
         wert: 10
         einheit: "Mio ha"
         bedeutung: flaeche
+        art: annahme
         quelle: band4
         zitat: "Wiederherstellungs-Potenzial ~7–10 Mio ha über 30 Jahre"
+        obergrenze: {quelle: griscom2017_si, wert: 13, seite: "11", zitat: "Mangrove 11 Mha 9 - 13 8.80 MgCe ha-1yr-1 6.4 12.0 - 18.4"}
       abbau_c:
         wert: 8.80
         einheit: "t C/ha/Jahr"
@@ -130,8 +135,10 @@ belege:
         wert: 10
         einheit: "Mio ha"
         bedeutung: flaeche
+        art: annahme
         quelle: band4
         zitat: "Wiederherstellungs-Potenzial bei ~10 Mio ha realistisch"
+        obergrenze: {quelle: griscom2017_si, wert: 25.4, seite: "11", zitat: "Seagrass 17 Mha 8.3 - 25.4 2.00 MgCe ha-1yr-1 1.4 1.87 - 4.89"}
       abbau_c:
         wert: 2.00
         einheit: "t C/ha/Jahr"
@@ -153,10 +160,10 @@ belege:
     wert: -0.01
     rolle: einsparung
     zahlen:
-      flaeche_min: {wert: 5, einheit: "Mio ha", bedeutung: flaeche, quelle: band4, zitat: "5–8 Mio ha × 1–2 t CO₂/ha = 5–16 Mt"}
-      flaeche_max: {wert: 8, einheit: "Mio ha", bedeutung: flaeche, quelle: band4, zitat: "5–8 Mio ha × 1–2 t CO₂/ha = 5–16 Mt"}
-      rate_min: {wert: 1, einheit: "t CO2/ha/Jahr", bedeutung: rate, quelle: band4, zitat: "5–8 Mio ha × 1–2 t CO₂/ha = 5–16 Mt"}
-      rate_max: {wert: 2, einheit: "t CO2/ha/Jahr", bedeutung: rate, quelle: band4, zitat: "5–8 Mio ha × 1–2 t CO₂/ha = 5–16 Mt"}
+      flaeche_min: {art: annahme, wert: 5, einheit: "Mio ha", bedeutung: flaeche, quelle: band4, zitat: "5–8 Mio ha × 1–2 t CO₂/ha = 5–16 Mt"}
+      flaeche_max: {art: annahme, wert: 8, einheit: "Mio ha", bedeutung: flaeche, quelle: band4, zitat: "5–8 Mio ha × 1–2 t CO₂/ha = 5–16 Mt"}
+      rate_min: {art: ohne_quelle, wert: 1, einheit: "t CO2/ha/Jahr", bedeutung: rate, quelle: band4, zitat: "5–8 Mio ha × 1–2 t CO₂/ha = 5–16 Mt"}
+      rate_max: {art: ohne_quelle, wert: 2, einheit: "t CO2/ha/Jahr", bedeutung: rate, quelle: band4, zitat: "5–8 Mio ha × 1–2 t CO₂/ha = 5–16 Mt"}
     rechnung: "-mitte(flaeche_min, flaeche_max) * mitte(rate_min, rate_max) / 1000"
     hinweis: "Rate 1-2 t CO2/ha steht nur in Band 4, ohne Primärquelle"
 

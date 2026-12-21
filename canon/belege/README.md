@@ -10,6 +10,7 @@ Prüfer: `_tools/check_belege.py` · Daten: `canon/data/belege.yaml` · CI: `dat
 | `wert` | Kanon-Wert, muss mit dem YAML übereinstimmen |
 | `rolle` | `einsparung` oder `bestand`: was der Kanon-Wert bedeutet |
 | `zahlen.<name>` | `wert`, `einheit`, `bedeutung` (`einsparung`, `anteil`, `bestand`, `rate`, `flaeche`), `quelle`, `zitat` |
+| `zahlen.<name>.art` | leer = Messgröße aus der Quelle · `annahme` = Setzung von Provolution (z. B. Zielfläche), optional mit `obergrenze` {quelle, wert, zitat} · `ohne_quelle` = Messgröße ohne Primärquelle |
 | `rechnung` | Ausdruck aus den Namen unter `zahlen`; erlaubt: `+ - * /`, `mitte(a, b)`, `C_ZU_CO2` (44/12) |
 
 Quelltypen unter `quellen`:
@@ -22,7 +23,7 @@ Das Repo ist öffentlich. Deshalb nur kurze Zitate, keine ganzen PDFs.
 
 ## Was rot wird
 
-Die Fehlercodes stehen oben in `_tools/check_belege.py`. Kurz: Zahl ohne Beleg, Drift, Zitat nicht in der Quelle, Zahl nicht im Zitat, Rechnung geht nicht auf, Bedeutung passt nicht (ein Anteil trägt keine Einsparung).
+Die Fehlercodes stehen oben in `_tools/check_belege.py`. Kurz: Zahl ohne Beleg, Annahme über der Obergrenze aus der Quelle, Drift, Zitat nicht in der Quelle, Zahl nicht im Zitat, Rechnung geht nicht auf, Bedeutung passt nicht (ein Anteil trägt keine Einsparung).
 
 ## Sagt der Prüfer Nein?
 
