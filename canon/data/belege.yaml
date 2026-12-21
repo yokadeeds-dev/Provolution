@@ -189,42 +189,61 @@ belege:
         zitat: "57.7 gigatons of CO2 equivalent in 2024"
     rechnung: "emissionen_2024"
 
-# Kanon-Zahlen ohne Beleg (noch nicht bearbeitet). Eine Kanon-Zahl, die weder
-# oben noch hier steht, macht die CI rot. Ein Eintrag hier, den es im Kanon
-# nicht mehr gibt, ebenfalls.
+  - id: D18
+    ziel: co2_master.yaml#domains.D_food_land.apps.D18_urbane_landwirtschaft
+    wert: -0.05
+    rolle: einsparung
+    zahlen:
+      transport_mt: {wert: 50, einheit: "Mt CO2/Jahr", bedeutung: einsparung, art: ohne_quelle, quelle: band4, zitat: "Transport-CO₂ -50 Mt/Jahr"}
+    rechnung: "-transport_mt / 1000"
+    hinweis: "Zielwert aus Band 4 ohne Rechnung und ohne Primärquelle"
+
+  - id: D19
+    ziel: co2_master.yaml#domains.D_food_land.apps.D19_algen_bioraffinerie
+    wert: -0.0003
+    rolle: einsparung
+    zahlen:
+      flaeche_ha: {wert: 5000, einheit: "ha", bedeutung: flaeche, art: annahme, quelle: band4, zitat: "bei 5.000 ha, 30 t/ha/Jahr und 1,8 t CO₂/t Biomasse"}
+      ertrag_t: {wert: 30, einheit: "t/ha/Jahr", bedeutung: rate, art: ohne_quelle, quelle: band4, zitat: "bei 5.000 ha, 30 t/ha/Jahr und 1,8 t CO₂/t Biomasse"}
+      co2_je_t: {wert: 1.8, einheit: "t CO2/t", bedeutung: rate, art: ohne_quelle, quelle: band4, zitat: "bei 5.000 ha, 30 t/ha/Jahr und 1,8 t CO₂/t Biomasse"}
+    rechnung: "-flaeche_ha * ertrag_t * co2_je_t / 1e9"
+    hinweis: "Brutto-Fixierung; Verbleib des CO2 nicht belegt (DEC_2026-12-19_d19_k03_flaechenrechnung)"
+
+# Kanon-Zahlen ohne Beleg, mit Grund. Eine Kanon-Zahl, die weder unter belege
+# noch hier steht, macht die CI rot; ein Eintrag hier, den es im Kanon nicht
+# mehr gibt, ebenfalls. Gründe: indirekt_nicht_addiert, null_nicht_belegt,
+# in_anderem_wert_enthalten, summenwirksam_ohne_herleitung.
 offen:
-  - co2_master.yaml#domains.A_governance.apps.A01_sec_priorisierung
-  - co2_master.yaml#domains.A_governance.apps.A02_entscheidungskarte
-  - co2_master.yaml#domains.A_governance.apps.A03_risikoabschaetzung
-  - co2_master.yaml#domains.A_governance.apps.A04_szenarien_vergleich
-  - co2_master.yaml#domains.A_governance.apps.A05_pilotprojekt_framework
-  - co2_master.yaml#domains.A_governance.apps.A06_skalierungs_protokoll
-  - co2_master.yaml#domains.B_production.apps.B08_bio_polymere
-  - co2_master.yaml#domains.B_production.apps.B09_materialfluss_steuerung
-  - co2_master.yaml#domains.B_production.apps.B10_abfall_zu_ressource
-  - co2_master.yaml#domains.B_production.apps.B11_transformation
-  - co2_master.yaml#domains.B_production.apps.B12_biomasse
-  - co2_master.yaml#domains.B_production.apps.B13_lokale_on_demand_fertigung
-  - co2_master.yaml#domains.C_energy.apps.C11_erneuerbare
-  - co2_master.yaml#domains.C_energy.apps.C12_speicher
-  - co2_master.yaml#domains.C_energy.apps.C13_smart_grid
-  - co2_master.yaml#domains.C_energy.apps.C14_dezentral
-  - co2_master.yaml#domains.D_food_land.apps.D15_regen_landwirtschaft
-  - co2_master.yaml#domains.D_food_land.apps.D16_co2_senken_boden
-  - co2_master.yaml#domains.D_food_land.apps.D18_urbane_landwirtschaft
-  - co2_master.yaml#domains.D_food_land.apps.D19_algen_bioraffinerie
-  - co2_master.yaml#domains.E_education.apps.E19_sec_literacy
-  - co2_master.yaml#domains.E_education.apps.E20_partizipation
-  - co2_master.yaml#domains.E_education.apps.E21_gerechtigkeits_mechanismen
-  - co2_master.yaml#domains.F_technology.apps.F22_open_innovation
-  - co2_master.yaml#domains.F_technology.apps.F23_forschungs_priorisierung
-  - co2_master.yaml#domains.G_monitoring.apps.G27_mrv_system
-  - co2_master.yaml#domains.G_monitoring.apps.G28_ki_monitoring
-  - co2_master.yaml#domains.G_monitoring.apps.G29_blockchain_tracking
-  - co2_master.yaml#domains.H_meta.apps.H30_finanzierung
-  - co2_master.yaml#domains.H_meta.apps.H31_regulierung
-  - co2_master.yaml#domains.H_meta.apps.H32_koordination
-  - co2_master.yaml#domains.I_mobilitaet.apps.I33_kreislauf_auto
-  - co2_master.yaml#domains.I_mobilitaet.apps.I34_kreislauf_lnf
-  - co2_master.yaml#domains.J_konstruktion.apps.J01_kreislauf_gebaeude
-  - co2_master.yaml#community_integrations.integrations.C-2026-008.co2_impact_gt_per_year
+  - {ziel: "co2_master.yaml#domains.A_governance.apps.A01_sec_priorisierung", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.A_governance.apps.A02_entscheidungskarte", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.A_governance.apps.A03_risikoabschaetzung", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.A_governance.apps.A04_szenarien_vergleich", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.A_governance.apps.A05_pilotprojekt_framework", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.A_governance.apps.A06_skalierungs_protokoll", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.B_production.apps.B08_bio_polymere", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.B_production.apps.B09_materialfluss_steuerung", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.B_production.apps.B10_abfall_zu_ressource", grund: in_anderem_wert_enthalten}
+  - {ziel: "co2_master.yaml#domains.B_production.apps.B11_transformation", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.B_production.apps.B12_biomasse", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.B_production.apps.B13_lokale_on_demand_fertigung", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.C_energy.apps.C11_erneuerbare", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.C_energy.apps.C12_speicher", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.C_energy.apps.C13_smart_grid", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.C_energy.apps.C14_dezentral", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.D_food_land.apps.D15_regen_landwirtschaft", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.D_food_land.apps.D16_co2_senken_boden", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.E_education.apps.E19_sec_literacy", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.E_education.apps.E20_partizipation", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.E_education.apps.E21_gerechtigkeits_mechanismen", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.F_technology.apps.F22_open_innovation", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.F_technology.apps.F23_forschungs_priorisierung", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.G_monitoring.apps.G27_mrv_system", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.G_monitoring.apps.G28_ki_monitoring", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.G_monitoring.apps.G29_blockchain_tracking", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.H_meta.apps.H30_finanzierung", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.H_meta.apps.H31_regulierung", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.H_meta.apps.H32_koordination", grund: indirekt_nicht_addiert}
+  - {ziel: "co2_master.yaml#domains.I_mobilitaet.apps.I33_kreislauf_auto", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.I_mobilitaet.apps.I34_kreislauf_lnf", grund: null_nicht_belegt}
+  - {ziel: "co2_master.yaml#domains.J_konstruktion.apps.J01_kreislauf_gebaeude", grund: null_nicht_belegt}
+  - {ziel: "co2_master.yaml#community_integrations.integrations.C-2026-008.co2_impact_gt_per_year", grund: null_nicht_belegt}
