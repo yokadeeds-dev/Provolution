@@ -62,16 +62,17 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 | C13 | SMART GRIDS | smart_grid | band4-canonical | -1.8 | konsistent |
 | C14 | DEZENTRALE VERSORGUNG | dezentral | band4-canonical | -1.2 | konsistent |
 
-### Domain D — Ernährung & Landnutzung (6)
+### Domain D — Ernährung & Landnutzung (7)
 
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
 | D15 | REGENERATIVE LANDWIRTSCHAFT | regen_landwirtschaft | band4-canonical | -4.0 | konsistent |
-| D16 | CO₂-SENKEN (BODEN) | co2_senken_boden | band4-canonical | -3.762 | v1.24: Griscom et al. 2017, SI Tab. S4: Wiederbewaldung 3,037 + Biochar 0,331 + Moor-Wiederherstellung 0,394 (kosteneffizient, 2030); vorher -5.0 ohne Herleitung (`canon/decisions/DEC_2026-12-21_entwaldungsstopp_d16.md`) |
+| D16 | CO₂-SENKEN (BODEN) | co2_senken_boden | band4-canonical | -3.368 | v1.26: Wiederbewaldung 3,037 + Biochar 0,331 (Griscom et al. 2017, SI Tab. S4, kosteneffizient, 2030); Moor-Wiederherstellung 0,394 nach D21 verschoben (`canon/decisions/DEC_2026-12-21_moorschutz_d21.md`). v1.24: -3.762 mit Moor; vorher -5.0 ohne Herleitung (`canon/decisions/DEC_2026-12-21_entwaldungsstopp_d16.md`) |
 | D17 | HANF-ANBAU (NUTZPFLANZE) | hanf_oekosystem | band4-canonical | -0.12 | ⏳ vorläufig, Einzelstudie [Pervaiz und Sain 2003](https://doi.org/10.1016/S0921-3449(02)00173-8), zitiert in [Deng et al. 2026](https://doi.org/10.1016/j.indcrop.2026.124623), S. 7; vorher -2.8 ohne Herleitung (`canon/decisions/DEC_2026-12-20_d17_enabler_co2_vorschlag.md`) |
 | D18 | URBANE LANDWIRTSCHAFT | urbane_landwirtschaft | band4-canonical | -0.05 | konsistent (v1.13: Tag `ernaehrung` −1.6 → band4-canonical) |
 | D19 | ALGEN-BIORAFFINERIE | algen_bioraffinerie | band4-canonical | -0.0003 | ✅ co2_master v1.9 2026-12-19: -0.3 → -0.0003 (5.000 ha × 30 t × 1,8 t CO₂). ✅ NEU v1.5 2026-05-28: Promotion Kategorie B → A (SEC 0.83 > 0.82); vollintegriert Band 4 v4.2 §5 D-Domain; D-bleibt-Entscheidung (kategoriell anders als K: Bioreaktor vs Ökosystem-Restoration) |
 | D20 | ENTWALDUNGSSTOPP | entwaldungsstopp | yaml-only | -2.897 | neu 2026-12-21: Griscom et al. 2017, SI Tab. S4, Avoided Forest Conversion (80 % von 3.603 Tg Maximum), ohne Mangroven, Moore, bewirtschaftete Wälder; Band-4-Konzept ausstehend (`canon/decisions/DEC_2026-12-21_entwaldungsstopp_d16.md`) |
+| D21 | MOORSCHUTZ UND WIEDERVERNÄSSUNG | moorschutz_wiedervernaessung | yaml-only | -1.072 | neu 2026-12-21: Griscom et al. 2017, SI Tab. S4: Avoided Peatland Impacts 0,678 (90 % von 754 Tg Maximum) + Peatland Restoration 0,394 (aus D16), kosteneffizient, 2030; vermiedene Emissionen, Senken-Anteil 0; Band-4-Konzept ausstehend (`canon/decisions/DEC_2026-12-21_moorschutz_d21.md`) |
 
 ### Domain E — Bildung & Bewusstsein (4)
 
@@ -168,12 +169,12 @@ Plus verwandter Hebel **D19 Algen-Bioraffinerie** (AUTO_INTEGRATE Kategorie B Ka
 |---|---:|---|
 | **n_band4_canonical** | 38 | A01-A06, B07-B10, B13, C11-C14, D15-D19, E19-E22, F23-F26, G27, H30-H32, I33, J01, K01-K04 (v1.5: +D19 +K01-K04 +J01) |
 | **n_stub** | 1 | I34 (v1.5: K01-K04 + J01 zu band4-canonical promoted) |
-| **n_yaml_only** | 6 | B11, B12, D20, F22, G28, G29 (echte Hebel laut DEC_2026-05-09 Q1=(a); D20 seit 2026-12-21) |
+| **n_yaml_only** | 7 | B11, B12, D20, D21, F22, G28, G29 (echte Hebel laut DEC_2026-05-09 Q1=(a); D20 und D21 seit 2026-12-21) |
 | **n_communities_integrated** | 5 | C-2026-001/003/004/007/008 |
-| **n_total_kanonisch** | **50** | v1.24: +D20 Entwaldungsstopp (=49+1); v1.5: +D19 (=48+1) |
+| **n_total_kanonisch** | **51** | v1.26: +D21 Moorschutz und Wiedervernässung (=50+1); v1.24: +D20 Entwaldungsstopp (=49+1); v1.5: +D19 (=48+1) |
 | **n_domains** | **11** | A–K (Domain K voll-integriert 2026-05-28 v1.5) |
-| **n_yaml_quantified** | 42 | YAML SSOT (41 apps + 1 community; abgeleitet, CI-geprüft seit 2026-10-14) — **Subset** des Katalogs |
-| CO2-Reduktion (YAML, hart) | -29.62 Gt/yr | v1.14: C11 -15.0 → -11.04 (Strom-Deckel, IEA) (vorher v1.13 -30.88). v1.13: D16 -3.762 (Griscom 2017), D20 Entwaldungsstopp -2.897 neu (vorher v1.12 -29.22). v1.12, ohne die indirekten Domänen A, E bis H (-13.2 Gt) und ohne die nicht belegten J01, I34, C-2026-008; B07 -3.7, Domäne B -9.8 (vorher v1.11 -40.32; v1.10 -56.20; v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
+| **n_yaml_quantified** | 43 | YAML SSOT (42 apps + 1 community; abgeleitet, CI-geprüft seit 2026-10-14) — **Subset** des Katalogs |
+| CO2-Reduktion (YAML, hart) | -30.30 Gt/yr | v1.15: D21 Moorschutz und Wiedervernässung -1.072 neu, D16 -3.762 → -3.368 (vorher v1.14 -29.62). v1.14: C11 -15.0 → -11.04 (Strom-Deckel, IEA) (vorher v1.13 -30.88). v1.13: D16 -3.762 (Griscom 2017), D20 Entwaldungsstopp -2.897 neu (vorher v1.12 -29.22). v1.12, ohne die indirekten Domänen A, E bis H (-13.2 Gt) und ohne die nicht belegten J01, I34, C-2026-008; B07 -3.7, Domäne B -9.8 (vorher v1.11 -40.32; v1.10 -56.20; v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
 
 ---
 
@@ -305,6 +306,9 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 ---
 
 ## Versions-History
+
+**v1.26 (2026-12-21, Moorschutz und Wiedervernässung):**
+- Neuer Hebel D21 Moorschutz und Wiedervernässung -1.072 Gt/yr (yaml-only, Griscom et al. 2017, SI Tab. S4: Avoided Peatland Impacts 0.678 + Peatland Restoration 0.394, kosteneffizient, 2030). D16 -3.762 → -3.368 (Moor-Wiederherstellung nach D21). reduktion_hart -29.62 → -30.30. Hebel-Anzahl 50 → 51. SEC-J unverändert, D21 nicht berechenbar (S nicht belegt, PS-U-Report `studies/AUTO_INTEGRATE_AUDIT_2026-12-21/PS_U_REPORT_D20_D21_2026-12-21.md`). Entscheidung: `canon/decisions/DEC_2026-12-21_moorschutz_d21.md` (Yoka, Option b)
 
 **v1.25 (2026-12-21, Strom-Deckel C11):**
 - C11 Erneuerbare -15.0 → -11.04 = 80 % (Band 4: Erneuerbare 20 % → 80 %) × 13,8 Gt CO₂ aus Stromerzeugung 2024 (IEA Electricity 2025). Vorher lag C11 allein über dem ganzen Stromsektor. Domäne C -12.3 → -11.04; reduktion_hart -30.88 → -29.62. Hebel-Anzahl, S, E, C, J und SEC-J unverändert. `canon/decisions/DEC_2026-12-21_c11_strom_deckel.md`

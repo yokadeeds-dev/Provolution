@@ -48,7 +48,7 @@ Jede dieser Kanten ist einzeln prüf- und widerlegbar:
 | C12 ↔ H31 | **DEP** | impact_master C12-Warnung: → H31-Regulierung zwingend |
 | D16 ↔ G27 | **DEP** | impact_master D16-Notiz: G27-Monitoring der Carbon-Payments zwingend |
 
-Die 6 OVL-Kanten sind **Accounting-Overlaps** (in der CO₂-Aggregation bereinigt; Netto-Median seit 2026-12-21 −15,9 Gt) — keine Viability-Konflikte. Die 3 DEP-Kanten sind **dokumentierte Implementierungs-Auflagen** (erfüllbar). Echte **Viability-Konflikte: nur 2**, beide an B12.
+Die 6 OVL-Kanten sind **Accounting-Overlaps** (in der CO₂-Aggregation bereinigt; Netto-Median seit 2026-12-21 −16,3 Gt) — keine Viability-Konflikte. Die 3 DEP-Kanten sind **dokumentierte Implementierungs-Auflagen** (erfüllbar). Echte **Viability-Konflikte: nur 2**, beide an B12.
 
 ---
 
@@ -90,7 +90,7 @@ Diese Konflikte habe ich **hypothetisch** ergänzt — sie sind **nicht** kanon-
 
 ## 7. Was als Nächstes
 
-- **Hälfte 2 von Punkt 4 — Carbon-Flow-Sankey:** Visualisierung der OVL-Bereinigung (Brutto-Potenzial, Stand 2026-12-21 −29,62 → Overlap-Abzug → realistischer Netto-Median −15,9). matplotlib ist verfügbar (3.10.8) → als Figur + Skript machbar. **Folge-PR.**
+- **Hälfte 2 von Punkt 4 — Carbon-Flow-Sankey:** Visualisierung der OVL-Bereinigung (Brutto-Potenzial, Stand 2026-12-21 −30,30 → Overlap-Abzug → realistischer Netto-Median −16,3). matplotlib ist verfügbar (3.10.8) → als Figur + Skript machbar. **Folge-PR.**
 - **Härtung:** systematische Paar-für-Paar-Konflikt-Elicitation (Domänen-Review), Adjudikation der inferierten Kanten (§6), Synergie-Stichproben extern prüfen lassen.
 
 ---
