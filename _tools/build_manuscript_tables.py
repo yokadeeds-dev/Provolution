@@ -56,6 +56,8 @@ def find_key(d, key):
     return None
 
 def fmt(v):
+    if v is None:  # nicht belegt (DEC_2026-12-21_co2_posten_vorschlag)
+        return "?"
     s = f"{v:g}"
     return s.replace("-", "−")
 
@@ -102,7 +104,7 @@ for cid in comm_ids:
     nm = COMMUNITY_NAMES.get(cid, cid)
     if cid in com["integrations"]:
         c = com["integrations"][cid]
-        rows1.append(f"| {cid} | {nm} | Community | {'n/c' if c['sec_community'] is None else format(c['sec_community'], '.2f') + ' (legacy 3-axis)'} | — | {fmt(com['total'])} |")
+        rows1.append(f"| {cid} | {nm} | Community | {'n/c' if c['sec_community'] is None else format(c['sec_community'], '.2f') + ' (legacy 3-axis)'} | — | {fmt(c['co2_impact_gt_per_year'])} |")
     else:
         rows1.append(f"| {cid} | {nm} | Community | n/a | — | n/q |")
 cand_rows = []
@@ -143,7 +145,8 @@ t2 = ["**Table 2 (current): Domain-level summary** *(same sources; SEC-J = mean 
       "", "| Domain | n | Mean SEC-J | CO₂ (Gt/year) |", "|--------|---|------------|---------------|"] + rows2
 
 NOTE = ("*Count: 44 levers (domains A–K) + 5 community integrations = 49, as in `canon/STATUS.md` §3. n/q = not CO₂-quantified in `co2_master.yaml` "
-        "(band-4 levers E22, F24, F25, F26 and four of the five community integrations); they carry no CO₂ value and are not part of the −40.32 Gt/year sum. Domains A and E to H (†, together −13.2 Gt) act through other levers that are already counted; their values are shown but not summed. "
+        "(band-4 levers E22, F24, F25, F26 and four of the five community integrations); they carry no CO₂ value and are not part of the −29.22 Gt/year sum. Domains A and E to H (†, together −13.2 Gt) act through other levers that are already counted; their values are shown but not summed. "
+        "? = CO₂ value not evidenced and not summed (J01, I34, C-2026-008; `canon/decisions/DEC_2026-12-21_co2_posten_vorschlag.md`). "
         "I35 and I36 are auto-integrate candidates with their own ratings and are not among the 49; their SEC-J is shown where S, E and C are evidenced. Domain totals already net out overlaps; "
         "lever values therefore do not add up to them. n/c = SEC-J not calculable because S, E or C is not evidenced for this lever, "
         "or for at least one lever of the domain; this is not a negative finding "

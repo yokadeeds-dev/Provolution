@@ -267,14 +267,16 @@ def validate_consistency(co2_data: Dict) -> List[str]:
                     if domain_key in ["B_production", "C_energy", "D_food_land"]:
                         logs.append(f"ℹ️  {domain_key}: Überschneidungen dokumentiert")
                     else:
-                        app_sum = sum(domain_data['apps'].values())
-                        if abs(app_sum - domain_data['total']) < 0.1:
+                        app_sum = sum(v for v in domain_data['apps'].values() if v is not None)
+                        if domain_data['total'] is None:
+                            logs.append(f"ℹ️  {domain_key}: nicht belegt, nicht addiert")
+                        elif abs(app_sum - domain_data['total']) < 0.1:
                             logs.append(f"✓ {domain_key}: Konsistent")
                         else:
                             logs.append(f"⚠️  {domain_key}: Prüfen empfohlen")
         
         # Prüfe Gesamt (community-aware, Commit C)
-        domain_sum = round(sum(d.get('total', 0) for d in co2_data.get('domains', {}).values()
+        domain_sum = round(sum(d.get('total') or 0 for d in co2_data.get('domains', {}).values()
                                if isinstance(d, dict) and d.get('zaehlt_in_summe', True)), 2)
         community_total = co2_data.get('community_integrations', {}).get('total', 0)
         total_sum = domain_sum + community_total

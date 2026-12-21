@@ -1,5 +1,5 @@
 scenario,mean,std,p5,p25,p50_median,p75,p95,pct_baseline,status
-S · Stresstest 50%,-8.58,2.37,-12.60,-10.14,-8.50,-6.93,-4.83,14.7,Teil-Reduktion
-A · konservativ,-21.23,3.24,-26.72,-23.34,-21.12,-19.02,-16.07,36.6,Teil-Reduktion
-B · Erwartungswert,-31.70,4.18,-38.83,-34.45,-31.56,-28.80,-25.09,54.7,Teil-Reduktion
-C · optimistisch,-46.99,5.60,-56.44,-50.68,-46.82,-43.11,-38.11,81.2,Klima-positiv-Pfad
+S · Stresstest 50%,-2.39,1.62,-5.17,-3.45,-2.35,-1.28,0.17,4.1,Teil-Reduktion
+A · konservativ,-11.61,2.22,-15.28,-13.06,-11.56,-10.10,-8.06,20.0,Teil-Reduktion
+B · Erwartungswert,-15.69,2.46,-19.91,-17.32,-15.62,-13.99,-11.74,27.1,Teil-Reduktion
+C · optimistisch,-22.35,2.83,-27.12,-24.23,-22.28,-20.40,-17.79,38.6,Teil-Reduktion
