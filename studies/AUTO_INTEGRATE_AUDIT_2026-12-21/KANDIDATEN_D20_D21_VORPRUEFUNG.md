@@ -77,7 +77,7 @@
 
 ---
 
-## 5. Paste-fertiger PS-U-Routing-Block (Vollaudit durch Gemini PS-U 2.0, analog I35 2026-05-28)
+## 5. Paste-fertiger PS-U-Routing-Block (Vollaudit in Claude Code; historische Präzedenz: Gemini PS-U 2.0, I35 2026-05-28 — Gemini/Gems sind seither obsolet)
 
 ```
 PS-U 2.0 · Provolution-Kandidaten SEC-J-Vollberechnung
@@ -100,7 +100,7 @@ AUFGABE
 ## 6. Offene Punkte / User-Entscheidungen (S4-Checkliste)
 
 1. **ID-Vergabe:** D20/D21 (Vorschlag, Domäne D) — Alternative: Moor als K05? Verworfen, weil Domain K = „Marine & Küste" (Band 4 KAPITEL 10b); Binnen-Moore gehören kategorial zu Landnutzung.
-2. **PS-U-Routing:** Block aus §5 an Gemini PS-U 2.0 geben; Rückkanal hierher re-importieren (Präzedenz: I35 2026-05-28).
+2. **PS-U-Routing:** Block aus §5 in Claude Code ausführen (Gemini/Gems sind obsolet); Rückkanal hierher re-importieren (Präzedenz: I35 2026-05-28, damals noch Gemini).
 3. **Nach Promotion:** Band-4-Sektionen (8-Sektionen-Format), co2_master.yaml, HEBEL_KATALOG v1.1 (inkl. Migration-Verlust-Note), LIMITATIONS.md-Eintrag, DEC-File.
 4. **Lesefassung:** K13/K7-Aussagen bleiben konsistent — sie behaupten nichts, was die Kandidaten nicht tragen; ggf. Fußnote Baseline-Brücke 41,6 CO₂ ↔ 57,7 CO₂eq (separater Review-Befund 5).
 
