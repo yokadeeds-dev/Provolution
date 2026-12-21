@@ -1,7 +1,7 @@
 # CO₂-Bilanz · Figuren- und Reproduktionspaket
 
 Peer-Review-Begleitmaterial zur Monte-Carlo-Unsicherheitsstudie der Provolution-
-CO₂-Bilanz (Stand 2026-12-21: co2_master v1.14, Schicht 1 = −29,62 Gt live aus der YAML gelesen; Schicht 2/3 bereinigt; Erstfassung v1.5 2026-05-28).
+CO₂-Bilanz (Stand 2026-12-21: co2_master v1.15, Schicht 1 = −30,30 Gt live aus der YAML gelesen; Schicht 2/3 bereinigt; Erstfassung v1.5 2026-05-28).
 
 ## Inhalt
 
@@ -35,7 +35,7 @@ Abhängigkeiten: `numpy`, `matplotlib`, `pyyaml` (getestet np 2.4.4 / mpl 3.10.8
 
 ## all-GHG-Monte-Carlo (2026-10-14)
 
-`ghg_monte_carlo.py` erweitert die CO₂-Simulation um CH₄, N₂O und F-Gase (Mengen aus `impact_master.yaml`, Overlaps aus `overlap_matrix.yaml`). Die CO₂-Schicht reproduziert die Headline exakt (assert). Ergebnis: `ghg_monte_carlo_results.txt`, `ghg_percentiles.csv`. Szenario B: **−26,4 Gt CO₂eq/a** [90 % KI −31,1 … −22,2]. Begründung der Verteilungsannahmen: `canon/decisions/DEC_2026-10-14_ghg_monte_carlo.md`.
+`ghg_monte_carlo.py` erweitert die CO₂-Simulation um CH₄, N₂O und F-Gase (Mengen aus `impact_master.yaml`, Overlaps aus `overlap_matrix.yaml`). Die CO₂-Schicht reproduziert die Headline exakt (assert). Ergebnis: `ghg_monte_carlo_results.txt`, `ghg_percentiles.csv`. Szenario B: **−26,9 Gt CO₂eq/a** [90 % KI −31,6 … −22,5]. Begründung der Verteilungsannahmen: `canon/decisions/DEC_2026-10-14_ghg_monte_carlo.md`.
 
 ```bash
 python ghg_monte_carlo.py > ghg_monte_carlo_results.txt
@@ -43,7 +43,7 @@ python ghg_monte_carlo.py > ghg_monte_carlo_results.txt
 
 ## Senken-Sensitivität (2026-10-14)
 
-`monte_carlo.py` rechnet zusätzlich eine Variante, in der Rebound nicht auf Senken wirkt (Boden D15∪D16 netto 3,76 + Blue Carbon K 0,95 = 4,7 Gt = 15,9 % von Schicht 1; D20 Entwaldungsstopp ist vermiedene Emission, keine Senke, aus den YAML-Dateien gelesen). Gleiche Zufallsziehungen, nur der Rebound-Term unterscheidet sich. Effekt auf den Median (Stand 2026-12-21): A −0,7 · **B −0,5 (−15,9 → −16,4)** · C −0,3 · S −0,7 Gt. Die Headline-Werte bleiben bei der konservativen Methodik (Rebound auf ganze Schicht 1); siehe `canon/decisions/DEC_2026-10-14_overlap_matrix_ghg_point.md`. Figuren und CSV-Tabellen sind davon unberührt.
+`monte_carlo.py` rechnet zusätzlich eine Variante, in der Rebound nicht auf Senken wirkt (Boden D15∪D16 netto 3,37 + Blue Carbon K 0,95 = 4,3 Gt = 14,3 % von Schicht 1; D20 Entwaldungsstopp und D21 Moorschutz und Wiedervernässung sind vermiedene Emissionen, keine Senke, aus den YAML-Dateien gelesen). Gleiche Zufallsziehungen, nur der Rebound-Term unterscheidet sich. Effekt auf den Median (Stand 2026-12-21, co2 v1.15): A −0,6 · **B −0,5 (−16,3 → −16,8)** · C −0,3 · S −0,6 Gt. Die Headline-Werte bleiben bei der konservativen Methodik (Rebound auf ganze Schicht 1); siehe `canon/decisions/DEC_2026-10-14_overlap_matrix_ghg_point.md`. Figuren und CSV-Tabellen sind davon unberührt.
 
 ## Anti-Drift-Garantie
 

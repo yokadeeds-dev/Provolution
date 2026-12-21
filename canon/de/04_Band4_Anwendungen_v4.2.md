@@ -8,9 +8,9 @@
 
 ## ÜBERSICHT
 
-Band 4 dokumentiert **n kanonische Provolution-Hebel** (aktuell **50 Hebel im Kanon über 11 Domänen A–K**, davon **38 band4-canonical** mit Vollkonzept; Stand v1.5 2026-05-29). n wächst dynamisch via AUTO-INTEGRATE. Autoritative Zählung und Werte-Glossar: [`canon/STATUS.md`](../STATUS.md).
+Band 4 dokumentiert **n kanonische Provolution-Hebel** (aktuell **51 Hebel im Kanon über 11 Domänen A–K**, davon **38 band4-canonical** mit Vollkonzept; Stand v1.5 2026-05-29). n wächst dynamisch via AUTO-INTEGRATE. Autoritative Zählung und Werte-Glossar: [`canon/STATUS.md`](../STATUS.md).
 
-**Kernaussage:** Die n kanonischen Hebel bilden ein vollständiges, konsistentes System zur systematischen Klimatransformation. Bei voller Implementation reduzieren sie CO₂-Emissionen um **-29.62 Gt/Jahr** (51,3 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; gescreentes Potenzial, keine Prognose — realistischer Netto-Median −15,9 Gt/Jahr, siehe canon/STATUS.md §2).
+**Kernaussage:** Die n kanonischen Hebel bilden ein vollständiges, konsistentes System zur systematischen Klimatransformation. Bei voller Implementation reduzieren sie CO₂-Emissionen um **-30.30 Gt/Jahr** (52,5 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; gescreentes Potenzial, keine Prognose — realistischer Netto-Median −16,3 Gt/Jahr, siehe canon/STATUS.md §2).
 
 **Basis:** Alle Hebel werden nach dem **SEC-Prinzip** (Band 1) geprüft. S, E und C zählen nur mit Beleg. Alle drei belegt sind seit 2026-12-20 nur bei C11, deshalb hat nur C11 einen Score; ein Durchschnitt entfällt (`canon/decisions/DEC_2026-12-19_E_methode.md`, `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`).
 
@@ -1069,10 +1069,10 @@ Organic-Standards human-zertifiziert. Farmer-Akzeptanz und lokales Wissen priori
 
 ### D16: CO₂-SENKEN (BODEN)
 
-**SEC-J-Score:** nicht berechenbar (S nicht belegt) | **Band:** 4 | **CO₂:** -3,762 Gt/Jahr (Griscom et al. 2017, SI Tab. S4, kosteneffizient 2030: Wiederbewaldung 3,037 + Biochar 0,331 + Moor-Wiederherstellung 0,394; bis 2026-12-21: -5 + 200 Gt kumulativ, ohne Beleg)
+**SEC-J-Score:** nicht berechenbar (S nicht belegt) | **Band:** 4 | **CO₂:** -3,368 Gt/Jahr (Griscom et al. 2017, SI Tab. S4, kosteneffizient 2030: Wiederbewaldung 3,037 + Biochar 0,331; die Moor-Wiederherstellung 0,394 steht seit 2026-12-21 im Hebel D21 Moorschutz und Wiedervernässung, `canon/decisions/DEC_2026-12-21_moorschutz_d21.md`; davor -3,762, bis 2026-12-21: -5 + 200 Gt kumulativ, ohne Beleg)
 
 #### 1. DEFINITION
-Systematische Nutzung von Böden als CO₂-Senken durch erhöhten organischen Kohlenstoff-Aufbau. Kombiniert Regenerative Ag, Aufforstung, Biochar, Wetland-Restoration.
+Systematische Nutzung von Böden als CO₂-Senken durch erhöhten organischen Kohlenstoff-Aufbau. Kombiniert Regenerative Ag, Aufforstung, Biochar, Wetland-Restoration. (Seit 2026-12-21 zählt die Wiedervernässung von Mooren im Hebel D21, Küsten-Feuchtgebiete in K; der CO₂-Wert von D16 umfasst Wiederbewaldung und Biochar.)
 
 **Problem:** Böden haben durch Landnutzung rund 133 Gt C verloren (obere 2 m, Sanderman et al. 2017); ein Teil davon lässt sich wieder aufnehmen, aktuell ungenutzt.
 
@@ -2783,7 +2783,7 @@ Die n kanonischen Hebel bilden ein **vernetztes System** mit drei Ebenen:
 - B07, C11, D16 auf voller Kapazität
 - **Net-Zero bis 2040-2050 als Ziel** (rechnerisch erreicht es im Median kein Szenario; am nächsten kommt C mit 98,9 % über alle Treibhausgase)
 
-**Impact:** -29.62 Gt CO₂/Jahr (Potenzial), System vollständig implementiert, Star Trek-Moment
+**Impact:** -30.30 Gt CO₂/Jahr (Potenzial), System vollständig implementiert, Star Trek-Moment
 
 ---
 
@@ -2798,14 +2798,14 @@ Alle übrigen Hebel: nicht berechenbar, weil S, E oder C nicht belegt ist. Bis 2
 
 **Hebel nach CO₂-Impact (Top 6):**
 1. C11 Erneuerbare Integration - -11,04 Gt/Jahr (bis 2026-12-21: -15; jetzt auf 80 % des Strom-CO₂ gedeckelt, IEA 2025)
-2. D16 CO₂-Senken Boden - -3,762 Gt/Jahr (bis 2026-12-21: -5; jetzt aus Griscom et al. 2017 hergeleitet)
-   (neu 2026-12-21: D20 Entwaldungsstopp - -2,897 Gt/Jahr, Griscom et al. 2017)
+2. D16 CO₂-Senken Boden - -3,368 Gt/Jahr (bis 2026-12-21: -5; jetzt aus Griscom et al. 2017 hergeleitet, ohne Moor)
+   (neu 2026-12-21: D20 Entwaldungsstopp - -2,897 Gt/Jahr und D21 Moorschutz und Wiedervernässung - -1,072 Gt/Jahr, beide Griscom et al. 2017)
 3. D15 Regen-Landwirtschaft - -4 Gt/Jahr
 4. B07 Kreislaufwirtschaft - -3,7 Gt/Jahr (bis 2026-12-21: -23)
 5. B12 Biomasse - -2,5 Gt/Jahr
 6. B10 Abfall-Ressource - -2 Gt CO₂eq/Jahr (Deponie-Methan; zählt seit 2026-12-21 in der CH₄-Schicht, nicht in der CO₂-Summe)
 
-**Total CO₂-Impact:** -29.62 Gt/Jahr (51,3 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; Potenzial, keine Prognose)
+**Total CO₂-Impact:** -30.30 Gt/Jahr (52,5 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; Potenzial, keine Prognose)
 
 ---
 
@@ -2833,16 +2833,16 @@ Alle übrigen Hebel: nicht berechenbar, weil S, E oder C nicht belegt ist. Bis 2
 | Kategorie | Wert |
 |-----------|------|
 | **Hebel gesamt (Band 4 band4-canonical)** | 38 (Stand 2026-05-29 v1.5: +D19 + K01–K04 + J01 promoviert; vorher 32) |
-| **Hebel im Kanon insgesamt** | 50 (Domain A–K + Communities; inkl. D20 Entwaldungsstopp yaml-only seit 2026-12-21, D19, K01–K04, J01 band4-canonical, I34 STUB, yaml-only, community-integrated) |
+| **Hebel im Kanon insgesamt** | 51 (Domain A–K + Communities; inkl. D20 Entwaldungsstopp und D21 Moorschutz und Wiedervernässung, yaml-only seit 2026-12-21, D19, K01–K04, J01 band4-canonical, I34 STUB, yaml-only, community-integrated) |
 | **Domänen** | 11 (A–I band4-canonical, J band4-canonical Konstruktion v1.5, K band4-canonical Marine & Küste v1.5) |
 | **Durchschnittlicher SEC-J-Score (PS-U 2.0)** | nicht berechenbar (S, E oder C bei 42 von 43 Hebeln nicht belegt; bis 2026-12-19: 0,90; siehe SEC-J-Master-Übersicht in `canon/de/HEBEL_KATALOG_v1.0.md` v1.21) |
 | **Domain-Ø SEC-J** | für alle Domänen nicht berechenbar (bis 2026-12-19: A 0,92 · B 0,884 · C 0,90 · D 0,894 · I 0,913 · J 0,93 · K 0,913; E, F, G, H schon seit 2026-12-18) |
 | **SEC-J Warnschwellen (J < 0,80)** | **3 Hebel:** B09 J=0,72 (Algorithmisches-Management) · **B11 J=0,78** (H2-Just-Transition, PR #13) · **B12 J=0,75** (Tank-oder-Teller, PR #13) — Implementierungs-Auflagen in `impact_master.yaml` v2.4 `sec_j_scores.implementation_constraints` |
 | **J-Veto-Auslösungen (J < 0,50)** | 0 (keine) |
-| **CO₂-Potential Schicht 1 (direkt, Domain B, C, D, I, J, K + Communities)** | **−29,62 Gt/Jahr** (`co2_master.yaml` v1.14: C11 −15,0 → −11,04, Strom-Deckel nach IEA; v1.13: −30,88, D20 Entwaldungsstopp −2,897 neu, D16 −5,0 → −3,762 nach Griscom et al. 2017; v1.12: −29,22, B07 −3,7, Domäne B −9,8; J01, I34, C-2026-008 nicht belegt und nicht addiert; v1.11: −40,32, indirekte Domänen A, E bis H mit −13,2 Gt nicht addiert, D17 Hanf vorläufig −0,12; v1.10: −56,20; v1.9: −56,56; v1.8: −57,05; v1.4: −58,6; v1.2: −59,8) |
-| **CO₂-Potential netto Szenario B (Erwartungswert, Monte-Carlo)** | **Median −15,9 Gt/yr [90 %-KI: −20,2, −11,9]** (N=10 000, `monte_carlo.py`) |
-| **alle Treibhausgase netto Szenario B** | **Median −26,4 Gt CO₂eq/yr [90 %-KI: −31,1, −22,2]** (`ghg_monte_carlo.py`) |
-| **CO₂-Potential netto Szenario S (50 %-Stresstest, PF-E7)** | Median −2,49 Gt/yr [90 %-KI: −5,3, +0,1] |
+| **CO₂-Potential Schicht 1 (direkt, Domain B, C, D, I, J, K + Communities)** | **−30,30 Gt/Jahr** (`co2_master.yaml` v1.15: D21 Moorschutz und Wiedervernässung −1,072 neu, D16 −3,762 → −3,368; v1.14: −29,62, C11 −15,0 → −11,04, Strom-Deckel nach IEA; v1.13: −30,88, D20 Entwaldungsstopp −2,897 neu, D16 −5,0 → −3,762 nach Griscom et al. 2017; v1.12: −29,22, B07 −3,7, Domäne B −9,8; J01, I34, C-2026-008 nicht belegt und nicht addiert; v1.11: −40,32, indirekte Domänen A, E bis H mit −13,2 Gt nicht addiert, D17 Hanf vorläufig −0,12; v1.10: −56,20; v1.9: −56,56; v1.8: −57,05; v1.4: −58,6; v1.2: −59,8) |
+| **CO₂-Potential netto Szenario B (Erwartungswert, Monte-Carlo)** | **Median −16,3 Gt/yr [90 %-KI: −20,7, −12,3]** (N=10 000, `monte_carlo.py`) |
+| **alle Treibhausgase netto Szenario B** | **Median −26,9 Gt CO₂eq/yr [90 %-KI: −31,6, −22,5]** (`ghg_monte_carlo.py`) |
+| **CO₂-Potential netto Szenario S (50 %-Stresstest, PF-E7)** | Median −2,72 Gt/yr [90 %-KI: −5,6, −0,1] |
 | **Finanzierung verfügbar** | €4.5 Billion/Jahr |
 | **Innovation-Beschleunigung** | -50% Time-to-Market |
 | **Fallbeispiele** | 200+ (inkl. Motorsport-Pilote I33; Pilot-Projekt-Register K01–K04 in KAPITEL 10b dokumentiert) |
@@ -2952,7 +2952,7 @@ Siehe `40_WORK/TEMPLATE_ANWENDUNG.md` für vollständiges Template und `40_WORK/
 ### Kernaussagen
 
 **1. Mathematischer Nachweis:**
-Provolution kann Klimakrise lösen. **-29.62 Gt CO₂/Jahr** Potenzial bei voller Implementation = 51,3 % der globalen Emissionen (Baseline 57,7 Gt CO₂eq 2024; realistischer Netto-Median −15,9 Gt CO₂ bzw. −26,4 Gt CO₂eq für alle Treibhausgase).
+Provolution kann Klimakrise lösen. **-30.30 Gt CO₂/Jahr** Potenzial bei voller Implementation = 52,5 % der globalen Emissionen (Baseline 57,7 Gt CO₂eq 2024; realistischer Netto-Median −16,3 Gt CO₂ bzw. −26,9 Gt CO₂eq für alle Treibhausgase).
 
 **2. System-Ansatz ist essentiell:**
 Einzelne Hebel reichen nicht. Die n kanonischen Hebel bilden ein vollständiges, konsistentes System.

@@ -1,6 +1,6 @@
 # Belege für Kanon-Zahlen (Stufe 1: Skript gegen Quelle)
 # Geprüft von _tools/check_belege.py (CI: data-consistency). Schema: canon/belege/README.md
-# Version 0.1 (Pilot, 2026-12-21): 7 Werte belegt, übrige unter "offen". 2026-12-21: D16, D20 aus Griscom 2017 SI Tab. S4.
+# Version 0.1 (Pilot, 2026-12-21): 7 Werte belegt, übrige unter "offen". 2026-12-21: D16, D20 aus Griscom 2017 SI Tab. S4. 2026-12-21: D21 neu, Moor-Wiederherstellung von D16 nach D21.
 
 version: "0.1"
 
@@ -217,14 +217,13 @@ belege:
 
   - id: D16
     ziel: co2_master.yaml#domains.D_food_land.apps.D16_co2_senken_boden
-    wert: -3.762
+    wert: -3.368
     rolle: einsparung
     zahlen:
       wiederbewaldung_tg: {wert: 3037, einheit: "Tg CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "23", zitat: "All 10,124 2,727 – 17,867 30% 3,037 0% 0"}
       biochar_tg: {wert: 331, einheit: "Tg CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "24", zitat: "All 1,102 642 – 1,455 30% 331 0% 0"}
-      moor_restoration_tg: {wert: 394, einheit: "Tg CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "27", zitat: "All 815 705 – 2,471 48% 394 18% 149"}
-    rechnung: "-(wiederbewaldung_tg + biochar_tg + moor_restoration_tg) / 1000"
-    hinweis: "Tab. S4, Spalte <2°C Mitigation (kosteneffizient < 100 USD/t), Bezugsjahr 2030. Die drei Pfade, die Band 4 für D16 nennt (Aufforstung, Biochar, Wetland-Restoration); Küsten-Feuchtgebiete stehen in K (DEC_2026-12-21_entwaldungsstopp_d16)"
+    rechnung: "-(wiederbewaldung_tg + biochar_tg) / 1000"
+    hinweis: "Tab. S4, Spalte <2°C Mitigation (kosteneffizient < 100 USD/t), Bezugsjahr 2030. Wiederbewaldung und Biochar; Moor-Wiederherstellung (394) seit 2026-12-21 in D21 (DEC_2026-12-21_moorschutz_d21), Küsten-Feuchtgebiete stehen in K (DEC_2026-12-21_entwaldungsstopp_d16)"
 
   - id: D20
     ziel: co2_master.yaml#domains.D_food_land.apps.D20_entwaldungsstopp
@@ -234,6 +233,16 @@ belege:
       kosteneffizient_tg: {wert: 2897, einheit: "Tg CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "23", zitat: "All 3,603 2,999 – 4,209 80% 2,897 50% 1,816"}
     rechnung: "-kosteneffizient_tg / 1000"
     hinweis: "Avoided Forest Conversion, Tab. S4, Spalte <2°C Mitigation (80 % des Maximums 3.603), Bezugsjahr 2030; ohne Mangroven, Moore und bewirtschaftete Wälder (Tab. S2)"
+
+  - id: D21
+    ziel: co2_master.yaml#domains.D_food_land.apps.D21_moorschutz_wiedervernaessung
+    wert: -1.072
+    rolle: einsparung
+    zahlen:
+      moorschutz_tg: {wert: 678, einheit: "Tg CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "26", zitat: "All 754 237 – 1,212 90% 678 60% 452"}
+      moor_restoration_tg: {wert: 394, einheit: "Tg CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "27", zitat: "All 815 705 – 2,471 48% 394 18% 149"}
+    rechnung: "-(moorschutz_tg + moor_restoration_tg) / 1000"
+    hinweis: "Tab. S4, Spalte <2°C Mitigation (kosteneffizient < 100 USD/t), Bezugsjahr 2030: Avoided Peatland Impacts (90 % des Maximums 754) + Peatland Restoration (48 % von 815, vorher in D16). Vermiedene Emissionen; Bindung bei Wiederherstellung von Griscom wegen CH4 ausgelassen, Senken-Anteil 0 (DEC_2026-12-21_moorschutz_d21)"
 
   - id: C11
     ziel: co2_master.yaml#domains.C_energy.apps.C11_erneuerbare
