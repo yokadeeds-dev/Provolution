@@ -1,0 +1,15 @@
+# Auszug: Ellen MacArthur Foundation (2019): Completing the Picture. How the Circular Economy Tackles Climate Change.
+# URL: https://circulareconomy.europa.eu/platform/sites/default/files/emf_completing_the_picture.pdf
+# Abgerufen: 2026-12-21 über einen Web-Abruf (Textauszug), nicht aus den Bytes des PDFs.
+# Wortlaut deshalb noch nicht bestätigt: Abgleich mit dem PDF über
+#   python _tools/check_belege.py --pdf emf2019=PFAD/emf_completing_the_picture.pdf
+# Nur kurze Zitate (öffentliches Repo).
+
+[S. 24]
+The circular economy can reduce global CO2 emissions from cement, steel, plastic, and aluminium by 40% or 3.7 Gt in 2050
+
+[S. 25]
+A circular economy approach could reduce global CO2 emissions from key industry materials by 40% or 3.7 Gt in 2050.
+
+[S. 36]
+A circular economy applied to the way we produce and manage food resources could reduce emissions by 49% or 5.6 Gt CO2e

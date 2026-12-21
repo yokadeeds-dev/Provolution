@@ -1,0 +1,4 @@
+# Neue Kanon-Zahl ohne Beleg und ohne Eintrag unter offen.
+erwartet: OHNE_BELEG
+kanon_zusatz:
+  co2_master.yaml#domains.K_marine.apps.K05_neuer_hebel: -0.5

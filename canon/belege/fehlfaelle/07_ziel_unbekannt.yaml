@@ -1,0 +1,10 @@
+# Beleg zeigt auf einen Pfad, den es im Kanon nicht gibt.
+erwartet: ZIEL_UNBEKANNT
+beleg:
+  id: X99
+  ziel: co2_master.yaml#domains.B_production.apps.B99_gibt_es_nicht
+  wert: -1.0
+  rolle: einsparung
+  zahlen:
+    x: {wert: 1.0, einheit: "Gt", bedeutung: einsparung, quelle: griscom2017_si}
+  rechnung: "-x"

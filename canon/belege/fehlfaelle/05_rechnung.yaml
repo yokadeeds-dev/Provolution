@@ -1,0 +1,14 @@
+# Rechnung geht nicht auf: Kohlenstoff nicht in CO2 umgerechnet (44/12 fehlt).
+erwartet: RECHNUNG
+beleg:
+  id: K02
+  ziel: co2_master.yaml#domains.K_marine.apps.K02_seegras
+  wert: -0.26
+  rolle: einsparung
+  zahlen:
+    schutz_mt: {wert: 132, einheit: "Mt CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si}
+    flaeche: {wert: 10, einheit: "Mio ha", bedeutung: flaeche, quelle: band4,
+      zitat: "Wiederherstellungs-Potenzial bei ~10 Mio ha realistisch"}
+    abbau_c: {wert: 2.00, einheit: "t C/ha/Jahr", bedeutung: rate, quelle: griscom2017_si}
+    bindung_c: {wert: 1.4, einheit: "t C/ha/Jahr", bedeutung: rate, quelle: griscom2017_si}
+  rechnung: "-(schutz_mt + flaeche * (abbau_c + bindung_c)) / 1000"

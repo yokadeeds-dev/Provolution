@@ -1,0 +1,359 @@
+"""
+Belegprüfung (Stufe 1): Kanon-Zahl gegen Quelle
+================================================
+v0.1 · 2026-12-21
+
+Prüft canon/data/belege.yaml gegen canon/data/co2_master.yaml und die
+abgelegten Quelltexte. Deterministisch, ohne Netz.
+
+Fehlercodes (jeder macht die CI rot):
+  OHNE_BELEG        Kanon-Zahl steht weder unter belege noch unter offen
+  OFFEN_VERWAIST    Eintrag unter offen gibt es im Kanon nicht (mehr)
+  ZIEL_UNBEKANNT    ziel zeigt auf keinen Wert im Kanon
+  DOPPELT           ziel ist mehrfach belegt oder zugleich offen
+  DRIFT             wert im Beleg weicht vom Kanon ab
+  QUELLE_UNBEKANNT  Zahl nennt eine Quelle, die unter quellen fehlt
+  ZITAT_FEHLT       Quelle ist intern/auszug, aber die Zahl hat kein Zitat
+  ZITAT_NICHT_IN_QUELLE  Zitat steht nicht wörtlich im Quelltext
+  ZAHL_NICHT_IM_ZITAT    Zahl kommt im Zitat nicht vor
+  RECHNUNG          Rechnung ergibt nicht den Kanon-Wert (Rundung auf dessen Stellen)
+  BEDEUTUNG         Rolle des Kanon-Werts passt nicht zur Bedeutung der Quellzahlen
+                    (z. B. ein Anteil trägt eine Einsparung: EMF-45-%-Fall)
+  SCHEMA            Pflichtfeld fehlt oder hat einen unbekannten Wert
+
+Aufrufe:
+  python _tools/check_belege.py              Prüfung + Bericht
+  python _tools/check_belege.py --selbsttest Fehlfälle aus canon/belege/fehlfaelle/
+                                             müssen jeweils ihren Fehler auslösen
+  python _tools/check_belege.py --pdf ID=PFAD
+                                             Zitate der Quelle ID gegen das lokale
+                                             PDF prüfen (braucht pypdf), SHA-256 ausgeben
+"""
+from __future__ import annotations
+
+import ast
+import copy
+import hashlib
+import math
+import re
+import sys
+import unicodedata
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+BELEGE = ROOT / "canon/data/belege.yaml"
+FEHLFAELLE = ROOT / "canon/belege/fehlfaelle"
+KANON = {"co2_master.yaml": ROOT / "canon/data/co2_master.yaml"}
+
+QUELLTYPEN = {"intern", "auszug", "ausstehend"}
+BEDEUTUNGEN = {"einsparung", "anteil", "bestand", "rate", "flaeche"}
+ROLLEN = {"einsparung", "bestand"}
+KONSTANTEN = {"C_ZU_CO2": 44 / 12}
+
+
+# ---------- Kanon lesen ----------
+
+def kanon_zahlen(kanon: dict[str, dict]) -> dict[str, object]:
+    """Alle Kanon-Zahlen, für die ein Beleg verlangt wird (Pfad -> Wert)."""
+    out: dict[str, object] = {}
+    co2 = kanon["co2_master.yaml"]
+    for dom, d in (co2.get("domains") or {}).items():
+        for app, v in (d.get("apps") or {}).items():
+            out[f"co2_master.yaml#domains.{dom}.apps.{app}"] = v
+    for cid, c in ((co2.get("community_integrations") or {}).get("integrations") or {}).items():
+        out[f"co2_master.yaml#community_integrations.integrations.{cid}.co2_impact_gt_per_year"] = c.get("co2_impact_gt_per_year")
+    out["co2_master.yaml#validation.global_emissions_baseline"] = (co2.get("validation") or {}).get("global_emissions_baseline")
+    return out
+
+
+def wert_an(kanon: dict[str, dict], ziel: str):
+    datei, _, pfad = ziel.partition("#")
+    node = kanon.get(datei)
+    if node is None:
+        raise KeyError(ziel)
+    for teil in pfad.split("."):
+        if not isinstance(node, dict) or teil not in node:
+            raise KeyError(ziel)
+        node = node[teil]
+    return node
+
+
+# ---------- Text und Zahlen ----------
+
+def norm(text: str) -> str:
+    t = unicodedata.normalize("NFKC", text)
+    t = t.replace("\u00ad", "")
+    t = re.sub(r"-\s*\n\s*", "-", t)  # Trennstrich am Zeilenende
+    for a, b in (("\u2212", "-"), ("\u2013", "-"), ("\u2014", "-"), ("\u2019", "'"), ("\u2018", "'"),
+                 ("\u201c", '"'), ("\u201d", '"'), ("\u201e", '"'), ("\u00a0", " "), ("\u202f", " ")):
+        t = t.replace(a, b)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def zahlen_im_text(text: str) -> list[float]:
+    """Alle Lesarten jeder Zahl im Text (deutsch und englisch)."""
+    werte: list[float] = []
+    for tok in re.findall(r"\d+(?:[.,]\d+)*", text):
+        kand = set()
+        if "." in tok and "," in tok:
+            if tok.rfind(",") > tok.rfind("."):
+                kand.add(tok.replace(".", "").replace(",", "."))
+            else:
+                kand.add(tok.replace(",", ""))
+        elif "," in tok:
+            kand.add(tok.replace(",", "."))
+            if re.fullmatch(r"\d{1,3}(,\d{3})+", tok):
+                kand.add(tok.replace(",", ""))
+        elif "." in tok:
+            kand.add(tok)
+            if re.fullmatch(r"\d{1,3}(\.\d{3})+", tok):
+                kand.add(tok.replace(".", ""))
+        else:
+            kand.add(tok)
+        for k in kand:
+            try:
+                werte.append(float(k))
+            except ValueError:
+                pass
+    return werte
+
+
+def stellen(x: float) -> int:
+    s = repr(float(x))
+    if "e" in s:
+        return 12
+    return len(s.split(".")[1].rstrip("0")) if "." in s else 0
+
+
+# ---------- Rechnung ----------
+
+def mitte(a, b):
+    return (a + b) / 2
+
+
+FUNKTIONEN = {"mitte": mitte}
+_ERLAUBT = (ast.Expression, ast.BinOp, ast.UnaryOp, ast.Name, ast.Load, ast.Constant, ast.Call,
+            ast.Add, ast.Sub, ast.Mult, ast.Div, ast.USub, ast.UAdd)
+
+
+def rechne(ausdruck: str, namen: dict[str, float]) -> float:
+    baum = ast.parse(ausdruck, mode="eval")
+    for n in ast.walk(baum):
+        if not isinstance(n, _ERLAUBT):
+            raise ValueError(f"nicht erlaubt in Rechnung: {type(n).__name__}")
+        if isinstance(n, ast.Call) and not (isinstance(n.func, ast.Name) and n.func.id in FUNKTIONEN):
+            raise ValueError("nur Funktion mitte() erlaubt")
+    umgebung = {**KONSTANTEN, **FUNKTIONEN, **namen}
+    return float(eval(compile(baum, "<rechnung>", "eval"), {"__builtins__": {}}, umgebung))
+
+
+def namen_in(ausdruck: str) -> set[str]:
+    return {n.id for n in ast.walk(ast.parse(ausdruck, mode="eval")) if isinstance(n, ast.Name)} - set(FUNKTIONEN) - set(KONSTANTEN)
+
+
+# ---------- Prüfung ----------
+
+def pruefe(belege: dict, kanon: dict[str, dict], root: Path = ROOT) -> tuple[list[tuple[str, str, str]], dict]:
+    fehler: list[tuple[str, str, str]] = []
+    stat = {"belegt": 0, "zitate_geprueft": 0, "zitate_intern": 0, "zitate_ausstehend": 0, "zitate_auszug_unbestaetigt": 0, "offen": 0}
+
+    def f(code, wo, text):
+        fehler.append((code, wo, text))
+
+    quellen = belege.get("quellen") or {}
+    texte: dict[str, str] = {}
+    for qid, q in quellen.items():
+        typ = q.get("typ")
+        if typ not in QUELLTYPEN:
+            f("SCHEMA", qid, f"Quelltyp {typ!r} unbekannt")
+            continue
+        if typ in ("intern", "auszug"):
+            p = root / str(q.get("datei", ""))
+            if not q.get("datei") or not p.is_file():
+                f("SCHEMA", qid, f"Quelldatei fehlt: {q.get('datei')}")
+            else:
+                texte[qid] = norm(p.read_text(encoding="utf-8"))
+
+    alle = kanon_zahlen(kanon)
+    gesehen: dict[str, str] = {}
+
+    for b in belege.get("belege") or []:
+        bid = str(b.get("id", "?"))
+        ziel = b.get("ziel")
+        for feld in ("id", "ziel", "wert", "rolle", "zahlen", "rechnung"):
+            if feld not in b:
+                f("SCHEMA", bid, f"Feld {feld} fehlt")
+        if "ziel" not in b or "rechnung" not in b or "zahlen" not in b:
+            continue
+        if ziel in gesehen:
+            f("DOPPELT", bid, f"{ziel} schon belegt durch {gesehen[ziel]}")
+        gesehen[ziel] = bid
+        try:
+            kw = wert_an(kanon, ziel)
+        except KeyError:
+            f("ZIEL_UNBEKANNT", bid, ziel)
+            continue
+        wert = b.get("wert")
+        if kw is None or wert is None or not math.isclose(float(kw), float(wert), abs_tol=1e-12):
+            f("DRIFT", bid, f"Beleg {wert} ≠ Kanon {kw}")
+        rolle = b.get("rolle")
+        if rolle not in ROLLEN:
+            f("SCHEMA", bid, f"Rolle {rolle!r} unbekannt")
+
+        zahlen = b.get("zahlen") or {}
+        werte: dict[str, float] = {}
+        for zn, z in zahlen.items():
+            wo = f"{bid}.{zn}"
+            if z.get("bedeutung") not in BEDEUTUNGEN:
+                f("SCHEMA", wo, f"Bedeutung {z.get('bedeutung')!r} unbekannt")
+            werte[zn] = float(z.get("wert"))
+            qid = z.get("quelle")
+            if qid not in quellen:
+                f("QUELLE_UNBEKANNT", wo, str(qid))
+                continue
+            typ = quellen[qid].get("typ")
+            zitat = z.get("zitat")
+            if typ == "ausstehend":
+                stat["zitate_ausstehend"] += 1
+                if zitat:
+                    f("SCHEMA", wo, "Zitat bei Quelle 'ausstehend': Quelle erst ablegen")
+                continue
+            if not zitat:
+                f("ZITAT_FEHLT", wo, f"Quelle {qid} ist {typ}")
+                continue
+            if qid in texte and norm(zitat) not in texte[qid]:
+                f("ZITAT_NICHT_IN_QUELLE", wo, f"{zitat!r} nicht in {quellen[qid].get('datei')}")
+                continue
+            if not any(math.isclose(v, abs(werte[zn]), rel_tol=1e-9) for v in zahlen_im_text(norm(zitat))):
+                f("ZAHL_NICHT_IM_ZITAT", wo, f"{z.get('wert')} nicht in {zitat!r}")
+                continue
+            if typ == "intern":
+                stat["zitate_intern"] += 1
+            elif not quellen[qid].get("pdf_sha256"):
+                stat["zitate_auszug_unbestaetigt"] += 1
+            else:
+                stat["zitate_geprueft"] += 1
+
+        try:
+            benutzt = namen_in(b["rechnung"])
+            fremd = benutzt - set(zahlen)
+            if fremd:
+                f("RECHNUNG", bid, f"unbekannte Namen {sorted(fremd)}")
+            else:
+                erg = rechne(b["rechnung"], werte)
+                if wert is not None:
+                    tol = 0.5 * 10 ** (-stellen(float(wert))) + 1e-12
+                    if abs(erg - float(wert)) > tol:
+                        f("RECHNUNG", bid, f"{b['rechnung']} = {erg:.6g}, Kanon {wert} (Toleranz {tol:.2g})")
+        except (SyntaxError, ValueError, ZeroDivisionError) as e:
+            f("RECHNUNG", bid, str(e))
+            benutzt = set(zahlen)
+
+        bed = {zahlen[n].get("bedeutung") for n in benutzt if n in zahlen}
+        if "anteil" in bed:
+            f("BEDEUTUNG", bid, "ein Anteil trägt keinen absoluten Kanon-Wert")
+        elif rolle == "einsparung" and "einsparung" not in bed and not {"rate", "flaeche"} <= bed:
+            f("BEDEUTUNG", bid, f"Einsparung braucht eine Einsparung oder Rate × Fläche, hat {sorted(bed)}")
+        elif rolle == "bestand" and "bestand" not in bed:
+            f("BEDEUTUNG", bid, f"Bestand braucht eine Bestandszahl, hat {sorted(bed)}")
+        stat["belegt"] += 1
+
+    for ziel in belege.get("offen") or []:
+        if ziel in gesehen:
+            f("DOPPELT", ziel, "zugleich belegt und offen")
+        gesehen.setdefault(ziel, "offen")
+        if ziel not in alle:
+            f("OFFEN_VERWAIST", ziel, "nicht (mehr) im Kanon")
+        stat["offen"] += 1
+    for ziel in alle:
+        if ziel not in gesehen:
+            f("OHNE_BELEG", ziel, f"Kanon-Wert {alle[ziel]} ohne Beleg und nicht unter offen")
+    return fehler, stat
+
+
+def lade_kanon() -> dict[str, dict]:
+    return {k: yaml.safe_load(p.read_text(encoding="utf-8")) for k, p in KANON.items()}
+
+
+def setze(kanon: dict, ziel: str, wert) -> None:
+    datei, _, pfad = ziel.partition("#")
+    node = kanon[datei]
+    teile = pfad.split(".")
+    for t in teile[:-1]:
+        node = node.setdefault(t, {})
+    node[teile[-1]] = wert
+
+
+def selbsttest() -> int:
+    """Jeder Fehlfall muss seinen erwarteten Fehler auslösen. Sonst fällt der Prüfer durch."""
+    basis = yaml.safe_load(BELEGE.read_text(encoding="utf-8"))
+    kanon0 = lade_kanon()
+    faelle = sorted(FEHLFAELLE.glob("*.yaml"))
+    if not faelle:
+        print("❌ keine Fehlfälle gefunden")
+        return 1
+    durch = 0
+    for p in faelle:
+        fall = yaml.safe_load(p.read_text(encoding="utf-8"))
+        belege = copy.deepcopy(basis)
+        kanon = copy.deepcopy(kanon0)
+        for ziel, w in (fall.get("kanon_zusatz") or {}).items():
+            setze(kanon, ziel, w)
+        if "beleg" in fall:
+            ersetzt = fall["beleg"]
+            belege["belege"] = [b for b in belege["belege"] if b.get("id") != ersetzt.get("id")] + [ersetzt]
+        fehler, _ = pruefe(belege, kanon)
+        codes = {c for c, _, _ in fehler}
+        ok = fall["erwartet"] in codes
+        durch += not ok
+        print(f"{'✅' if ok else '❌ DURCHGEWUNKEN'} {p.name}: erwartet {fall['erwartet']}, gefunden {sorted(codes) or '—'}")
+    print(f"\nSelbsttest: {len(faelle) - durch}/{len(faelle)} Fehlfälle erkannt")
+    return 1 if durch else 0
+
+
+def pdf_pruefung(arg: str) -> int:
+    qid, _, pfad = arg.partition("=")
+    try:
+        from pypdf import PdfReader
+    except ImportError:
+        print("pypdf fehlt: pip install pypdf")
+        return 2
+    daten = Path(pfad).read_bytes()
+    text = norm("\n".join(s.extract_text() or "" for s in PdfReader(pfad).pages))
+    belege = yaml.safe_load(BELEGE.read_text(encoding="utf-8"))
+    fehlt = 0
+    for b in belege.get("belege") or []:
+        for zn, z in (b.get("zahlen") or {}).items():
+            if z.get("quelle") == qid and z.get("zitat"):
+                ok = norm(z["zitat"]) in text
+                fehlt += not ok
+                print(f"{'✅' if ok else '❌'} {b['id']}.{zn}: {z['zitat']!r}")
+    print(f"\nsha256: {hashlib.sha256(daten).hexdigest()}")
+    print("Alle Zitate im PDF: Hash als pdf_sha256 eintragen." if not fehlt else f"{fehlt} Zitat(e) nicht im PDF.")
+    return 1 if fehlt else 0
+
+
+def main() -> int:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+    if "--selbsttest" in sys.argv:
+        return selbsttest()
+    if "--pdf" in sys.argv:
+        return pdf_pruefung(sys.argv[sys.argv.index("--pdf") + 1])
+    belege = yaml.safe_load(BELEGE.read_text(encoding="utf-8"))
+    fehler, s = pruefe(belege, lade_kanon())
+    for code, wo, text in fehler:
+        print(f"❌ {code} {wo}: {text}")
+    print(f"\nBelegt: {s['belegt']} Werte · offen: {s['offen']}")
+    print(f"Zitate: {s['zitate_geprueft']} gegen Primärquelle (PDF-Hash) · "
+          f"{s['zitate_intern']} nur gegen Repo-Text (keine Primärquelle) · "
+          f"{s['zitate_auszug_unbestaetigt']} nur gegen Auszug (PDF-Abgleich fehlt) · "
+          f"{s['zitate_ausstehend']} ausstehend")
+    print("✅ keine Fehler" if not fehler else f"\n{len(fehler)} Fehler")
+    return 1 if fehler else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
