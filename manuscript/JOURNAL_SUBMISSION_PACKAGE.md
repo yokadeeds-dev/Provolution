@@ -6,6 +6,8 @@
 
 ---
 
+> **Zurückgezogen 2026-12-20:** Der KI-Mittelwert „+8.7%“ (vier Stellen unten) ist nicht nachrechenbar und darf nicht weiterverwendet werden.
+>
 > ⚠️ **STATUS: SUPERSEDED (Snapshot 2026-01-23).** Submission-Target wurde
 > revidiert: tatsächlich eingereicht an **Earth System Governance**
 > (2026-04-19, BLIND); **abgelehnt per Desk Rejection am 2026-06-22**

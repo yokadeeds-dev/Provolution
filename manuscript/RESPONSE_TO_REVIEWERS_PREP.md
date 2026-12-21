@@ -61,6 +61,12 @@
 **Vorbereitete Antwort:** Bereits entschärft: „a unified … methodology" statt „the first"; „ausgerichtet an GHG Protocol/IPCC AR6 (angewandt, nicht formal zertifiziert)" statt „konform"; „Mathematische Validierung (intern, r=0,94; keine externe Begutachtung)". Maßstab: *unbelegt vs. methodisch-belegt*, nicht *klingt-stark*.
 **Status:** ✅ adressiert (PR #19/#21) · **Beleg:** README, co2_master `validation_approach`.
 
+## 11. „‚Sufficiency' ist doch eine Nachhaltigkeitsstrategie." / „Wie tief greifen die Hebel?"
+
+**Vorbereitete Antwort:** Begriff behalten und abgrenzen (Entscheidung Yoka 2026-12-19): S, E und C sind Prüfbedingungen, keine Strategien. Steht in v0.2 §2.2, die Einordnung zu Strategietypen und Hebelpunkten in §6.2.
+**TODO Paper B:** Die Kodierung der Hebel nach Tiefe und Strategietyp ist ein eigenes Paper (Entscheidung Yoka 2026-12-20), nicht Teil von Paper A. Literatur dafür: Dorninger 2020, Brad 2025, Petzold 2026, Rockström 2023.
+**Status:** ✅ Abgrenzung in v0.2 · ⏳ Tiefenstudie in Paper B
+
 ---
 
 ## Priorisierung vor Corrigendum-Versand (kritischer Pfad)

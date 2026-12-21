@@ -21,7 +21,7 @@ Contact: yokadeeds-dev@provolution.org
 
 ## Abstract
 
-Current climate mitigation strategies suffer from fragmentation, inconsistency, and a lack of systematic, cross-domain verification. We present **Probatio Systemica**, a mathematically grounded framework for the systemic verification of climate measures, and its normative application **Provolution**, comprising n = 49 climate transformation levers across eleven domains (A–K). The framework is built on the **SEC Principle** — every measure must be Sufficient (W(M) ≥ W_min), Efficient (min R(M) subject to W(M) ≥ W_min), and Consistent (¬∃ M_i ⊥ M_j) — extended by a Justice dimension (J) that acts primarily as a veto (J < 0.50 excludes a measure). It is operationalized through the composite score SEC-J(M) = 0.30·S(M) + 0.25·E(M) + 0.30·C(M) + 0.15·J(M). The levers span governance, circular economy, energy, food and land, social enablement, innovation, monitoring, meta-framework, mobility, construction, and marine and coastal domains. Values for S, E and C are assigned only where a source supports them. All three are evidenced for one lever only (C11, SEC-J 0.69); for the others SEC-J is not calculable, and no mean is reported. No lever triggers the J-veto, and three levers (B09, B11, B12) carry a justice warning (J < 0.80). The screened gross CO₂ mitigation potential is −29.22 Gt/year (50.6% of the 57.7 Gt CO₂eq/year baseline of 2024 [14]); lever values without supporting evidence are shown as not evidenced and are not summed. This is a potential under stated assumptions, not a forecast. A Monte-Carlo simulation gives a realistic net CO₂ expectation of −15.6 Gt/year (scenario B median, 90% interval −19.9 to −11.7) and −2.4 Gt/year under a 50% implementation stress test. For all greenhouse gases (GWP100, IPCC AR6) the screened gross potential is −43.07 Gt CO₂eq/year and the simulated net median −26.2 Gt CO₂eq/year. The scores are graded expert judgements, not computed quantities, and have not yet been tested by independent raters. An optional agentic layer is described; its enhancement estimates were computed under the earlier three-axis score and have not been recomputed under SEC-J. The framework is explicitly falsifiable, fully documented, and available as open source. It offers a unified, domain-spanning methodology for prioritizing, validating, and scaling climate measures under resource constraints. This version has not been externally peer-reviewed.
+Current climate mitigation strategies suffer from fragmentation, inconsistency, and a lack of systematic, cross-domain verification. We present **Probatio Systemica**, a mathematically grounded framework for the systemic verification of climate measures, and its normative application **Provolution**, comprising 44 climate transformation levers across eleven domains (A–K) plus 5 community integrations (n = 49). The framework is built on the **SEC Principle** — every measure must be Sufficient (W(M) ≥ W_min), Efficient (min R(M) subject to W(M) ≥ W_min), and Consistent (¬∃ M_i ⊥ M_j) — extended by a Justice dimension (J) that acts primarily as a veto (J < 0.50 excludes a measure). It is operationalized through the composite score SEC-J(M) = 0.30·S(M) + 0.25·E(M) + 0.30·C(M) + 0.15·J(M). The levers span governance, circular economy, energy, food and land, social enablement, innovation, monitoring, meta-framework, mobility, construction, and marine and coastal domains. Values for S, E and C are assigned only where a source supports them. All three are evidenced for one lever only (C11, SEC-J 0.69); for the others SEC-J is not calculable, and no mean is reported. No lever triggers the J-veto, and three levers (B09, B11, B12) carry a justice warning (J < 0.80). The screened gross CO₂ mitigation potential is −29.22 Gt/year (50.6% of the 57.7 Gt CO₂eq/year baseline of 2024 [14]); lever values without supporting evidence are shown as not evidenced and are not summed. This is a potential under stated assumptions, not a forecast. A Monte-Carlo simulation gives a realistic net CO₂ expectation of −15.6 Gt/year (scenario B median, 90% interval −19.9 to −11.7) and −2.4 Gt/year under a 50% implementation stress test. For all greenhouse gases (GWP100, IPCC AR6) the screened gross potential is −43.07 Gt CO₂eq/year and the simulated net median −26.2 Gt CO₂eq/year. The scores are graded expert judgements, not computed quantities, and have not yet been tested by independent raters. An optional agentic layer is described; its enhancement estimates were computed under the earlier three-axis score and have not been recomputed under SEC-J. The framework is explicitly falsifiable, fully documented, and available as open source. It offers a unified, domain-spanning methodology for prioritizing, validating, and scaling climate measures under resource constraints. This version has not been externally peer-reviewed.
 
 **Keywords:** climate transformation, SEC principle, systems framework, climate policy, decision support, circular economy, renewable energy, agentic AI, quantified climate action
 
@@ -47,7 +47,7 @@ Three structural problems underlie this fragmentation:
 
 Several frameworks exist for evaluating climate measures at scale. The IPCC Sixth Assessment Report (AR6) [1] provides authoritative scenario analysis across mitigation pathways but does not prescribe or rank specific measures, and its outputs are probabilistic projections rather than actionable decision tools. The IEA Net Zero by 2050 roadmap [2] identifies 400 milestones but does not provide a unified scoring methodology or cross-domain consistency check. Project Drawdown [7] quantifies the CO₂ impact of individual solutions but treats them as independent and additive, ignoring interaction effects.
 
-At the organizational level, approaches such as Science-Based Targets (SBTi) [11] and the GHG Protocol [9] provide measurement standards for specific scopes of emissions but do not address the challenge of prioritizing measures across domains under shared resource constraints.
+At the organizational level, the GHG Protocol [9] provides accounting standards for defined scopes of emissions, and the Corporate Net-Zero Standard of the Science Based Targets initiative (SBTi) [11] sets requirements for corporate emission targets on these scopes. Version 2.0 of the latter also introduces an implementation hierarchy, which gives actions close to the emission source priority over more indirect ones. This orders types of action within a company's own targets; neither standard addresses the challenge of prioritizing measures across domains under shared resource constraints.
 
 ### 1.3 Contribution of This Work
 
@@ -55,9 +55,11 @@ This paper introduces two nested contributions:
 
 **Probatio Systemica** — a framework-level, mathematically neutral methodology for the verification of systemic measures. Probatio Systemica is not specific to climate; it provides a universal verification procedure applicable to any multi-dimensional intervention problem.
 
-**Provolution** — the normative, climate-specific application of Probatio Systemica, comprising 49 levers across 11 domains, with explicit SEC-J scores, CO₂ impact estimates, resource requirements, scaling roadmaps, and case study validation.
+**Provolution** — the normative, climate-specific application of Probatio Systemica, comprising 44 levers across 11 domains plus 5 community integrations (49 in total), with explicit SEC-J scores, CO₂ impact estimates, resource requirements, scaling roadmaps, and case study validation.
 
 The combined framework addresses the three structural problems identified above: it provides a universal verification standard (the SEC Principle and its mathematical formalization), systematically tests for cross-domain consistency as a first-class criterion, and is explicitly designed to be falsifiable through defined falsification scenarios.
+
+Throughout this paper, S, E and C denote verification conditions, not the sustainability strategies of sufficiency, efficiency and consistency (see Section 2.2).
 
 ---
 
@@ -75,6 +77,8 @@ The combined framework addresses the three structural problems identified above:
 The core construct is the **SEC Principle**, which defines three necessary conditions for a measure M to be verified (probated).
 
 ### 2.2 The SEC Principle
+
+**Terminology note.** In this paper, *sufficient*, *efficient* and *consistent* denote verification conditions on a measure: S rates the contribution of a measure relative to the size of the problem (W against W_min), E rates its resource use relative to realistic alternatives for the same goal, and C denotes the absence of systemic contradictions with other measures. They should not be confused with the sustainability strategies of the same names. In the energy policy literature, sufficiency means absolute reductions in the use of energy-based services through societal and lifestyle changes; it stands next to technological efficiency and to consistency, that is, renewable energies and, more generally, closed material and energy loops [16]. A measure can therefore score high on S (sufficient impact) whichever of these strategies it follows, and a high S score does not mark it as a sufficiency measure.
 
 #### 2.2.1 S — Sufficient
 
@@ -276,7 +280,7 @@ The domain structure follows a functional decomposition logic: domains A and E t
 
 ### 4.3 Dynamic Application Set
 
-The application set is not fixed. New applications enter the canonical set through the AUTO-INTEGRATE mechanism when they satisfy SEC_total ≥ 0.82 across the community submission process. Currently, the canonical set comprises n = 49 levers across Domains A–K plus community-validated entries (C-2026-*). The application set grows dynamically as new submissions clear the AUTO-INTEGRATE threshold.
+The application set is not fixed. New applications enter the canonical set through the AUTO-INTEGRATE mechanism when they satisfy SEC_total ≥ 0.82 across the community submission process. Currently, the canonical set comprises n = 49 entries: 44 levers across Domains A–K plus 5 community integrations (C-2026-*). The application set grows dynamically as new submissions clear the AUTO-INTEGRATE threshold.
 
 ### 4.4 Validation Approach
 
@@ -486,10 +490,9 @@ All n canonical applications at 80–100% scaling. Net-zero target: 2040–2050.
 
 The optional agentic integration layer quantifies AI-enhancement potential. The following figures are from Draft v0.1 (40 applications, three-axis SEC). **They have not been recomputed under SEC-J and are historical** (see `canon/en/CORRIGENDUM_2026-05-30.md`). Key findings of that snapshot:
 
-- **Average SEC improvement:** +8.7% (range: +5.3% to +8.4%). As stated in Draft v0.1; the mean lies above the stated maximum, so the figures do not fit together. Other repository documents give other ranges (individual values up to +22.2%, by domain +5.7% to +18.2%); the per-application values are not in the repository, so nothing is recomputed here (`canon/en/CORRIGENDUM_2026-12-21.md`).
+- **Improvement per application:** +5.3% to +8.4%, as stated in Draft v0.1. These are projected gains in the sufficiency component (S), not in the composite score. Band 4 also lists values outside this range (I33 +3.2%, B13 +9.5%, A01 +12%). The mean of +8.7% given in Draft v0.1 is withdrawn: it lies above the stated maximum, stems from an earlier set of 30 applications and cannot be reproduced from Band 4 (`canon/en/CORRIGENDUM_2026-12-21.md`)
 - **Average automation confidence:** α_mean = 0.82
 - **Highest enhancement:** A03 Risk Assessment (+7.9%), A04 Scenario Comparison (+8.0%), A05/A06 Pilot/Scaling (+8.2%, +8.4%)
-- **Most constrained:** A01 (capped at +5.3% due to human-decision-only constraint at SEC ceiling)
 
 The governance applications (Domain A) show the highest relative agentic improvement potential, reflecting that governance processes involve significant information-processing and document-analysis tasks amenable to automation. Implementation applications (B–D) show more moderate improvements, reflecting that physical constraints (material flows, energy systems) limit the marginal contribution of AI agents to process optimization rather than design change.
 
@@ -534,6 +537,8 @@ Draft v0.1 also stated that the meta-application H30 (carbon pricing at €80/t,
 
 **Probatio Systemica vs. MCA/MCDA:** Multi-criteria decision analysis (MCDA) frameworks share the multi-dimensional aggregation structure of the SEC score. The key difference is that MCDA typically weights criteria according to stakeholder preferences (often elicited through surveys), while Probatio Systemica uses a single universal score formula with explicitly stated normative weights. This makes Probatio Systemica less flexible but more transparent and reproducible.
 
+**Relation to strategy types and leverage points.** A separate strand of literature classifies interventions by strategy type or by depth of intervention instead of scoring them. Zell-Ziegler et al. [16] identify 230 sufficiency-related policy measures in European energy and climate plans. Brad et al. [19] classify 356 demand-side measures in transport and housing (EU and Austria) by the avoid-shift-improve framework and find only 17 avoid measures. Abson et al. [17] order the points at which interventions act from shallow to deep as parameters, feedbacks, design and intent. Applying this scale to 301 articles on food and energy systems, Dorninger et al. [18] find that 41% study interventions on parameters and 5% on intent (multiple classifications possible). SEC-J captures neither property: the 49 levers are not coded by strategy type or leverage depth, and a SEC-J score does not indicate how deeply a lever intervenes in a system. Such a coding is beyond the scope of this paper.
+
 ### 6.3 Ethical Considerations
 
 **Justice and distribution.** The explicit inclusion of E21 (Justice Mechanisms) as a canonical application reflects the recognition that climate transformation that fails to address inequitable burden distribution will face political backlash and implementation failure — as demonstrated by the failure of the USA coal transition and the Yellow Vest protests in France. The global job balance of the energy transition (+40M new jobs vs. −15M fossil fuel jobs [1,2]) is positive in aggregate but regionally concentrated, requiring active just-transition programmes as a precondition for political viability.
@@ -558,7 +563,7 @@ Draft v0.1 also stated that the meta-application H30 (carbon pricing at €80/t,
 
 ## 7. Conclusion
 
-The climate crisis requires not better individual measures but better systematic coordination of measures under resource constraints. This paper has presented Probatio Systemica, a mathematically grounded, falsifiable, and universally applicable framework for the systematic verification of climate measures, and Provolution, its application to 49 climate transformation levers across 11 domains.
+The climate crisis requires not better individual measures but better systematic coordination of measures under resource constraints. This paper has presented Probatio Systemica, a mathematically grounded, falsifiable, and universally applicable framework for the systematic verification of climate measures, and Provolution, its application to 44 climate transformation levers across 11 domains and 5 community integrations.
 
 The key findings are:
 
@@ -598,7 +603,7 @@ Climate transformation from this perspective is not primarily a technological pr
 
 10. Ellen MacArthur Foundation. *Completing the Picture: How the Circular Economy Tackles Climate Change* (Ellen MacArthur Foundation, 2019). https://www.ellenmacarthurfoundation.org/completing-the-picture
 
-11. Science Based Targets initiative. *SBTi Corporate Manual, Version 2.1 (TVT-INF-002)* (SBTi, 2023). https://files.sciencebasedtargets.org/production/files/SBTi-Corporate-Manual-v2.1.pdf
+11. Science Based Targets initiative. *SBTi Corporate Net-Zero Standard, Version 2.0* (SBTi, 2026). https://sciencebasedtargets.org/corporate-net-zero-standard-v2
 
 12. IRENA. *Renewable Power Generation Costs in 2022* (International Renewable Energy Agency, 2023). https://www.irena.org/publications/2023/Aug/Renewable-Power-Generation-Costs-in-2022
 
@@ -607,6 +612,14 @@ Climate transformation from this perspective is not primarily a technological pr
 14. UNEP. *Emissions Gap Report 2025: Off Target — Continued Collective Inaction Puts Global Temperature Goal at Risk* (United Nations Environment Programme, 2025). https://wedocs.unep.org/handle/20.500.11822/48854
 
 15. Armstrong McKay, D.I. et al. Exceeding 1.5°C global warming could trigger multiple climate tipping points. *Science* **377**, eabn7950 (2022). https://doi.org/10.1126/science.abn7950
+
+16. Zell-Ziegler, C. et al. Enough? The role of sufficiency in European energy and climate plans. *Energy Policy* **157**, 112483 (2021). https://doi.org/10.1016/j.enpol.2021.112483
+
+17. Abson, D.J. et al. Leverage points for sustainability transformation. *Ambio* **46**, 30–39 (2017). https://doi.org/10.1007/s13280-016-0800-y
+
+18. Dorninger, C. et al. Leverage points for sustainability transformation: a review on interventions in food and energy systems. *Ecological Economics* **171**, 106570 (2020). https://doi.org/10.1016/j.ecolecon.2019.106570
+
+19. Brad, A. et al. Existing demand-side climate change mitigation policies neglect avoid options. *Communications Earth & Environment* **6**, 773 (2025). https://doi.org/10.1038/s43247-025-02800-5
 
 *Sector-specific references and additional per-application citations are provided in Supplementary Material (Band 4 Application Documentation).*
 
