@@ -12,9 +12,9 @@
 # Entscheidung: canon/decisions/DEC_2026-10-14_overlap_matrix_ghg_point.md
 
 meta:
-  version: "1.2"
+  version: "1.3"
   last_updated: "2026-12-21"
-  basis_co2: "canon/data/co2_master.yaml v1.7"
+  basis_co2: "canon/data/co2_master.yaml v1.13"
   basis_gases: "canon/data/impact_master.yaml v2.10 (GWP100 IPCC AR6)"
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -48,21 +48,16 @@ lever_overlaps:
 
   D_food_land:
     group: [D15_regen_landwirtschaft, D16_co2_senken_boden]
-    absorber: D15_regen_landwirtschaft
-    gross_sum: 9.0
-    net: 5.0
+    absorber: D16_co2_senken_boden
+    gross_sum: 7.762
+    net: 3.762
     overlap: 4.0
-    additive: [D17_hanf_oekosystem, D18_urbane_landwirtschaft, D19_algen_bioraffinerie]
-    rule: "Boden-Senken (D16) sind primär Mechanismus der Regenerativen Landwirtschaft (D15); D17a/D17b sind Multiplikatoren innerhalb D17 (kein eigener Wert)"
-    source: "studies/CO2_BILANZ_2026-05-28/CO2_BILANZ_KOMPLETT.md §2"
+    additive: [D17_hanf_oekosystem, D18_urbane_landwirtschaft, D19_algen_bioraffinerie, D20_entwaldungsstopp]
+    rule: "v1.3 (2026-12-21, DEC_2026-12-21_entwaldungsstopp_d16): D16 = Wiederbewaldung + Biochar + Moor-Wiederherstellung nach Griscom et al. 2017 (3.762). D15 (-4.0, ohne Herleitung) zählt weiter nicht zusätzlich: Abzug 4.0 unverändert, Netto der Gruppe = D16, wie bisher. Inhaltlich überlappt die neue D16 kaum mit D15 (Ackerboden-Kohlenstoff); ob D15 zusätzlich zählt, entscheidet erst eine eigene Herleitung von D15. D20 Entwaldungsstopp additiv: Griscom schließt Mangroven, Moore und bewirtschaftete Wälder aus und meldet keine räumliche Überlappung mit anderen Pfaden (SI Tab. S2). D17a/D17b sind Multiplikatoren innerhalb D17 (kein eigener Wert)"
+    source: "canon/decisions/DEC_2026-12-21_entwaldungsstopp_d16.md; Griscom et al. 2017, SI Tab. S2 und S4; vorher studies/CO2_BILANZ_2026-05-28/CO2_BILANZ_KOMPLETT.md §2"
     pair_coefficients: {D15_regen_landwirtschaft__D16_co2_senken_boden: 4.0}  # Gruppe = genau ein Paar → Koeffizient belegt
-    history: "D19 (−0.3) am 2026-05-28 additiv ergänzt (−9.4 → −9.7); D18 −1.6 → −0.05 am 2026-10-14 (−9.7 → −8.15); D19 −0.3 → −0.0003 am 2026-12-19 (−8.15 → −7.85); D17 −2.8 → −0.12 am 2026-12-20 (−7.85 → −5.17)"
+    history: "D19 (−0.3) am 2026-05-28 additiv ergänzt (−9.4 → −9.7); D18 −1.6 → −0.05 am 2026-10-14 (−9.7 → −8.15); D19 −0.3 → −0.0003 am 2026-12-19 (−8.15 → −7.85); D17 −2.8 → −0.12 am 2026-12-20 (−7.85 → −5.17); D16 −5.0 → −3.762 und D20 −2.897 neu am 2026-12-21 (−5.17 → −6.83). Bis v1.2: absorber D15, gross 9.0, net 5.0, Regel 'Boden-Senken (D16) sind primär Mechanismus der Regenerativen Landwirtschaft (D15)'"
 
-# ─────────────────────────────────────────────────────────────────────────────
-# TEIL 2: CO₂eq-Schicht ↔ CH₄/N₂O/F-Gas-Schicht (für den all-GHG-Punktwert)
-# Pro Gas-Quelle: welcher Anteil steckt bereits in einem CO₂-Schicht-Wert?
-# all-GHG = co2 + Σ(gas_total − overlap_with_co2_layer)
-# ─────────────────────────────────────────────────────────────────────────────
 gas_layer_overlaps:
   ch4_B_production:
     gas_total: 2.70

@@ -1,6 +1,6 @@
 # Belege für Kanon-Zahlen (Stufe 1: Skript gegen Quelle)
 # Geprüft von _tools/check_belege.py (CI: data-consistency). Schema: canon/belege/README.md
-# Version 0.1 (Pilot, 2026-12-21): 7 Werte belegt, übrige unter "offen".
+# Version 0.1 (Pilot, 2026-12-21): 7 Werte belegt, übrige unter "offen". 2026-12-21: D16, D20 aus Griscom 2017 SI Tab. S4.
 
 version: "0.1"
 
@@ -209,6 +209,26 @@ belege:
     rechnung: "-flaeche_ha * ertrag_t * co2_je_t / 1e9"
     hinweis: "Brutto-Fixierung; Verbleib des CO2 nicht belegt (DEC_2026-12-19_d19_k03_flaechenrechnung)"
 
+  - id: D16
+    ziel: co2_master.yaml#domains.D_food_land.apps.D16_co2_senken_boden
+    wert: -3.762
+    rolle: einsparung
+    zahlen:
+      wiederbewaldung_tg: {wert: 3037, einheit: "Tg CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "23", zitat: "All 10,124 2,727 – 17,867 30% 3,037 0% 0"}
+      biochar_tg: {wert: 331, einheit: "Tg CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "24", zitat: "All 1,102 642 – 1,455 30% 331 0% 0"}
+      moor_restoration_tg: {wert: 394, einheit: "Tg CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "27", zitat: "All 815 705 – 2,471 48% 394 18% 149"}
+    rechnung: "-(wiederbewaldung_tg + biochar_tg + moor_restoration_tg) / 1000"
+    hinweis: "Tab. S4, Spalte <2°C Mitigation (kosteneffizient < 100 USD/t), Bezugsjahr 2030. Die drei Pfade, die Band 4 für D16 nennt (Aufforstung, Biochar, Wetland-Restoration); Küsten-Feuchtgebiete stehen in K (DEC_2026-12-21_entwaldungsstopp_d16)"
+
+  - id: D20
+    ziel: co2_master.yaml#domains.D_food_land.apps.D20_entwaldungsstopp
+    wert: -2.897
+    rolle: einsparung
+    zahlen:
+      kosteneffizient_tg: {wert: 2897, einheit: "Tg CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "23", zitat: "All 3,603 2,999 – 4,209 80% 2,897 50% 1,816"}
+    rechnung: "-kosteneffizient_tg / 1000"
+    hinweis: "Avoided Forest Conversion, Tab. S4, Spalte <2°C Mitigation (80 % des Maximums 3.603), Bezugsjahr 2030; ohne Mangroven, Moore und bewirtschaftete Wälder (Tab. S2)"
+
 # Kanon-Zahlen ohne Beleg, mit Grund. Eine Kanon-Zahl, die weder unter belege
 # noch hier steht, macht die CI rot; ein Eintrag hier, den es im Kanon nicht
 # mehr gibt, ebenfalls. Gründe: indirekt_nicht_addiert, null_nicht_belegt,
@@ -231,7 +251,6 @@ offen:
   - {ziel: "co2_master.yaml#domains.C_energy.apps.C13_smart_grid", grund: summenwirksam_ohne_herleitung}
   - {ziel: "co2_master.yaml#domains.C_energy.apps.C14_dezentral", grund: summenwirksam_ohne_herleitung}
   - {ziel: "co2_master.yaml#domains.D_food_land.apps.D15_regen_landwirtschaft", grund: summenwirksam_ohne_herleitung}
-  - {ziel: "co2_master.yaml#domains.D_food_land.apps.D16_co2_senken_boden", grund: summenwirksam_ohne_herleitung}
   - {ziel: "co2_master.yaml#domains.E_education.apps.E19_sec_literacy", grund: indirekt_nicht_addiert}
   - {ziel: "co2_master.yaml#domains.E_education.apps.E20_partizipation", grund: indirekt_nicht_addiert}
   - {ziel: "co2_master.yaml#domains.E_education.apps.E21_gerechtigkeits_mechanismen", grund: indirekt_nicht_addiert}
