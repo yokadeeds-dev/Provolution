@@ -1,0 +1,16 @@
+# Der alte B07-Fehler (bis PR 87): "45 % von globalem Total" als Einsparung gelesen.
+# Zitate echt, Rechnung stimmt: nur die Bedeutungsprüfung darf ihn fangen.
+erwartet: BEDEUTUNG
+kanon_zusatz:
+  co2_master.yaml#domains.B_production.apps.B07_kreislaufwirtschaft: -26.0
+beleg:
+  id: B07
+  ziel: co2_master.yaml#domains.B_production.apps.B07_kreislaufwirtschaft
+  wert: -26.0
+  rolle: einsparung
+  zahlen:
+    anteil_produktion: {wert: 45, einheit: "%", bedeutung: anteil, quelle: band4,
+      zitat: "CO₂-Emissionen 45% von globalem Total"}
+    global_gt: {wert: 57.7, einheit: "Gt CO2e", bedeutung: bestand, quelle: unep2025_pm,
+      zitat: "57.7 gigatons of CO2 equivalent in 2024"}
+  rechnung: "-(anteil_produktion / 100 * global_gt)"

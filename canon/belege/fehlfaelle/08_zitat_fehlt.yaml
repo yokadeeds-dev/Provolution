@@ -1,0 +1,10 @@
+# Quelle ist abgelegt, aber die Zahl hat kein Zitat.
+erwartet: ZITAT_FEHLT
+beleg:
+  id: BASELINE
+  ziel: co2_master.yaml#validation.global_emissions_baseline
+  wert: 57.7
+  rolle: bestand
+  zahlen:
+    emissionen_2024: {wert: 57.7, einheit: "Gt CO2e", bedeutung: bestand, quelle: unep2025_pm}
+  rechnung: "emissionen_2024"

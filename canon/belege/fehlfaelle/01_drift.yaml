@@ -1,0 +1,11 @@
+# Beleg nennt einen anderen Wert als der Kanon.
+erwartet: DRIFT
+beleg:
+  id: B07
+  ziel: co2_master.yaml#domains.B_production.apps.B07_kreislaufwirtschaft
+  wert: -3.8
+  rolle: einsparung
+  zahlen:
+    material_2050: {wert: 3.7, einheit: "Gt CO2", bedeutung: einsparung, quelle: emf2019,
+      zitat: "reduce global CO2 emissions from cement, steel, plastic, and aluminium by 40% or 3.7 Gt in 2050"}
+  rechnung: "-material_2050"

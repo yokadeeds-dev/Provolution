@@ -1,0 +1,10 @@
+# Eine Rate allein (t/ha) ist keine Einsparung in Gt.
+erwartet: BEDEUTUNG
+beleg:
+  id: D17
+  ziel: co2_master.yaml#domains.D_food_land.apps.D17_hanf_oekosystem
+  wert: -0.12
+  rolle: einsparung
+  zahlen:
+    rate_netto: {wert: 0.12, einheit: "t CO2/ha", bedeutung: rate, quelle: deng2026}
+  rechnung: "-rate_netto"

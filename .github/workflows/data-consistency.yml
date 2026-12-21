@@ -27,3 +27,7 @@ jobs:
         run: python _tools/spec_consistency_audit.py --ci
       - name: Placeholder sources resolve
         run: python _tools/build_impact_references.py --validate
+      - name: Belege gegen Quellen (Stufe 1)
+        run: python _tools/check_belege.py
+      - name: Belegprüfer sagt Nein (Fehlfälle)
+        run: python _tools/check_belege.py --selbsttest

@@ -1,0 +1,201 @@
+# Belege für Kanon-Zahlen (Stufe 1: Skript gegen Quelle)
+# Geprüft von _tools/check_belege.py (CI: data-consistency). Schema: canon/belege/README.md
+# Version 0.1 (Pilot, 2026-12-21): 7 Werte belegt, übrige unter "offen".
+
+version: "0.1"
+
+quellen:
+  emf2019:
+    titel: "Ellen MacArthur Foundation (2019): Completing the Picture. How the Circular Economy Tackles Climate Change"
+    url: "https://circulareconomy.europa.eu/platform/sites/default/files/emf_completing_the_picture.pdf"
+    typ: auszug
+    datei: canon/belege/auszuege/emf2019.txt
+    pdf_sha256: null  # wird gesetzt, sobald der Auszug gegen das PDF geprüft ist (--pdf)
+  unep2025_pm:
+    titel: "UNEP (2025): Pressemitteilung zum Emissions Gap Report 2025, 4. November 2025"
+    url: "https://www.unep.org/en/news-and-stories/press-release/new-climate-pledges-only-slightly-lower-dangerous-global-warming"
+    typ: auszug
+    datei: canon/belege/auszuege/unep2025_pm.txt
+    pdf_sha256: null
+  band4:
+    titel: "Provolution Band 4 v4.2 (intern, keine Primärquelle)"
+    typ: intern
+    datei: canon/de/04_Band4_Anwendungen_v4.2.md
+  griscom2017_si:
+    titel: "Griscom et al. (2017): Natural climate solutions. PNAS 114(44), SI Appendix, Tabelle S1"
+    url: "https://doi.org/10.1073/pnas.1710465114"
+    typ: ausstehend  # Zitat noch nicht abgelegt
+  deng2026:
+    titel: "Deng et al. (2026), Industrial Crops and Products, Abstract"
+    url: "https://doi.org/10.1016/j.indcrop.2026.124623"
+    typ: ausstehend
+
+belege:
+  - id: B07
+    ziel: co2_master.yaml#domains.B_production.apps.B07_kreislaufwirtschaft
+    wert: -3.7
+    rolle: einsparung
+    zahlen:
+      material_2050:
+        wert: 3.7
+        einheit: "Gt CO2"
+        bedeutung: einsparung
+        quelle: emf2019
+        seite: "24"
+        zitat: "reduce global CO2 emissions from cement, steel, plastic, and aluminium by 40% or 3.7 Gt in 2050"
+    rechnung: "-material_2050"
+    hinweis: "Zielwert 2050, kein Jahresmittel 2025-2050"
+
+  - id: D17
+    ziel: co2_master.yaml#domains.D_food_land.apps.D17_hanf_oekosystem
+    wert: -0.12
+    rolle: einsparung
+    zahlen:
+      flaeche_mio_ha:
+        wert: 50
+        einheit: "Mio ha"
+        bedeutung: flaeche
+        quelle: band4
+        zitat: "50 Mio. ha × 2,46 t CO₂/ha"
+      rate_netto:
+        wert: 2.46
+        einheit: "t CO2/ha"
+        bedeutung: rate
+        quelle: deng2026
+    rechnung: "-(flaeche_mio_ha * rate_netto) / 1000"
+
+  - id: K01
+    ziel: co2_master.yaml#domains.K_marine.apps.K01_mangroven
+    wert: -0.6
+    rolle: einsparung
+    zahlen:
+      schutz_mt:
+        wert: 130
+        einheit: "Mt CO2e/Jahr"
+        bedeutung: einsparung
+        quelle: griscom2017_si
+      flaeche_min:
+        wert: 7
+        einheit: "Mio ha"
+        bedeutung: flaeche
+        quelle: band4
+        zitat: "Wiederherstellungs-Potenzial ~7–10 Mio ha über 30 Jahre"
+      flaeche_max:
+        wert: 10
+        einheit: "Mio ha"
+        bedeutung: flaeche
+        quelle: band4
+        zitat: "Wiederherstellungs-Potenzial ~7–10 Mio ha über 30 Jahre"
+      abbau_c:
+        wert: 8.80
+        einheit: "t C/ha/Jahr"
+        bedeutung: rate
+        quelle: griscom2017_si
+      bindung_c:
+        wert: 6.4
+        einheit: "t C/ha/Jahr"
+        bedeutung: rate
+        quelle: griscom2017_si
+    rechnung: "-(schutz_mt + mitte(flaeche_min, flaeche_max) * (abbau_c + bindung_c) * C_ZU_CO2) / 1000"
+
+  - id: K02
+    ziel: co2_master.yaml#domains.K_marine.apps.K02_seegras
+    wert: -0.26
+    rolle: einsparung
+    zahlen:
+      schutz_mt:
+        wert: 132
+        einheit: "Mt CO2e/Jahr"
+        bedeutung: einsparung
+        quelle: griscom2017_si
+      flaeche:
+        wert: 10
+        einheit: "Mio ha"
+        bedeutung: flaeche
+        quelle: band4
+        zitat: "Wiederherstellungs-Potenzial bei ~10 Mio ha realistisch"
+      abbau_c:
+        wert: 2.00
+        einheit: "t C/ha/Jahr"
+        bedeutung: rate
+        quelle: griscom2017_si
+      bindung_c:
+        wert: 1.4
+        einheit: "t C/ha/Jahr"
+        bedeutung: rate
+        quelle: griscom2017_si
+    rechnung: "-(schutz_mt + flaeche * (abbau_c + bindung_c) * C_ZU_CO2) / 1000"
+
+  - id: K03
+    ziel: co2_master.yaml#domains.K_marine.apps.K03_kelp
+    wert: -0.01
+    rolle: einsparung
+    zahlen:
+      flaeche_min: {wert: 5, einheit: "Mio ha", bedeutung: flaeche, quelle: band4, zitat: "5–8 Mio ha × 1–2 t CO₂/ha = 5–16 Mt"}
+      flaeche_max: {wert: 8, einheit: "Mio ha", bedeutung: flaeche, quelle: band4, zitat: "5–8 Mio ha × 1–2 t CO₂/ha = 5–16 Mt"}
+      rate_min: {wert: 1, einheit: "t CO2/ha/Jahr", bedeutung: rate, quelle: band4, zitat: "5–8 Mio ha × 1–2 t CO₂/ha = 5–16 Mt"}
+      rate_max: {wert: 2, einheit: "t CO2/ha/Jahr", bedeutung: rate, quelle: band4, zitat: "5–8 Mio ha × 1–2 t CO₂/ha = 5–16 Mt"}
+    rechnung: "-mitte(flaeche_min, flaeche_max) * mitte(rate_min, rate_max) / 1000"
+    hinweis: "Rate 1-2 t CO2/ha steht nur in Band 4, ohne Primärquelle"
+
+  - id: K04
+    ziel: co2_master.yaml#domains.K_marine.apps.K04_salzmarschen
+    wert: -0.08
+    rolle: einsparung
+    zahlen:
+      schutz_mt: {wert: 42, einheit: "Mt CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si}
+      wiederherstellung_mt: {wert: 36, einheit: "Mt CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si}
+    rechnung: "-(schutz_mt + wiederherstellung_mt) / 1000"
+
+  - id: BASELINE
+    ziel: co2_master.yaml#validation.global_emissions_baseline
+    wert: 57.7
+    rolle: bestand
+    zahlen:
+      emissionen_2024:
+        wert: 57.7
+        einheit: "Gt CO2e"
+        bedeutung: bestand
+        quelle: unep2025_pm
+        zitat: "57.7 gigatons of CO2 equivalent in 2024"
+    rechnung: "emissionen_2024"
+
+# Kanon-Zahlen ohne Beleg (noch nicht bearbeitet). Eine Kanon-Zahl, die weder
+# oben noch hier steht, macht die CI rot. Ein Eintrag hier, den es im Kanon
+# nicht mehr gibt, ebenfalls.
+offen:
+  - co2_master.yaml#domains.A_governance.apps.A01_sec_priorisierung
+  - co2_master.yaml#domains.A_governance.apps.A02_entscheidungskarte
+  - co2_master.yaml#domains.A_governance.apps.A03_risikoabschaetzung
+  - co2_master.yaml#domains.A_governance.apps.A04_szenarien_vergleich
+  - co2_master.yaml#domains.A_governance.apps.A05_pilotprojekt_framework
+  - co2_master.yaml#domains.A_governance.apps.A06_skalierungs_protokoll
+  - co2_master.yaml#domains.B_production.apps.B08_bio_polymere
+  - co2_master.yaml#domains.B_production.apps.B09_materialfluss_steuerung
+  - co2_master.yaml#domains.B_production.apps.B10_abfall_zu_ressource
+  - co2_master.yaml#domains.B_production.apps.B11_transformation
+  - co2_master.yaml#domains.B_production.apps.B12_biomasse
+  - co2_master.yaml#domains.B_production.apps.B13_lokale_on_demand_fertigung
+  - co2_master.yaml#domains.C_energy.apps.C11_erneuerbare
+  - co2_master.yaml#domains.C_energy.apps.C12_speicher
+  - co2_master.yaml#domains.C_energy.apps.C13_smart_grid
+  - co2_master.yaml#domains.C_energy.apps.C14_dezentral
+  - co2_master.yaml#domains.D_food_land.apps.D15_regen_landwirtschaft
+  - co2_master.yaml#domains.D_food_land.apps.D16_co2_senken_boden
+  - co2_master.yaml#domains.D_food_land.apps.D18_urbane_landwirtschaft
+  - co2_master.yaml#domains.D_food_land.apps.D19_algen_bioraffinerie
+  - co2_master.yaml#domains.E_education.apps.E19_sec_literacy
+  - co2_master.yaml#domains.E_education.apps.E20_partizipation
+  - co2_master.yaml#domains.E_education.apps.E21_gerechtigkeits_mechanismen
+  - co2_master.yaml#domains.F_technology.apps.F22_open_innovation
+  - co2_master.yaml#domains.F_technology.apps.F23_forschungs_priorisierung
+  - co2_master.yaml#domains.G_monitoring.apps.G27_mrv_system
+  - co2_master.yaml#domains.G_monitoring.apps.G28_ki_monitoring
+  - co2_master.yaml#domains.G_monitoring.apps.G29_blockchain_tracking
+  - co2_master.yaml#domains.H_meta.apps.H30_finanzierung
+  - co2_master.yaml#domains.H_meta.apps.H31_regulierung
+  - co2_master.yaml#domains.H_meta.apps.H32_koordination
+  - co2_master.yaml#domains.I_mobilitaet.apps.I33_kreislauf_auto
+  - co2_master.yaml#domains.I_mobilitaet.apps.I34_kreislauf_lnf
+  - co2_master.yaml#domains.J_konstruktion.apps.J01_kreislauf_gebaeude
+  - co2_master.yaml#community_integrations.integrations.C-2026-008.co2_impact_gt_per_year
