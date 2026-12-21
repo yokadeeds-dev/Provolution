@@ -1,6 +1,6 @@
 # Impact Master Data - Single Source of Truth (Multi-Impact)
 # Provolution Framework - Multi-Dimensional Impact Assessment
-# Version: 2.19 (Stand 2026-12-21; v2.0 erweiterte CO2-only → Multi-Impact)
+# Version: 2.21 (Stand 2026-12-21; v2.0 erweiterte CO2-only → Multi-Impact)
 # Datum: 2026-12-21 (Erstanlage 2026-01-24)
 # Alle Werte quantifiziert mit Quellen und Unsicherheitsbändern
 #
@@ -9,13 +9,15 @@
 # mit quantifizierten Werten.
 
 meta:
-  version: "2.20"
+  version: "2.21"
   last_updated: "2026-12-21"
   description: "Zentrale Impact-Datenbank aller Provolution-Hebel + Community-Integrations"
   source: "Band 5, Kapitel 5.5 + ProjectImpactSchema v0.1"
   schema_version: "0.1"
 
   changelog:
+    v2_21_2026-12-21:
+      - "Belegregel für J umgesetzt (DEC_2026-12-21_belegregel_j, DEC_2026-12-21_j_belege_pruefung, Entscheidung Yoka 'Vorschlag übernehmen'): 25 J-Werte geprüft, 11 belegt (B07, B10, C11, C12, C13, C14, D15, D16, D18, K01 je 0.50; I35 0.75), 14 auf null ('Veto ungeprüft'). Alte Werte unter j_bis_v2_20. C11 SEC-J 0.69 → 0.64 (bedingt tragfähig). domain_batch.mean_j A, E-H → null, E21-Anker entfallen"
     v2_20_2026-12-21:
       - "Entwaldungsstopp und D16-Herleitung (DEC_2026-12-21_entwaldungsstopp_d16, Entscheidung Yoka): Sync mit co2_master v1.13. D16 -5.0 → -3.762 (Griscom 2017, SI Tab. S4: Wiederbewaldung, Biochar, Moor-Wiederherstellung); D20 Entwaldungsstopp neu -2.897 (Avoided Forest Conversion). D_food_land -5.17 → -6.83; reduktion_hart -29.22 → -30.88; total_potenzial -29.22 → -30.88; anteil 0.506 → 0.535"
       - "ghg_total: naive Summe -43.07 → -44.73 (kein Overlap); Monte-Carlo neu: CO2 B -16.7 [-21.2 … -12.6], A -12.5, C -23.6, S -2.92; all-GHG B -27.2 [-32.0 … -22.8], A -22.3, C -35.6, S -10.0. Keine Änderung an S, E, C, J, SEC-J oder Gas-Schichten; D20 ohne SEC-J-Bewertung"
@@ -686,7 +688,7 @@ sec_j_scores:
     formula_standard: "SEC-J(m) = 0.30*S + 0.25*E + 0.30*C + 0.15*J"
     formula_justice: "SEC-J(m, justice) = 0.25*S + 0.15*E + 0.20*C + 0.40*J"
     formula_used_for_individual_calculated: "STANDARD"
-    formula_used_for_E21: "JUSTICE (PS-U:JUSTICE-Modus, J=0.95 als Justice-Anker)"
+    formula_used_for_E21: "JUSTICE (PS-U:JUSTICE-Modus); J-Anker 0.95 bis v2.20, ohne Beleg, seit v2.21 entfallen"
     veto_threshold: 0.50
     flag_soziale_inkonsistenz_threshold: 0.40
     warning_threshold: 0.80
@@ -696,64 +698,64 @@ sec_j_scores:
   individual_calculated:
 
     # Domain B — Produktion & Material
-    B07_kreislaufwirtschaft: { s: null, e: null, c: null, j: 0.90, sec_j: null, s_bis_v2_16: 0.95, c_bis_v2_16: 0.92, e_bis_v2_14: 0.92, sec_j_bis_v2_14: 0.93 }
-    B08_biopolymere_hanf:    { s: null, e: null, c: 0.50, j: 0.85, sec_j: null, c_beleg: "Escobar et al. 2018, doi 10.1088/1748-9326/aaeafb; Erradhouani et al. 2026, doi 10.1038/s41467-026-69016-9: Landnutzung und Ökosystemschäden; Reststoffe entlasten (Zheng & Suh 2019)", s_bis_v2_16: 0.92, c_bis_v2_16: 0.92, e_bis_v2_14: 0.87, sec_j_bis_v2_14: 0.90 }
-    B09_materialfluss:       { s: null, e: null, c: null, j: 0.72, sec_j: null, s_bis_v2_16: 0.85, c_bis_v2_16: 0.82, e_bis_v2_14: 0.95, sec_j_bis_v2_14: 0.85, warning: "J<0.80 — Algorithmisches-Management-Risiko (Digital Twin); Implementierungs-Auflage: Arbeitnehmervertretungen zwingend beim Design der Tracking-Systeme" }
-    B10_abfall_zu_ressource: { s: null, e: null, c: null, j: 0.88, sec_j: null, s_bis_v2_16: 0.93, c_bis_v2_16: 0.90, e_bis_v2_14: 0.90, sec_j_bis_v2_14: 0.91 }
+    B07_kreislaufwirtschaft: { s: null, e: null, c: null, j: 0.50, sec_j: null, j_beleg: "Barford & Ahmad 2021, doi 10.1007/s43615-021-00056-7: Kreislaufwirtschaft stützt sich in Ländern mit niedrigem Einkommen auf Müllsammler in Armut ohne Schutz; sozial ausgleichender Ansatz möglich", j_bis_v2_20: 0.90, s_bis_v2_16: 0.95, c_bis_v2_16: 0.92, e_bis_v2_14: 0.92, sec_j_bis_v2_14: 0.93, warning: "J 0,50 (gemischt, DEC_2026-12-21_j_belege_pruefung) — Auflage: Beteiligung und Ausgleich für benachteiligte Gruppen" }
+    B08_biopolymere_hanf:    { s: null, e: null, c: 0.50, j: null, sec_j: null, j_bis_v2_20: 0.85, c_beleg: "Escobar et al. 2018, doi 10.1088/1748-9326/aaeafb; Erradhouani et al. 2026, doi 10.1038/s41467-026-69016-9: Landnutzung und Ökosystemschäden; Reststoffe entlasten (Zheng & Suh 2019)", s_bis_v2_16: 0.92, c_bis_v2_16: 0.92, e_bis_v2_14: 0.87, sec_j_bis_v2_14: 0.90 }
+    B09_materialfluss:       { s: null, e: null, c: null, j: null, sec_j: null, j_bis_v2_20: 0.72, s_bis_v2_16: 0.85, c_bis_v2_16: 0.82, e_bis_v2_14: 0.95, sec_j_bis_v2_14: 0.85, warning_bis_v2_20: "J<0.80 — Algorithmisches-Management-Risiko (Digital Twin); Implementierungs-Auflage: Arbeitnehmervertretungen zwingend beim Design der Tracking-Systeme" }
+    B10_abfall_zu_ressource: { s: null, e: null, c: null, j: 0.50, sec_j: null, j_beleg: "Morais et al. 2022, doi 10.1088/1748-9326/ac6b49: Lebensunterhalt von Müllsammlern hängt daran; Formalisierung kann helfen, scheitert aber oft", j_bis_v2_20: 0.88, s_bis_v2_16: 0.93, c_bis_v2_16: 0.90, e_bis_v2_14: 0.90, sec_j_bis_v2_14: 0.91, warning: "J 0,50 (gemischt, DEC_2026-12-21_j_belege_pruefung) — Auflage: Beteiligung und Ausgleich für benachteiligte Gruppen" }
 
     # Domain C — Energie & Infrastruktur
-    C11_erneuerbare: { s: 0.75, e: 0.75, c: 0.50, j: 0.85, sec_j: 0.69, s_beleg: "IEA Net Zero by 2050 (2021): fast 90 % Erneuerbare im Strom 2050 nötig, C11 zielt auf 80 %", c_beleg: "Wang et al. 2023, doi 10.1016/j.joule.2023.01.001; Sonter et al. 2020, doi 10.1038/s41467-020-17928-5; Rehbein et al. 2020, doi 10.1111/gcb.15067: Rohstoffe und Schutzgebiete; lösbar laut IPCC AR6 WGIII SPM C.4.3", s_bis_v2_16: 0.95, c_bis_v2_16: 0.92, sec_j_bis_v2_16: 0.88, e_beleg: "IRENA 2025 (Kosten 2024): Wind an Land 0.034, Solar 0.043 USD/kWh, unter fossil; Integrationskosten nicht enthalten", e_bis_v2_14: 0.95, sec_j_bis_v2_14: 0.93 }
-    C12_speicher:    { s: 0.25, e: null, c: 0.50, j: 0.82, sec_j: null, s_beleg: "IRENA 2017: Bedarf 11.89-15.72 TWh bis 2030 (mit E-Autos), C12 zielt auf 3 TWh", c_beleg: "Schomberg et al. 2021, doi 10.1038/s43247-020-00080-9; Graham et al. 2021, doi 10.3390/su132011274: Wasser und Lithiumabbau; Knappheit unwahrscheinlich (IRENA 2017)", s_bis_v2_16: 0.88, c_bis_v2_16: 0.90, e_bis_v2_14: 0.90, sec_j_bis_v2_14: 0.88, warning: "J<0.85 — Li-Ion-Rohstoffgewinnung Globaler Süden; Tragfähigkeit nur durch H31-Regulierungen + B09-Lieferketten-Transparenz" }
-    C13_smart_grid:  { s: null, e: null, c: null, j: 0.88, sec_j: null, s_bis_v2_16: 0.90, c_bis_v2_16: 0.90, e_bis_v2_14: 0.93, sec_j_bis_v2_14: 0.90 }
-    C14_dezentral:   { s: null, e: null, c: null, j: 0.95, sec_j: null, s_bis_v2_16: 0.90, c_bis_v2_16: 0.86, e_bis_v2_14: 0.88, sec_j_bis_v2_14: 0.89 }
+    C11_erneuerbare: { s: 0.75, e: 0.75, c: 0.50, j: 0.50, sec_j: 0.64, j_beleg: "Brannstrom et al. 2021, doi 10.1016/j.erss.2021.102344; Mang-Benza & Baxter 2021, doi 10.1016/j.erss.2021.102301: Nutzen und Zustimmung hängen an Beteiligung, Landrechten und Erträgen; ausschließende Beteiligung dokumentiert (Fallstudien)", j_bis_v2_20: 0.85, sec_j_bis_v2_20: 0.69, s_beleg: "IEA Net Zero by 2050 (2021): fast 90 % Erneuerbare im Strom 2050 nötig, C11 zielt auf 80 %", c_beleg: "Wang et al. 2023, doi 10.1016/j.joule.2023.01.001; Sonter et al. 2020, doi 10.1038/s41467-020-17928-5; Rehbein et al. 2020, doi 10.1111/gcb.15067: Rohstoffe und Schutzgebiete; lösbar laut IPCC AR6 WGIII SPM C.4.3", s_bis_v2_16: 0.95, c_bis_v2_16: 0.92, sec_j_bis_v2_16: 0.88, e_beleg: "IRENA 2025 (Kosten 2024): Wind an Land 0.034, Solar 0.043 USD/kWh, unter fossil; Integrationskosten nicht enthalten", e_bis_v2_14: 0.95, sec_j_bis_v2_14: 0.93, warning: "J 0,50 (gemischt, DEC_2026-12-21_j_belege_pruefung) — Auflage: Beteiligung und Ausgleich für benachteiligte Gruppen" }
+    C12_speicher:    { s: 0.25, e: null, c: 0.50, j: 0.50, sec_j: null, j_beleg: "Banza Lubaba Nkulu et al. 2018, doi 10.1038/s41893-018-0139-4: Kobalt aus Kleinbergbau belastet Kinder in Kolwezi schwer; Formalisierung und transparente Lieferkette als Voraussetzung", j_bis_v2_20: 0.82, s_beleg: "IRENA 2017: Bedarf 11.89-15.72 TWh bis 2030 (mit E-Autos), C12 zielt auf 3 TWh", c_beleg: "Schomberg et al. 2021, doi 10.1038/s43247-020-00080-9; Graham et al. 2021, doi 10.3390/su132011274: Wasser und Lithiumabbau; Knappheit unwahrscheinlich (IRENA 2017)", s_bis_v2_16: 0.88, c_bis_v2_16: 0.90, e_bis_v2_14: 0.90, sec_j_bis_v2_14: 0.88, warning: "J<0.85 — Li-Ion-Rohstoffgewinnung Globaler Süden; Tragfähigkeit nur durch H31-Regulierungen + B09-Lieferketten-Transparenz" }
+    C13_smart_grid:  { s: null, e: null, c: null, j: 0.50, sec_j: null, j_beleg: "Calver & Simcock 2021, doi 10.1016/j.enpol.2021.112198: Laststeuerung kann Gerechtigkeit fördern oder regressiv wirken, je nach Gestaltung", j_bis_v2_20: 0.88, s_bis_v2_16: 0.90, c_bis_v2_16: 0.90, e_bis_v2_14: 0.93, sec_j_bis_v2_14: 0.90, warning: "J 0,50 (gemischt, DEC_2026-12-21_j_belege_pruefung) — Auflage: Beteiligung und Ausgleich für benachteiligte Gruppen" }
+    C14_dezentral:   { s: null, e: null, c: null, j: 0.50, sec_j: null, j_beleg: "Sunter et al. 2019, doi 10.1038/s41893-018-0204-z: Dachsolar erreicht Haushalte mit Minderheitenhintergrund deutlich seltener", j_bis_v2_20: 0.95, s_bis_v2_16: 0.90, c_bis_v2_16: 0.86, e_bis_v2_14: 0.88, sec_j_bis_v2_14: 0.89, warning: "J 0,50 (gemischt, DEC_2026-12-21_j_belege_pruefung) — Auflage: Beteiligung und Ausgleich für benachteiligte Gruppen" }
 
     # Domain D — Ernährung & Landnutzung
-    D15_regen_landwirtschaft: { s: null, e: null, c: null, j: 0.90, sec_j: null, s_bis_v2_16: 0.93, c_bis_v2_16: 0.91, e_bis_v2_14: 0.92, sec_j_bis_v2_14: 0.92 }
-    D16_co2_senken_boden:     { s: null, e: 0.75, c: 0.50, j: 0.88, sec_j: null, c_beleg: "Fuss et al. 2018, doi 10.1088/1748-9326/aabf9f; State of CDR 2024, Kap. 8: Aufforstung konkurriert mit Landwirtschaft, mit Landplanung minderbar; bei voller Nutzung schwer", s_bis_v2_16: 0.92, c_bis_v2_16: 0.86, sec_j_bis_v2_16: 0.85, e_beleg: "Fuss et al. 2018, doi 10.1088/1748-9326/aabf9f: Senken 0-120 USD/t gegen BECCS 100-200, DACCS 100-300", e_bis_v2_14: 0.92, sec_j_bis_v2_14: 0.90, note: "J3 Verteilung erfordert G27-Carbon-Payment-Monitoring (€100 Mrd/Jahr nicht an Agrarkonzerne)" }
-    D17_hanf_anbau:           { s: null, e: null, c: null, j: 0.92, sec_j: null, s_bis_v2_16: 0.95, c_bis_v2_16: 0.91, e_bis_v2_14: 0.93, sec_j_bis_v2_14: 0.93 }
-    D18_urbane_landwirtschaft: { s: null, e: null, c: 0.50, j: 0.94, sec_j: null, c_beleg: "Blom et al. 2022, doi 10.1016/j.jclepro.2022.134443: Strombedarf vertikaler Farmen, Fußabdruck 2.3- bis 16.7-fach; gilt nicht für Gärten", s_bis_v2_16: 0.85, c_bis_v2_16: 0.92, e_bis_v2_14: 0.82, sec_j_bis_v2_14: 0.88 }
-    D19_algen_bioraffinerie:  { s: 0.00, e: null, c: 0.25, j: 0.85, sec_j: null, s_beleg: "IPCC AR6 WGIII Kap. 11: Industrie 14.1 Gt direkt, D19 0.27 Mt brutto", c_beleg: "Sevigné-Itoiz et al. 2012, doi 10.1016/j.biombioe.2012.01.026; Wilson et al. 2020, doi 10.1007/s12155-020-10178-9: Photobioreaktoren meist mit negativer Energiebilanz", s_bis_v2_16: 0.85, c_bis_v2_16: 0.86, e_bis_v2_14: 0.78, sec_j_bis_v2_14: 0.84 }
+    D15_regen_landwirtschaft: { s: null, e: null, c: null, j: 0.50, sec_j: null, j_beleg: "Wekesah et al. 2019, doi 10.1080/14735903.2019.1567245: mehr Einkommen und Ernährungssicherheit für Frauen, aber mehr Arbeit, Enteignungsrisiko, geringere Übernahme", j_bis_v2_20: 0.90, s_bis_v2_16: 0.93, c_bis_v2_16: 0.91, e_bis_v2_14: 0.92, sec_j_bis_v2_14: 0.92, warning: "J 0,50 (gemischt, DEC_2026-12-21_j_belege_pruefung) — Auflage: Beteiligung und Ausgleich für benachteiligte Gruppen" }
+    D16_co2_senken_boden:     { s: null, e: 0.75, c: 0.50, j: 0.50, sec_j: null, j_beleg: "Jindal et al. 2008, doi 10.1111/j.1477-8947.2008.00176.x: höhere lokale Einkommen, aber unsichere Landrechte und Risiko, den Waldzugang zu verlieren", j_bis_v2_20: 0.88, c_beleg: "Fuss et al. 2018, doi 10.1088/1748-9326/aabf9f; State of CDR 2024, Kap. 8: Aufforstung konkurriert mit Landwirtschaft, mit Landplanung minderbar; bei voller Nutzung schwer", s_bis_v2_16: 0.92, c_bis_v2_16: 0.86, sec_j_bis_v2_16: 0.85, e_beleg: "Fuss et al. 2018, doi 10.1088/1748-9326/aabf9f: Senken 0-120 USD/t gegen BECCS 100-200, DACCS 100-300", e_bis_v2_14: 0.92, sec_j_bis_v2_14: 0.90, note: "J3 Verteilung erfordert G27-Carbon-Payment-Monitoring (€100 Mrd/Jahr nicht an Agrarkonzerne)", warning: "J 0,50 (gemischt, DEC_2026-12-21_j_belege_pruefung) — Auflage: Beteiligung und Ausgleich für benachteiligte Gruppen" }
+    D17_hanf_anbau:           { s: null, e: null, c: null, j: null, sec_j: null, j_bis_v2_20: 0.92, s_bis_v2_16: 0.95, c_bis_v2_16: 0.91, e_bis_v2_14: 0.93, sec_j_bis_v2_14: 0.93 }
+    D18_urbane_landwirtschaft: { s: null, e: null, c: 0.50, j: 0.50, sec_j: null, j_beleg: "Horst et al. 2017, doi 10.1080/01944363.2017.1322914: Nutzen für Benachteiligte möglich, Verdrängung und Vorteile für Besserverdienende belegt", j_bis_v2_20: 0.94, c_beleg: "Blom et al. 2022, doi 10.1016/j.jclepro.2022.134443: Strombedarf vertikaler Farmen, Fußabdruck 2.3- bis 16.7-fach; gilt nicht für Gärten", s_bis_v2_16: 0.85, c_bis_v2_16: 0.92, e_bis_v2_14: 0.82, sec_j_bis_v2_14: 0.88, warning: "J 0,50 (gemischt, DEC_2026-12-21_j_belege_pruefung) — Auflage: Beteiligung und Ausgleich für benachteiligte Gruppen" }
+    D19_algen_bioraffinerie:  { s: 0.00, e: null, c: 0.25, j: null, sec_j: null, j_bis_v2_20: 0.85, s_beleg: "IPCC AR6 WGIII Kap. 11: Industrie 14.1 Gt direkt, D19 0.27 Mt brutto", c_beleg: "Sevigné-Itoiz et al. 2012, doi 10.1016/j.biombioe.2012.01.026; Wilson et al. 2020, doi 10.1007/s12155-020-10178-9: Photobioreaktoren meist mit negativer Energiebilanz", s_bis_v2_16: 0.85, c_bis_v2_16: 0.86, e_bis_v2_14: 0.78, sec_j_bis_v2_14: 0.84 }
 
     # Domain I — Mobilität (PR #13, 2026-05-29)
-    I33_kreislauf_auto:                { s: null, e: null, c: null, j: 0.88, sec_j: null, s_bis_v2_16: 0.95, c_bis_v2_16: 0.90, e_bis_v2_14: 0.98, sec_j_bis_v2_14: 0.93 }
-    I34_kreislauf_lnf:                 { s: null, e: null, c: null, j: 0.85, sec_j: null, s_bis_v2_16: 0.88, c_bis_v2_16: 1.00, e_bis_v2_14: 0.90, sec_j_bis_v2_14: 0.92 }
-    I35_aktive_geschwindigkeits_regulation: { s: 0.50, e: null, c: null, j: 0.82, sec_j: null, s_beleg: "Carsten & Tate 2005, doi 10.1016/j.aap.2004.02.007: -36 % Unfälle mit Verletzten, -48 % schwere, -59 % tödliche (Modell)", s_bis_v2_16: 0.90, c_bis_v2_16: 0.90, e_bis_v2_14: 0.95, sec_j_bis_v2_14: 0.90, note: "ISA Mode d — schützt vulnerabelste Verkehrsteilnehmer (J4); algorithmische Egalisierung im Straßenraum (J1/J3)" }
-    I36_kreislauf_schwere_nfz:         { s: null, e: null, c: null, j: 0.88, sec_j: null, s_bis_v2_16: 0.92, c_bis_v2_16: 0.90, e_bis_v2_14: 0.88, sec_j_bis_v2_14: 0.90, note: "Lkw/Bus/Reisebus — leistbarer ÖPNV-Ausbau (J1); Transitkorridor-Entlastung (J4)" }
+    I33_kreislauf_auto:                { s: null, e: null, c: null, j: null, sec_j: null, j_bis_v2_20: 0.88, s_bis_v2_16: 0.95, c_bis_v2_16: 0.90, e_bis_v2_14: 0.98, sec_j_bis_v2_14: 0.93 }
+    I34_kreislauf_lnf:                 { s: null, e: null, c: null, j: null, sec_j: null, j_bis_v2_20: 0.85, s_bis_v2_16: 0.88, c_bis_v2_16: 1.00, e_bis_v2_14: 0.90, sec_j_bis_v2_14: 0.92 }
+    I35_aktive_geschwindigkeits_regulation: { s: 0.50, e: null, c: null, j: 0.75, sec_j: null, j_beleg: "Jones et al. 2005, doi 10.1136/ip.2004.007252; Morency et al. 2012, doi 10.2105/ajph.2011.300528: niedrigere Geschwindigkeit senkt Unfälle von Kindern zu Fuß und die Ungleichheit dabei; ärmere Viertel tragen mehr Verletzte (Verkehrsberuhigung, nicht ISA selbst)", j_bis_v2_20: 0.82, s_beleg: "Carsten & Tate 2005, doi 10.1016/j.aap.2004.02.007: -36 % Unfälle mit Verletzten, -48 % schwere, -59 % tödliche (Modell)", s_bis_v2_16: 0.90, c_bis_v2_16: 0.90, e_bis_v2_14: 0.95, sec_j_bis_v2_14: 0.90, note: "ISA Mode d — schützt vulnerabelste Verkehrsteilnehmer (J4); algorithmische Egalisierung im Straßenraum (J1/J3)", warning: "J 0,75 (DEC_2026-12-21_j_belege_pruefung), knapp unter der Warnschwelle; Beleg betrifft Verkehrsberuhigung, nicht ISA selbst" }
+    I36_kreislauf_schwere_nfz:         { s: null, e: null, c: null, j: null, sec_j: null, j_bis_v2_20: 0.88, s_bis_v2_16: 0.92, c_bis_v2_16: 0.90, e_bis_v2_14: 0.88, sec_j_bis_v2_14: 0.90, note: "Lkw/Bus/Reisebus — leistbarer ÖPNV-Ausbau (J1); Transitkorridor-Entlastung (J4)" }
 
     # Domain J — Konstruktion (PR #13 SEC-J, PR #15 band4-canonical 2026-05-29)
-    J01_kreislauf_gebaeude:            { s: null, e: null, c: 0.50, j: 0.85, sec_j: null, c_beleg: "Mishra et al. 2022, doi 10.1038/s41467-022-32244-w: Holzbauten für 90 % der neuen Stadtbevölkerung brauchen bis 2100 bis zu 149 Mio ha mehr Plantagen und mehr Holz aus ungeschützten Naturwäldern; mit starker Steuerung lösbar", s_bis_v2_16: 0.90, c_bis_v2_16: 1.00, e_bis_v2_14: 0.92, sec_j_bis_v2_14: 0.93, status: "band4-canonical", band4_chapter: "10c", note: "Urban Mining → leistbarer Wohnraum (J1/J3); Schutz vor toxischen Baustoffen (J4); 5 modulare Bausteine: Embodied-Carbon-Limit + Hempcrete + Hanfbast-Bewehrung (BasEcoCrete) + Hanffaser-Dämmung + Material-Pässe" }
+    J01_kreislauf_gebaeude:            { s: null, e: null, c: 0.50, j: null, sec_j: null, j_bis_v2_20: 0.85, c_beleg: "Mishra et al. 2022, doi 10.1038/s41467-022-32244-w: Holzbauten für 90 % der neuen Stadtbevölkerung brauchen bis 2100 bis zu 149 Mio ha mehr Plantagen und mehr Holz aus ungeschützten Naturwäldern; mit starker Steuerung lösbar", s_bis_v2_16: 0.90, c_bis_v2_16: 1.00, e_bis_v2_14: 0.92, sec_j_bis_v2_14: 0.93, status: "band4-canonical", band4_chapter: "10c", note: "Urban Mining → leistbarer Wohnraum (J1/J3); Schutz vor toxischen Baustoffen (J4); 5 modulare Bausteine: Embodied-Carbon-Limit + Hempcrete + Hanfbast-Bewehrung (BasEcoCrete) + Hanffaser-Dämmung + Material-Pässe" }
 
     # Domain K — Marine & Küste (PR #13, 2026-05-29)
-    K01_mangroven:                     { s: null, e: 0.50, c: 0.50, j: 0.92, sec_j: null, c_beleg: "Friess et al. 2024, doi 10.1017/cft.2024.9: Landrechte und Garnelenteiche, mit Leitlinien und Beispielen überwindbar", s_bis_v2_16: 0.95, c_bis_v2_16: 0.95, sec_j_bis_v2_16: 0.83, e_beleg: "Blue Carbon Cost Tool 2025: Schutz 12, Wiederherstellung 270 USD/t", e_bis_v2_14: 0.90, sec_j_bis_v2_14: 0.93, note: "Küstenschutz für vulnerable Gemeinschaften Globaler Süden (J4); Fischerei-Einkommen (J3)" }
-    K02_seegras:                       { s: null, e: 0.00, c: null, j: 0.90, sec_j: null, s_bis_v2_16: 0.92, c_bis_v2_16: 0.95, sec_j_bis_v2_16: 0.70, e_beleg: "Blue Carbon Cost Tool 2025: Schutz 2370, Wiederherstellung 2430 USD/t", e_bis_v2_14: 0.88, sec_j_bis_v2_14: 0.92, note: "Maritime Kinderstuben → Ernährungssouveränität (J3)" }
-    K03_kelp:                          { s: null, e: null, c: null, j: 0.88, sec_j: null, s_bis_v2_16: 0.90, c_bis_v2_16: 0.90, e_bis_v2_14: 0.92, sec_j_bis_v2_14: 0.90, note: "Dezentrale Aquakultur-Jobs (Alternative zu überfischten Sektoren) (J1/J3)" }
-    K04_salzmarschen:                  { s: null, e: 0.00, c: 0.50, j: 0.90, sec_j: null, c_beleg: "Schuerch et al. 2022, doi 10.5194/nhess-22-2879-2022; EEA Climate-ADAPT: Agrarland durch Deichrückverlegung, mit gemeinsamer Planung lösbar", s_bis_v2_16: 0.90, c_bis_v2_16: 0.95, sec_j_bis_v2_16: 0.69, e_beleg: "Blue Carbon Cost Tool 2025: Schutz 400, Wiederherstellung 1300 USD/t", e_bis_v2_14: 0.85, sec_j_bis_v2_14: 0.90, note: "Hochwasser-Absorption schützt Küsteninfrastruktur, von der niedrige Einkommen überproportional abhängen (J4)" }
+    K01_mangroven:                     { s: null, e: 0.50, c: 0.50, j: 0.50, sec_j: null, j_beleg: "Karpowicz et al. 2024, doi 10.3390/d16090574: Einkommen und Küstenschutz, lokale Gemeinden in Kohlenstoffprojekten aber meist außen vor", j_bis_v2_20: 0.92, c_beleg: "Friess et al. 2024, doi 10.1017/cft.2024.9: Landrechte und Garnelenteiche, mit Leitlinien und Beispielen überwindbar", s_bis_v2_16: 0.95, c_bis_v2_16: 0.95, sec_j_bis_v2_16: 0.83, e_beleg: "Blue Carbon Cost Tool 2025: Schutz 12, Wiederherstellung 270 USD/t", e_bis_v2_14: 0.90, sec_j_bis_v2_14: 0.93, note: "Küstenschutz für vulnerable Gemeinschaften Globaler Süden (J4); Fischerei-Einkommen (J3)", warning: "J 0,50 (gemischt, DEC_2026-12-21_j_belege_pruefung) — Auflage: Beteiligung und Ausgleich für benachteiligte Gruppen" }
+    K02_seegras:                       { s: null, e: 0.00, c: null, j: null, sec_j: null, j_bis_v2_20: 0.90, s_bis_v2_16: 0.92, c_bis_v2_16: 0.95, sec_j_bis_v2_16: 0.70, e_beleg: "Blue Carbon Cost Tool 2025: Schutz 2370, Wiederherstellung 2430 USD/t", e_bis_v2_14: 0.88, sec_j_bis_v2_14: 0.92, note: "Maritime Kinderstuben → Ernährungssouveränität (J3)" }
+    K03_kelp:                          { s: null, e: null, c: null, j: null, sec_j: null, j_bis_v2_20: 0.88, s_bis_v2_16: 0.90, c_bis_v2_16: 0.90, e_bis_v2_14: 0.92, sec_j_bis_v2_14: 0.90, note: "Dezentrale Aquakultur-Jobs (Alternative zu überfischten Sektoren) (J1/J3)" }
+    K04_salzmarschen:                  { s: null, e: 0.00, c: 0.50, j: null, sec_j: null, j_bis_v2_20: 0.90, c_beleg: "Schuerch et al. 2022, doi 10.5194/nhess-22-2879-2022; EEA Climate-ADAPT: Agrarland durch Deichrückverlegung, mit gemeinsamer Planung lösbar", s_bis_v2_16: 0.90, c_bis_v2_16: 0.95, sec_j_bis_v2_16: 0.69, e_beleg: "Blue Carbon Cost Tool 2025: Schutz 400, Wiederherstellung 1300 USD/t", e_bis_v2_14: 0.85, sec_j_bis_v2_14: 0.90, note: "Hochwasser-Absorption schützt Küsteninfrastruktur, von der niedrige Einkommen überproportional abhängen (J4)" }
 
     # Domain B — Yaml-only/STUB (PR #13, 2026-05-29)
-    B11_industrielle_transformation:   { s: null, e: null, c: 0.50, j: 0.78, sec_j: null, c_beleg: "IEA Iron and Steel Roadmap: +720 TWh Strom; Watari et al. 2024, doi 10.1098/rsta.2023.0233: CO₂-Speicher, sauberer Strom und Schrott knapp", s_bis_v2_16: 0.95, c_bis_v2_16: 0.90, e_bis_v2_14: 0.75, sec_j_bis_v2_14: 0.86, warning: "J<0.80 — kapitalintensive H2-Direktreduktion (Stahl); Arbeitsmarkt-Verwerfungs-Risiko (J3); Konzerndominanz ohne dezentrale Partizipation (J1)" }
-    B12_nachhaltige_biomasse:          { s: null, e: null, c: null, j: 0.75, sec_j: null, s_bis_v2_16: 0.85, c_bis_v2_16: 0.80, e_bis_v2_14: 0.88, sec_j_bis_v2_14: 0.83, warning: "J<0.80 — Tank-oder-Teller-Skalenbruch (J2/J3); Lebensmittelpreis-Druck; Land-Grabbing-Risiko zulasten Indigener (J4)" }
-    B13_lokale_on_demand:              { s: null, e: null, c: 0.50, j: 0.92, sec_j: null, c_beleg: "Jung et al. 2023, doi 10.1021/acs.est.2c04927: Vorteil meist nur unter rund 1000 Stück/Jahr; Kellens et al. 2017, doi 10.1111/jiec.12629", s_bis_v2_16: 0.88, c_bis_v2_16: 0.95, e_bis_v2_14: 0.90, sec_j_bis_v2_14: 0.91, note: "Demokratisiert Produktionsmittel (3D-Druck/Maker-Spaces) (J1); bricht monopolistische Lieferketten zugunsten lokaler Wertschöpfung (J3)" }
+    B11_industrielle_transformation:   { s: null, e: null, c: 0.50, j: null, sec_j: null, j_bis_v2_20: 0.78, c_beleg: "IEA Iron and Steel Roadmap: +720 TWh Strom; Watari et al. 2024, doi 10.1098/rsta.2023.0233: CO₂-Speicher, sauberer Strom und Schrott knapp", s_bis_v2_16: 0.95, c_bis_v2_16: 0.90, e_bis_v2_14: 0.75, sec_j_bis_v2_14: 0.86, warning_bis_v2_20: "J<0.80 — kapitalintensive H2-Direktreduktion (Stahl); Arbeitsmarkt-Verwerfungs-Risiko (J3); Konzerndominanz ohne dezentrale Partizipation (J1)" }
+    B12_nachhaltige_biomasse:          { s: null, e: null, c: null, j: null, sec_j: null, j_bis_v2_20: 0.75, s_bis_v2_16: 0.85, c_bis_v2_16: 0.80, e_bis_v2_14: 0.88, sec_j_bis_v2_14: 0.83, warning_bis_v2_20: "J<0.80 — Tank-oder-Teller-Skalenbruch (J2/J3); Lebensmittelpreis-Druck; Land-Grabbing-Risiko zulasten Indigener (J4)" }
+    B13_lokale_on_demand:              { s: null, e: null, c: 0.50, j: null, sec_j: null, j_bis_v2_20: 0.92, c_beleg: "Jung et al. 2023, doi 10.1021/acs.est.2c04927: Vorteil meist nur unter rund 1000 Stück/Jahr; Kellens et al. 2017, doi 10.1111/jiec.12629", s_bis_v2_16: 0.88, c_bis_v2_16: 0.95, e_bis_v2_14: 0.90, sec_j_bis_v2_14: 0.91, note: "Demokratisiert Produktionsmittel (3D-Druck/Maker-Spaces) (J1); bricht monopolistische Lieferketten zugunsten lokaler Wertschöpfung (J3)" }
 
   # Batch-bewertete Domain-Durchschnitte (PS-U:STANDARD/JUSTICE Batch-Audit)
   # Einzelhebel-Berechnung ausstehend
   domain_batch:
     A_governance:
-      mean_j: 0.92
+      mean_j: null  # bis v2.20: 0.92; Mittelwert ohne Beleg (DEC_2026-12-21_j_belege_pruefung)
       mean_sec_j: null  # bis v2.14: 0.92; siehe e_nicht_belegt
       note: "A01 SEC-Priorisierung + A02 Entscheidungskarte objektivieren politische Prozesse → demokratisiert J2 Partizipation"
     E_bildung:
-      mean_j: 0.93
+      mean_j: null  # bis v2.20: 0.93; Mittelwert ohne Beleg (DEC_2026-12-21_j_belege_pruefung)
       mean_sec_j: null  # bis v2.12: 0.93; siehe e_nicht_belegt
-      note: "E21 GERECHTIGKEITS-MECHANISMEN unter PS-U:JUSTICE-Modus J=0.95 als systemischer J-Anker für alle physischen Maßnahmen"
+      note: "E21 GERECHTIGKEITS-MECHANISMEN; der frühere J-Anker 0.95 hat keinen Beleg und gilt nicht mehr (DEC_2026-12-21_j_belege_pruefung)"
     F_technology:
-      mean_j: 0.90
+      mean_j: null  # bis v2.20: 0.90; Mittelwert ohne Beleg (DEC_2026-12-21_j_belege_pruefung)
       mean_sec_j: null  # bis v2.12: 0.90; siehe e_nicht_belegt
       note: "F25 Open-Source-Infrastruktur bricht Patentmonopole des Globalen Nordens (J1 Zugang)"
     G_monitoring:
-      mean_j: 0.90
+      mean_j: null  # bis v2.20: 0.90; Mittelwert ohne Beleg (DEC_2026-12-21_j_belege_pruefung)
       mean_sec_j: null  # bis v2.12: 0.90; siehe e_nicht_belegt
     H_meta:
-      mean_j: 0.90
+      mean_j: null  # bis v2.20: 0.90; Mittelwert ohne Beleg (DEC_2026-12-21_j_belege_pruefung)
       mean_sec_j: null  # bis v2.12: 0.90; siehe e_nicht_belegt
       note: "H31 Regulierungs-Framework erzwingt Internalisierung von Externalitäten (Verursacher trägt Kosten, nicht Vulnerable)"
 
@@ -815,8 +817,9 @@ sec_j_scores:
   # Aggregat (PR #13 Update 2026-05-29)
   aggregate:
     gesamt_durchschnitt_sec_j: null  # nicht berechenbar, weil S, E oder C bei 42 von 43 Hebeln fehlt; bis v2.14: 0.90 (25 individuell + 1 batch)
-    j_veto_auslosungen: 0
-    j_warnung_schwelle_unter_0_80: 3  # B09 (0.72), B11 (0.78), B12 (0.75). Korrigiert 2026-12-12: C12 (J=0.82) liegt >= 0.80, behaelt nur den Lieferketten-Hinweis, zaehlt nicht mit.
+    j_veto_auslosungen: 0  # unter den 11 Hebeln mit belegtem J; bei 14 ist das Veto ungeprüft (J = ?, Entscheidung Yoka 2026-12-21)
+    j_veto_geprueft: 11  # von 25 einzeln geführten Hebeln (DEC_2026-12-21_j_belege_pruefung)
+    j_warnung_schwelle_unter_0_80: 11  # B07, B10, C11, C12, C13, C14, D15, D16, D18, K01 (je 0.50) und I35 (0.75) = 11; bis v2.20: 3 (B09, B11, B12, jetzt ?)
     domain_means_individual:
       B: null  # bis v2.14: 0.884
       C: null  # bis v2.14: 0.90

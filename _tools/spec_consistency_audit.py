@@ -504,6 +504,11 @@ def check_secj(imp) -> int:
             continue
         n += 1
         j = v["j"]
+        # Belegpflicht auch für J (DEC_2026-12-21_belegregel_j, DEC_2026-12-21_j_belege_pruefung):
+        # J nur als Ankerwert samt j_beleg, sonst null ("Veto ungeprüft", kein SEC-J)
+        issues += _check_anker(key, "j", v)
+        if j is None and v["sec_j"] is not None:
+            issues += _fail(f"{key}: J nicht belegt (Veto ungeprüft) → SEC-J muss null sein, ist {v['sec_j']}")
         if j is not None and j < veto:
             if v["sec_j"] is not None:
                 issues += _fail(f"{key}: J={j} < {veto} → SEC-J muss null sein (Veto), ist {v['sec_j']}")
@@ -520,8 +525,10 @@ def check_secj(imp) -> int:
             if j is not None and j < warn and "warning" not in v and key.split("_")[0] not in constraints:
                 issues += _fail(f"{key}: J={j} < {warn} ohne warning/implementation_constraint")
             continue
+        if j is None:
+            continue
         if v["sec_j"] is None:
-            issues += _fail(f"{key}: S, E und C belegt, aber SEC-J null")
+            issues += _fail(f"{key}: S, E, C und J belegt, aber SEC-J null")
             continue
         calc = 0.30 * v["s"] + 0.25 * v["e"] + 0.30 * v["c"] + 0.15 * v["j"]
         if abs(calc - v["sec_j"]) > 0.011:
@@ -744,7 +751,7 @@ def check_secj_test_packets(repo: Path, imp=None) -> int:
                 continue
             for k in ("s", "e", "c", "j", "sec_j"):
                 # Autoren-Werte des Tests sind der dokumentierte Stand v2.14 (PROTOCOL.md, Hinweis 2026-12-19)
-                soll = e.get(f"{k}_bis_v2_14", e.get(f"{k}_bis_v2_16", e[k]))
+                soll = e.get(f"{k}_bis_v2_14", e.get(f"{k}_bis_v2_16", e.get(f"{k}_bis_v2_20", e[k])))
                 if not _close(float(r[k]), soll, 0.005):
                     issues += _fail(f"{d.name}/author_scores.csv {r['code']} {r['hebel']}.{k} {r[k]} ≠ impact_master {soll}"
                                     " (nach Einfrieren: Versions-Update dokumentieren, nicht stillschweigend ändern)")

@@ -452,7 +452,7 @@ Systemischer Ansatz zur Transformation linearer Produktions-Systeme (Take-Make-W
 - **Efficient:** ROI 3-5 Jahre, Material-Kosten -40%, Energie -30%, hocheffizient ✅
 - **Consistent:** Kompatibel mit B08 (Biopolymere), B09 (Materialfluss), B10 (Abfall-Ressource) ✅
 - **Just:** +5M Jobs Reparatur-/Refurbish-Sektor (Entry-Level/Handwerk) stärken lokale Wirtschaftskreisläufe; Reduktion der globalen Müll-Last (-45% CO₂, -70% Ressourcen) trifft historisch überproportional Globalen Süden (J3 Verteilung, J4 Vulnerabilität) ✅
-- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.90 — J aus PS-U 2.0 Nachrüstung 2026-05-28)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.50 — J quellengeprüft 2026-12-21, bis dahin 0.90)
 
 #### 3. WIRKUNG
 - **Primär:** Ressourcen-Verschwendung -70%; CO₂ -3,7 Gt/Jahr im Jahr 2050 für Zement, Stahl, Kunststoff und Aluminium (Ellen MacArthur Foundation 2019, Completing the Picture, S. 24–25; berichtigt 2026-12-21: vorher „CO₂-Emissionen -45 % (23 Gt/Jahr)“; 45 % ist laut dieser Quelle der Anteil der Produktherstellung an allen Emissionen, kein Einsparpotenzial)
@@ -512,7 +512,7 @@ Ersatz petrochemischer Polymere durch biobasierte Alternativen aus nachwachsende
 - **Efficient:** Hanf bindet netto rund 2,46 t CO₂/ha (vorläufig, siehe D17), kostenneutral bei Scale ✅
 - **Consistent:** Kompatibel mit B07 (Kreislauf), D17 (Hanf-Anbau) ✅
 - **Just:** Stärkt ländliche Strukturen (100k FTE Farmer) gegenüber globalen Petrochemie-Konzernen (J3 Verteilung). Constraint: DIN EN 13432- und THC-Zertifizierung darf keine Markteintrittsbarriere für Kleinbauern werden ⚠️
-- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:0.50, J:0.85 — J aus PS-U 2.0 Nachrüstung 2026-05-28)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:0.50, J:? — J quellengeprüft 2026-12-21, nicht belegt: Veto ungeprüft, bis dahin 0.85)
 
 #### 3. WIRKUNG
 - **Primär:** CO₂-Reduktion 1.5 Gt/Jahr, Plastik-Abfall -60%
@@ -572,7 +572,7 @@ Digital-Twin-basiertes System zur Real-Time-Steuerung von Materialflüssen. Opti
 - **Efficient:** €200k vs. €2M Verschwendung/Jahr, ROI 1.2 Monate (!), extrem effizient ✅
 - **Consistent:** Kompatibel mit B07 (Kreislauf), B10 (Abfall-Tracking), G27 (Monitoring) ✅
 - **Just:** ⚠️ **Warnschwelle J<0,80** — Digital-Twin-Modell birgt Machtasymmetrien (Algorithmisches Management, IoT-Überwachung von Belegschaften). Implementierungs-Auflage: zwingender Einschluss von Arbeitnehmervertretungen beim Design der Tracking-Systeme; Datenschutz-Compliance als kritischer Fail-Safe ⚠️
-- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.72 — J aus PS-U 2.0 Nachrüstung 2026-05-28; **niedrigster J-Wert der Domain B**)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:? — J quellengeprüft 2026-12-21, nicht belegt: Veto ungeprüft, bis dahin 0.72)
 
 #### 3. WIRKUNG
 - **Primär:** Material-Verschwendung -25%, Lagerkosten -40%, Lead-Time -30%
@@ -632,7 +632,7 @@ Systematische Transformation von Abfallströmen zu wertvollen Ressourcen durch S
 - **Efficient:** ROI 3 Jahre, Material-Verkauf +€400 Mrd/Jahr, profitabel ✅
 - **Consistent:** Kompatibel mit B07 (Kreislauf), B08 (Bio), B09 (Tracking) ✅
 - **Just:** Beendet Kontamination von "Fence-line Communities" (Anwohner von Deponien/Verbrennungsanlagen, J4 Vulnerabilität); 200k FTE im Sortiersektor mit Arbeitsschutz-Constraint abgesichert (J3 Verteilung) ✅
-- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.88 — J aus PS-U 2.0 Nachrüstung 2026-05-28)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.50 — J quellengeprüft 2026-12-21, bis dahin 0.88)
 
 #### 3. WIRKUNG
 - **Primär:** Abfall -80%, Ressourcen-Recovery €400 Mrd/Jahr
@@ -692,7 +692,7 @@ Verlagerung industrieller Fertigung von zentralen Massenproduktions-Anlagen mit 
 - **Efficient:** Cluster-Investition €1–10 Mio. (vs. €100M+ für klassische Mass-Production-Anlage). Bedarfsgerechte Auslastung statt Überproduktion → ROI 5–8 Jahre ✅
 - **Consistent:** Vollständig systemkonform: nutzt B08 (Biopolymere als Material), B07 (Kreislauf als Logistik-Prinzip), D17 (Hanf als Faserquelle), G27 (MRV für Bedarfssteuerung) ✅
 - **Just:** Demokratisiert Produktionsmittel — regionale Cluster-Fertigung und On-Demand-Ersatzteile verlagern Wertschöpfung (~€100 Mrd/Jahr) in die Fläche, stärken Reparierbarkeit und Resilienz gegen globale Lieferketten-Asymmetrien ✅
-- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:0.50, J:0.92 — J aus PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:0.50, J:? — J quellengeprüft 2026-12-21, nicht belegt: Veto ungeprüft, bis dahin 0.92)
 
 #### 3. WIRKUNG
 - **Primär:** Container-Transport-CO₂ -12 bis -36 Mt/Jahr (5–15% Substitution Standardware), Material-Verschwendung -30% durch On-Demand-Fertigung, Lagerhaltungs-Energie -50%
@@ -756,7 +756,7 @@ Datenschutz bei kundenspezifischen Bestellungen (DSGVO). Sicherheits- und Zulass
 
 ### C11: ERNEUERBARE INTEGRATION
 
-**SEC-J-Score:** 0.69 | **Band:** 4 | **CO₂:** -15 Gt/Jahr
+**SEC-J-Score:** 0.64 (J 0,50 belegt seit 2026-12-21, vorher 0.69) | **Band:** 4 | **CO₂:** -15 Gt/Jahr
 
 #### 1. DEFINITION
 Systematische Integration erneuerbarer Energien (Solar, Wind, Wasser) in bestehende Stromnetze. Löst Intermittenz durch Smart-Grid, Demand-Response, Speicher-Kombination.
@@ -770,7 +770,7 @@ Systematische Integration erneuerbarer Energien (Solar, Wind, Wasser) in bestehe
 - **Efficient:** LCOE Solar/Wind €30-40/MWh vs. Kohle €60-100/MWh, 50% günstiger ✅
 - **Consistent:** Kompatibel mit C12 (Speicherung), C13 (Smart Grids), C14 (Dezentral) ✅
 - **Just:** Schaffung von ~40 Mio. neuen EE-Arbeitsplätzen wird durch Just-Transition-Komponenten an Schutz der ~15 Mio. fossilen Sektor-Jobs gekoppelt (J3 Verteilung); lokale Luftverschmutzung -60% kommt überproportional marginalisierten Gruppen zugute (J4 Vulnerabilität) ✅
-- **SEC-J-Score: 0.69** (S:0.75, E:0.75, C:0.50, J:0.85 — J aus PS-U 2.0 Nachrüstung 2026-05-28)
+- **SEC-J-Score: 0.64** (S:0.75, E:0.75, C:0.50, J:0.50 — J quellengeprüft 2026-12-21, bis dahin 0.85)
 - **Natur-Tor:** bestanden mit Auflage (Ersteinschätzung 2026-12-19). Keine neuen Anlagen in Schutzgebieten, Key Biodiversity Areas oder Wildnis; keine neuen Staudämme an frei fließenden Flüssen; Standortprüfung und Abschaltregeln bei Windkraft; keine Rohstoffe aus Tiefseebergbau. Bericht: `studies/NATUR_TOR_2026-12-19/REPORT.md`
 
 #### 3. WIRKUNG
@@ -833,7 +833,7 @@ Multi-Technologie-Portfolio für Energie-Speicherung: Batterien, Pumpspeicher, W
 - **Efficient:** Battery-Cost €300→€50/kWh (2030), Pumpspeicher €20/kWh, effizient ✅
 - **Consistent:** Kompatibel mit C11 (Integration), C13 (Smart Dispatch), D16 (H₂) ✅
 - **Just:** ⚠️ J=0,82 — J3 (Verteilungswirkung) als Nadelöhr: Li-Ion-Rohstoffgewinnung birgt strukturelle Ausbeutungsrisiken im Globalen Süden. Tragfähigkeit nur durch harte C-Bindungen (Recycling-Compliance, EU Battery Regulation) + Diversifizierung (Pumpspeicher, Thermal) gesichert ⚠️
-- **SEC-J-Score: nicht berechenbar** (S:0.25, E:?, C:0.50, J:0.82 — J aus PS-U 2.0 Nachrüstung 2026-05-28; J ≥ 0,80, **keine Warnschwelle**, aber Lieferketten-Hinweis Li/Co-Abbau)
+- **SEC-J-Score: nicht berechenbar** (S:0.25, E:?, C:0.50, J:0.50 — J quellengeprüft 2026-12-21, bis dahin 0.82; J < 0,80, Warnschwelle; Lieferketten-Hinweis Li/Co-Abbau)
 - **Natur-Tor:** bestanden mit Auflage (Ersteinschätzung 2026-12-19). Kein Lithium aus Salzseen mit bedrohten Arten ohne nachgewiesene Wasserbilanz; Pumpspeicher nur im geschlossenen Kreislauf und außerhalb von Schutzgebieten. Bericht: `studies/NATUR_TOR_2026-12-19/REPORT.md`
 
 #### 3. WIRKUNG
@@ -894,7 +894,7 @@ Intelligente Stromnetze mit bidirektionaler Kommunikation, Real-Time-Monitoring,
 - **Efficient:** €300 Mrd Investment, €100 Mrd/Jahr Einsparung, ROI 3 Jahre ✅
 - **Consistent:** Kompatibel mit C11 (Erneuerbare), C12 (Speicher-Dispatch), C14 (Mikro-Grids) ✅
 - **Just:** Blackout-Risiko -60% schützt primär vulnerable Bevölkerungsgruppen (Krankenhäuser, Pflege; J1 Zugang); Datenschutz-Risiken bei Smart-Meters durch dokumentierte Lerneffekte (Pacific Gas) mitigiert (J4) ✅
-- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.88 — J aus PS-U 2.0 Nachrüstung 2026-05-28)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.50 — J quellengeprüft 2026-12-21, bis dahin 0.88)
 
 #### 3. WIRKUNG
 - **Primär:** Grid-Effizienz +15%, Verluste 10%→5%, Peak-Load -20%
@@ -954,7 +954,7 @@ Shift von zentralen Großkraftwerken zu dezentralen Mikro-Grids und Prosumern. S
 - **Efficient:** Mikro-Grid €60/MWh vs. Grid-Extension €200/MWh (remote), 3x günstiger ✅
 - **Consistent:** Kompatibel mit C11 (Erneuerbare), C12 (Local Storage), C13 (Bidirektional) ✅
 - **Just:** Exzellente Verteilungswirkung (J3 = 0,95) — ermöglicht 1 Mrd. Menschen Energie-Zugang (Off-grid/Developing); bricht Single-Point-of-Failure-Zentralisierung auf; etabliert Community-Ownership (+50%) ✅
-- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.95 — J aus PS-U 2.0 Nachrüstung 2026-05-28)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.50 — J quellengeprüft 2026-12-21, bis dahin 0.95)
 
 #### 3. WIRKUNG
 - **Primär:** Energy-Access +1 Mrd, Grid-Resilience +70%, Community-Ownership +50%
@@ -1023,7 +1023,7 @@ Landwirtschafts-System das Boden regeneriert statt degradiert. Praktiken: No-Til
 - **Efficient:** Yields konstant/+10%, Input-Kosten -30%, profitabel ✅
 - **Consistent:** Kompatibel mit D16 (CO₂-Senken), D17 (Hanf-Rotation), B07 (Kreislauf) ✅
 - **Just:** Input-Kosten-Senkung (Dünger/Pestizide -30%) sichert kleine Farmen ökonomisch (J3 Verteilung); Schutz der Existenzgrundlage Boden für kommende Generationen (J4 Vulnerabilität) ✅
-- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.90 — J aus PS-U 2.0 Nachrüstung 2026-05-28)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.50 — J quellengeprüft 2026-12-21, bis dahin 0.90)
 
 #### 3. WIRKUNG
 - **Primär:** CO₂-Sequestrierung 4 Gt/Jahr, Boden-Gesundheit +60%, Erosion -80%
@@ -1083,7 +1083,7 @@ Systematische Nutzung von Böden als CO₂-Senken durch erhöhten organischen Ko
 - **Efficient:** Cost €10-50/t CO₂ vs. DAC €300/t, 6-30x kosteneffizienter ✅
 - **Consistent:** Kompatibel mit D15 (Regen-Ag), D17 (Hanf-Anbau), C11 (Biomasse) ✅
 - **Just:** Priorisiert explizit indigene Landrechte als kritischen Constraint; Verteilung von Carbon-Payments (€100 Mrd/Jahr) direkt an 500M Farmer stärkt J3 massiv. Constraint: G27-Monitoring erforderlich, sonst landen Gelder bei Agrarkonzernen statt lokalen Farmen ✅
-- **SEC-J-Score: nicht berechenbar** (S:?, E:0.75, C:0.50, J:0.88 — J aus PS-U 2.0 Nachrüstung 2026-05-28)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:0.75, C:0.50, J:0.50 — J quellengeprüft 2026-12-21, bis dahin 0.88)
 
 #### 3. WIRKUNG
 - **Primär:** CO₂-Sequestrierung 5 Gt/Jahr, kumulativ 200-300 Gt CO₂ in 50 Jahren (55-82 Gt C)
@@ -1143,7 +1143,7 @@ Kultivierung von Industrie-Hanf für Multi-Use: Fasern (B08), Samen (Protein/Öl
 - **Efficient:** Yields 10 t/ha/Jahr, Input minimal, Water-Use 50 % vs. Baumwolle (Hanf ca. 2 000–3 000 L/kg vs. Baumwolle 7 000–10 000 L/kg); regionale Substitution entkoppelt zusätzlich von der konventionellen Textil-Transportkette (Anbau Zentralasien/Indien → Verarbeitung Bangladesch → EU-Markt), vermeidet 0,5–1,0 kg CO₂/kg Stoff an Logistik-Emissionen ✅
 - **Consistent:** Kompatibel mit B08 (Biopolymere), D15 (Rotation-Crop), D16 (CO₂-Senke) ✅
 - **Just:** Saatgut zugänglich, keine Patentmonopole wie bei Hochleistungs-Mais/Soja (J1 Zugang); ersetzt Monokulturen, reduziert Pestizid-Einsatz auf 0% und schützt Landwirte vor Verschuldungsspiralen (J3); stärkt Resilienz des globalen Südens durch anspruchslose Kultivierung und regionale Verarbeitung (J4) ✅
-- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.92 — J aus PS-U 2.0 Nachrüstung 2026-05-28)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:? — J quellengeprüft 2026-12-21, nicht belegt: Veto ungeprüft, bis dahin 0.92)
 
 #### 3. WIRKUNG
 - **Primär:** CO₂-Bindung rund 120 Mt/Jahr netto nach Anbau (50 Mio. ha × 2,46 t CO₂/ha; vorläufig, nur aus der Zusammenfassung belegt ([Deng et al. 2026](https://doi.org/10.1016/j.indcrop.2026.124623)); Herleitung: `canon/decisions/DEC_2026-12-20_d17_enabler_co2_vorschlag.md`), Hanf-Faser 10 Mt/Jahr, Protein 5 Mt/Jahr
@@ -1259,7 +1259,7 @@ Nahrungsmittel-Produktion in Städten: Vertical-Farms, Rooftop-Gardens, Communit
 - **Efficient:** Yield/m² 10x vs. Rural (Vertical), aber Energy-Intensiv (LED), Break-Even komplex ✅
 - **Consistent:** Kompatibel mit D15 (Organisch), B07 (Food-Waste-Compost), C14 (Dezentral-Energie) ✅
 - **Just:** Adressiert gezielt das Problem der "Food Deserts" (Lebensmittelwüsten, -40%) in marginalisierten Stadtgebieten (J1 Zugang); fördert Community-Building (+60%) und sichert den direkten Zugang zu frischer Nahrung für urbane Armuts-Milieus ✅
-- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:0.50, J:0.94 — J aus PS-U 2.0 Nachrüstung 2026-05-28; **höchstes J Domain D**)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:0.50, J:0.50 — J quellengeprüft 2026-12-21, bis dahin 0.94)
 
 #### 3. WIRKUNG
 - **Primär:** Urban-Food-Production 0%→5%, Transport-CO₂ -50 Mt/Jahr, Food-Miles -80%
@@ -1319,7 +1319,7 @@ Industrielle CO₂-Fixierung und Biomasse-Produktion durch Mikroalgen in Photobi
 - **Efficient:** PBR-Invest hoch (€2–5 Mio/ha), ROI 7–10 Jahre; rentabel nur am Standort Industrie-Abwärme + EE-Stromüberschuss + Hochwert-Co-Produkte ✅
 - **Consistent:** Komplementär zu D17 (Hanf-Acker → Faser) und D18 (Stadt-Garten → Frische), B07 (Industrie-Abgase als Input statt Abfall), B12 (alternative Biomasse), C11 (PBR-Beleuchtung mit EE) ✅
 - **Just:** Erzeugt +50 Mio t/Jahr hochwertiges Eiweiß ohne Flächenkonkurrenz zum Lebensmittel-Ackerbau (verhindert "Food vs Fuel"-Preistreiberei auf dem Weltmarkt); bindet sich an Industrieabgase und schützt potenziell Industriestandorte/Jobs im Strukturwandel ✅
-- **SEC-J-Score: nicht berechenbar** (S:0.00, E:?, C:0.25, J:0.85 — J aus PS-U 2.0 Nachrüstung 2026-05-28)
+- **SEC-J-Score: nicht berechenbar** (S:0.00, E:?, C:0.25, J:? — J quellengeprüft 2026-12-21, nicht belegt: Veto ungeprüft, bis dahin 0.85)
 - **Natur-Tor:** nicht berührt (Ersteinschätzung 2026-12-19), gilt für geschlossene Anlagen auf Industrieflächen im beschriebenen Umfang. Bericht: `studies/NATUR_TOR_2026-12-19/REPORT.md`
 
 #### 3. WIRKUNG
@@ -2170,7 +2170,7 @@ Das Fahrzeug wird vom CO₂-Emittenten zum strukturellen Kohlenstoffspeicher (Ca
 - **Efficient:** Hardware-Drossel auf 130 km/h spart ~300 kg Fahrzeugmasse pro Auto durch Wegfall von Über-Engineering (Hochleistungsbremsen, Schwerlastreifen, versteifte Crash-Strukturen, überdimensionierte Kühlung); Bio-Composite-Karosserie nochmal ~150 kg. Gesamtreduktion ca. 450 kg. Tempolimit-Effekt (UBA 2024): 6,6–6,7 Mt CO₂/Jahr DE durch geringeren Kraftstoffverbrauch, Routenwahl- und Nachfrageeffekte. ✅
 - **Consistent:** Vollständig systemkonform: nutzt B07 (Kreislauf), B08 (Biopolymere), B13 (lokale On-Demand-Fertigung für Ersatzteile), C11–C14 (Erneuerbare Energie für BEV-Antrieb), D17 (Hanf-Anbau mit D17a Mehrfachernte + D17b Faser-Gleis), Komplement zu J01 (Kreislauf-Gebäude, gleiche Kaskaden-Logik) ✅
 - **Just:** Lasten tragen primär Premium-Industrie und Top-Einkommen — durch Vmax-Drosselung verlieren sie das implizite Privileg, Verkehrsregeln technisch übertreten zu können. Nutzen (Lärm-, Feinstaub-, Unfallreduktion, günstige Mobilität durch längere Batterie-Lebensdauer und kleinere Fahrzeuge) fließt Mehrheit und vulnerablen Gruppen zu ✅
-- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.88 — J aus PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:? — J quellengeprüft 2026-12-21, nicht belegt: Veto ungeprüft, bis dahin 0.88)
 
 #### 3. WIRKUNG
 - **Primär:** CO₂-Einsparung ~1,0 Gt/Jahr global. DE-Aggregat (49 Mio. PKW): Tempolimit-Effekt 6,7 Mt + Betriebs-Einsparung durch Massenreduktion ~22 Mt + Produktions-Vorteil durch Hanf-Sink statt Stahl ~7 Mt (bei 2,8 Mio. Neuzulassungen). Fahrzeugmasse -450 kg im Schnitt.
@@ -2342,7 +2342,7 @@ Wiederherstellung und Schutz tropischer Mangrovenwälder als Küsten-Ökosysteme
 - **Efficient:** Pflanz-Kosten €500–2000/ha (sehr niedrig im Vergleich zu technischen CO₂-Senken), Ko-Benefits (Küstenschutz, Fischzucht) zahlen sich finanziell aus, ROI < 5 Jahre ✅
 - **Consistent:** Komplementär zu D15 (regenerative Praktiken, weniger Pestizid-Eintrag in Mangrovenzonen), D17 (Hanf-Faser-Alternative zu Mangrovenholz-Nutzung), K02/K04 (Verbund-Restoration ganzer Küstenabschnitte) ✅
 - **Just:** Schützt vulnerable tropische Küstengemeinden (Wellenenergie-Dämpfung -50–66%) und sichert Fischerei-Einkommen via Silvofishery; Nutzen fließt überwiegend dem Globalen Süden zu ✅
-- **SEC-J-Score: nicht berechenbar** (S:?, E:0.50, C:0.50, J:0.92 — J aus PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:0.50, C:0.50, J:0.50 — J quellengeprüft 2026-12-21, bis dahin 0.92)
 
 #### 3. WIRKUNG
 - **Primär:** rund -0,60 Gt/Jahr global: Schutz der Bestände -0,13 Gt plus Wiederherstellung -0,47 Gt (7–10 Mio ha, gerechnet mit 8,5 Mio ha × 55,7 t CO₂/ha/Jahr; davon 23,5 t Bindung und 32,3 t vermiedener Abbau des alten Sedimentspeichers, letzterer nur rund 20 Jahre lang). Voller Wert erst, wenn die ganze Fläche wiederhergestellt ist. Raten: [Griscom et al. 2017](https://doi.org/10.1073/pnas.1710465114), Anhang Tabelle S1; Herleitung: `canon/decisions/DEC_2026-12-20_k01_k02_k04_herleitung.md`
@@ -2384,7 +2384,7 @@ Wiederherstellung von Seegrasflächen in temperaten und tropischen Küstenmeeren
 - **Efficient:** Pflanzung sehr arbeitsintensiv (€5000–15000/ha bei manueller Pflanzung); neuere Saatgut-/Sprossen-Methoden günstiger; Ko-Benefits (Wasserklarheit, Fischerei-Restoration) zahlen sich aus ✅
 - **Consistent:** Komplementär zu D15 (weniger Pestizid-Eintrag), K01/K04 (Verbund-Restoration), J01 (kein Hafen-Ausbau über Seegrasflächen), C13 (Smart-Grid reduziert Hafenflächen-Bedarf für fossile Logistik) ✅
 - **Just:** Restauriert maritime Kinderstuben (+100% Fischbestand) und stärkt Ernährungssouveränität und Existenzen der Küstenfischerei ✅
-- **SEC-J-Score: nicht berechenbar** (S:?, E:0.00, C:?, J:0.90 — J aus PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:0.00, C:?, J:? — J quellengeprüft 2026-12-21, nicht belegt: Veto ungeprüft, bis dahin 0.90)
 
 #### 3. WIRKUNG
 - **Primär:** rund -0,26 Gt/Jahr: Schutz der Bestände -0,13 Gt plus Wiederherstellung -0,12 Gt (10 Mio ha × 12,5 t CO₂/ha/Jahr; davon 5,1 t Bindung und 7,3 t vermiedener Abbau des alten Sedimentspeichers, letzterer nur rund 20 Jahre lang). Raten: [Griscom et al. 2017](https://doi.org/10.1073/pnas.1710465114), Anhang Tabelle S1; Herleitung: `canon/decisions/DEC_2026-12-20_k01_k02_k04_herleitung.md`
@@ -2425,7 +2425,7 @@ Wiederherstellung temperater Kelp-Wälder (Macrocystis pyrifera, Laminaria sp., 
 - **Efficient:** Seeigel-Ernte als Kombinations-Hebel (Restoration + Lebensmittel-Co-Produkt Uni-Roe), Aquakultur-Synergie mit GreenWave-Modell; Pflanzung mittel-teuer (€3000–8000/ha) ✅
 - **Consistent:** Komplementär zu K01/K02/K04 (Verbund-Restoration temperate Küsten), D17 (Naturfaser-Quelle erweitert um Algen-Faser), B07 (Kelp als Biokunststoff-Vorstufe), I33 (Kelp-Bio-Verbund als Karosserie-Material erforscht) ✅
 - **Just:** Schafft dezentrale Aquakultur-Einkommen (GreenWave-Modell, Seeigel- und Kelp-Co-Produkte) für Küstengemeinden statt industrieller Konzentration ✅
-- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.88 — J aus PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:? — J quellengeprüft 2026-12-21, nicht belegt: Veto ungeprüft, bis dahin 0.88)
 - **Natur-Tor:** bestanden mit Auflage (Ersteinschätzung 2026-12-19). Seeigel nur bis zum historischen Bestand entnehmen und Fressfeinde mit fördern; Kulturen nur mit heimischem Material, stufenweise und mit Monitoring. Bericht: `studies/NATUR_TOR_2026-12-19/REPORT.md`
 
 #### 3. WIRKUNG
@@ -2468,7 +2468,7 @@ Schutz und Restoration von Salzmarschen — temperate und tropische Gezeiten-Leb
 - **Efficient:** Schutz-Kosten gering (Ausweisung Schutzgebiete, kein Hafen-Ausbau in Salzmarschen-Zonen) — quasi negative Kosten durch vermiedene Investitionen; Restoration mittel-teuer (€2000–5000/ha) ✅
 - **Consistent:** Komplementär zu K01/K02/K03 (Verbund-Restoration), J01 (Bauverbot in Salzmarschen-Zonen analog zur Klimaschutz-Auflage für Neubau), D15 (regenerative LW reduziert Sediment-Eintrag durch Bodenerhalt) ✅
 - **Just:** Hochwasser- und Sturmflutschutz für Küsteninfrastruktur plus Stickstoff-Filterung; Managed Realignment verteilt Anpassungslasten gerecht statt Deich-Wettrüsten ✅
-- **SEC-J-Score: nicht berechenbar** (S:?, E:0.00, C:0.50, J:0.90 — J aus PS-U 2.0 STANDARD, PF-Audit PR #13, 2026-05-29)
+- **SEC-J-Score: nicht berechenbar** (S:?, E:0.00, C:0.50, J:? — J quellengeprüft 2026-12-21, nicht belegt: Veto ungeprüft, bis dahin 0.90)
 
 #### 3. WIRKUNG
 - **Primär:** rund -0,08 Gt/Jahr: Schutz-CO₂-Erhalt -0,042 Gt (vermiedener Sediment-C-Verlust durch Eindeichungs-/Bauverzicht) plus Restoration -0,036 Gt (2 Mio ha, Bandbreite 0,2 bis 3,2). Werte: [Griscom et al. 2017](https://doi.org/10.1073/pnas.1710465114), Anhang Tabelle S1; Herleitung: `canon/decisions/DEC_2026-12-20_k01_k02_k04_herleitung.md`
@@ -2573,7 +2573,7 @@ Das Gebäude wird vom CO₂-Emittenten zum strukturellen Carbon Sink und gleichz
 - **Efficient (Angabe des Frameworks, E nicht belegt):** Hempcrete und CLT industriell erprobt; Massivholzbau in Europa etabliert; CO₂-Speicherung wissenschaftlich belegt (Hempcrete netto-negativ ~110 kg CO₂/m³); Hanfbast-Bewehrung in BasEcoCrete-Pilotprodukten validiert (CO₂-Reduktion Beton ~64 %); Hanffaser-Dämmung als Standard-Bauprodukt verfügbar (U-Wert vergleichbar mit Mineralwolle). ✅
 - **Consistent (Angabe des Frameworks; C = 0,50 wegen des Flächenbedarfs von Holzbau, Mishra et al. 2022):** Vollständig systemkonform: nutzt D17 (Hanf-Anbau, D17a Mehrfachernte, D17b Faser-Gleis), B07 (Kreislauf für Material-End-of-Life via Material-Pässe), B08 (Biopolymere für Dichtungen/Folien/Fensterrahmen), B13 (Lokale On-Demand-Fertigung von Hempcrete-Modulen), C11–C14 (Erneuerbare Energie für Betrieb komplementär), I33 (Kreislauf-Auto, gleiche Kaskaden-Architektur). Domain K (Marine) komplementär für küstennahe Klimaresilienz. ✅
 - **Just (J = 0,85):** Senkt Bau- und Betriebskosten → **leistbarer Wohnraum** als direkter Just-Effekt (J1 Verteilungsgerechtigkeit, J3 Verfahrensgerechtigkeit über Genossenschafts- und Sozialwohnbau-Vehikel). **Schutz vor toxischen Baustoffen** für vulnerable Gruppen (Kinder, Allergiker, chemisch sensible Personen — J4 Anerkennungsgerechtigkeit). Kein Land-Grabbing-Risiko (Hanf-Anbau auf regenerativen Flächen, nicht Nahrungs-Konkurrenz). Verbleibendes J-Defizit (0,15) durch implizite Verfügbarkeit von Bauland und Eigentums-Frage strukturell limitiert (nicht durch Hebel selbst lösbar). ✅
-- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:0.50, J:0.85 — J aus PS-U 2.0 STANDARD; E seit 2026-12-19, S seit 2026-12-20 nicht belegt; bis 2026-12-19 E 0,92 und SEC-J 0,93). Kein J-Veto (J ≥ 0,50), keine Warnschwelle (J ≥ 0,80). Quelle: PF-Audit PR #13, 2026-05-29.
+- **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:0.50, J:? — J quellengeprüft 2026-12-21, nicht belegt: Veto ungeprüft, bis dahin 0.85; E seit 2026-12-19, S seit 2026-12-20 nicht belegt; bis 2026-12-19 E 0,92 und SEC-J 0,93). Kein J-Veto (J ≥ 0,50), keine Warnschwelle (J ≥ 0,80). Quelle: PF-Audit PR #13, 2026-05-29.
 
 #### 3. WIRKUNG
 
@@ -2790,7 +2790,7 @@ Die n kanonischen Hebel bilden ein **vernetztes System** mit drei Ebenen:
 ### 11.3 Metriken-Zusammenfassung
 
 **Hebel mit berechenbarem SEC-J-Score (1):**
-1. C11 Erneuerbare Integration - 0.69
+1. C11 Erneuerbare Integration - 0.64 (bis 2026-12-21: 0.69; J 0.85 → 0.50, `canon/decisions/DEC_2026-12-21_j_belege_pruefung.md`)
 
 Alle übrigen Hebel: nicht berechenbar, weil S, E oder C nicht belegt ist. Bis 2026-12-20 hatten auch D16 (0.85), K01 (0.83), K02 (0.70) und K04 (0.69) einen Score. Das ist kein Urteil über die übrigen Hebel (`canon/decisions/DEC_2026-12-19_E_methode.md`, `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`).
 
