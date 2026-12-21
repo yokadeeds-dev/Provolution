@@ -1,0 +1,14 @@
+# Auszug: Griscom et al. (2017): Natural climate solutions. PNAS 114(44), SI Appendix (pnas.1710465114.sapp.pdf).
+# Quelle: https://pmc.ncbi.nlm.nih.gov/articles/PMC5676916/ (Supplementary Material)
+# PDF von Yoka, 2026-12-21. SHA-256 852c10f807741bb929d8876d70f0f63d8b2b4372be84430dbb0e17f2e399d8ec
+# Zeilen = Tabellenzeilen, wie pypdf sie extrahiert (Leerraum zusammengefasst). Nur kurze Zitate.
+
+[Tabelle S1, S. 11, Coastal Wetland Restoration: Fläche, vermiedener Abbau, Bindung, 95-%-Spanne]
+Mangrove 11 Mha 9 - 13 8.80 MgCe ha-1yr-1 6.4 12.0 - 18.4 -345 >100 596
+Salt Marsh 2 Mha 0.2 - 3.2 3.57 Mg Ce ha-1yr-1 2.2 3.43 - 8.07 -22 57 36
+Seagrass 17 Mha 8.3 - 25.4 2.00 MgCe ha-1yr-1 1.4 1.87 - 4.89 -124 51 209
+
+[Tabelle S4, S. 26, Avoided Coastal Wetland Impacts: maximale Minderung (TgCO2e yr-1)]
+Mangrove 130 90% 117 60% 78
+Salt Marsh 42 90% 38 60% 25
+Seagrass 132 90% 119 60% 79

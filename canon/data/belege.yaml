@@ -11,7 +11,7 @@ quellen:
     typ: auszug
     datei: canon/belege/auszuege/emf2019.txt
     pdf_sha256: "2e8c9b24a5cad7d8026404b68bc4cab1c4c1dd1f4bd3effcb90dec3f6cf07905"  # 2.043.349 Bytes, geladen 2026-12-21 von der URL oben
-    pdf_geprueft: "2026-12-21: Text aus den PDF-Bytes extrahiert (ToUnicode), alle 3 Zitate des Auszugs gefunden, S. 24 bestätigt"
+    pdf_geprueft: "2026-12-21: Text aus den PDF-Bytes extrahiert (ToUnicode), alle 3 Zitate des Auszugs gefunden, S. 24 bestätigt; dieselbe Datei (gleicher Hash) von Yoka, B07-Zitat mit --pdf (pypdf) bestätigt"
   unep2025_pm:
     titel: "UNEP (2025): Pressemitteilung zum Emissions Gap Report 2025, 4. November 2025"
     url: "https://www.unep.org/en/news-and-stories/press-release/new-climate-pledges-only-slightly-lower-dangerous-global-warming"
@@ -25,7 +25,10 @@ quellen:
   griscom2017_si:
     titel: "Griscom et al. (2017): Natural climate solutions. PNAS 114(44), SI Appendix, Tabelle S1"
     url: "https://doi.org/10.1073/pnas.1710465114"
-    typ: ausstehend  # Zitat noch nicht abgelegt; Abruf 2026-12-21 bei pnas.org und PMC an Bot-Prüfung gescheitert, PDF von Yoka nötig
+    typ: auszug
+    datei: canon/belege/auszuege/griscom2017_si.txt
+    pdf_sha256: "852c10f807741bb929d8876d70f0f63d8b2b4372be84430dbb0e17f2e399d8ec"  # PDF von Yoka, 2026-12-21
+    pdf_geprueft: "2026-12-21: alle Zitate mit --pdf (pypdf) im PDF gefunden"
   deng2026:
     titel: "Deng et al. (2026), Industrial Crops and Products, Abstract"
     url: "https://doi.org/10.1016/j.indcrop.2026.124623"
@@ -75,6 +78,8 @@ belege:
         einheit: "Mt CO2e/Jahr"
         bedeutung: einsparung
         quelle: griscom2017_si
+        seite: "26"
+        zitat: "Mangrove 130 90% 117 60% 78"
       flaeche_min:
         wert: 7
         einheit: "Mio ha"
@@ -92,11 +97,15 @@ belege:
         einheit: "t C/ha/Jahr"
         bedeutung: rate
         quelle: griscom2017_si
+        seite: "11"
+        zitat: "Mangrove 11 Mha 9 - 13 8.80 MgCe ha-1yr-1 6.4 12.0 - 18.4"
       bindung_c:
         wert: 6.4
         einheit: "t C/ha/Jahr"
         bedeutung: rate
         quelle: griscom2017_si
+        seite: "11"
+        zitat: "Mangrove 11 Mha 9 - 13 8.80 MgCe ha-1yr-1 6.4 12.0 - 18.4"
     rechnung: "-(schutz_mt + mitte(flaeche_min, flaeche_max) * (abbau_c + bindung_c) * C_ZU_CO2) / 1000"
 
   - id: K02
@@ -109,6 +118,8 @@ belege:
         einheit: "Mt CO2e/Jahr"
         bedeutung: einsparung
         quelle: griscom2017_si
+        seite: "26"
+        zitat: "Seagrass 132 90% 119 60% 79"
       flaeche:
         wert: 10
         einheit: "Mio ha"
@@ -120,11 +131,15 @@ belege:
         einheit: "t C/ha/Jahr"
         bedeutung: rate
         quelle: griscom2017_si
+        seite: "11"
+        zitat: "Seagrass 17 Mha 8.3 - 25.4 2.00 MgCe ha-1yr-1 1.4 1.87 - 4.89"
       bindung_c:
         wert: 1.4
         einheit: "t C/ha/Jahr"
         bedeutung: rate
         quelle: griscom2017_si
+        seite: "11"
+        zitat: "Seagrass 17 Mha 8.3 - 25.4 2.00 MgCe ha-1yr-1 1.4 1.87 - 4.89"
     rechnung: "-(schutz_mt + flaeche * (abbau_c + bindung_c) * C_ZU_CO2) / 1000"
 
   - id: K03
@@ -144,8 +159,8 @@ belege:
     wert: -0.08
     rolle: einsparung
     zahlen:
-      schutz_mt: {wert: 42, einheit: "Mt CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si}
-      wiederherstellung_mt: {wert: 36, einheit: "Mt CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si}
+      schutz_mt: {wert: 42, einheit: "Mt CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "26", zitat: "Salt Marsh 42 90% 38 60% 25"}
+      wiederherstellung_mt: {wert: 36, einheit: "Mt CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "11", zitat: "Salt Marsh 2 Mha 0.2 - 3.2 3.57 Mg Ce ha-1yr-1 2.2 3.43 - 8.07 -22 57 36"}
     rechnung: "-(schutz_mt + wiederherstellung_mt) / 1000"
 
   - id: BASELINE
