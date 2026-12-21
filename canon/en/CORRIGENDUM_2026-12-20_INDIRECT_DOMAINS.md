@@ -32,7 +32,7 @@ All values in Gt CO₂(eq)/yr; percentages relative to 57.7 Gt CO₂eq (2024). L
 
 ## 3. Known remaining issues
 
-- **D17 hemp is provisional.** The full text of the source has not been read. Its abstract gives 9 to 24.75 t CO₂ per hectare gross but about 2.46 t net, and does not explain the large difference.
+- **D17 hemp is provisional.** The full text of the source has not been read. Its abstract gives 9 to 24.75 t CO₂ per hectare gross but about 2.46 t net, and does not explain the large difference. **Update 2026-12-21:** the full text has now been checked. It names 2.46 t as the only available net value (p. 7), taken from a single study ([Pervaiz and Sain 2003](https://doi.org/10.1016/S0921-3449(02)00173-8)). It was not derived from the gross figures, which explains the gap. The value stays at −0.12 Gt and remains provisional, because it rests on one study that has not been read in the original.
 - A part of the indirect effect could be additional, for example sufficiency in behaviour that no other lever covers. No source read so far quantifies it.
 - Other values without a robust derivation: C-2026-008 (−3.0), J01 (−3.0), B07 (−23 gross), I34 and the soft avoidance of −28.5 Gt.
 

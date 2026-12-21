@@ -28,6 +28,12 @@
 - **Warum trotzdem ersetzt:** −2,8 Gt entsprächen 56 t je Hektar, mehr als der höchste Bruttowert in Band 4 (45 t).
 - **Nächster Schritt:** Volltext lesen, dann den Wert bestätigen oder ändern.
 
+**Nachtrag 2026-12-21, Volltext geprüft:** Das PDF kam von Yoka; Auszug und Prüfung stehen in `canon/belege/auszuege/deng2026.txt` und `canon/data/belege.yaml`.
+
+- **Wert bestätigt:** 2,46 t CO₂/ha je Saison steht auf S. 7 als einziger verfügbarer Netto-Wert. D17 bleibt bei −0,12 Gt.
+- **Lücke zwischen Brutto und Netto erklärt:** Der Netto-Wert stammt aus einer Einzelstudie ([Pervaiz und Sain 2003](https://doi.org/10.1016/S0921-3449(02)00173-8), 0,67 t C/ha × 3,67). Er ist nicht aus den Bruttowerten abzüglich Anbau gerechnet.
+- **Bleibt vorläufig:** Es gibt nur diese eine Studie, und sie ist im Original nicht gelesen.
+
 Die folgenden Abschnitte sind der Vorschlag, wie er zur Entscheidung vorlag.
 
 ## Kurz
@@ -118,5 +124,5 @@ Auch nach A ist die Summe nicht fertig geprüft. Noch ohne belastbare Herleitung
 ## Grenzen
 
 - KI-gestützter Vorschlag, nicht extern geprüft.
-- Deng et al. nur im Abstract gelesen; vor der Übernahme im Volltext prüfen.
+- Deng et al. nur im Abstract gelesen; vor der Übernahme im Volltext prüfen. (Erledigt 2026-12-21, siehe Nachtrag in Abschnitt 0.)
 - Die Monte-Carlo-Rechnung ändert nur die direkte Summe. Kaskaden und Folgewirkungen bleiben gleich, auch wenn ein Teil davon an Hanf hängt.
