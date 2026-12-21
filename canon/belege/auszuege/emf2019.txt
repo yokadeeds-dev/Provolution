@@ -1,8 +1,8 @@
 # Auszug: Ellen MacArthur Foundation (2019): Completing the Picture. How the Circular Economy Tackles Climate Change.
 # URL: https://circulareconomy.europa.eu/platform/sites/default/files/emf_completing_the_picture.pdf
-# Abgerufen: 2026-12-21 über einen Web-Abruf (Textauszug), nicht aus den Bytes des PDFs.
-# Wortlaut deshalb noch nicht bestätigt: Abgleich mit dem PDF über
-#   python _tools/check_belege.py --pdf emf2019=PFAD/emf_completing_the_picture.pdf
+# Abgerufen: 2026-12-21. Wortlaut am selben Tag gegen die PDF-Bytes geprüft
+# (SHA-256 2e8c9b24a5cad7d8026404b68bc4cab1c4c1dd1f4bd3effcb90dec3f6cf07905).
+# Erneut prüfen: python _tools/check_belege.py --pdf emf2019=PFAD/emf_completing_the_picture.pdf
 # Nur kurze Zitate (öffentliches Repo).
 
 [S. 24]
