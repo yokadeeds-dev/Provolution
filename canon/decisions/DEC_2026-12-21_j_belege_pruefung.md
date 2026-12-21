@@ -1,6 +1,8 @@
 # DEC 2026-12-21: Belegprüfung der J-Werte
 
-**Status:** 🟡 VORSCHLAG, wartet auf Entscheidung (Yoka). Kein Wert in `impact_master.yaml` ist geändert.
+**Status:** ✅ ENTSCHIEDEN am 2026-12-21 (Yoka, Entscheidungskarte „Vorschlag übernehmen“). Umgesetzt in `impact_master.yaml` v2.21.
+
+**Korrektur zum Vorschlag:** Dort stand „10“ unter der Warnschwelle. Richtig sind 11, weil I35 mit 0,75 ebenfalls unter 0,80 liegt.
 **Auftrag:** Yoka, 2026-12-21 („ja auch starten“), Umsetzung von `DEC_2026-12-21_belegregel_j`
 **Entschieden vorab (Yoka, 2026-12-21 11:49, Entscheidungskarte):** Ein `?` bei J heißt **„Veto ungeprüft“**: kein Veto, kein Ausschluss, kein SEC-J, kein Befund. Gezählt wird „Veto geprüft bei n von 25“.
 **Maßstab:** J-Anker aus `studies/SECJ_INDEPENDENT_TEST_2026-10-14/RUBRIC.md` (0 / 0,25 / 0,50 / 0,75 / 1,00), Verfahren wie `DEC_2026-12-20_s_c_belege_pruefung`.
@@ -61,7 +63,7 @@ Quellen in Klammern stützen keinen Wert, sie begründen nur den Hinweis.
 |---|---:|---:|
 | Belegte J-Werte | 25 geführt, ohne Beleg | **11 von 25** |
 | Veto geprüft | 25 | **11 von 25**, keine Auslösung; 14 ungeprüft |
-| J unter Warnschwelle 0,80 | 3 (B09, B11, B12) | **10** (alle mit 0,50); B09, B11, B12 jetzt `?` |
+| J unter Warnschwelle 0,80 | 3 (B09, B11, B12) | **11** (zehn mit 0,50, dazu I35 mit 0,75); B09, B11, B12 jetzt `?` |
 | C11 SEC-J | 0,69 | **0,64**, weiter „bedingt tragfähig“ (0,60 bis 0,79) |
 | Hebel mit SEC-J | 1 | 1 |
 
