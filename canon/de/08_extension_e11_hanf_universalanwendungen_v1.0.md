@@ -35,39 +35,47 @@ Die Domäne I wird um **4 neue Hebel** erweitert:
 
 | Nr | Hebel | SEC-Score | Verknüpfung |
 |----|-----------|-----------|-------------|
-| **I35** | **Hanf-Phytoremediation** | 0.88 | B01-B10 |
+| **I35** | **Sichere Nutzung belasteter Böden mit Hanf** (früher Hanf-Phytoremediation) | nicht berechenbar (früher 0.88) | B01-B10 |
 | **I36** | **Hanf-Lebensmittelcluster** | 0.91 | D01-D15 |
 | **I37** | **Hanf-Industriecluster** | 0.84 | A01-A20 |
 | **I38** | **Hanf-Medizin/Wellness** | 0.80 | C01-C20 |
 
 ---
 
-## 2. ANWENDUNG I35: HANF-PHYTOREMEDIATION
+## 2. ANWENDUNG I35: SICHERE NUTZUNG BELASTETER BÖDEN MIT HANF
 
-**SEC-Score:** 0.88 | **Band:** 4 | **Domäne:** I
+> **Korrigiert am 2026-12-22** (`canon/decisions/DEC_2026-12-22_hanf_belastete_boeden.md`). Früherer Titel: „Hanf-Phytoremediation“, SEC 0.88 (S 0.95, E 0.92, C 0.88, P 0.78), ohne Quellen. Hanf ist kein Hyperakkumulator und reinigt metallbelastete Böden nicht in brauchbarer Zeit.
+
+**SEC-J:** nicht berechenbar | **Band:** 4 | **Domäne:** I
 
 ### 2.1 DEFINITION
 
-Systematischer Einsatz von Industriehanf zur Bodensanierung und Umweltregeneration.
+Anbau von Industriehanf auf belasteten Äckern für Faser und technische Produkte statt für Nahrung.
 
-**Kernprinzip:** Hanf als "Hyperakkumulator" zieht Schwermetalle und organische Schadstoffe aus kontaminierten Böden und speichert sie in seiner Biomasse.
+**Kernprinzip:** Hanf verträgt belastete Böden. Seine Faser hielt in Feldversuchen die Textil-Grenzwerte ein (Flajšman 2023, De Vos 2023). Der Entzug von Metallen ist gering: In zwei neueren Feldversuchen waren es 0,23 bis 9,9 g Cadmium je Hektar und Jahr.
 
-**Problem:** Weltweit sind >20 Mio. Hektar durch industrielle Kontamination unnutzbar. Konventionelle Sanierung kostet €50-500/m³. Hanf-Phytoremediation: €5-15/m³.
+**Problem:** 14 bis 17 % der Ackerfläche weltweit sind mit giftigen Metallen belastet (Hou 2025). Die früheren Angaben „>20 Mio. Hektar unnutzbar“ und „€5-15/m³“ für Hanf sind ohne Quelle und zurückgezogen.
 
 ### 2.2 SEC-NACHWEIS
 
 | Komponente | Score | Begründung |
 |------------|-------|------------|
-| **S** (Sufficient) | 0.95 | Nachgewiesene Akkumulation von Cd, Pb, As, Hg, PAH – Chernobyl-bewährt |
-| **E** (Efficient) | 0.92 | Kosten 1/10 von mechanischer Bodensanierung, zusätzlicher Faser-Ertrag |
-| **C** (Consistent) | 0.88 | Biomasse nicht für Nahrung nutzbar → Entsorgung/Verbrennung erforderlich |
-| **P** (Political) | 0.78 | Umweltbehörden zunehmend offen, Regulierung noch unklar |
+| **S** (Sufficient) | ? | Nutzung: Anteil der geeigneten Fläche unbelegt. Als Reinigung von Metallböden: 0.00 (knapp) |
+| **E** (Efficient) | ? | Kein Kostenbeleg für Hanf; Werte anderer Pflanzen sind nicht übertragbar |
+| **C** (Consistent) | 0.50 | Samen von belasteten Flächen nicht als Nahrung; sicherer Verbleib der Ernte nötig. Gilt nicht für PFAS-Böden |
+| **J** (Justice) | 0.50 | Betroffene sind stärker belastet, eine Verbesserung durch Hanf ist nicht belegt |
 
-### 2.3 PHYTOREMEDIATION-ZIELE
+**Natur-Tor:** nicht geprüft. Vorgeschlagene Auflagen: nur bestehender Acker, kein blühender Hanf auf PFAS-Böden, Pollen auf Metallböden messen.
 
-**Schwermetalle (wissenschaftlich belegt):**
-- Cadmium (Cd) – höchste Akkumulationsrate
-- Blei (Pb) – moderat
+**Bericht:** `studies/BODENSANIERUNG_2026-12-22/PSU_HANF_BODENSANIERUNG_2026-12-22.md`
+
+### 2.3 SCHADSTOFFE
+
+> Die Liste nennt Stoffe, die Hanf aufnehmen soll. Aufnahme heißt nicht Reinigung. Einzeln geprüft sind Cadmium, Blei, Zink, PFAS und PAK; der Rest ist ohne Quelle.
+
+**Schwermetalle:**
+- Cadmium (Cd)
+- Blei (Pb) – bleibt überwiegend in der Wurzel (Xu 2025)
 - Kupfer (Cu), Nickel (Ni), Chrom (Cr), Zink (Zn)
 - Arsen (As), Quecksilber (Hg), Selen (Se)
 
@@ -78,6 +86,8 @@ Systematischer Einsatz von Industriehanf zur Bodensanierung und Umweltregenerati
 - Dioxine, PAHs (Benzo(a)pyren), Pestizide, Rohölkontamination
 
 ### 2.4 SKALIERUNG
+
+> Ohne Quelle, nicht geprüft.
 
 | Phase | Zeitraum | Scope | Investition |
 |-------|----------|-------|-------------|
@@ -316,6 +326,8 @@ Hanf bietet einen "Doppelhebel" für die Klimatransformation: **Sequestrierung**
 
 ### 9.2 Top 10 Klimahebel
 
+> **B01 korrigiert am 2026-12-22:** Die 300 Mt und SEC-P 0.88 sind nicht belegt. Die Obergrenze der Prognose liegt bei 49 Mt (20 Mio. ha × 2,46 t), siehe `canon/data/zu_pruefen.yaml`. Rang und Summen dieses Kapitels sind nicht neu gerechnet und nicht zitierfähig.
+
 | Rang | ID | Hebel | Potenzial (Mt CO2/Jahr) | SEC-P |
 |------|----|-----------|-------------------------|-------|
 | 🏆 1 | B02 | CO₂-Sequestrierung (Anbau) | **1.500** | 0.88 |
@@ -358,7 +370,7 @@ Hanf bietet einen "Doppelhebel" für die Klimatransformation: **Sequestrierung**
 
 | ID | Hebel | CO2/Einheit | Einheit | Markt 2030 | Potenzial (Mt/Jahr) |
 |----|-----------|-------------|---------|------------|---------------------|
-| B01 | Phytoremediation | -15,0 | ha/Jahr | 20 Mio. ha | **300** |
+| B01 | Phytoremediation (nicht belegt, siehe 9.2) | -15,0 | ha/Jahr | 20 Mio. ha | **300** |
 | B02 | CO₂-Sequestrierung | -15,0 | ha/Jahr | 100 Mio. ha | **1.500** |
 | B03 | Bodenregeneration | -3,0 | ha/Jahr | 50 Mio. ha | **150** |
 | B04 | Unkrautunterdrückung | -1,5 | ha/Jahr | 80 Mio. ha | **120** |
@@ -394,7 +406,7 @@ Hanf bietet einen "Doppelhebel" für die Klimatransformation: **Sequestrierung**
 > **72% des Klimapotenzials liegen im Anbau selbst** (Sequestrierung, Bodenregeneration, Phytoremediation), nicht in den Endprodukten. Die Produkte liefern zusätzlichen Substitutionsnutzen.
 
 **Priorisierung:**
-1. **Sofort skalieren:** CO₂-Sequestrierung (B02), Phytoremediation (B01), Bodenregeneration (B03)
+1. **Sofort skalieren:** CO₂-Sequestrierung (B02), Bodenregeneration (B03); Phytoremediation (B01) am 2026-12-22 gestrichen, siehe 9.2
 2. **Mittelfristig:** Biokunststoffe (A01), Hempcrete (A03), Geotextilien (A13)
 3. **Langfristig:** Energie-Hebel (E01-E10)
 

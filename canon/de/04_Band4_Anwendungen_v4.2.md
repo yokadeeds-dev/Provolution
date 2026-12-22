@@ -1218,25 +1218,25 @@ THC-Grenzwerte (<0.3%) kontinuierlich überwacht. Organic-Certification human-va
 |---|---|---|---|---|
 | **Faser-Hanf** | Rohstoff für Material-Wertschöpfung (B07, B08, B13, J01) | gesund, etabliert | volle Ernte | Kohlenstoff verbleibt im Produkt oder Lagerblock |
 | **Regen-Hanf** | Bodenaufbau auf ausgelaugten Flächen | erschöpft, **nicht** kontaminiert | nicht geerntet, als Mulch eingearbeitet | langfristig ~10–30% als stabiler Humus im Boden, Rest aerob veratmet (atmosphärische Rückführung) |
-| **Phyto-Hanf** | Sanierung kontaminierter Flächen | belastet (Schwermetalle, organische Schadstoffe) | volle Ernte + separate Behandlung (Pyrolyse) | Schadstoffe in kontrollierter Endlagerung; Pflanzen-C über Pyrolyse als Biochar dauerhaft stabilisierbar |
+| **Phyto-Hanf** | sichere Nutzung kontaminierter Flächen (keine Reinigung in brauchbarer Zeit) | belastet (Schwermetalle, organische Schadstoffe) | volle Ernte + separate Behandlung (Pyrolyse) | Schadstoffe in kontrollierter Endlagerung; Pflanzen-C über Pyrolyse als Biochar dauerhaft stabilisierbar |
 
 **Wirkungs-Logik:** Die "wandernde Hanfspur"-Erzählung der Lesefassung (`00_Der_Kern.md`) entspricht agronomisch nicht einer einzigen Strategie, sondern einem **Mix-Modus** aus diesen drei Gleisen — je nach Zustand der jeweiligen Fläche. Wechsel zwischen den Gleisen ist über die Zeit möglich: nach einigen Jahren als Regen-Hanf ist eine erschöpfte Fläche oft so weit erholt, dass sie ins Faser-Gleis übergeht oder zurück in normale Nahrungs-Fruchtfolgen.
 
 **SEC-Implikation:**
-- **S (Sufficient):** Höhere Effektivität pro Fläche durch funktionsspezifische Optimierung. Faser-Hanf maximiert Material-Output, Regen-Hanf maximiert Humus-Aufbau, Phyto-Hanf adressiert ein eigenes Problem (Bodensanierung) ohne Material-Konkurrenz.
-- **E (Efficient):** Faser-Gleis trägt sich am Markt; Regen-Gleis hat keinen direkten Marktwert (Finanzierung über Carbon Credits, öffentliche Förderung, Bodenwertsteigerung für Folgekultur); Phyto-Gleis rechnet sich gegen konventionelle Sanierung (€50–500/m³) mit Faktor 10–30 günstiger (siehe E11 I35).
-- **C (Consistent):** Vollständig systemkonform — verbindet D15 (Regen-LW als Bewirtschaftungs-Logik), D16 (Humus/Biochar als C-Speicher), E11 I35 (Phytoremediations-Wissenschaft), B07/B08/B13/J01 (Material-Wertschöpfung).
+- **S (Sufficient):** Höhere Effektivität pro Fläche durch funktionsspezifische Optimierung. Faser-Hanf maximiert Material-Output, Regen-Hanf maximiert Humus-Aufbau, Phyto-Hanf hält belastete Äcker ohne Nahrungsanbau in Nutzung; Metallböden reinigt er nicht in brauchbarer Zeit.
+- **E (Efficient):** Faser-Gleis trägt sich am Markt; Regen-Gleis hat keinen direkten Marktwert (Finanzierung über Carbon Credits, öffentliche Förderung, Bodenwertsteigerung für Folgekultur); für das Phyto-Gleis gibt es keinen Kostenbeleg (die frühere Angabe „Faktor 10–30 günstiger“ ist zurückgezogen, `canon/decisions/DEC_2026-12-22_hanf_belastete_boeden.md`).
+- **C (Consistent):** Vollständig systemkonform — verbindet D15 (Regen-LW als Bewirtschaftungs-Logik), D16 (Humus/Biochar als C-Speicher), E11 I35 (sichere Nutzung belasteter Böden), B07/B08/B13/J01 (Material-Wertschöpfung).
 
 **Verlust-Bilanz beim Regen-Gleis:** Aerobes Verrotten der Biomasse setzt einen Teil des gebundenen CO₂ wieder frei. Typische langfristige Stabilisierungsraten für Biomasse-Einträge in den Boden liegen je nach Klima, Bodenart und Mikrobiom bei rund 10–30% (der Rest wird über die Jahre vom Bodenleben veratmet). Für deutlich höhere Stabilisierungsraten ist Pyrolyse zu Biochar effizienter (siehe D16) — der dort entstehende Kohlenstoff bleibt für Jahrtausende stabil im Boden.
 
-**Phyto-Caveat:** Auf schwermetall- oder schadstoffbelasteten Böden darf die Hanf-Biomasse *nicht* liegenbleiben — die im Pflanzengewebe akkumulierten Schadstoffe gingen sonst beim Verrotten zurück in den Boden, was den Sanierungs-Effekt umkehrt. Hier gilt zwingend: volle Ernte, separate Behandlung (kontrollierte Verbrennung in Pyrolyse-Anlage mit Schwermetall-Rückgewinnung oder sicherer Endlagerung).
+**Phyto-Caveat:** Auf schwermetall- oder schadstoffbelasteten Böden darf die Hanf-Biomasse *nicht* liegenbleiben — die im Pflanzengewebe akkumulierten Schadstoffe gingen sonst beim Verrotten zurück in den Boden, was auch den kleinen Entzug aufhebt. Hier gilt zwingend: volle Ernte, separate Behandlung (kontrollierte Verbrennung in Pyrolyse-Anlage mit Schwermetall-Rückgewinnung oder sicherer Endlagerung).
 
 **Strategische Konsequenz:** Statt eines einheitlichen Anbau-Modells empfiehlt sich ein **rollender Mix**: auf gesunder Fläche Faser-Gleis, auf erschöpfter Fläche Regen-Gleis, auf kontaminierter Fläche Phyto-Gleis — Wechsel zwischen den Gleisen je nach Zustand. Damit wird die Hanf-Bewirtschaftung zu einem adaptiven System statt zu einer Standardlösung.
 
 **Cross-Referenzen:**
 - **Synergie zu D15** (Regenerative Landwirtschaft): Bewirtschaftungs-Prinzipien für Faser-Gleis
 - **Synergie zu D16** (CO₂-Senken Boden): Biochar-Pfad für Phyto-Gleis-Reststoffe und langfristige C-Stabilisierung
-- **Synergie zu E11 I35** (Hanf-Phytoremediation): wissenschaftliche Grundlage für Phyto-Gleis
+- **Synergie zu E11 I35** (sichere Nutzung belasteter Böden mit Hanf): Prüfstand für das Phyto-Gleis
 - **Synergie zu B07/B08/B13/J01:** Faser-Gleis liefert Material-Wertschöpfung in alle Material-Hebel
 - **Quelle Lesbare-Form:** `12_LESBARE_FORM/00_Der_Kern.md` Abschnitt II–III; `04_Domain_D_Ernaehrung.md` Abschnitt IV
 - **Recherche-Beleg:** Wissenschaftliche Klärung im Chat 2026-05-27 (User-Frage "Zwei Gleise", ergänzt durch Drei-Gleis-Differenzierung mit Phytoremediations-Caveat)
@@ -2245,7 +2245,7 @@ Belegte Großserien- und Motorsport-Pilote zeigen, dass Naturfaser-Composites in
 
 **Provolution wählt dennoch Hanf, nicht generisch Naturfaser.** Begründung: Hanf liefert nicht nur die Faser-Eigenschaften (vergleichbar mit Flachs), sondern verbindet sich systemisch mit anderen Provolution-Hebeln durch Kaskaden-Effekte, die generische Naturfasern nicht in gleicher Dichte liefern:
 
-1. **Bodenregeneration** (Phytoremediation, Humus-Aufbau, tiefes Wurzelwerk) — D17/D17b Regen-Gleis
+1. **Bodenregeneration** (Humus-Aufbau, tiefes Wurzelwerk) — D17/D17b Regen-Gleis
 2. **Anti-Monokultur-Wirkung** (Rotations- und Fruchtfolge-Pflanze) — D15
 3. **Biodiversitätsvorteile** (späte Blüte als Pollenlücken-Füller, dichtes Habitat 3–4 m)
 4. **Multi-Use über Wertschöpfungskaskade** (Nahrung → Bau → Textil → Verbund → Biopolymer → 3D-Filament → Lagerblock) — B07/B08/B13/J01
