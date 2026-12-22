@@ -8,7 +8,7 @@ Szenarien:
 
 | Kürzel | Szenario | impl | rebound | Median (Gt CO₂eq/yr) | 90 % KI | % Baseline |
 |---|---|---|---|---|---|---|
-| **S** | Stresstest 50 %-Umsetzung | 50 % | 30 % | −1,87 | [−3,2; +0,6] | 4,6 % |
+| **S** | Stresstest 50 %-Umsetzung | 50 % | 30 % | −1,87 | [−4,6; +0,5] | 3,2 % |
 | **A** | konservativ-realistisch | 70 % | 20 % | −10,8 | [−14,3; −7,4] | 18,7 % |
 | **B** | mittel-realistisch (Erwartungswert) | 75 % | 15 % | −14,7 | [−18,8; −11,0] | 25,6 % |
 | **C** | optimistisch-realistisch | 85 % | 8 % | −21,2 | [−25,8; −16,9] | 36,7 % |

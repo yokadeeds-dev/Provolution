@@ -8,7 +8,7 @@ Scenarios:
 
 | Code | Scenario | impl | rebound | Median (Gt CO₂eq/yr) | 90% CI | % baseline |
 |---|---|---|---|---|---|---|
-| **S** | stress test, 50% deployment | 50% | 30% | −1.87 | [−3.2, +0.6] | 4.6% |
+| **S** | stress test, 50% deployment | 50% | 30% | −1.87 | [−4.6, +0.5] | 3.2% |
 | **A** | conservative-realistic | 70% | 20% | −10.8 | [−14.3, −7.4] | 18.7% |
 | **B** | expected value (mid-realistic) | 75% | 15% | −14.7 | [−18.8, −11.0] | 25.6% |
 | **C** | optimistic-realistic | 85% | 8% | −21.2 | [−25.8, −16.9] | 36.7% |
