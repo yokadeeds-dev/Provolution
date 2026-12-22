@@ -2522,7 +2522,7 @@ Schutz und Restoration von Salzmarschen — temperate und tropische Gezeiten-Leb
 
 ## KAPITEL 10c: DOMÄNE J - KONSTRUKTION
 
-**Zweck:** Gebäude und Bauwerke als systemische Hebel-Klasse — vom CO₂-Emittenten zum strukturellen Kohlenstoffspeicher mit dem größten sektoralen Hebel überhaupt (Bauen & Betrieb von Gebäuden verursachen ~38 % der globalen Treibhausgas-Emissionen).
+**Zweck:** Gebäude und Bauwerke als systemische Hebel-Klasse — vom CO₂-Emittenten zum strukturellen Kohlenstoffspeicher mit dem größten sektoralen Hebel überhaupt (Bauen und Betrieb von Gebäuden verursachen rund 34 % der globalen CO₂-Emissionen, [UNEP 2025](https://www.unep.org/news-and-stories/press-release/emissions-building-sector-stopped-rising-first-time-2020-un-finds); berichtigt 2026-12-22, vorher „38 % der Treibhausgase“).
 **Hebel:** 1 (J01) · Promotion zu band4-canonical 2026-05-29 (vorher STUB)
 **Durchschnittlicher SEC-J-Score:** nicht berechenbar (E nicht für alle Hebel belegt, `canon/decisions/DEC_2026-12-19_E_methode.md`)
 **Domain-Total CO₂:** ? (nicht belegt, nicht addiert; berichtigt 2026-12-21, vorher -3,0 Gt/Jahr ohne Rechnung. Obergrenze: graue Emissionen aus Zement und Stahl in Gebäuden rund 2,2 Gt, IPCC AR6 WGIII Kap. 9; überlappt B07 und C11. `canon/decisions/DEC_2026-12-21_co2_posten_vorschlag.md`)
@@ -2557,27 +2557,27 @@ Dekonstruktion des Bauens von einem linearen, fossil-basierten und entsorgungs-o
 
 1. **Embodied-Carbon-Limit + Passivhaus-Standard** auf Neubau und Kernsanierung (rechtlicher Upstream-Constraint, Right-Sizing-Auslöser)
 2. **Hempcrete (Hanfbeton)** als netto-negatives Wand- und Ausfachungs-Material
-3. **Hanfbast-Bewehrung** (BasEcoCrete-Pfad) als Stahl-Reduktion in tragenden Betonelementen
+3. **Hanfbast-Bewehrung** (BasEcoCrete-Pfad, Forschungsstand) als möglicher Stahlersatz in gering belasteten Betonelementen
 4. **Hanffaser-Dämmung** als Mineralwolle-/EPS-Ersatz mit Kohlenstoff-Speicherung
 5. **Material-Pässe + Urban-Mining** für Rückbau als Wertstoff-Quelle (Kreislaufschluss)
 
 Das Gebäude wird vom CO₂-Emittenten zum strukturellen Carbon Sink und gleichzeitig leistbarer (Materialkosten Hanf-basiert konkurrenzfähig, geringere Wärmelast → geringere Betriebskosten). Voraussetzung: Bio-Materialien werden in Standard-Lieferkette der Baubranche verfügbar (D17-Anbindung Hanf-Anbau, Aufbereitungs-Cluster).
 
-**Problem im Status Quo:** Stahlbeton- und Mineralwoll-Bau-Standard mit Embodied Carbon von 350–500 kg CO₂/m² Wohnfläche; Bauschutt-Deponierung statt Wiederverwendung; Passivhaus-Standard als Premium-Nische statt Pflicht; toxische Baustoffe (PUR, XPS-mit-HBCD-Erbe, Formaldehyd-Spanplatten) als Bewohner-Belastung; Wohnraum-Knappheit durch hohe Baukosten.
+**Problem im Status Quo:** Stahlbeton- und Mineralwoll-Bau-Standard mit Embodied Carbon von rund 440 kg CO₂e/m² im Mittel von 50 zertifizierten Gebäuden, meist Büros ([DGNB 2021](https://www.baulinks.de/webplugin/2021/1700.php4)); Bauschutt-Deponierung statt Wiederverwendung; Passivhaus-Standard als Premium-Nische statt Pflicht; toxische Baustoffe (PUR, XPS-mit-HBCD-Erbe, Formaldehyd-Spanplatten) als Bewohner-Belastung; Wohnraum-Knappheit durch hohe Baukosten.
 
 **Zielgruppe:** Gesetzgeber (EPBD-Verschärfung, Bauordnungs-Reform), Baubranche (Architekten, Bauunternehmen, Materialhersteller), Wohnungswirtschaft (Genossenschaften, Sozialwohnungs-Träger), Hanfanbau-Cluster (D17-Verbindung), Kommunen mit Klima-Bauleitlinien.
 
 #### 2. SEC-J-NACHWEIS
 
-- **Sufficient (Angabe des Frameworks, S nicht belegt):** CO₂-Einsparung ~3,0 Gt/Jahr global bei vollständiger Umsetzung auf Neubau + Kernsanierung; Passivhaus-Standard + Embodied-Carbon-Limit als regulatorischer Hebel ist politisch in EU bereits im Gang (EPBD-2024-Recast). Schwellwert W_min 0,5 Gt deutlich überschritten. ✅
-- **Efficient (Angabe des Frameworks, E nicht belegt):** Hempcrete und CLT industriell erprobt; Massivholzbau in Europa etabliert; CO₂-Speicherung wissenschaftlich belegt (Hempcrete netto-negativ ~110 kg CO₂/m³); Hanfbast-Bewehrung in BasEcoCrete-Pilotprodukten validiert (CO₂-Reduktion Beton ~64 %); Hanffaser-Dämmung als Standard-Bauprodukt verfügbar (U-Wert vergleichbar mit Mineralwolle). ✅
+- **Sufficient (Angabe des Frameworks, S nicht belegt):** CO₂-Einsparung nicht belegt (früher ~3,0 Gt/Jahr, zurückgezogen 2026-12-21); Passivhaus-Standard + Embodied-Carbon-Limit als regulatorischer Hebel ist politisch in EU bereits im Gang (EPBD-2024-Recast). Ob der Schwellwert W_min 0,5 Gt erreicht wird, ist offen.
+- **Efficient (Angabe des Frameworks, E nicht belegt):** Hempcrete und CLT industriell erprobt; Massivholzbau in Europa etabliert; CO₂-Speicherung wissenschaftlich belegt (Hempcrete je nach Studie −40 bis −120 kg CO₂/m³); Hanfbast-Bewehrung im Forschungsprojekt an kleinen Balken erprobt, eigene CO₂-Wirkung nicht belegt ([BasEcoCrete 2025](https://doi.org/10.18726/2025_2)); Hanffaser-Dämmung als Standard-Bauprodukt verfügbar (U-Wert vergleichbar mit Mineralwolle). ✅
 - **Consistent (Angabe des Frameworks; C = 0,50 wegen des Flächenbedarfs von Holzbau, Mishra et al. 2022):** Vollständig systemkonform: nutzt D17 (Hanf-Anbau, D17a Mehrfachernte, D17b Faser-Gleis), B07 (Kreislauf für Material-End-of-Life via Material-Pässe), B08 (Biopolymere für Dichtungen/Folien/Fensterrahmen), B13 (Lokale On-Demand-Fertigung von Hempcrete-Modulen), C11–C14 (Erneuerbare Energie für Betrieb komplementär), I33 (Kreislauf-Auto, gleiche Kaskaden-Architektur). Domain K (Marine) komplementär für küstennahe Klimaresilienz. ✅
 - **Just (J = 0,85):** Senkt Bau- und Betriebskosten → **leistbarer Wohnraum** als direkter Just-Effekt (J1 Verteilungsgerechtigkeit, J3 Verfahrensgerechtigkeit über Genossenschafts- und Sozialwohnbau-Vehikel). **Schutz vor toxischen Baustoffen** für vulnerable Gruppen (Kinder, Allergiker, chemisch sensible Personen — J4 Anerkennungsgerechtigkeit). Kein Land-Grabbing-Risiko (Hanf-Anbau auf regenerativen Flächen, nicht Nahrungs-Konkurrenz). Verbleibendes J-Defizit (0,15) durch implizite Verfügbarkeit von Bauland und Eigentums-Frage strukturell limitiert (nicht durch Hebel selbst lösbar). ✅
 - **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:0.50, J:? — J quellengeprüft 2026-12-21, nicht belegt: Veto ungeprüft, bis dahin 0.85; E seit 2026-12-19, S seit 2026-12-20 nicht belegt; bis 2026-12-19 E 0,92 und SEC-J 0,93). Kein J-Veto (J ≥ 0,50), keine Warnschwelle (J ≥ 0,80). Quelle: PF-Audit PR #13, 2026-05-29.
 
 #### 3. WIRKUNG
 
-- **Primär:** CO₂-Einsparung ~3,0 Gt/Jahr global durch Embodied-Carbon-Reduktion in Neubau + Kernsanierung (~14 Gt Sektor-Gesamtemissionen, ~30 % adressierbarer Anteil, ~70 % Reduktionswirkung pro Bauteil bei Hempcrete vs. Stahlbeton). DE-Aggregat: Neubauten ~290.000/Jahr × ~25 t CO₂-Einsparung/Gebäude = ~7,2 Mt CO₂/Jahr; Kernsanierungen ~600.000/Jahr × ~10 t/Gebäude = ~6 Mt/Jahr. Embodied Carbon pro m² Wohnfläche von 350–500 kg auf 50–150 kg.
+- **Primär:** Weniger graue Emissionen in Neubau und Kernsanierung. Eine Menge ist nicht belegt. Zurückgezogen 2026-12-22: ~3,0 Gt/Jahr global, ~70 % je Bauteil (Hempcrete gegen Stahlbeton), ~7,2 und ~6 Mt/Jahr für Deutschland (290.000 entspricht der Zahl neuer Wohnungen, nicht der Gebäude) und das Ziel 50–150 kg CO₂/m². Prüfung: `studies/J01_BAUWERTE_2026-12-22/PRUEFUNG_J01_BAUWERTE_2026-12-22.md`.
 - **Sekundär:**
   - **Leistbarer Wohnraum:** Hanfbeton-Module ~5–15 % unter Stahlbeton-Vergleichskosten in Cluster-Produktion (BasEcoCrete-Pfad); langlebige Bausubstanz → geringere Lebenszyklus-Kosten
   - **Wohngesundheit:** Hanf-basierte Wandsysteme regulieren Feuchtigkeit + atmen, vermeiden Schimmel-Anfälligkeit synthetischer Dichtsysteme
@@ -2601,22 +2601,22 @@ Das Gebäude wird vom CO₂-Emittenten zum strukturellen Carbon Sink und gleichz
 - **Regional:** EU-weite EPBD-Verschärfung mit Embodied-Carbon-Limit, 10 Jahre. Hempcrete-Cluster in DE, FR, NL, IT, BE als regionale Produktions-Knoten. Hanfbast-Bewehrung in Standard-Bauproduktkatalog der Baubranche.
 - **Global:** Übernahme über IPCC-/UNEP-Bauleitlinien, je nach Klimazone und Bauordnung verschiedene Umsetzungs-Pfade. Tropische Regionen: Hanf-Bambus-Hybrid-Pfad. Trockenklima: Lehm-Hanf-Hybrid. 20+ Jahre Voll-Skalierung.
 
-**Skalierungs-Daten konkreter Bausteine (Stand Hanf-Recherche 2026-05-29):**
+**Skalierungs-Daten konkreter Bausteine (CO₂-Werte geprüft 2026-12-22, `studies/J01_BAUWERTE_2026-12-22/PRUEFUNG_J01_BAUWERTE_2026-12-22.md`):**
 
 | Komponente | Stand der Technik | CO₂-Wirkung | Lieferanten / Pilote |
 |---|---|---|---|
-| **Hempcrete (Hanfbeton)** | Industriell etabliert (FR, UK, BE, DE Nische) | Netto-negativ ~110 kg CO₂/m³ (gegenüber Stahlbeton ~410 kg CO₂/m³ → Delta ~520 kg/m³) | IsoHemp (BE), American Lime Technology (UK), Hanf-Faser-Fabrik Uckermark (DE) |
-| **Hanfbast-Bewehrung** | Pilot-Produkt-Stadium (BasEcoCrete) | Beton-CO₂-Reduktion ~64 % bei substitutionalem Einsatz im tragenden Beton | BasEcoCrete (CH/DE Pilot) |
-| **Hanffaser-Dämmung** | Standard-Bauprodukt EU | U-Wert ~0,038–0,040 W/(m·K), vergleichbar mit Mineralwolle; ~−1,6 kg CO₂/kg im Vergleich zu +1,3 kg/kg Mineralwolle | Thermo-Hanf (DE), HempFlax (NL), Hempire UK |
-| **CLT (Brettsperrholz)** | Großserie EU + NA | ~−800 kg CO₂/m³ (Holz-Sink) | Stora Enso, KLH, Binderholz |
-| **Wärmedurchgang Wandaufbau** | Hempcrete 30 cm + Hanf-Innendämmung 5 cm | U-Wert ~0,17 W/m²K (Passivhaus-tauglich) | Bemessungs-Beispiele in EnEV-/GEG-konformen Pilotprojekten |
+| **Hempcrete (Hanfbeton)** | Industriell etabliert (FR, UK, BE, DE Nische) | Je nach Studie −40 bis −120 kg CO₂/m³, einzelne Mischungen auch positiv ([Tong 2025](https://doi.org/10.3390/buildings15121988), [Ip 2012](https://doi.org/10.1016/j.resconrec.2012.09.001), [Arehart 2020](https://doi.org/10.1016/j.jclepro.2020.121846)). Kein Vergleich je m³ mit Stahlbeton: Hempcrete trägt nicht | IsoHemp (BE), American Lime Technology (UK), Hanf-Faser-Fabrik Uckermark (DE) |
+| **Hanfbast-Bewehrung** | Forschungsstand, Zugfestigkeit der Stäbe rund 114 MPa | Eigene Wirkung nicht belegt. Die 64 % stammen aus klinkerarmem Zement (bis 73 % weniger Klinker), nicht aus dem Hanf ([BasEcoCrete 2025](https://doi.org/10.18726/2025_2)) | BasEcoCrete (Universität der Bundeswehr München) |
+| **Hanffaser-Dämmung** | Standard-Bauprodukt EU | U-Wert ~0,038–0,040 W/(m·K), vergleichbar mit Mineralwolle; ohne Speicherung +0,3 bis +0,9 kg CO₂e/kg gegen +1,2 bis +1,4 kg/kg Mineralwolle, bis Werkstor, je zwei Umweltdeklarationen. Mit Speicherung −0,8 bis −1,9 kg/kg; das wird am Lebensende wieder frei | Thermo-Hanf (DE), HempFlax (NL), Hempire UK |
+| **CLT (Brettsperrholz)** | Großserie EU + NA | Rund −590 kg CO₂e/m³ bis Werkstor; am Lebensende werden rund 760 kg wieder verbucht ([IBU-Umweltdeklaration 2018](https://www.mm-holz.com/fileadmin/Bilder/Service/Technische_Dokumente/BSP_Umweltproduktdeklaration_nach_ISO_14025_und_EN_15804_de_20240414.pdf)) | Stora Enso, KLH, Binderholz |
+| **Wärmedurchgang Wandaufbau** | Hempcrete 30 cm + Hanf-Innendämmung 5 cm | U-Wert rund 0,18 bis 0,23 W/m²K, je nach Hempcrete (0,07 bis 0,10 W/mK, eigene Rechnung; Messwerte: [Abdellatef 2020](https://doi.org/10.3390/ma13215000)) | Bemessungs-Beispiele in EnEV-/GEG-konformen Pilotprojekten |
 
 #### 6. FALLBEISPIELE
 
 **Hempcrete im Bestand:**
 - **Renaissance-Bauten (Frankreich, ab ~16. Jh.):** Hanf-Kalk-Mörtel in historischen Bauten dokumentiert; teils bis heute strukturell intakt — historischer Beleg der Langzeit-Stabilität
 - **The Old Mill (Schoten, Belgien, IsoHemp, 2014):** Erstes serien-vorgefertigtes Hempcrete-Block-Bauprojekt EU
-- **Marks & Spencer Distribution Centre (UK, 2014):** Größtes Hempcrete-Bauprojekt der UK damals — Hempcrete-Wandflächen ~40.000 m²
+- **Marks & Spencer Cheshire Oaks (UK, 2012):** Kaufhaus mit rund 2.600 m² vorgefertigten Hanf-Kalk-Wandplatten ([GreenSpec](https://greenspec.co.uk/building-design/hemcrete-at-ms-cheshire-oaks/); berichtigt 2026-12-22, vorher „Distribution Centre, 2014, ~40.000 m²“)
 - **École Maternelle Issy-les-Moulineaux (FR, 2019):** Öffentliches Kindergarten-Gebäude mit Hempcrete-Hülle (~600 m²)
 
 **CLT-Hochbau:**
@@ -2629,7 +2629,7 @@ Das Gebäude wird vom CO₂-Emittenten zum strukturellen Carbon Sink und gleichz
 - **HempFlax (NL):** EU-weite Belieferung von Hempcrete + Hanffaser-Dämmung an Bauträger
 
 **Hanfbast-Bewehrung (Pilot-Stadium):**
-- **BasEcoCrete (CH/DE Pilot, 2024):** Pilot-Produktion Hanfbast-Bewehrungsstäbe als Alternative zur Stahl-Bewehrung in nicht-hochbelasteten Betonelementen; Reduktion Beton-CO₂ ~64 % im Bauteil
+- **BasEcoCrete (Universität der Bundeswehr München, 2023–2025):** Forschungsprojekt zu Hanfbast-Stäben mit Epoxidharz in klinkerarmem Beton, erprobt an kleinen Biegebalken. Die bis zu 64 % weniger CO₂ kommen aus dem klinkerarmen Zement ([BasEcoCrete 2025](https://doi.org/10.18726/2025_2))
 
 **Wohngesundheits-Belege:**
 - **Bauphysik-Studien Fraunhofer-IBP (Holzkirchen, DE):** Feuchteregulierungs- und Schadstoff-Bindungs-Verhalten von Hempcrete dokumentiert in Bauphysik-Journals (Klimagleichgewicht, geringere Schimmel-Anfälligkeit)
@@ -2668,7 +2668,7 @@ LCA-Pflicht-Berechnung pro Bauantrag (α₁=0,88): KI-basierte Embodied-Carbon-K
 
 Die fünf Bausteine sind **modular einführbar**, nicht physikalisch voneinander abhängig:
 
-- **Baustein 1 (Embodied-Carbon-Limit):** ~30–50 % Embodied-Carbon-Reduktion allein durch Verzicht auf Über-Dimensionierung in Stahl/Beton, unabhängig von Bio-Materialien
+- **Baustein 1 (Embodied-Carbon-Limit):** weniger Material durch Verzicht auf Über-Dimensionierung. Belegt ist das für Stahlträger in britischen Gebäuden: rund 36 % weniger Trägerstahl wären möglich ([Moynihan 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4075790)); „30–50 %“ für das ganze Gebäude ist nicht belegt, unabhängig von Bio-Materialien
 - **Baustein 2 (Hempcrete):** netto-negative Bilanz pro m³ unabhängig von Bewehrungs- und Dämm-Pfad
 - **Baustein 3 (Hanfbast-Bewehrung):** unabhängig einsetzbar in nicht-hochbelasteten Betonelementen, parallel zu konventioneller Stahl-Bewehrung in tragenden Hauptknoten
 - **Baustein 4 (Hanffaser-Dämmung):** vollständig unabhängig — bereits heute Standard-Bauprodukt mit Bestands-Markt

@@ -258,7 +258,7 @@ domains:
     beschreibung: "Systemische Bautransformation — Gebäude als Kohlenstoffspeicher (Hempcrete, Hanfbast-Bewehrung, Hanffaser-Dämmung, CLT, Passivhaus)"
     apps:
       J01_kreislauf_gebaeude: null  # v1.12: nicht belegt (vorher -3.0, größer als die Obergrenze 2,2 Gt). band4-canonical (PR #15, 2026-05-29): Embodied-Carbon-Limit + 4 Hanf-Bausteine + Material-Pässe
-    hinweis: "J01 v1.5 2026-05-29 STUB → band4-canonical: Vollkonzept in Band 4 v4.2 KAPITEL 10c mit 13-Sektionen-Format. Fünf modulare Bausteine: Embodied-Carbon-Limit/Passivhaus + Hempcrete (netto-negativ ~110 kg CO₂/m³) + Hanfbast-Bewehrung (BasEcoCrete: Beton-CO₂ ~64 % runter) + Hanffaser-Dämmung (U-Wert ~0,038, -1,6 kg CO₂/kg) + Material-Pässe/Urban-Mining. CO₂-Wert -3.0 Gt unverändert (konservative Schätzung, alternative Schätzungen bis -5 Gt). Regulatorischer Anker: EU EPBD-Recast 2024 + FR RE2020. Hanf-Recherche-Quelle: studies/SOURCES_2026-05-29/B11_HANF_STAHL_RECHERCHE.md (gemeinsame Quelle mit B11)."
+    hinweis: "J01 v1.5 2026-05-29 STUB → band4-canonical: Vollkonzept in Band 4 v4.2 KAPITEL 10c mit 13-Sektionen-Format. Fünf modulare Bausteine: Embodied-Carbon-Limit/Passivhaus + Hempcrete + Hanfbast-Bewehrung (Forschungsstand) + Hanffaser-Dämmung (Einzelwerte berichtigt 2026-12-22, siehe Band 4 Kap. 10c) + Material-Pässe/Urban-Mining. CO₂-Wert -3.0 Gt unverändert (konservative Schätzung, alternative Schätzungen bis -5 Gt). Regulatorischer Anker: EU EPBD-Recast 2024 + FR RE2020. Hanf-Recherche-Quelle: studies/SOURCES_2026-05-29/B11_HANF_STAHL_RECHERCHE.md (gemeinsame Quelle mit B11)."
 
   K_marine:
     name: "Marine & Küste"
