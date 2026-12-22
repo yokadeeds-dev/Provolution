@@ -320,9 +320,9 @@ Hanf bietet einen "Doppelhebel" für die Klimatransformation: **Sequestrierung**
 | **E – Energie & Speicher** | **127** | 4% |
 | **D – Lebensmittel & Ernährung** | **62** | 2% |
 | **C – Medizin & Wellness** | **9** | <1% |
-| **GESAMT** | **~3.227 Mt (3,2 Gt)** | 100% |
+| ~~**GESAMT**~~ zurückgezogen | ~~3.227 Mt (3,2 Gt)~~ | – |
 
-> **FAZIT:** Bei 100 Mio. ha globalem Hanfanbau wären **~3,2 Gt CO2/Jahr Einsparung** möglich (~8% der globalen Emissionen).
+> **Zurückgezogen am 2026-12-22:** Die Summe von 3,2 Gt und die Aussage „~8% der globalen Emissionen“ gelten nicht mehr. 1.814 Mt davon (B01, B02, B07, B14) sind gestrichen, die übrigen Werte haben in diesem Kapitel keine Quelle. Für das Klima gilt nur D17 im Kanon: −0,12 Gt, vorläufig (`canon/data/co2_master.yaml`).
 
 ### 9.2 Top 10 Klimahebel
 
@@ -330,7 +330,7 @@ Hanf bietet einen "Doppelhebel" für die Klimatransformation: **Sequestrierung**
 
 | Rang | ID | Hebel | Potenzial (Mt CO2/Jahr) | SEC-P |
 |------|----|-----------|-------------------------|-------|
-| 🏆 1 | B02 | CO₂-Sequestrierung (Anbau) | **1.500** | 0.88 |
+| 🏆 1 | B02 | CO₂-Sequestrierung (Anbau) | nicht belegt, siehe 9.4 | 0.88 |
 | 🥇 2 | B01 | Phytoremediation | **300** | 0.88 |
 | 🥈 3 | A01 | Biokunststoffe | **275** | 0.88 |
 | 🥉 4 | A03 | Hempcrete | **190** | 0.83 |
@@ -371,7 +371,7 @@ Hanf bietet einen "Doppelhebel" für die Klimatransformation: **Sequestrierung**
 | ID | Hebel | CO2/Einheit | Einheit | Markt 2030 | Potenzial (Mt/Jahr) |
 |----|-----------|-------------|---------|------------|---------------------|
 | B01 | Phytoremediation (nicht belegt, siehe 9.2) | -15,0 | ha/Jahr | 20 Mio. ha | **300** |
-| B02 | CO₂-Sequestrierung | -15,0 | ha/Jahr | 100 Mio. ha | **1.500** |
+| B02 | CO₂-Sequestrierung (gestrichen, siehe unten) | nicht belegt | ha/Jahr | nicht belegt | – |
 | B03 | Bodenregeneration | -3,0 | ha/Jahr | 50 Mio. ha | **150** |
 | B04 | Unkrautunterdrückung | -1,5 | ha/Jahr | 80 Mio. ha | **120** |
 | B05 | Erosionskontrolle | -2,0 | ha/Jahr | 30 Mio. ha | **60** |
@@ -386,7 +386,9 @@ Hanf bietet einen "Doppelhebel" für die Klimatransformation: **Sequestrierung**
 | B14 | Biodiversität (kein CO₂-Wert, siehe unten) | nicht belegt | ha/Jahr | nicht belegt | – |
 | B15 | Wasserreinigung | -0,3 | t Biomasse | 5 Mio. t | 1,5 |
 
-> **B07 und B14 korrigiert am 2026-12-22:** Früher standen hier +0,2 und +0,5 t CO₂/ha mit 4 und 10 Mt Potenzial, ohne Quelle. Das Pluszeichen bedeutet in dieser Spalte Mehrausstoß, gezählt wurde aber eine Einsparung. Nutzen für Bienen und Artenvielfalt ist kein CO₂-Wert. Für Bienen gilt das Boden-und-Arten-Profil (`canon/data/boden_arten_profil.yaml`, D17, Arten ±, vorläufig). Die Summen in 9.1 enthalten die alten 14 Mt noch (0,4 %) und bleiben nicht zitierfähig. Prüfung: `studies/BODEN_ARTEN_PROFIL_2026-12-22/PRUEFUNG_B07_BIENENWEIDE_2026-12-22.md`.
+> **B02 korrigiert am 2026-12-22:** Früher standen hier −15,0 t CO₂/ha auf 100 Mio. ha und 1.500 Mt. 15 t sind die **Bruttoaufnahme** der Pflanze. Verrottet oder verbrennt die Ernte, wird der Kohlenstoff wieder frei. Der Netto-Wert von 2,46 t je Saison ist schon als D17 im Kanon gezählt (50 Mio. ha, −0,12 Gt, vorläufig). B02 bekommt deshalb keinen eigenen Wert. Prüfung: `studies/BODEN_ARTEN_PROFIL_2026-12-22/PRUEFUNG_B02_SEQUESTRIERUNG_2026-12-22.md`.
+
+> **B07 und B14 korrigiert am 2026-12-22:** Früher standen hier +0,2 und +0,5 t CO₂/ha mit 4 und 10 Mt Potenzial, ohne Quelle. Das Pluszeichen bedeutet in dieser Spalte Mehrausstoß, gezählt wurde aber eine Einsparung. Nutzen für Bienen und Artenvielfalt ist kein CO₂-Wert. Für Bienen gilt das Boden-und-Arten-Profil (`canon/data/boden_arten_profil.yaml`, D17, Arten ±, vorläufig). Die Summe in 9.1 ist zurückgezogen. Prüfung: `studies/BODEN_ARTEN_PROFIL_2026-12-22/PRUEFUNG_B07_BIENENWEIDE_2026-12-22.md`.
 
 ### 9.5 Vollständige Matrix: Energie & Speicher (E01-E10)
 
@@ -405,10 +407,10 @@ Hanf bietet einen "Doppelhebel" für die Klimatransformation: **Sequestrierung**
 
 ### 9.6 Schlüsselerkenntnis
 
-> **72% des Klimapotenzials liegen im Anbau selbst** (Sequestrierung, Bodenregeneration, Phytoremediation), nicht in den Endprodukten. Die Produkte liefern zusätzlichen Substitutionsnutzen.
+> **Zurückgezogen am 2026-12-22:** Die Aussage „72% des Klimapotenzials liegen im Anbau selbst“ beruhte vor allem auf B01 und B02. Laut [Deng et al. 2026](https://doi.org/10.1016/j.indcrop.2026.124623) entscheidet vor allem der Verbleib der Ernte in langlebigen Produkten.
 
 **Priorisierung:**
-1. **Sofort skalieren:** CO₂-Sequestrierung (B02), Bodenregeneration (B03); Phytoremediation (B01) am 2026-12-22 gestrichen, siehe 9.2
+1. **Sofort skalieren:** Bodenregeneration (B03, Wert ungeprüft); Phytoremediation (B01) und CO₂-Sequestrierung (B02) am 2026-12-22 gestrichen, siehe 9.2 und 9.4
 2. **Mittelfristig:** Biokunststoffe (A01), Hempcrete (A03), Geotextilien (A13)
 3. **Langfristig:** Energie-Hebel (E01-E10)
 
