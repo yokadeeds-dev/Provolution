@@ -78,17 +78,17 @@ gas_layer_overlaps:
     evidence: "belegt"
     rationale: "v1.1 (2026-10-14, DEC_2026-10-14_d18_band4_canonical): Nach Korrektur von D18 auf band4-canonical (Urbane Landwirtschaft, Transport −0.05) deckt kein CO₂-Schicht-Hebel die Methan-Reduktion aus Gülle/Tierhaltung ab → voll zusätzlich. D15 ist reine Boden-Sequestrierung. Vorher (v1.0): Annahme 1.6 Overlap mit D18_ernaehrung, dessen Wert −1.6 keine Herleitung hatte (vermutlich genau dieser Tierhaltungs-Effekt, also doppelt gezählt)"
   n2o_D_food_land:
-    gas_total: 4.94
+    gas_total: 0.37
     overlap_with_co2_layer: 0.0
     co2_lever: D15_regen_landwirtschaft
     evidence: "belegt"
-    rationale: "Band 4 D15: 'CO₂-Sequestrierung 4 Gt/Jahr' (Boden-Kohlenstoff); N₂O aus Mineraldünger-Reduktion ist nicht enthalten. Dünger-Vorketten (CO₂ aus Haber-Bosch) liegen in Schicht 2 §3.6, nicht in Schicht 1"
+    rationale: "Band 4 D15: 'CO₂-Sequestrierung 4 Gt/Jahr' (Boden-Kohlenstoff); N₂O aus Mineraldünger-Reduktion ist nicht enthalten. Menge am 2026-12-22 korrigiert: 4.94 → 0.37 (DEC_2026-12-22_lachgas_schicht). Dünger-Vorketten (CO₂ aus Haber-Bosch) liegen in Schicht 2 §3.6, nicht in Schicht 1"
   n2o_B_production:
-    gas_total: 0.82
+    gas_total: 0.12
     overlap_with_co2_layer: 0.0
     co2_lever: null
     evidence: "belegt"
-    rationale: "Industrielle N₂O-Katalysatoren (Salpeter-/Adipinsäure) — kein CO₂-Schicht-Hebel deckt Prozess-N₂O ab"
+    rationale: "Industrielle N₂O-Katalysatoren (Salpeter-/Adipinsäure) und Abwasser — kein CO₂-Schicht-Hebel deckt Prozess-N₂O ab"
   f_gases:
     gas_total: 0.70
     overlap_with_co2_layer: 0.0

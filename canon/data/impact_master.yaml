@@ -9,13 +9,16 @@
 # mit quantifizierten Werten.
 
 meta:
-  version: "2.26"
+  version: "2.27"
   last_updated: "2026-12-22"
   description: "Zentrale Impact-Datenbank aller Provolution-Hebel + Community-Integrations"
   source: "Band 5, Kapitel 5.5 + ProjectImpactSchema v0.1"
   schema_version: "0.1"
 
   changelog:
+    v2_27_2026-12-22:
+      - "Lachgas-Schicht (DEC_2026-12-22_lachgas_schicht, Entscheidung Yoka): N2O -5.77 → -0.49 [-0.66 … -0.32], D -4.94 → -0.37, B -0.82 → -0.12 (Winiwarter et al. 2018, bis 100 €/t, 2030, auf GWP 273 umgerechnet). Der alte Wert hatte keine Quelle und lag über allen menschengemachten N2O-Emissionen (2.87 Gt, Tian et al. 2024)"
+      - "ghg_total: naive Summe -43.89 → -38.61; Monte-Carlo neu: all-GHG B -22.7 [-27.3 … -18.5], A -18.1, C -30.3, S -7.0. CO2-, CH4- und F-Gas-Schicht unverändert; offen: CH4-Schicht (-7.38) entspricht rund drei Vierteln der menschengemachten CH4-Emissionen"
     v2_26_2026-12-22:
       - "B12 Nachhaltige Biomasse (DEC_2026-12-22_b12_biomasse, Entscheidung Yoka): Sync mit co2_master v1.17, B12 -2.5 → null. B_production -9.8 → -7.3; reduktion_hart -32.54 → -30.04; anteil 0.564 → 0.521"
       - "ghg_total: naive Summe -46.39 → -43.89; Monte-Carlo neu: CO2 B -16.1 [-20.5 … -12.2], A -12.0, C -22.9, S -2.63; all-GHG B -26.7 [-31.4 … -22.4], A -21.8, C -34.9, S -9.7. Keine Änderung an S, E, C, J, SEC-J oder Gas-Schichten; die CH4-Menge 'Biomasse (B12): Vermiedene Deponierung' (0.70) ist nicht geprüft"
@@ -222,18 +225,19 @@ ghg_accounting:
 
     domains:
       D_food_land:
-        total: -4.94  # Gt CO₂eq/Jahr; v2.7: -4.8 × 273/265
+        total: -0.37  # v2.27: Rest aus gesamt minus Industrie/Abwasser, Winiwarter et al. 2018 (DEC_2026-12-22_lachgas_schicht); vorher -4.94; Gt CO₂eq/Jahr; v2.7: -4.8 × 273/265
         hauptquellen:
           - "Regenerative Landwirtschaft (D15): Reduzierter Mineraldünger"
           - "Präzisionslandwirtschaft: Optimierte N-Ausbringung"
       
       B_production:
-        total: -0.82  # Gt CO₂eq/Jahr; v2.7: -0.8 × 273/265
+        total: -0.12  # v2.27: Industrie 104 + Abwasser 25 Mt (GWP 298) × 273/298; vorher -0.82; Gt CO₂eq/Jahr; v2.7: -0.8 × 273/265
         hauptquellen:
           - "Industrieprozesse: Verbesserte Katalysatoren"
+          - "Abwasser: optimierter Betrieb (0.02)"
 
-    gesamt: -5.77  # Gt CO₂eq/Jahr; v2.7: -5.6 → -5.77 (AR6); aus ungerundeten Domain-Werten
-    unsicherheit: [-7.42, -4.43]  # 95% CI; v2.7 proportional skaliert (vorher [-7.2, -4.3])
+    gesamt: -0.49  # v2.27: 18,0 % der Emissionen 2030 (2.72 Gt) bis 100 €/t, Winiwarter et al. 2018 (DEC_2026-12-22_lachgas_schicht); vorher -5.77 ohne Quelle, mehr als alle menschengemachten N2O-Emissionen (2.87 Gt, 2020); Gt CO₂eq/Jahr; v2.7: -5.6 → -5.77 (AR6); aus ungerundeten Domain-Werten
+    unsicherheit: [-0.66, -0.32]  # v2.27: 11,8–24,1 %; vorher [-7.42, -4.43]; 95% CI; v2.7 proportional skaliert (vorher [-7.2, -4.3])
   
   f_gases:
     description: "Fluorierte Gase (HFCs, PFCs, SF6, NF3)"
@@ -256,24 +260,24 @@ ghg_accounting:
   ghg_total:
     co2: -30.04  # v2.26 sync; v2.24 sync; v2.23 sync; v2.22 sync; v2.20 sync; v2.19 sync; v2.18 sync; v2.16 sync; v2.14 sync; v2.10 sync mit gesamt.reduktion_hart (vorher -58.6)
     ch4_co2eq: -7.38  # v2.7 AR6
-    n2o_co2eq: -5.77  # v2.7 AR6
+    n2o_co2eq: -0.49  # v2.27; vorher -5.77
     f_gases_co2eq: -0.7
     # v2.8 (DEC_2026-10-14_overlap_matrix_ghg_point): Punktwert aus quellenweiser Zuordnung
     # (canon/data/overlap_matrix.yaml gas_layer_overlaps): total = naive Summe + Σ overlap_with_co2_layer.
-    total: -43.89  # v2.26: = naive Summe (CO2 -30.04); v2.24: = naive Summe (CO2 -32.54); v2.23: = naive Summe (CO2 -30.30); v2.22: = naive Summe (CO2 -29.62); v2.20: = naive Summe (CO2 -30.88); v2.19: = naive Summe, kein Overlap mehr (B10 nicht in der CO2-Summe); v2.18: -52.17 = naive -54.17 + Overlap 2.0 (B10-Deponie-CH4); v2.8: -68.85 mit D18-Annahme
+    total: -38.61  # v2.27: = naive Summe (N2O -0.49); v2.26: = naive Summe (CO2 -30.04); v2.24: = naive Summe (CO2 -32.54); v2.23: = naive Summe (CO2 -30.30); v2.22: = naive Summe (CO2 -29.62); v2.20: = naive Summe (CO2 -30.88); v2.19: = naive Summe, kein Overlap mehr (B10 nicht in der CO2-Summe); v2.18: -52.17 = naive -54.17 + Overlap 2.0 (B10-Deponie-CH4); v2.8: -68.85 mit D18-Annahme
     total_status: "CURRENT"
-    total_evidence_only: -43.89  # = total (seit v2.10 keine angenommenen Overlaps mehr)
+    total_evidence_only: -38.61  # = total (seit v2.10 keine angenommenen Overlaps mehr)
     monte_carlo_net:  # v2.9: all-GHG nach Umsetzung, Verlusten und Rebound (CO2-Schicht) — studies/CO2_BILANZ_2026-05-28/ghg_monte_carlo.py, seed 42
       source: "studies/CO2_BILANZ_2026-05-28/ghg_percentiles.csv"
-      A_median: -21.8   # v2.26; v2.24: -23.2; v2.24; v2.23: -22.0 (v2.22: -21.6)
-      B_median: -26.7   # Erwartungswert; 90 % KI siehe B_ci90; v2.26; v2.24: -28.3; v2.23: -26.9 (v2.22: -26.4)
-      B_ci90: [-31.4, -22.4]
-      C_median: -34.9
-      S_median: -9.7
-      B_median_rebound_on_gases: -25.1  # v2.26; Sensitivität: Rebound auch auf Gas-Schicht
+      A_median: -18.1   # v2.27; v2.26; v2.24: -23.2; v2.24; v2.23: -22.0 (v2.22: -21.6)
+      B_median: -22.7   # Erwartungswert; 90 % KI siehe B_ci90; v2.27; v2.26: -26.7; v2.26; v2.24: -28.3; v2.23: -26.9 (v2.22: -26.4)
+      B_ci90: [-27.3, -18.5]
+      C_median: -30.3
+      S_median: -7.0
+      B_median_rebound_on_gases: -21.7  # v2.27; Sensitivität: Rebound auch auf Gas-Schicht
     overlap_source: "canon/data/overlap_matrix.yaml"
     range_lower_full_overlap: -30.04  # = co2: CH4/N2O vollständig schon in CO2eq-Werten enthalten (Grenzfall)
-    range_upper_no_overlap: -43.89    # = naive Summe co2 + ch4 + n2o + f_gases (keine Überlappung)
+    range_upper_no_overlap: -38.61    # = naive Summe co2 + ch4 + n2o + f_gases (keine Überlappung)
     unsicherheit: null  # keine eigene all-GHG-Simulation; Monte-Carlo existiert nur für die CO2-Schicht (vorher pauschal [-81.2, -48.6])
     deprecated_total: -64.5  # NICHT ZITIEREN: war nie overlap-bereinigt, sondern die naive Summe auf CO2-Basis v2.0 (-50.7 + -7.5 + -5.6 + -0.7 = -64.5, Commit 1b683b2, 2026-01-24). Der spätere Kommentar 'enthält Overlap-Bereinigung' (2026-05-28) war unzutreffend.
     note: "Zuordnung pro Quelle in overlap_matrix.yaml: B10 (Band 4: CO2-Wert = Deponie-Methan) belegt; C11/D15/D16 reines CO2 (Verbrennung/Sequestrierung) → Gase zusätzlich; D18 seit v2.10 band4-canonical (Urbane Landwirtschaft) → Tierhaltungs-CH4 voll zusätzlich. Brutto-Potenzial vor Umsetzung/Rebound — keine Prognose."
@@ -541,7 +545,7 @@ energy_system:
       vor_rebound: -30.04  # = co2.gesamt.reduktion_hart (gescreentes Brutto-Potenzial, enthält KEINEN Rebound-Abzug)
       nach_rebound_median_B: -16.1  # v2.26; v2.24: -17.7; v2.24; v2.23: -16.3 (v2.22: -15.9); Monte-Carlo Szenario B (inkl. Umsetzungsrate, Rebound, Engpässe, Klima); canon/STATUS.md §2
       nach_rebound_median_S: -2.63  # Stresstest; v2.26; v2.24: -3.50; v2.24; v2.23: -2.72 (v2.22: -2.49)
-    ghg_total_rebound: -26.7  # v2.26; v2.24: -28.3; v2.24; v2.23: -26.9 (v2.22: -26.4); v2.9: all-GHG nach Rebound = Monte-Carlo Szenario B Median (ghg_monte_carlo.py, gleiche Logik wie CO2, kein eigener Faktor); Rebound nur auf CO2-Schicht, siehe ghg_total.monte_carlo_net
+    ghg_total_rebound: -22.7  # v2.27; v2.26: -26.7; v2.24: -28.3; v2.24; v2.23: -26.9 (v2.22: -26.4); v2.9: all-GHG nach Rebound = Monte-Carlo Szenario B Median (ghg_monte_carlo.py, gleiche Logik wie CO2, kein eigener Faktor); Rebound nur auf CO2-Schicht, siehe ghg_total.monte_carlo_net
     # ENTFERNT v2.7: net_rebound_factor 0.50 + adjusted_impact -32.3 (Pauschalfaktor auf nie bereinigten Wert -64.5,
     # widersprach Monte-Carlo-Methodik). ENTFERNT: Hinweis "bereits in -58.6 teilweise integriert" (falsch: -58.6 ist Brutto).
 
@@ -896,9 +900,9 @@ validation:
   uncertainty_overall:
     method: "Monte Carlo Simulation (10,000 iterations)"
     ghg_total:  # v2.7: mean -64.5 / p05 -81.2 / p95 -48.6 entfernt — war pauschal ±25 % um einen nie bereinigten Wert, keine Simulation (DEC_2026-10-14_ghg_total_range)
-      point: -43.89  # Brutto, quellenweise Zuordnung (overlap_matrix.yaml)
-      monte_carlo_B: [-31.4, -26.7, -22.4]  # p5, Median, p95 netto (ghg_monte_carlo.py)
-      range: [-43.89, -30.04]  # v2.26; Grenzfälle keine/volle Überlappung
+      point: -38.61  # Brutto, quellenweise Zuordnung (overlap_matrix.yaml)
+      monte_carlo_B: [-27.3, -22.7, -18.5]  # p5, Median, p95 netto (ghg_monte_carlo.py)
+      range: [-38.61, -30.04]  # v2.27; Grenzfälle keine/volle Überlappung
       co2_only_monte_carlo: "studies/CO2_BILANZ_2026-05-28/monte_carlo.py"  # einzige echte Simulation (CO2-Schicht)
     
     environmental:
