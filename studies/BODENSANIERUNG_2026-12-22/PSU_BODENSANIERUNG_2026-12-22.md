@@ -20,7 +20,7 @@
 | **SEC-J** | nicht berechenbar | S fehlt |
 | **Natur-Tor** | nicht geprüft | Auflagen in Abschnitt 6 |
 
-**Empfehlung:** Bodensanierung als Eintrag **„zu prüfen“ ohne CO2-Zahl** führen. Dazu eine eigene **Kennzahl für Boden und Biodiversität** entwickeln, weil der Kanon diesen Nutzen bisher nicht messen kann.
+**Empfehlung:** Bodensanierung als Eintrag **„zu prüfen“ ohne CO2-Zahl** führen. Dazu eine eigene **Kennzahl für Boden und Biodiversität** entwickeln, weil der Kanon diesen Nutzen bisher nicht belegt messen kann. *Berichtigt am 22.12.2026:* `impact_master.yaml` enthält zwar einen Wert für Biodiversität (MSA 0,58 → 0,72), aber ohne Quelle.
 
 ## 2. Verfahren im Vergleich
 
