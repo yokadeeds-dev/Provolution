@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-22T20:24:56.867000</dc:date>
+    <dc:date>2026-12-22T20:28:24.943222</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -42,7 +42,7 @@ z
      <g id="line2d_1">
       <path d="M 56.361063 461.639062 
 L 56.361063 39.837812 
-" clip-path="url(#p684380b941)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+" clip-path="url(#p24e3e6ece1)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
      </g>
      <g id="line2d_2"/>
      <g id="text_1">
@@ -118,7 +118,7 @@ z
      <g id="line2d_3">
       <path d="M 166.374968 461.639062 
 L 166.374968 39.837812 
-" clip-path="url(#p684380b941)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+" clip-path="url(#p24e3e6ece1)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
      </g>
      <g id="line2d_4"/>
      <g id="text_2">
@@ -161,7 +161,7 @@ z
      <g id="line2d_5">
       <path d="M 276.388873 461.639062 
 L 276.388873 39.837812 
-" clip-path="url(#p684380b941)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+" clip-path="url(#p24e3e6ece1)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
      </g>
      <g id="line2d_6"/>
      <g id="text_3">
@@ -198,7 +198,7 @@ z
      <g id="line2d_7">
       <path d="M 386.402778 461.639062 
 L 386.402778 39.837812 
-" clip-path="url(#p684380b941)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+" clip-path="url(#p24e3e6ece1)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
      </g>
      <g id="line2d_8"/>
      <g id="text_4">
@@ -248,7 +248,7 @@ z
      <g id="line2d_9">
       <path d="M 496.416684 461.639062 
 L 496.416684 39.837812 
-" clip-path="url(#p684380b941)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+" clip-path="url(#p24e3e6ece1)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
      </g>
      <g id="line2d_10"/>
      <g id="text_5">
@@ -290,7 +290,7 @@ z
      <g id="line2d_11">
       <path d="M 606.430589 461.639062 
 L 606.430589 39.837812 
-" clip-path="url(#p684380b941)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+" clip-path="url(#p24e3e6ece1)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
      </g>
      <g id="line2d_12"/>
      <g id="text_6">
@@ -322,7 +322,7 @@ z
      <g id="line2d_13">
       <path d="M 716.444494 461.639062 
 L 716.444494 39.837812 
-" clip-path="url(#p684380b941)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+" clip-path="url(#p24e3e6ece1)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
      </g>
      <g id="line2d_14"/>
      <g id="text_7">
@@ -905,7 +905,7 @@ z
      <g id="line2d_15">
       <path d="M 48.19875 461.639062 
 L 784.44 461.639062 
-" clip-path="url(#p684380b941)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+" clip-path="url(#p24e3e6ece1)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
      </g>
      <g id="line2d_16"/>
      <g id="text_9">
@@ -930,7 +930,7 @@ z
      <g id="line2d_17">
       <path d="M 48.19875 377.278812 
 L 784.44 377.278812 
-" clip-path="url(#p684380b941)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+" clip-path="url(#p24e3e6ece1)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
      </g>
      <g id="line2d_18"/>
      <g id="text_10">
@@ -946,7 +946,7 @@ L 784.44 377.278812
      <g id="line2d_19">
       <path d="M 48.19875 292.918562 
 L 784.44 292.918562 
-" clip-path="url(#p684380b941)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+" clip-path="url(#p24e3e6ece1)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
      </g>
      <g id="line2d_20"/>
      <g id="text_11">
@@ -962,7 +962,7 @@ L 784.44 292.918562
      <g id="line2d_21">
       <path d="M 48.19875 208.558312 
 L 784.44 208.558312 
-" clip-path="url(#p684380b941)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+" clip-path="url(#p24e3e6ece1)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
      </g>
      <g id="line2d_22"/>
      <g id="text_12">
@@ -978,7 +978,7 @@ L 784.44 208.558312
      <g id="line2d_23">
       <path d="M 48.19875 124.198062 
 L 784.44 124.198062 
-" clip-path="url(#p684380b941)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+" clip-path="url(#p24e3e6ece1)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
      </g>
      <g id="line2d_24"/>
      <g id="text_13">
@@ -1035,7 +1035,7 @@ z
      <g id="line2d_25">
       <path d="M 48.19875 39.837812 
 L 784.44 39.837812 
-" clip-path="url(#p684380b941)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
+" clip-path="url(#p24e3e6ece1)" style="fill: none; stroke: #cccccc; stroke-width: 0.8; stroke-linecap: round"/>
      </g>
      <g id="line2d_26"/>
      <g id="text_14">
@@ -1534,7 +1534,7 @@ L 743.807658 40.301794
 L 746.109588 40.090893 
 L 750.974489 39.837812 
 L 750.974489 39.837812 
-" clip-path="url(#p684380b941)" style="fill: none; stroke: #999999; stroke-width: 2.2; stroke-linecap: round"/>
+" clip-path="url(#p24e3e6ece1)" style="fill: none; stroke: #999999; stroke-width: 2.2; stroke-linecap: round"/>
    </g>
    <g id="line2d_28">
     <path d="M 491.173252 461.596882 
@@ -1942,7 +1942,7 @@ L 676.915093 39.964353
 L 677.598099 39.879993 
 L 681.323763 39.837812 
 L 681.323763 39.837812 
-" clip-path="url(#p684380b941)" style="fill: none; stroke: #0072b2; stroke-width: 2.2; stroke-linecap: round"/>
+" clip-path="url(#p24e3e6ece1)" style="fill: none; stroke: #0072b2; stroke-width: 2.2; stroke-linecap: round"/>
    </g>
    <g id="line2d_29">
     <path d="M 449.388466 461.596882 
@@ -2379,7 +2379,7 @@ L 628.03635 40.217434
 L 635.60643 40.006533 
 L 644.05891 39.837812 
 L 644.05891 39.837812 
-" clip-path="url(#p684380b941)" style="fill: none; stroke: #009e73; stroke-width: 2.2; stroke-linecap: round"/>
+" clip-path="url(#p24e3e6ece1)" style="fill: none; stroke: #009e73; stroke-width: 2.2; stroke-linecap: round"/>
    </g>
    <g id="line2d_30">
     <path d="M 371.630574 461.596882 
@@ -2891,17 +2891,17 @@ L 569.070853 40.343974
 L 591.423515 39.879993 
 L 595.984383 39.837812 
 L 595.984383 39.837812 
-" clip-path="url(#p684380b941)" style="fill: none; stroke: #d55e00; stroke-width: 2.2; stroke-linecap: round"/>
+" clip-path="url(#p24e3e6ece1)" style="fill: none; stroke: #d55e00; stroke-width: 2.2; stroke-linecap: round"/>
    </g>
    <g id="line2d_31">
     <path d="M 81.664261 461.639062 
 L 81.664261 39.837812 
-" clip-path="url(#p684380b941)" style="fill: none; stroke-dasharray: 5.92,2.56; stroke-dashoffset: 0; stroke: #e31a1c; stroke-width: 1.6"/>
+" clip-path="url(#p24e3e6ece1)" style="fill: none; stroke-dasharray: 5.92,2.56; stroke-dashoffset: 0; stroke: #e31a1c; stroke-width: 1.6"/>
    </g>
    <g id="line2d_32">
     <path d="M 335.576354 461.639062 
 L 335.576354 39.837812 
-" clip-path="url(#p684380b941)" style="fill: none; stroke-dasharray: 1.6,2.64; stroke-dashoffset: 0; stroke: #0072b2; stroke-width: 1.6"/>
+" clip-path="url(#p24e3e6ece1)" style="fill: none; stroke-dasharray: 1.6,2.64; stroke-dashoffset: 0; stroke: #0072b2; stroke-width: 1.6"/>
    </g>
    <g id="patch_3">
     <path d="M 48.19875 461.639062 
@@ -4918,7 +4918,7 @@ z
    </g>
   </g>
   <g id="text_24">
-   <!-- Source: monte_carlo.py · co2_master.yaml v1.16 + balance study §6 · n=10,000 · seed=42 -->
+   <!-- Source: monte_carlo.py · co2_master.yaml v1.18 + balance study §6 · n=10,000 · seed=42 -->
    <g style="fill: #666666" transform="translate(7.2 496.796344) scale(0.07 -0.07)">
     <defs>
      <path id="DejaVuSans-3a" d="M 750 794 
@@ -5114,7 +5114,7 @@ z
     <use xlink:href="#DejaVuSans-31" transform="translate(2217.685547 0)"/>
     <use xlink:href="#DejaVuSans-2e" transform="translate(2281.308594 0)"/>
     <use xlink:href="#DejaVuSans-31" transform="translate(2313.095703 0)"/>
-    <use xlink:href="#DejaVuSans-36" transform="translate(2376.71875 0)"/>
+    <use xlink:href="#DejaVuSans-38" transform="translate(2376.71875 0)"/>
     <use xlink:href="#DejaVuSans-20" transform="translate(2440.341797 0)"/>
     <use xlink:href="#DejaVuSans-2b" transform="translate(2472.128906 0)"/>
     <use xlink:href="#DejaVuSans-20" transform="translate(2555.917969 0)"/>
@@ -5159,7 +5159,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p684380b941">
+  <clipPath id="p24e3e6ece1">
    <rect x="48.19875" y="39.837812" width="736.24125" height="421.80125"/>
   </clipPath>
  </defs>
