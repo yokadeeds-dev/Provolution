@@ -156,18 +156,20 @@ Systematischer Einsatz von Hanffasern und -schäben als Ersatz für fossile Rohs
 |------------|-------|------------|
 | **S** (Sufficient) | 0.88 | Substitution >50% der Anwendungen technisch möglich |
 | **E** (Efficient) | 0.82 | Noch nicht kostenneutral, aber Break-Even in Sicht (2027-2030) |
-| **C** (Consistent) | 0.90 | Perfekte Kreislaufwirtschaft, CO₂-negativ |
+| **C** (Consistent) | 0.90 | Nachwachsender Rohstoff; ob ein Produkt CO₂ spart oder speichert, hängt vom Produkt und seinem Ende ab (siehe 4.3). Der Score ist nicht neu geprüft |
 | **P** (Political) | 0.75 | Lobby-Widerstand (Petrochemie, Baumwolle), aber EU-Förderung wächst |
 
 ### 4.3 TOP-INDUSTRIEANWENDUNGEN
 
+> **Korrigiert am 2026-12-22:** Die Spalte „CO₂-Reduktion“ hatte keine Quellen. Belegt ist nur der Wert für Automobil-Composites. Prüfung: `studies/E11_KAPITEL4_6_2026-12-22/PRUEFUNG_KAPITEL4_6_2026-12-22.md`.
+
 | Hebel | SEC-P | CO₂-Reduktion | Substitutionspotenzial |
 |-----------|-------|---------------|------------------------|
-| **Geotextilien** | **0.90** | -80% vs. Kunststoff | 70% |
-| **Automobil-Composites** | **0.86** | -40% vs. Glasfaser | 50% (Innenteile) |
-| **Biokunststoffe** | **0.88** | -70% vs. PE/PET | 40% (Verpackung) |
-| **Isolierung** | **0.88** | -60% vs. Styropor | 30% (Neubau) |
-| **Hanfseile** | **0.87** | -90% vs. Kunststoffseile | 80% (Marine) |
+| **Geotextilien** | **0.90** | nicht belegt (früher −80 %); Hanfvlies gegen Polypropylen-Vlies: −34 % bis Werkstor ([nova-Institut 2011](https://eiha.org/media/attach/639/11-07-07_META-LCA_Hemp_Fibre_Products.pdf)) | 70% |
+| **Automobil-Composites** | **0.86** | rund −40 % vs. Glasfaser, ohne Speicherung ([nova-Institut 2011](https://eiha.org/media/attach/639/11-07-07_META-LCA_Hemp_Fibre_Products.pdf), branchennah) | 50% (Innenteile) |
+| **Biokunststoffe** | **0.88** | nicht belegt (früher −70 %); neue biobasierte Produkte im Mittel −45 %, mit großer Streuung ([Zuiderveen 2023](https://doi.org/10.1038/s41467-023-43797-9)) | 40% (Verpackung) |
+| **Isolierung** | **0.88** | Richtung plausibel, Zahl nicht allgemein belegt (früher −60 %); hängt von Hersteller und Rechenweise ab | 30% (Neubau) |
+| **Hanfseile** | **0.87** | nicht belegt (früher −90 %); keine Ökobilanz gefunden | 80% (Marine) |
 
 ### 4.4 HEMPCRETE-SPEZIFIKATION
 
@@ -175,7 +177,7 @@ Systematischer Einsatz von Hanffasern und -schäben als Ersatz für fossile Rohs
 
 | Parameter | Hempcrete | Portland-Beton | Vorteil |
 |-----------|-----------|----------------|---------|
-| CO₂-Bilanz | **-130 kg/m³** | +250 kg/m³ | 380 kg/m³ Differenz |
+| CO₂-Bilanz | je nach Studie **−40 bis −120 kg/m³**, einzelne Mischungen auch positiv ([Tong 2025](https://doi.org/10.3390/buildings15121988), [Ip 2012](https://doi.org/10.1016/j.resconrec.2012.09.001), [Arehart 2020](https://doi.org/10.1016/j.jclepro.2020.121846)) | rund +180 bis +200 kg/m³ für übliche Festigkeiten in Deutschland ([Beton-EPD 2025](https://beton.org/fileadmin/beton-org/media/Dokumente/PDF/Wissen/Beton-Bautechnik/Nachhaltigkeit/EPD-Begleitbroschuere-Beton-2025.pdf)) | keine Differenz je m³: Hempcrete trägt nicht und ersetzt Beton nicht 1:1 |
 | Dämmwert | 0.07 W/mK | 1.7 W/mK | 24x besser |
 | Gewicht | 350 kg/m³ | 2400 kg/m³ | 7x leichter |
 | Feuchteregulierung | Exzellent | Schlecht | Schimmelresistenz |
@@ -244,7 +246,7 @@ Integration wissenschaftlich validierter Hanf-Anwendungen in Gesundheit und Well
 | Provolution-Hebel | Hanf-Integration |
 |-----------------|------------------|
 | **B08** (Hanf-Industrie) | ← **Diese Extension ist die Vollspezifikation** |
-| **C09-C11** (Aufforstung/Senken) | Hanf als Schnellwachstums-Kohlenstoffsenke (22t CO₂/ha/Jahr) |
+| **C09-C11** (Aufforstung/Senken) | Hanf nimmt schnell CO₂ auf, das meiste wird nach der Ernte wieder frei. Netto zählt nur D17 mit 2,46 t CO₂/ha, vorläufig (früher 22 t, Bruttoaufnahme) |
 | **D13** (Regenerative Landwirtschaft) | Hanf in Fruchtfolge (+10-20% Folgeerträge) |
 | **I31** (Hybrid-Werkstoffe) | Hanf-Composites als Primärmaterial |
 | **I32** (Biobasierte Kunststoffe) | Hanf-Cellulose als Rohstoff |
