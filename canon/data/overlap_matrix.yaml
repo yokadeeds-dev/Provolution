@@ -29,7 +29,7 @@ lever_overlaps:
     net: 3.7
     overlap: 2.5
     additive: [B08_bio_polymere, B11_transformation, B12_biomasse, B13_lokale_on_demand_fertigung]
-    rule: "v1.2 (2026-12-21, DEC_2026-12-21_co2_posten_vorschlag, Option A): B07 = -3.7 (EMF 2019, Kreislaufstrategien Zement/Stahl/Kunststoff/Aluminium) schließt das Material-Recycling von B10 ein; B09 Materialfluss-Steuerung wirkt indirekt über andere Hebel (Regel wie Domänen A, E-H). B08, B11, B12, B13 additiv (Werte nicht geprüft)"
+    rule: "v1.2 (2026-12-21, DEC_2026-12-21_co2_posten_vorschlag, Option A): B07 = -3.7 (EMF 2019, Kreislaufstrategien Zement/Stahl/Kunststoff/Aluminium) schließt das Material-Recycling von B10 ein; B09 Materialfluss-Steuerung wirkt indirekt über andere Hebel (Regel wie Domänen A, E-H). B08, B11, B12, B13 additiv (Werte von B08, B12, B13 nicht geprüft). B11/B07 geprüft 2026-12-22: getrennte Maßnahmen, EMF 2019 S. 27 führt neue Prozesse, Strom, Wasserstoff und Biomasse als zusätzlich zu den 3.7 Gt; B11/B12 offen, weil Biomasse als Brennstoff in beiden stecken kann"
     source: "canon/decisions/DEC_2026-12-21_co2_posten_vorschlag.md §1; Ellen MacArthur Foundation 2019, Completing the Picture, S. 24-25"
     pair_coefficients: not_sourced
     history: "bis v1.1: group B07-B12, absorber B07 (-23), gross 31.3, net 14.3, overlap 17.0, additive B13; der Overlap-Betrag war nie gerechnet (Bilanz-Studie §2 nennt nur das Ergebnis)"
