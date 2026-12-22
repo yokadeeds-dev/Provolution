@@ -14,7 +14,7 @@
 meta:
   version: "1.5"
   last_updated: "2026-12-22"
-  basis_co2: "canon/data/co2_master.yaml v1.16"
+  basis_co2: "canon/data/co2_master.yaml v1.19"
   basis_gases: "canon/data/impact_master.yaml v2.10 (GWP100 IPCC AR6)"
 
 # ─────────────────────────────────────────────────────────────────────────────

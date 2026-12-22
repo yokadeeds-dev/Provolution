@@ -1,10 +1,16 @@
 # Belege für Kanon-Zahlen (Stufe 1: Skript gegen Quelle)
 # Geprüft von _tools/check_belege.py (CI: data-consistency). Schema: canon/belege/README.md
-# Version 0.1 (Pilot, 2026-12-21): 7 Werte belegt, übrige unter "offen". 2026-12-21: D16, D20 aus Griscom 2017 SI Tab. S4. 2026-12-21: D21 neu, Moor-Wiederherstellung von D16 nach D21. 2026-12-22: C15, D14, I39, I40 neu, D22 offen (in der CH4-Schicht enthalten).
+# Version 0.1 (Pilot, 2026-12-21): 7 Werte belegt, übrige unter "offen". 2026-12-21: D16, D20 aus Griscom 2017 SI Tab. S4. 2026-12-21: D21 neu, Moor-Wiederherstellung von D16 nach D21. 2026-12-22: C15, D14, I39, I40 neu, D22 offen (in der CH4-Schicht enthalten). 2026-12-22: I41 neu.
 
 version: "0.1"
 
 quellen:
+  owid_transport:
+    titel: "Our World in Data: Cars, planes, trains: where do CO2 emissions from transport come from? (Aufteilung IEA, 2018)"
+    url: "https://ourworldindata.org/co2-emissions-from-transport"
+    typ: auszug
+    datei: canon/belege/auszuege/owid_transport.txt
+    pdf_sha256: null
   emf2019:
     titel: "Ellen MacArthur Foundation (2019): Completing the Picture. How the Circular Economy Tackles Climate Change"
     url: "https://circulareconomy.europa.eu/platform/sites/default/files/emf_completing_the_picture.pdf"
@@ -295,6 +301,21 @@ belege:
       effizienz_gt: {wert: 0.4, einheit: "Gt CO2e/Jahr", bedeutung: einsparung, quelle: ipcc_ar6_wg3_kap12, seite: "Tab. 12.3", zitat: "Heavy duty vehicles – fuel efficiency | 0.4"}
     rechnung: "-effizienz_gt"
     hinweis: "Kosten < 0 USD/t, 2030, ±50 %; ohne E-Lkw und ohne Verlagerung auf die Schiene (DEC_2026-12-22_belegte_hebel_aufnahme)"
+
+  - id: I41
+    ziel: co2_master.yaml#domains.I_mobilitaet.apps.I41_elektroautos
+    wert: -0.40
+    rolle: einsparung
+    zahlen:
+      epkw_tief_gt: {wert: 0.5, einheit: "Gt CO2e/Jahr", bedeutung: einsparung, quelle: ipcc_ar6_wg3_kap12, seite: "Tab. 12.3", zitat: "Light duty vehicles – electric vehicles | Estimated potential is 0.5-0.7 GtCO2-eq"}
+      epkw_hoch_gt: {wert: 0.7, einheit: "Gt CO2e/Jahr", bedeutung: einsparung, quelle: ipcc_ar6_wg3_kap12, seite: "Tab. 12.3", zitat: "Light duty vehicles – electric vehicles | Estimated potential is 0.5-0.7 GtCO2-eq"}
+      oepnv_gt: {wert: 0.5, einheit: "Gt CO2e/Jahr", bedeutung: einsparung, quelle: ipcc_ar6_wg3_kap12, seite: "Tab. 12.3", zitat: "Light duty vehicles – shift to public transport | 0.5"}
+      rad_gt: {wert: 0.2, einheit: "Gt CO2e/Jahr", bedeutung: einsparung, quelle: ipcc_ar6_wg3_kap12, seite: "Tab. 12.3", zitat: "Light duty vehicles – shift to bikes and e-bikes | 0.2"}
+      effizienz_gt: {wert: 0.6, einheit: "Gt CO2e/Jahr", bedeutung: einsparung, quelle: ipcc_ar6_wg3_kap12, seite: "Tab. 12.3", zitat: "Light duty vehicles – fuel efficiency | 0.6"}
+      verkehr_gt: {wert: 7.9, einheit: "Gt CO2/Jahr", bedeutung: bestand, quelle: owid_transport, seite: "Endnote 1", zitat: "emissions from transport were 7.9 billion tonnes of CO2"}
+      pkw_prozent: {wert: 45.1, einheit: "% von verkehr_gt", bedeutung: bestand, quelle: owid_transport, zitat: "contributing 45.1%"}  # Bestand der Pkw- und Bus-Emissionen als Teil von verkehr_gt, nur Nenner der Überschneidung
+    rechnung: "-(epkw_tief_gt + epkw_hoch_gt) / 2 * (1 - (oepnv_gt + rad_gt) / (verkehr_gt * pkw_prozent / 100)) * (1 - effizienz_gt / (verkehr_gt * pkw_prozent / 100))"
+    hinweis: "2030, ±50 %. Überschneidung mit I39 und I33 multiplikativ abgezogen (Setzung von Provolution). Kosten beim IPCC 'variable'; unter 100 USD/t gestützt durch Lam & Mercure 2022 (DEC_2026-12-22_i41_elektroautos)"
 
   - id: C11
     ziel: co2_master.yaml#domains.C_energy.apps.C11_erneuerbare

@@ -128,6 +128,7 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 | I34 | — (in eigenem File) | kreislauf_lnf | stub | ? | v1.23: vorher -0.3, Rechenfehler im Stub (10 % von I33 = -0.1), nicht belegt; STUB-File `Kreislauf-LNF/STUB_I34_Kreislauf_LNF.md`; Promotion zu band4-canonical analog I33 als Folge-Aufgabe |
 | I39 | UMSTIEG AUF ÖPNV UND RAD | umstieg_oepnv_rad | yaml-only | -0.70 | neu 2026-12-22: IPCC AR6 WGIII Tab. 12.3, ÖPNV 0,5 + Rad und E-Bike 0,2 (±50 %), 2030. Ersetzt den Kandidaten G25. SEC-J nicht bewertet (`canon/decisions/DEC_2026-12-22_belegte_hebel_aufnahme.md`) |
 | I40 | EFFIZIENZ LKW UND BUS | effizienz_lkw_bus | yaml-only | -0.40 | neu 2026-12-22: IPCC AR6 WGIII Tab. 12.3 (±50 %), 2030. Nicht identisch mit dem Kandidaten I36. SEC-J nicht bewertet (`canon/decisions/DEC_2026-12-22_belegte_hebel_aufnahme.md`) |
+| I41 | ELEKTROAUTOS | elektroautos | yaml-only | -0.40 | neu 2026-12-22: IPCC AR6 WGIII Tab. 12.3, 0,5–0,7 (±50 %), 2030, Überschneidung mit I39 und I33 abgezogen. SEC-J nicht bewertet (`canon/decisions/DEC_2026-12-22_i41_elektroautos.md`) |
 
 ### Domain J — Konstruktion (1) · band4-canonical seit 2026-05-29
 
@@ -174,18 +175,18 @@ Plus verwandter Hebel **D19 Algen-Bioraffinerie** (AUTO_INTEGRATE Kategorie B Ka
 |---|---:|---|
 | **n_band4_canonical** | 38 | A01-A06, B07-B10, B13, C11-C14, D15-D19, E19-E22, F23-F26, G27, H30-H32, I33, J01, K01-K04 (v1.5: +D19 +K01-K04 +J01) |
 | **n_stub** | 1 | I34 (v1.5: K01-K04 + J01 zu band4-canonical promoted) |
-| **n_yaml_only** | 12 | B11, B12, C15, D14, D20, D21, D22, F22, G28, G29, I39, I40 (echte Hebel laut DEC_2026-05-09 Q1=(a); C15, D14, D22, I39, I40 seit 2026-12-22; D20 und D21 seit 2026-12-21) |
+| **n_yaml_only** | 13 | B11, B12, C15, D14, D20, D21, D22, F22, G28, G29, I39, I40, I41 (echte Hebel laut DEC_2026-05-09 Q1=(a); C15, D14, D22, I39, I40, I41 seit 2026-12-22; D20 und D21 seit 2026-12-21) |
 | **n_communities_integrated** | 5 | C-2026-001/003/004/007/008 |
-| **n_total_kanonisch** | **56** | v1.27: +C15, D14, D22, I39, I40 (=51+5); v1.26: +D21 Moorschutz und Wiedervernässung (=50+1); v1.24: +D20 Entwaldungsstopp (=49+1); v1.5: +D19 (=48+1) |
+| **n_total_kanonisch** | **57** | v1.30: +I41 (=52+5); v1.27: +C15, D14, D22, I39, I40 (=51+5); v1.26: +D21 Moorschutz und Wiedervernässung (=50+1); v1.24: +D20 Entwaldungsstopp (=49+1); v1.5: +D19 (=48+1) |
 | **n_domains** | **11** | A–K (Domain K voll-integriert 2026-05-28 v1.5) |
-| **n_yaml_quantified** | 48 | YAML SSOT (47 apps + 1 community; abgeleitet, CI-geprüft seit 2026-10-14) — **Subset** des Katalogs |
-| CO2-Reduktion (YAML, hart) | -27.84 Gt/yr | v1.18: B08, B13 nicht belegt, I33 -0.6 (vorher v1.17 -30.04). v1.17: B12 Biomasse nicht belegt (vorher v1.16 -32.54). v1.16: C15 -0.70, I39 -0.70, D14 -0.439, I40 -0.40, D22 0.0 neu (vorher v1.15 -30.30). v1.15: D21 Moorschutz und Wiedervernässung -1.072 neu, D16 -3.762 → -3.368 (vorher v1.14 -29.62). v1.14: C11 -15.0 → -11.04 (Strom-Deckel, IEA) (vorher v1.13 -30.88). v1.13: D16 -3.762 (Griscom 2017), D20 Entwaldungsstopp -2.897 neu (vorher v1.12 -29.22). v1.12, ohne die indirekten Domänen A, E bis H (-13.2 Gt) und ohne die nicht belegten J01, I34, C-2026-008; B07 -3.7, Domäne B -9.8 (vorher v1.11 -40.32; v1.10 -56.20; v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
+| **n_yaml_quantified** | 49 | YAML SSOT (48 apps + 1 community; abgeleitet, CI-geprüft seit 2026-10-14) — **Subset** des Katalogs |
+| CO2-Reduktion (YAML, hart) | -28.24 Gt/yr | v1.19: I41 Elektroautos -0.40 neu (vorher v1.18 -27.84). v1.18: B08, B13 nicht belegt, I33 -0.6 (vorher v1.17 -30.04). v1.17: B12 Biomasse nicht belegt (vorher v1.16 -32.54). v1.16: C15 -0.70, I39 -0.70, D14 -0.439, I40 -0.40, D22 0.0 neu (vorher v1.15 -30.30). v1.15: D21 Moorschutz und Wiedervernässung -1.072 neu, D16 -3.762 → -3.368 (vorher v1.14 -29.62). v1.14: C11 -15.0 → -11.04 (Strom-Deckel, IEA) (vorher v1.13 -30.88). v1.13: D16 -3.762 (Griscom 2017), D20 Entwaldungsstopp -2.897 neu (vorher v1.12 -29.22). v1.12, ohne die indirekten Domänen A, E bis H (-13.2 Gt) und ohne die nicht belegten J01, I34, C-2026-008; B07 -3.7, Domäne B -9.8 (vorher v1.11 -40.32; v1.10 -56.20; v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
 
 ---
 
 ## Zu prüfen (Prognose, zählt nicht)
 
-Dreizehn Hebel ohne ausreichenden Beleg stehen in `canon/data/zu_pruefen.yaml`: Holzbau, grüner Wasserstoff, CO₂-Abscheidung Industrie, klinkerarmer Zement (neu 2026-12-22), elektrische Lkw und Busse, Grüngürtel, sichere Nutzung belasteter Böden mit Hanf, Tempo-Assistent (I35), Resiliente Städte (ohne Zahl), Nachhaltige Biomasse B12 (ohne Zahl), Biopolymere B08, On-Demand-Fertigung B13, Bodensanierung metallbelasteter Äcker (ohne Zahl). Die zehn mit Potenzialrechnung ergeben zusammen -0.5 bis -3.0 Gt CO₂e/yr. B08, B12 und B13 bleiben unter den 56 Hebeln, die übrigen gehören nicht dazu. Alle zählen in keiner Summe mit.
+Dreizehn Hebel ohne ausreichenden Beleg stehen in `canon/data/zu_pruefen.yaml`: Holzbau, grüner Wasserstoff, CO₂-Abscheidung Industrie, klinkerarmer Zement (neu 2026-12-22), elektrische Lkw und Busse, Grüngürtel, sichere Nutzung belasteter Böden mit Hanf, Tempo-Assistent (I35), Resiliente Städte (ohne Zahl), Nachhaltige Biomasse B12 (ohne Zahl), Biopolymere B08, On-Demand-Fertigung B13, Bodensanierung metallbelasteter Äcker (ohne Zahl). Die zehn mit Potenzialrechnung ergeben zusammen -0.5 bis -3.0 Gt CO₂e/yr. B08, B12 und B13 bleiben unter den 57 Hebeln, die übrigen gehören nicht dazu. Alle zählen in keiner Summe mit.
 
 ---
 
@@ -317,6 +318,9 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 ---
 
 ## Versions-History
+
+**v1.30 (2026-12-22, Elektroautos):**
+- Neu: I41 Elektroautos -0.40 (IPCC AR6 WGIII Tab. 12.3, ohne Überschneidung mit I39 und I33). Domäne I -1.70 → -2.10, reduktion_hart -27.84 → -28.24. Hebel-Anzahl 56 → 57. SEC-J nicht bewertet. Entscheidung: `canon/decisions/DEC_2026-12-22_i41_elektroautos.md` (Yoka)
 
 **v1.29 (2026-12-22, B08, B13, I33):**
 - B08 -1.5 → `?`, B13 -0.3 → `?`, I33 -1.0 → -0.6. Domäne B -7.3 → -5.5, Domäne I -2.10 → -1.70, reduktion_hart -30.04 → -27.84. Hebel-Anzahl (56) und SEC-J unverändert. Entscheidung: `canon/decisions/DEC_2026-12-22_b08_b13_i33.md` (Yoka)
