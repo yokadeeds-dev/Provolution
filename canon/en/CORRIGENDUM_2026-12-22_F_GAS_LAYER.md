@@ -26,5 +26,6 @@ All values in Gt CO₂(eq)/yr; percentages relative to 57.7 Gt CO₂eq (2024). A
 ## 3. Known remaining issues
 
 - Part of this reduction is already agreed under the Kigali Amendment; the share is not quantified here.
+- The totals above are superseded by [`CORRIGENDUM_2026-12-22_B08_B13_I33.md`](CORRIGENDUM_2026-12-22_B08_B13_I33.md).
 - The canon has no dedicated lever for refrigerants.
 - See `canon/LIMITATIONS.md` #16.

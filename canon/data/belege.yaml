@@ -278,6 +278,15 @@ belege:
     rechnung: "-(oepnv_gt + rad_gt)"
     hinweis: "Kosten < 0 USD/t, 2030, ±50 % (DEC_2026-12-22_belegte_hebel_aufnahme). IPCC weist darauf hin, dass sich Potenziale gegenseitig beeinflussen können"
 
+  - id: I33
+    ziel: co2_master.yaml#domains.I_mobilitaet.apps.I33_kreislauf_auto
+    wert: -0.60
+    rolle: einsparung
+    zahlen:
+      effizienz_gt: {wert: 0.6, einheit: "Gt CO2e/Jahr", bedeutung: einsparung, quelle: ipcc_ar6_wg3_kap12, seite: "Tab. 12.3", zitat: "Light duty vehicles – fuel efficiency | 0.6"}
+    rechnung: "-effizienz_gt"
+    hinweis: "2030, ±50 %; Kostenspalte im gelesenen Seitentext nicht erkennbar; ohne E-Pkw (eigene Zeile, 0.5-0.7) (DEC_2026-12-22_b08_b13_i33)"
+
   - id: I40
     ziel: co2_master.yaml#domains.I_mobilitaet.apps.I40_effizienz_lkw_bus
     wert: -0.40
@@ -309,12 +318,12 @@ offen:
   - {ziel: "co2_master.yaml#domains.A_governance.apps.A04_szenarien_vergleich", grund: indirekt_nicht_addiert}
   - {ziel: "co2_master.yaml#domains.A_governance.apps.A05_pilotprojekt_framework", grund: indirekt_nicht_addiert}
   - {ziel: "co2_master.yaml#domains.A_governance.apps.A06_skalierungs_protokoll", grund: indirekt_nicht_addiert}
-  - {ziel: "co2_master.yaml#domains.B_production.apps.B08_bio_polymere", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.B_production.apps.B08_bio_polymere", grund: null_nicht_belegt}
   - {ziel: "co2_master.yaml#domains.B_production.apps.B09_materialfluss_steuerung", grund: indirekt_nicht_addiert}
   - {ziel: "co2_master.yaml#domains.B_production.apps.B10_abfall_zu_ressource", grund: in_anderem_wert_enthalten}
   - {ziel: "co2_master.yaml#domains.B_production.apps.B11_transformation", grund: summenwirksam_ohne_herleitung}  # gestützt durch IPCC Tab. 12.3 (1.75 bis 2.91), exakte Herleitung fehlt; studies/B11_HERLEITUNG_2026-12-22/PRUEFUNG_B11_2026-12-22.md
   - {ziel: "co2_master.yaml#domains.B_production.apps.B12_biomasse", grund: null_nicht_belegt}
-  - {ziel: "co2_master.yaml#domains.B_production.apps.B13_lokale_on_demand_fertigung", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.B_production.apps.B13_lokale_on_demand_fertigung", grund: null_nicht_belegt}
   - {ziel: "co2_master.yaml#domains.C_energy.apps.C12_speicher", grund: summenwirksam_ohne_herleitung}
   - {ziel: "co2_master.yaml#domains.C_energy.apps.C13_smart_grid", grund: summenwirksam_ohne_herleitung}
   - {ziel: "co2_master.yaml#domains.C_energy.apps.C14_dezentral", grund: summenwirksam_ohne_herleitung}
@@ -331,7 +340,6 @@ offen:
   - {ziel: "co2_master.yaml#domains.H_meta.apps.H30_finanzierung", grund: indirekt_nicht_addiert}
   - {ziel: "co2_master.yaml#domains.H_meta.apps.H31_regulierung", grund: indirekt_nicht_addiert}
   - {ziel: "co2_master.yaml#domains.H_meta.apps.H32_koordination", grund: indirekt_nicht_addiert}
-  - {ziel: "co2_master.yaml#domains.I_mobilitaet.apps.I33_kreislauf_auto", grund: summenwirksam_ohne_herleitung}
   - {ziel: "co2_master.yaml#domains.I_mobilitaet.apps.I34_kreislauf_lnf", grund: null_nicht_belegt}
   - {ziel: "co2_master.yaml#domains.J_konstruktion.apps.J01_kreislauf_gebaeude", grund: null_nicht_belegt}
   - {ziel: "co2_master.yaml#community_integrations.integrations.C-2026-008.co2_impact_gt_per_year", grund: null_nicht_belegt}

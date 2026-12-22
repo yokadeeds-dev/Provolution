@@ -8,12 +8,12 @@
 # Vorzeichen: negativ = weniger Emissionen. Einheit: Gt CO2e/Jahr. Geprüft von _tools/check_belege.py.
 # zahlen.art: annahme = Setzung von Provolution; quelle = Zahl aus der genannten Quelle.
 
-version: "0.3"  # 2026-12-22: B12 Biomasse ergänzt (ohne Zahl)
+version: "0.4"  # 2026-12-22: B08 Biopolymere, B13 On-Demand-Fertigung ergänzt; 2026-12-22: B12 Biomasse ergänzt (ohne Zahl)
 datum: "2026-12-22"
 zaehlt_in_summe: false
 
 summe:
-  prognose: [-2.11, -0.50]  # einfache Addition der Grenzen; Wasserstoff überlappt B11, CCS nicht (eigene Zeile bei IPCC, geprüft 2026-12-22)
+  prognose: [-3.00, -0.50]  # einfache Addition der Grenzen; Wasserstoff überlappt B11, CCS nicht (eigene Zeile bei IPCC, geprüft 2026-12-22)
   hinweis: "Obergrenze ohne Abzug von Überschneidungen; IPCC warnt, dass sich Potenziale nicht ohne Weiteres summieren lassen"
 
 eintraege:
@@ -136,3 +136,29 @@ eintraege:
     zahlen: {}
     prognose: null  # kein zusätzlicher Betrag erkennbar: Biostrom in C11, Industrie in B11, Biokraftstoffe und BECCS keine Hebel
     fehlt: "Konzept mit Rohstoff, Herkunft, Menge und Nutzung; Teil, der nicht schon in B11 oder C11 zählt; Natur-Tor. Siehe DEC_2026-12-22_b12_biomasse"
+
+  biopolymere:
+    name: "Biopolymere aus Hanf (B08)"
+    frueher: "B08, -1.5 ohne Beleg, bis 2026-12-22 in der Kanon-Summe"
+    kanon_ziel: "co2_master.yaml#domains.B_production.apps.B08_bio_polymere"
+    zahlen:
+      voller_ersatz: {wert: 1.7, einheit: "Gt CO2e/Jahr", quelle: "Zheng & Suh 2019, https://doi.org/10.1038/s41558-019-0459-z (100 % Biokunststoff aus Zuckerrohr, 2050; Mais 1.0)"}
+      anteil_hoch: {wert: 0.50, einheit: "Anteil", art: annahme}  # Zielwert aus Band 4, 50 % in 20 Jahren
+      anteil_tief: {wert: 0, einheit: "Anteil", art: annahme}  # 0 = Landnutzung oder B07 zehren den Vorteil auf
+    rechnung_hoch: "-voller_ersatz * anteil_hoch"
+    rechnung_tief: "-voller_ersatz * anteil_tief"
+    prognose: [-0.85, 0.0]
+    fehlt: "Ökobilanz für Biokunststoff aus Hanf, Wirkung der Landnutzung, Abgrenzung zu B07; 2025 nur rund 0,5 % Marktanteil. Siehe DEC_2026-12-22_b08_b13_i33"
+
+  on_demand_fertigung:
+    name: "Lokale On-Demand-Fertigung (B13)"
+    frueher: "B13, -0.3 ohne Beleg, bis 2026-12-22 in der Kanon-Summe"
+    kanon_ziel: "co2_master.yaml#domains.B_production.apps.B13_lokale_on_demand_fertigung"
+    zahlen:
+      container_gt: {wert: 0.2406, einheit: "Gt CO2/Jahr", quelle: "Xeneta, Containerschifffahrt 2024, https://www.xeneta.com/blog/record-breaking-carbon-emissions-in-ocean-container-shipping-heres-what-shippers-need-to-know"}
+      anteil_hoch: {wert: 0.15, einheit: "Anteil", art: annahme}  # Band 4: 5-15 % ersetzte Standardware
+      anteil_tief: {wert: 0, einheit: "Anteil", art: annahme}  # 0 = höherer Energiebedarf im 3D-Druck gleicht den Vorteil aus
+    rechnung_hoch: "-container_gt * anteil_hoch"
+    rechnung_tief: "-container_gt * anteil_tief"
+    prognose: [-0.04, 0.0]
+    fehlt: "Beleg für weniger Überproduktion; 3D-Druck ist meist nur bei kleinen Stückzahlen im Vorteil (Jung et al. 2023, https://doi.org/10.1021/acs.est.2c04927). Siehe DEC_2026-12-22_b08_b13_i33"
