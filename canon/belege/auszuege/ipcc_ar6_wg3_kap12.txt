@@ -14,6 +14,8 @@ Options for the transportation sector have an uncertainty of ±50%.
 Light duty vehicles – shift to public transport | 0.5
 Light duty vehicles – shift to bikes and e-bikes | 0.2
 Heavy duty vehicles – fuel efficiency | 0.4
+Light duty vehicles – fuel efficiency | 0.6 (ergänzt 2026-12-22 aus dem Seitentext; Kostenspalte dort nicht erkennbar)
+Light duty vehicles – electric vehicles | Estimated potential is 0.5-0.7 GtCO2-eq, depending on the carbon intensity of the electricity supplied to the vehicles. (ergänzt 2026-12-22)
 Heavy duty vehicles – electric vehicles | Estimated potential is 0.2 GtCO2-eq. Mitigation costs are variable.
 Carbon capture, utilisation and storage (CCU and CCS) | 0.15 (0.08–0.36)
 Bioelectricity (excluding BECCS) | 0.86 ±50 % (ergänzt 2026-12-22 aus dem Seitentext, Kostenspalte nicht erkennbar; ohne Wärme in Gebäuden und Industrie)

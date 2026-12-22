@@ -10,7 +10,7 @@
 
 Band 4 dokumentiert **n kanonische Provolution-Hebel** (aktuell **56 Hebel im Kanon über 11 Domänen A–K**, davon **38 band4-canonical** mit Vollkonzept; Stand v1.5 2026-05-29). n wächst dynamisch via AUTO-INTEGRATE. Autoritative Zählung und Werte-Glossar: [`canon/STATUS.md`](../STATUS.md).
 
-**Kernaussage:** Die n kanonischen Hebel bilden ein vollständiges, konsistentes System zur systematischen Klimatransformation. Bei voller Implementation reduzieren sie CO₂-Emissionen um **-30.04 Gt/Jahr** (52,1 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; gescreentes Potenzial, keine Prognose — realistischer Netto-Median −16,1 Gt/Jahr, siehe canon/STATUS.md §2).
+**Kernaussage:** Die n kanonischen Hebel bilden ein vollständiges, konsistentes System zur systematischen Klimatransformation. Bei voller Implementation reduzieren sie CO₂-Emissionen um **-27.84 Gt/Jahr** (48,2 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; gescreentes Potenzial, keine Prognose — realistischer Netto-Median −14,7 Gt/Jahr, siehe canon/STATUS.md §2).
 
 **Basis:** Alle Hebel werden nach dem **SEC-Prinzip** (Band 1) geprüft. S, E und C zählen nur mit Beleg. Alle drei belegt sind seit 2026-12-20 nur bei C11, deshalb hat nur C11 einen Score; ein Durchschnitt entfällt (`canon/decisions/DEC_2026-12-19_E_methode.md`, `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`).
 
@@ -498,7 +498,7 @@ Material-Deklaration und Circularity-Claims human-auditiert. Menschliche Entsche
 
 ### B08: BIOPOLYMERE (HANF)
 
-**SEC-J-Score:** nicht berechenbar (S und E nicht belegt) | **Band:** 4 | **CO₂:** -1.5 Gt/Jahr
+**SEC-J-Score:** nicht berechenbar (S und E nicht belegt) | **Band:** 4 | **CO₂:** nicht belegt (bis 2026-12-22: -1.5 Gt/Jahr, `canon/decisions/DEC_2026-12-22_b08_b13_i33.md`)
 
 #### 1. DEFINITION
 Ersatz petrochemischer Polymere durch biobasierte Alternativen aus nachwachsenden Rohstoffen. Fokus auf Hanf wegen hoher CO₂-Bindung, schnellem Wachstum, Multi-Nutzbarkeit.
@@ -508,14 +508,14 @@ Ersatz petrochemischer Polymere durch biobasierte Alternativen aus nachwachsende
 **Zielgruppe:** Polymer-Hersteller, Verpackung, Automotive, Bau
 
 #### 2. SEC-NACHWEIS
-- **Sufficient:** CO₂-Reduktion 1.5 Gt/Jahr (50% Substitution), Plastik-Abfall -60%, W_min 1 Gt ✅
+- **Sufficient:** CO₂-Reduktion nicht belegt (selbst 100 % Ersatz spart laut [Zheng & Suh 2019](https://doi.org/10.1038/s41558-019-0459-z) 2050 nur 1,0 bis 1,7 Gt; Hanf nicht gerechnet), Plastik-Abfall -60%, W_min 1 Gt ✅
 - **Efficient:** Hanf bindet netto rund 2,46 t CO₂/ha (vorläufig, siehe D17), kostenneutral bei Scale ✅
 - **Consistent:** Kompatibel mit B07 (Kreislauf), D17 (Hanf-Anbau) ✅
 - **Just:** Stärkt ländliche Strukturen (100k FTE Farmer) gegenüber globalen Petrochemie-Konzernen (J3 Verteilung). Constraint: DIN EN 13432- und THC-Zertifizierung darf keine Markteintrittsbarriere für Kleinbauern werden ⚠️
 - **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:0.50, J:? — J quellengeprüft 2026-12-21, nicht belegt: Veto ungeprüft, bis dahin 0.85)
 
 #### 3. WIRKUNG
-- **Primär:** CO₂-Reduktion 1.5 Gt/Jahr, Plastik-Abfall -60%
+- **Primär:** CO₂-Reduktion nicht belegt (Prognose 0 bis -0,85 Gt/Jahr, zählt nicht), Plastik-Abfall -60%
 - **Sekundär:** Boden-Regeneration, Bio-Diversität +25%, Mikro-Plastik -80%
 - **Indikatoren:** Hanf-Anbau 1→50 Mha, Bio-Polymer 2%→50% (20 Jahre)
 
@@ -678,7 +678,7 @@ Gefahrstoff-Detektion (Batterien, Chemikalien) mit menschlicher Bestätigung. Sc
 
 ### B13: LOKALE ON-DEMAND-FERTIGUNG
 
-**SEC-J-Score:** nicht berechenbar (S und E nicht belegt) | **Band:** 4 | **CO₂:** -0.2 bis -0.5 Gt/Jahr | **Integriert:** 2026-05-27 (aus Lesbare-Form-Erzählarbeit) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29)
+**SEC-J-Score:** nicht berechenbar (S und E nicht belegt) | **Band:** 4 | **CO₂:** nicht belegt (bis 2026-12-22: -0.2 bis -0.5 Gt/Jahr, `canon/decisions/DEC_2026-12-22_b08_b13_i33.md`) | **Integriert:** 2026-05-27 (aus Lesbare-Form-Erzählarbeit) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29)
 
 #### 1. DEFINITION
 Verlagerung industrieller Fertigung von zentralen Massenproduktions-Anlagen mit globalen Lieferketten zu **regionalen Cluster-Fabriken mit bedarfsgerechter (On-Demand-) Produktion**. Zentrale Komponenten: lokal verfügbares Bio-Filament (insbesondere aus Hanf-Cellulose, vgl. B08/D17), 3D-Druck als Hauptfertigungstechnologie, digitale Bestell- und Distributions-Plattformen.
@@ -688,7 +688,7 @@ Verlagerung industrieller Fertigung von zentralen Massenproduktions-Anlagen mit 
 **Zielgruppe:** Konsumgüter-Hersteller, Logistik-Branche, Kommunen (Cluster-Förderung), Maker- und Repair-Communities, Bio-Polymer-Industrie, regionale Wirtschaftsförderung
 
 #### 2. SEC-NACHWEIS
-- **Sufficient:** Adressiert ~5–15% der globalen Container-Sektor-Emissionen plus Material-/Energie-Verschwendung durch Überproduktion. CO₂-Einsparung -0.2 bis -0.5 Gt/Jahr (konservativ). W_min 0.15 Gt ✅
+- **Sufficient:** Adressiert ~5–15% der globalen Container-Sektor-Emissionen plus Material-/Energie-Verschwendung durch Überproduktion. CO₂-Einsparung nicht belegt; der Containeranteil ergibt nur 0,012 bis 0,036 Gt/Jahr. W_min 0.15 Gt ✅
 - **Efficient:** Cluster-Investition €1–10 Mio. (vs. €100M+ für klassische Mass-Production-Anlage). Bedarfsgerechte Auslastung statt Überproduktion → ROI 5–8 Jahre ✅
 - **Consistent:** Vollständig systemkonform: nutzt B08 (Biopolymere als Material), B07 (Kreislauf als Logistik-Prinzip), D17 (Hanf als Faserquelle), G27 (MRV für Bedarfssteuerung) ✅
 - **Just:** Demokratisiert Produktionsmittel — regionale Cluster-Fertigung und On-Demand-Ersatzteile verlagern Wertschöpfung (~€100 Mrd/Jahr) in die Fläche, stärken Reparierbarkeit und Resilienz gegen globale Lieferketten-Asymmetrien ✅
@@ -2142,13 +2142,13 @@ Diplomatische Entscheidungen ausschließlich human. Nationale Souveränität str
 **Zweck:** Verkehr/Mobilität als Carbon-Sink und systemische Rohstoff-Verwertung statt linearer Material- und Energie-Verschwendung
 **Hebel:** 2 (I33 ausgeschrieben, I34 STUB)
 **Durchschnittlicher SEC-Score:** nicht berechenbar (E nicht für alle Hebel belegt, `canon/decisions/DEC_2026-12-19_E_methode.md`)
-**CO₂-Impact:** -1.0 Gt/Jahr (I33) + -0.3 Gt/Jahr (I34 STUB)
+**CO₂-Impact:** -0.6 Gt/Jahr (I33); I34 STUB nicht belegt
 
 ---
 
 ### I33: KREISLAUF-AUTO
 
-**SEC-J-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4 | **CO₂:** -1.0 Gt/Jahr (global; -36 Mt/Jahr für DE bei 49 Mio. PKW) | **Promoted:** 2026-05-28 (aus STUB → band4-canonical) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29)
+**SEC-J-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4 | **CO₂:** -0.6 Gt/Jahr (IPCC AR6 WGIII Tab. 12.3, Kraftstoff-Effizienz Pkw, 2030, ±50 %; bis 2026-12-22: -1.0, `canon/decisions/DEC_2026-12-22_b08_b13_i33.md`) | **Promoted:** 2026-05-28 (aus STUB → band4-canonical) | **SEC-J:** PR #13 (PS-U 2.0 STANDARD, 2026-05-29)
 
 #### 1. DEFINITION
 Dekonstruktion des Automobils von einer linearen Zerstörungsmaschine zu einem zirkulären Fortbewegungsmittel. Ein modulares System aus fünf Bausteinen, von denen jeder eigenständigen Wert hat und die in Kombination ökonomisch und systemisch optimal wirken — aber nicht physikalisch voneinander abhängen (Motorsport-Belege zeigen: Naturfaser-Composites funktionieren auch unter Extrembedingungen):
@@ -2166,14 +2166,14 @@ Das Fahrzeug wird vom CO₂-Emittenten zum strukturellen Kohlenstoffspeicher (Ca
 **Zielgruppe:** Gesetzgeber (Tempolimit, Zulassungsbedingungen), Automobil-Industrie, KMU im Leichtbau (Bio-Composite-Märkte), Mobilitäts-Forschung, Verbraucher
 
 #### 2. SEC-NACHWEIS
-- **Sufficient:** CO₂-Einsparung ~1,0 Gt/Jahr global bei vollständiger Umsetzung (DE 36 Mt/Jahr bei 49 Mio. PKW, linear skaliert auf weltweit ~1,5 Mrd. PKW). W_min 0,5 Gt ✅
+- **Sufficient:** CO₂-Einsparung 0,6 Gt/Jahr global (IPCC; nur weniger Verbrauch je Kilometer). Die frühere Hochrechnung von Deutschland (36 Mt/Jahr) auf ~1,5 Mrd. PKW ist nicht haltbar, weil sie das deutsche Tempolimit auf alle Länder überträgt. W_min 0,5 Gt ✅
 - **Efficient:** Hardware-Drossel auf 130 km/h spart ~300 kg Fahrzeugmasse pro Auto durch Wegfall von Über-Engineering (Hochleistungsbremsen, Schwerlastreifen, versteifte Crash-Strukturen, überdimensionierte Kühlung); Bio-Composite-Karosserie nochmal ~150 kg. Gesamtreduktion ca. 450 kg. Tempolimit-Effekt (UBA 2024): 6,6–6,7 Mt CO₂/Jahr DE durch geringeren Kraftstoffverbrauch, Routenwahl- und Nachfrageeffekte. ✅
 - **Consistent:** Vollständig systemkonform: nutzt B07 (Kreislauf), B08 (Biopolymere), B13 (lokale On-Demand-Fertigung für Ersatzteile), C11–C14 (Erneuerbare Energie für BEV-Antrieb), D17 (Hanf-Anbau mit D17a Mehrfachernte + D17b Faser-Gleis), Komplement zu J01 (Kreislauf-Gebäude, gleiche Kaskaden-Logik) ✅
 - **Just:** Lasten tragen primär Premium-Industrie und Top-Einkommen — durch Vmax-Drosselung verlieren sie das implizite Privileg, Verkehrsregeln technisch übertreten zu können. Nutzen (Lärm-, Feinstaub-, Unfallreduktion, günstige Mobilität durch längere Batterie-Lebensdauer und kleinere Fahrzeuge) fließt Mehrheit und vulnerablen Gruppen zu ✅
 - **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:? — J quellengeprüft 2026-12-21, nicht belegt: Veto ungeprüft, bis dahin 0.88)
 
 #### 3. WIRKUNG
-- **Primär:** CO₂-Einsparung ~1,0 Gt/Jahr global. DE-Aggregat (49 Mio. PKW): Tempolimit-Effekt 6,7 Mt + Betriebs-Einsparung durch Massenreduktion ~22 Mt + Produktions-Vorteil durch Hanf-Sink statt Stahl ~7 Mt (bei 2,8 Mio. Neuzulassungen). Fahrzeugmasse -450 kg im Schnitt.
+- **Primär:** CO₂-Einsparung 0,6 Gt/Jahr global. DE-Aggregat (49 Mio. PKW, Betriebs- und Produktionsanteil ohne Quelle): Tempolimit-Effekt 6,7 Mt + Betriebs-Einsparung durch Massenreduktion ~22 Mt + Produktions-Vorteil durch Hanf-Sink statt Stahl ~7 Mt (bei 2,8 Mio. Neuzulassungen). Fahrzeugmasse -450 kg im Schnitt.
 - **Sekundär:**
   - Batterie-Lebensdauer von ~15 auf 25–30 Jahre durch geringere C-Raten und reduzierte Hitze-Spitzen
   - Reifenabrieb (Mikroplastik) durch geringere Anfahrmomente und kleineres Fahrzeuggewicht deutlich reduziert
@@ -2783,7 +2783,7 @@ Die n kanonischen Hebel bilden ein **vernetztes System** mit drei Ebenen:
 - B07, C11, D16 auf voller Kapazität
 - **Net-Zero bis 2040-2050 als Ziel** (rechnerisch erreicht es im Median kein Szenario; am nächsten kommt C mit 98,9 % über alle Treibhausgase)
 
-**Impact:** -30.04 Gt CO₂/Jahr (Potenzial), System vollständig implementiert, Star Trek-Moment
+**Impact:** -27.84 Gt CO₂/Jahr (Potenzial), System vollständig implementiert, Star Trek-Moment
 
 ---
 
@@ -2806,7 +2806,7 @@ Alle übrigen Hebel: nicht berechenbar, weil S, E oder C nicht belegt ist. Bis 2
 5. B12 Biomasse - -2,5 Gt/Jahr
 6. B10 Abfall-Ressource - -2 Gt CO₂eq/Jahr (Deponie-Methan; zählt seit 2026-12-21 in der CH₄-Schicht, nicht in der CO₂-Summe)
 
-**Total CO₂-Impact:** -30.04 Gt/Jahr (52,1 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; Potenzial, keine Prognose)
+**Total CO₂-Impact:** -27.84 Gt/Jahr (48,2 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; Potenzial, keine Prognose)
 
 ---
 
@@ -2840,15 +2840,15 @@ Alle übrigen Hebel: nicht berechenbar, weil S, E oder C nicht belegt ist. Bis 2
 | **Domain-Ø SEC-J** | für alle Domänen nicht berechenbar (bis 2026-12-19: A 0,92 · B 0,884 · C 0,90 · D 0,894 · I 0,913 · J 0,93 · K 0,913; E, F, G, H schon seit 2026-12-18) |
 | **SEC-J Warnschwellen (J < 0,80)** | **3 Hebel:** B09 J=0,72 (Algorithmisches-Management) · **B11 J=0,78** (H2-Just-Transition, PR #13) · **B12 J=0,75** (Tank-oder-Teller, PR #13) — Implementierungs-Auflagen in `impact_master.yaml` v2.4 `sec_j_scores.implementation_constraints` |
 | **J-Veto-Auslösungen (J < 0,50)** | 0 (keine) |
-| **CO₂-Potential Schicht 1 (direkt, Domain B, C, D, I, J, K + Communities)** | **−30,04 Gt/Jahr** (`co2_master.yaml` v1.17: B12 Biomasse nicht belegt und nicht addiert; v1.16: −32,54, C15 −0,70, I39 −0,70, D14 −0,439, I40 −0,40 und D22 0,0 neu; v1.15: −30,30, D21 Moorschutz und Wiedervernässung −1,072 neu, D16 −3,762 → −3,368; v1.14: −29,62, C11 −15,0 → −11,04, Strom-Deckel nach IEA; v1.13: −30,88, D20 Entwaldungsstopp −2,897 neu, D16 −5,0 → −3,762 nach Griscom et al. 2017; v1.12: −29,22, B07 −3,7, Domäne B −9,8; J01, I34, C-2026-008 nicht belegt und nicht addiert; v1.11: −40,32, indirekte Domänen A, E bis H mit −13,2 Gt nicht addiert, D17 Hanf vorläufig −0,12; v1.10: −56,20; v1.9: −56,56; v1.8: −57,05; v1.4: −58,6; v1.2: −59,8) |
-| **CO₂-Potential netto Szenario B (Erwartungswert, Monte-Carlo)** | **Median −16,1 Gt/yr [90 %-KI: −20,5, −12,2]** (N=10 000, `monte_carlo.py`) |
-| **alle Treibhausgase netto Szenario B** | **Median −20,5 Gt CO₂eq/yr [90 %-KI: −25,0, −16,4]** (`ghg_monte_carlo.py`) |
-| **CO₂-Potential netto Szenario S (50 %-Stresstest, PF-E7)** | Median −2,63 Gt/yr [90 %-KI: −5,5, −0,1] |
+| **CO₂-Potential Schicht 1 (direkt, Domain B, C, D, I, J, K + Communities)** | **−27,84 Gt/Jahr** (`co2_master.yaml` v1.18: B08, B13 nicht belegt, I33 −0,6; v1.17: −30,04, B12 Biomasse nicht belegt und nicht addiert; v1.16: −32,54, C15 −0,70, I39 −0,70, D14 −0,439, I40 −0,40 und D22 0,0 neu; v1.15: −30,30, D21 Moorschutz und Wiedervernässung −1,072 neu, D16 −3,762 → −3,368; v1.14: −29,62, C11 −15,0 → −11,04, Strom-Deckel nach IEA; v1.13: −30,88, D20 Entwaldungsstopp −2,897 neu, D16 −5,0 → −3,762 nach Griscom et al. 2017; v1.12: −29,22, B07 −3,7, Domäne B −9,8; J01, I34, C-2026-008 nicht belegt und nicht addiert; v1.11: −40,32, indirekte Domänen A, E bis H mit −13,2 Gt nicht addiert, D17 Hanf vorläufig −0,12; v1.10: −56,20; v1.9: −56,56; v1.8: −57,05; v1.4: −58,6; v1.2: −59,8) |
+| **CO₂-Potential netto Szenario B (Erwartungswert, Monte-Carlo)** | **Median −14,7 Gt/yr [90 %-KI: −18,8, −11,0]** (N=10 000, `monte_carlo.py`) |
+| **alle Treibhausgase netto Szenario B** | **Median −19,1 Gt CO₂eq/yr [90 %-KI: −23,3, −15,3]** (`ghg_monte_carlo.py`) |
+| **CO₂-Potential netto Szenario S (50 %-Stresstest, PF-E7)** | Median −1,87 Gt/yr [90 %-KI: −4,6, +0,5] |
 | **Finanzierung verfügbar** | €4.5 Billion/Jahr |
 | **Innovation-Beschleunigung** | -50% Time-to-Market |
 | **Fallbeispiele** | 200+ (inkl. Motorsport-Pilote I33; Pilot-Projekt-Register K01–K04 in KAPITEL 10b dokumentiert) |
 | **Real-World-validiert** | 100% (band4-canonical inkl. D19 + K01–K04 v1.5) |
-| **Zeithorizont Net-Zero** | 2040-2050 als Ziel (im Median erreicht es kein Szenario; optimistisches Szenario C: CO₂ 39,7 %, alle Treibhausgase 48,3 % der Baseline; Erwartungswert B: 28,0 % bzw. 35,5 %) |
+| **Zeithorizont Net-Zero** | 2040-2050 als Ziel (im Median erreicht es kein Szenario; optimistisches Szenario C: CO₂ 36,7 %, alle Treibhausgase 45,3 % der Baseline; Erwartungswert B: 25,6 % bzw. 33,1 %) |
 | **Methodik-Prüfung** | PF v1.0.1 (Probatio Familia, externe Methodik-Audit) — Verdict TEILBESTANDEN, alle 4 kritischen Ebenen ✅; E4/E7 in Bilanz-Studie v1.5 mit Monte-Carlo + Stresstest adressiert (Re-Run nach Drift-Resolution durchgeführt) |
 
 ---
@@ -2953,7 +2953,7 @@ Siehe `40_WORK/TEMPLATE_ANWENDUNG.md` für vollständiges Template und `40_WORK/
 ### Kernaussagen
 
 **1. Mathematischer Nachweis:**
-Provolution kann Klimakrise lösen. **-30.04 Gt CO₂/Jahr** Potenzial bei voller Implementation = 52,1 % der globalen Emissionen (Baseline 57,7 Gt CO₂eq 2024; realistischer Netto-Median −16,1 Gt CO₂ bzw. −20,5 Gt CO₂eq für alle Treibhausgase).
+Provolution kann Klimakrise lösen. **-27.84 Gt CO₂/Jahr** Potenzial bei voller Implementation = 48,2 % der globalen Emissionen (Baseline 57,7 Gt CO₂eq 2024; realistischer Netto-Median −14,7 Gt CO₂ bzw. −19,1 Gt CO₂eq für alle Treibhausgase).
 
 **2. System-Ansatz ist essentiell:**
 Einzelne Hebel reichen nicht. Die n kanonischen Hebel bilden ein vollständiges, konsistentes System.

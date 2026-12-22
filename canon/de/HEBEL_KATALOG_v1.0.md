@@ -46,12 +46,12 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
 | B07 | KREISLAUFWIRTSCHAFT | kreislaufwirtschaft | band4-canonical | -3.7 | v1.23: vorher -23.0 ohne Herleitung; jetzt Materialteil nach Ellen MacArthur Foundation 2019; schließt B10 ein |
-| B08 | BIOPOLYMERE (HANF) | bio_polymere | band4-canonical | -1.5 | konsistent |
+| B08 | BIOPOLYMERE (HANF) | bio_polymere | band4-canonical | ? | bis 2026-12-22 -1.5, jetzt nicht belegt (`DEC_2026-12-22_b08_b13_i33`) |
 | B09 | MATERIALFLUSS-STEUERUNG | materialfluss_steuerung | band4-canonical | -0.5 | ✅ konsistent (v1.5 Drift-Resolution 2026-05-28: Tag wasserstoff/-2.8 → materialfluss_steuerung/-0.5 nach band4-canonical) |
 | B10 | ABFALL-ZU-RESSOURCE | abfall_zu_ressource | band4-canonical | -2.0 | ✅ konsistent (v1.5 Drift-Resolution 2026-05-28: Tag ccs/-1.2 → abfall_zu_ressource/-2.0 nach band4-canonical) |
 | B11 | — | transformation | yaml-only | -1.8 | nicht in Band 4; YAML seit Commit 6bc312e; Umfang und Wert geprüft 2026-12-22: Brennstoffwechsel und Prozessumstellung, gestützt durch IPCC (1,75 bis 2,91 Gt), `studies/B11_HERLEITUNG_2026-12-22/PRUEFUNG_B11_2026-12-22.md` |
 | B12 | — | biomasse | yaml-only | ? | nicht in Band 4; bis 2026-12-22 -2.5 ohne Herleitung, jetzt nicht belegt (`DEC_2026-12-22_b12_biomasse`) |
-| B13 | LOKALE ON-DEMAND-FERTIGUNG | (noch nicht in YAML) | band4-canonical | -0.2 bis -0.5 | neu 2026-05-27 (aus Lesbare-Form integriert) — YAML-Eintrag ausstehend |
+| B13 | LOKALE ON-DEMAND-FERTIGUNG | lokale_on_demand_fertigung | band4-canonical | ? | bis 2026-12-22 -0.3, jetzt nicht belegt (`DEC_2026-12-22_b08_b13_i33`); neu 2026-05-27 (aus Lesbare-Form integriert) — YAML-Eintrag ausstehend |
 
 ### Domain C — Energie & Infrastruktur (5)
 
@@ -124,7 +124,7 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
-| I33 | KREISLAUF-AUTO | kreislauf_auto | band4-canonical | -1.0 | Promoted 2026-05-28 stub→band4-canonical (Kap. 10 Domäne I in Band 4 v4.2); STUB-File `Kreislauf-Auto/Konzept_Kreislauf-Auto.md` bleibt als ausführliche Konzept-Historie |
+| I33 | KREISLAUF-AUTO | kreislauf_auto | band4-canonical | -0.6 | bis 2026-12-22 -1.0, jetzt IPCC Tab. 12.3 (`DEC_2026-12-22_b08_b13_i33`); Promoted 2026-05-28 stub→band4-canonical (Kap. 10 Domäne I in Band 4 v4.2); STUB-File `Kreislauf-Auto/Konzept_Kreislauf-Auto.md` bleibt als ausführliche Konzept-Historie |
 | I34 | — (in eigenem File) | kreislauf_lnf | stub | ? | v1.23: vorher -0.3, Rechenfehler im Stub (10 % von I33 = -0.1), nicht belegt; STUB-File `Kreislauf-LNF/STUB_I34_Kreislauf_LNF.md`; Promotion zu band4-canonical analog I33 als Folge-Aufgabe |
 | I39 | UMSTIEG AUF ÖPNV UND RAD | umstieg_oepnv_rad | yaml-only | -0.70 | neu 2026-12-22: IPCC AR6 WGIII Tab. 12.3, ÖPNV 0,5 + Rad und E-Bike 0,2 (±50 %), 2030. Ersetzt den Kandidaten G25. SEC-J nicht bewertet (`canon/decisions/DEC_2026-12-22_belegte_hebel_aufnahme.md`) |
 | I40 | EFFIZIENZ LKW UND BUS | effizienz_lkw_bus | yaml-only | -0.40 | neu 2026-12-22: IPCC AR6 WGIII Tab. 12.3 (±50 %), 2030. Nicht identisch mit dem Kandidaten I36. SEC-J nicht bewertet (`canon/decisions/DEC_2026-12-22_belegte_hebel_aufnahme.md`) |
@@ -179,13 +179,13 @@ Plus verwandter Hebel **D19 Algen-Bioraffinerie** (AUTO_INTEGRATE Kategorie B Ka
 | **n_total_kanonisch** | **56** | v1.27: +C15, D14, D22, I39, I40 (=51+5); v1.26: +D21 Moorschutz und Wiedervernässung (=50+1); v1.24: +D20 Entwaldungsstopp (=49+1); v1.5: +D19 (=48+1) |
 | **n_domains** | **11** | A–K (Domain K voll-integriert 2026-05-28 v1.5) |
 | **n_yaml_quantified** | 48 | YAML SSOT (47 apps + 1 community; abgeleitet, CI-geprüft seit 2026-10-14) — **Subset** des Katalogs |
-| CO2-Reduktion (YAML, hart) | -30.04 Gt/yr | v1.17: B12 Biomasse nicht belegt (vorher v1.16 -32.54). v1.16: C15 -0.70, I39 -0.70, D14 -0.439, I40 -0.40, D22 0.0 neu (vorher v1.15 -30.30). v1.15: D21 Moorschutz und Wiedervernässung -1.072 neu, D16 -3.762 → -3.368 (vorher v1.14 -29.62). v1.14: C11 -15.0 → -11.04 (Strom-Deckel, IEA) (vorher v1.13 -30.88). v1.13: D16 -3.762 (Griscom 2017), D20 Entwaldungsstopp -2.897 neu (vorher v1.12 -29.22). v1.12, ohne die indirekten Domänen A, E bis H (-13.2 Gt) und ohne die nicht belegten J01, I34, C-2026-008; B07 -3.7, Domäne B -9.8 (vorher v1.11 -40.32; v1.10 -56.20; v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
+| CO2-Reduktion (YAML, hart) | -27.84 Gt/yr | v1.18: B08, B13 nicht belegt, I33 -0.6 (vorher v1.17 -30.04). v1.17: B12 Biomasse nicht belegt (vorher v1.16 -32.54). v1.16: C15 -0.70, I39 -0.70, D14 -0.439, I40 -0.40, D22 0.0 neu (vorher v1.15 -30.30). v1.15: D21 Moorschutz und Wiedervernässung -1.072 neu, D16 -3.762 → -3.368 (vorher v1.14 -29.62). v1.14: C11 -15.0 → -11.04 (Strom-Deckel, IEA) (vorher v1.13 -30.88). v1.13: D16 -3.762 (Griscom 2017), D20 Entwaldungsstopp -2.897 neu (vorher v1.12 -29.22). v1.12, ohne die indirekten Domänen A, E bis H (-13.2 Gt) und ohne die nicht belegten J01, I34, C-2026-008; B07 -3.7, Domäne B -9.8 (vorher v1.11 -40.32; v1.10 -56.20; v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
 
 ---
 
 ## Zu prüfen (Prognose, zählt nicht)
 
-Elf Hebel ohne ausreichenden Beleg stehen in `canon/data/zu_pruefen.yaml`: Holzbau, grüner Wasserstoff, CO₂-Abscheidung Industrie, klinkerarmer Zement (neu 2026-12-22), elektrische Lkw und Busse, Grüngürtel, sichere Nutzung belasteter Böden mit Hanf, Tempo-Assistent (I35), Resiliente Städte (ohne Zahl), Nachhaltige Biomasse B12 (ohne Zahl), Bodensanierung metallbelasteter Äcker (ohne Zahl). Die acht mit Potenzialrechnung ergeben zusammen -0.5 bis -2.1 Gt CO₂e/yr. Sie gehören nicht zu den 56 Hebeln und zählen in keiner Summe mit.
+Dreizehn Hebel ohne ausreichenden Beleg stehen in `canon/data/zu_pruefen.yaml`: Holzbau, grüner Wasserstoff, CO₂-Abscheidung Industrie, klinkerarmer Zement (neu 2026-12-22), elektrische Lkw und Busse, Grüngürtel, sichere Nutzung belasteter Böden mit Hanf, Tempo-Assistent (I35), Resiliente Städte (ohne Zahl), Nachhaltige Biomasse B12 (ohne Zahl), Biopolymere B08, On-Demand-Fertigung B13, Bodensanierung metallbelasteter Äcker (ohne Zahl). Die zehn mit Potenzialrechnung ergeben zusammen -0.5 bis -3.0 Gt CO₂e/yr. B08, B12 und B13 bleiben unter den 56 Hebeln, die übrigen gehören nicht dazu. Alle zählen in keiner Summe mit.
 
 ---
 
@@ -317,6 +317,9 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 ---
 
 ## Versions-History
+
+**v1.29 (2026-12-22, B08, B13, I33):**
+- B08 -1.5 → `?`, B13 -0.3 → `?`, I33 -1.0 → -0.6. Domäne B -7.3 → -5.5, Domäne I -2.10 → -1.70, reduktion_hart -30.04 → -27.84. Hebel-Anzahl (56) und SEC-J unverändert. Entscheidung: `canon/decisions/DEC_2026-12-22_b08_b13_i33.md` (Yoka)
 
 **v1.28 (2026-12-22, B12 nicht belegt):**
 - B12 Nachhaltige Biomasse -2.5 → `?`, nicht addiert. Domäne B -9.8 → -7.3, reduktion_hart -32.54 → -30.04. Hebel-Anzahl (56) und SEC-J unverändert. Entscheidung: `canon/decisions/DEC_2026-12-22_b12_biomasse.md` (Yoka)
