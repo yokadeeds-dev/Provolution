@@ -25,6 +25,8 @@
 
 All values in Gt CO₂(eq)/yr; percentages relative to 57.7 Gt CO₂eq (2024). All totals remain *screened potentials under stated assumptions*, **not forecasts**.
 
+> The totals above are superseded by [`CORRIGENDUM_2026-12-22_B14_INDUSTRY_EFFICIENCY.md`](CORRIGENDUM_2026-12-22_B14_INDUSTRY_EFFICIENCY.md) of the same day.
+
 ## 3. Known remaining issues
 
 - IPCC gives no cost bin for electric cars ("variable"); the cost criterion rests on a working paper (Lam and Mercure 2022).

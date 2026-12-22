@@ -1,10 +1,16 @@
 # Belege für Kanon-Zahlen (Stufe 1: Skript gegen Quelle)
 # Geprüft von _tools/check_belege.py (CI: data-consistency). Schema: canon/belege/README.md
-# Version 0.1 (Pilot, 2026-12-21): 7 Werte belegt, übrige unter "offen". 2026-12-21: D16, D20 aus Griscom 2017 SI Tab. S4. 2026-12-21: D21 neu, Moor-Wiederherstellung von D16 nach D21. 2026-12-22: C15, D14, I39, I40 neu, D22 offen (in der CH4-Schicht enthalten). 2026-12-22: I41 neu.
+# Version 0.1 (Pilot, 2026-12-21): 7 Werte belegt, übrige unter "offen". 2026-12-21: D16, D20 aus Griscom 2017 SI Tab. S4. 2026-12-21: D21 neu, Moor-Wiederherstellung von D16 nach D21. 2026-12-22: C15, D14, I39, I40 neu, D22 offen (in der CH4-Schicht enthalten). 2026-12-22: I41 und B14 neu.
 
 version: "0.1"
 
 quellen:
+  unepccc2024_industrie:
+    titel: "UNEP Copenhagen Climate Centre 2024: Sectoral greenhouse gas emissions reduction potentials in 2035, Industrie"
+    url: "https://unepccc.org/wp-content/uploads/2024/10/sectoral-greenhouse-gas-emissions-reductions-potentials-in-2035.pdf"
+    typ: auszug
+    datei: canon/belege/auszuege/unepccc2024_industrie.txt
+    pdf_sha256: null
   owid_transport:
     titel: "Our World in Data: Cars, planes, trains: where do CO2 emissions from transport come from? (Aufteilung IEA, 2018)"
     url: "https://ourworldindata.org/co2-emissions-from-transport"
@@ -301,6 +307,19 @@ belege:
       effizienz_gt: {wert: 0.4, einheit: "Gt CO2e/Jahr", bedeutung: einsparung, quelle: ipcc_ar6_wg3_kap12, seite: "Tab. 12.3", zitat: "Heavy duty vehicles – fuel efficiency | 0.4"}
     rechnung: "-effizienz_gt"
     hinweis: "Kosten < 0 USD/t, 2030, ±50 %; ohne E-Lkw und ohne Verlagerung auf die Schiene (DEC_2026-12-22_belegte_hebel_aufnahme)"
+
+  - id: B14
+    ziel: co2_master.yaml#domains.B_production.apps.B14_energieeffizienz_industrie
+    wert: -0.94
+    rolle: einsparung
+    zahlen:
+      effizienz_gt: {wert: 1.14, einheit: "Gt CO2e/Jahr", bedeutung: einsparung, quelle: ipcc_ar6_wg3_kap12, seite: "Tab. 12.3", zitat: "Energy efficiency (Industry) | 1.14"}
+      material_gt: {wert: 0.93, einheit: "Gt CO2e/Jahr", bedeutung: einsparung, quelle: ipcc_ar6_wg3_kap12, seite: "Tab. 12.3", zitat: "Material efficiency (Industry) | 0.93"}
+      recycling_gt: {wert: 0.48, einheit: "Gt CO2e/Jahr", bedeutung: einsparung, quelle: ipcc_ar6_wg3_kap12, seite: "Tab. 12.3", zitat: "Circularity, enhanced recycling (Industry) | 0.48"}
+      industrie_gt: {wert: 14.2, einheit: "Gt CO2e/Jahr", bedeutung: bestand, quelle: unepccc2024_industrie, seite: "Tab. 11", zitat: "2030: 14.2 GtCO2e"}
+      kreislauf_gt: {wert: 3.7, einheit: "Gt CO2/Jahr", bedeutung: einsparung, quelle: emf2019, seite: "24", zitat: "reduce global CO2 emissions from cement, steel, plastic, and aluminium by 40% or 3.7 Gt in 2050"}
+    rechnung: "-effizienz_gt * (industrie_gt - kreislauf_gt) / (industrie_gt - material_gt - recycling_gt)"
+    hinweis: "2030, ±25 %, nur Brennstoffe. Der IPCC bereinigt schon um 0.93 + 0.48 Gt Material; B07 zählt 3.7 Gt (2050), der Rest wird anteilig abgezogen (Setzung von Provolution, DEC_2026-12-22_b14_industrie_effizienz)"
 
   - id: I41
     ziel: co2_master.yaml#domains.I_mobilitaet.apps.I41_elektroautos

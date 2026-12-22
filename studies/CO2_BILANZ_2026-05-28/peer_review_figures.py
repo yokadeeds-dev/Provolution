@@ -116,7 +116,7 @@ plt.rcParams.update({
     "figure.dpi": 300,
 })
 
-SRC_NOTE = "Quelle: monte_carlo.py · co2_master.yaml v1.19 + Bilanz-Studie §6 · n=10 000 · seed=42"
+SRC_NOTE = "Quelle: monte_carlo.py · co2_master.yaml v1.20 + Bilanz-Studie §6 · n=10 000 · seed=42"
 
 
 def _src_footer(fig):

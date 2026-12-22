@@ -1,0 +1,11 @@
+# Auszug: UNEP Copenhagen Climate Centre (2024): Sectoral greenhouse gas emissions reduction potentials in 2035, Abschnitt Industrie.
+# URL: https://unepccc.org/wp-content/uploads/2024/10/sectoral-greenhouse-gas-emissions-reductions-potentials-in-2035.pdf
+# Abgerufen: 2026-12-22 über ein Web-Abruf-Werkzeug (automatische Zusammenfassung mit Zahlen, kein vollständiger Wortlaut).
+# Wortlaut gegen das PDF noch nicht bestätigt. Angaben mit " | " getrennt.
+
+[Tabelle 11, Industrie]
+Energy efficiency | 2030: 1.0 GtCO2e (1.0-1.1) | 2035: 1.1 GtCO2e (1.0-1.2)
+Industry baseline incl. process-inherent onsite CO2 | 2030: 14.2 GtCO2e | 2035: 14.7 GtCO2e
+
+[S. 37]
+Energy efficiency improvements, typically estimated at about 1% per year for heavy industry

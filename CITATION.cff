@@ -26,8 +26,8 @@ abstract: |
   Multi-Impact Assessment Framework v2.0 as operational measurement layer
   covering 6 dimensions (GHG, Environmental, Social, Energy, Governance,
   Pathways). Screened technical/systemic potential (not a forecast):
-  -28.24 Gt CO₂/year (direct, CO₂ layer) across 25 directly counted levers (57
+  -29.18 Gt CO₂/year (direct, CO₂ layer) across 26 directly counted levers (58
   in total, 11 domains A-K; values without evidence are shown as "?" and not summed); realistic net
-  expectation -15.0 Gt CO₂/year and -19.3 Gt CO₂eq/year for all
+  expectation -15.6 Gt CO₂/year and -19.9 Gt CO₂eq/year for all
   greenhouse gases (Monte-Carlo medians). Authoritative values:
   canon/STATUS.md and canon/data/*.yaml.
