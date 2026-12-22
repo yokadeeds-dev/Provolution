@@ -8,12 +8,12 @@
 # Vorzeichen: negativ = weniger Emissionen. Einheit: Gt CO2e/Jahr. Geprüft von _tools/check_belege.py.
 # zahlen.art: annahme = Setzung von Provolution; quelle = Zahl aus der genannten Quelle.
 
-version: "0.1"
+version: "0.2"  # 2026-12-22: klinkerarmer Zement ergänzt
 datum: "2026-12-22"
 zaehlt_in_summe: false
 
 summe:
-  prognose: [-1.83, -0.50]  # einfache Addition der Grenzen; Wasserstoff und CCS überlappen B11
+  prognose: [-2.11, -0.50]  # einfache Addition der Grenzen; Wasserstoff und CCS überlappen B11
   hinweis: "Obergrenze ohne Abzug von Überschneidungen; IPCC warnt, dass sich Potenziale nicht ohne Weiteres summieren lassen"
 
 eintraege:
@@ -51,6 +51,17 @@ eintraege:
     rechnung_tief: "-tief"
     prognose: [-0.36, -0.08]
     fehlt: "Kosten liegen bei 100-200 USD/t, also über der Kanon-Grenze; Abgrenzung zu B11"
+
+  klinkerarmer_zement:
+    name: "Klinkerarmer Zement (Klinker durch Kalksteinmehl, calcinierten Ton, Schlacke ersetzen)"
+    frueher: "neu 2026-12-22, aus der Prüfung der Bau-Werte zu J01"
+    zahlen:
+      potenzial: {wert: 0.28, einheit: "Gt CO2e/Jahr", quelle: "IPCC AR6 WGIII Kap. 12, Tab. 12.3, Cementitious material substitution (2030)"}
+      anteil_neu_tief: {wert: 0, einheit: "Anteil", art: annahme}  # 0 = ganz in B07 (EMF 2019) oder B11 enthalten
+    rechnung_hoch: "-potenzial"
+    rechnung_tief: "-potenzial * anteil_neu_tief"
+    prognose: [-0.28, 0.0]
+    fehlt: "Abgrenzung zu B07 (EMF 2019 nennt Flugasche, Schlacke und calcinierten Ton beim Zement, ohne eigene Menge) und zu B11 (ohne Herleitung); Kostenstufe in Tab. 12.3. Prüfung: studies/ZEMENT_2026-12-22/PRUEFUNG_KLINKERARMER_ZEMENT_2026-12-22.md"
 
   e_lkw:
     name: "Elektrische Lkw und Busse (Zusatz zu I40)"
