@@ -53,7 +53,7 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 | B12 | — | biomasse | yaml-only | -2.5 | nicht in Band 4; YAML seit Commit 6bc312e |
 | B13 | LOKALE ON-DEMAND-FERTIGUNG | (noch nicht in YAML) | band4-canonical | -0.2 bis -0.5 | neu 2026-05-27 (aus Lesbare-Form integriert) — YAML-Eintrag ausstehend |
 
-### Domain C — Energie & Infrastruktur (4)
+### Domain C — Energie & Infrastruktur (5)
 
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
@@ -61,11 +61,13 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 | C12 | ENERGIE-SPEICHERUNG | speicher | band4-canonical | -2.1 | konsistent |
 | C13 | SMART GRIDS | smart_grid | band4-canonical | -1.8 | konsistent |
 | C14 | DEZENTRALE VERSORGUNG | dezentral | band4-canonical | -1.2 | konsistent |
+| C15 | GEBÄUDEBETRIEB | gebaeudebetrieb | yaml-only | -0.70 | neu 2026-12-22: IPCC AR6 WGIII Tab. 12.4, nur direkte Emissionen (0,5–1,0), < 100 USD/t, 2030; Stromteil liegt in C11. Ersetzt die Kandidaten Gebäude-Sanierung und Wärmepumpen. SEC-J nicht bewertet (`canon/decisions/DEC_2026-12-22_belegte_hebel_aufnahme.md`) |
 
-### Domain D — Ernährung & Landnutzung (7)
+### Domain D — Ernährung & Landnutzung (9)
 
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
+| D14 | AGROFORST | agroforst | yaml-only | -0.439 | neu 2026-12-22: Griscom et al. 2017, SI Tab. S4, Trees in Croplands (42 % von 1.040 Tg Maximum), < 100 USD/t, 2030. SEC-J nicht bewertet (`canon/decisions/DEC_2026-12-22_belegte_hebel_aufnahme.md`) |
 | D15 | REGENERATIVE LANDWIRTSCHAFT | regen_landwirtschaft | band4-canonical | -4.0 | konsistent |
 | D16 | CO₂-SENKEN (BODEN) | co2_senken_boden | band4-canonical | -3.368 | v1.26: Wiederbewaldung 3,037 + Biochar 0,331 (Griscom et al. 2017, SI Tab. S4, kosteneffizient, 2030); Moor-Wiederherstellung 0,394 nach D21 verschoben (`canon/decisions/DEC_2026-12-21_moorschutz_d21.md`). v1.24: -3.762 mit Moor; vorher -5.0 ohne Herleitung (`canon/decisions/DEC_2026-12-21_entwaldungsstopp_d16.md`) |
 | D17 | HANF-ANBAU (NUTZPFLANZE) | hanf_oekosystem | band4-canonical | -0.12 | ⏳ vorläufig, Einzelstudie [Pervaiz und Sain 2003](https://doi.org/10.1016/S0921-3449(02)00173-8), zitiert in [Deng et al. 2026](https://doi.org/10.1016/j.indcrop.2026.124623), S. 7; vorher -2.8 ohne Herleitung (`canon/decisions/DEC_2026-12-20_d17_enabler_co2_vorschlag.md`) |
@@ -73,6 +75,7 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 | D19 | ALGEN-BIORAFFINERIE | algen_bioraffinerie | band4-canonical | -0.0003 | ✅ co2_master v1.9 2026-12-19: -0.3 → -0.0003 (5.000 ha × 30 t × 1,8 t CO₂). ✅ NEU v1.5 2026-05-28: Promotion Kategorie B → A (SEC 0.83 > 0.82); vollintegriert Band 4 v4.2 §5 D-Domain; D-bleibt-Entscheidung (kategoriell anders als K: Bioreaktor vs Ökosystem-Restoration) |
 | D20 | ENTWALDUNGSSTOPP | entwaldungsstopp | yaml-only | -2.897 | neu 2026-12-21: Griscom et al. 2017, SI Tab. S4, Avoided Forest Conversion (80 % von 3.603 Tg Maximum), ohne Mangroven, Moore, bewirtschaftete Wälder; Band-4-Konzept ausstehend (`canon/decisions/DEC_2026-12-21_entwaldungsstopp_d16.md`) |
 | D21 | MOORSCHUTZ UND WIEDERVERNÄSSUNG | moorschutz_wiedervernaessung | yaml-only | -1.072 | neu 2026-12-21: Griscom et al. 2017, SI Tab. S4: Avoided Peatland Impacts 0,678 (90 % von 754 Tg Maximum) + Peatland Restoration 0,394 (aus D16), kosteneffizient, 2030; vermiedene Emissionen, Senken-Anteil 0; Band-4-Konzept ausstehend (`canon/decisions/DEC_2026-12-21_moorschutz_d21.md`) |
+| D22 | ERNÄHRUNGSWANDEL | ernaehrungswandel | yaml-only | 0.0 | neu 2026-12-22: kein Zusatz in der CO₂-Schicht, Wirkung (IPCC 1,7 Gt CO₂e) steht in der CH₄-Schicht. 0.0 heißt nicht „wirkungslos“ (`canon/decisions/DEC_2026-12-22_belegte_hebel_aufnahme.md`) |
 
 ### Domain E — Bildung & Bewusstsein (4)
 
@@ -117,12 +120,14 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 | H31 | REGULIERUNGS-FRAMEWORK | regulierung | band4-canonical | -0.2 | konsistent |
 | H32 | GLOBALE KOORDINATION | koordination | band4-canonical | 0.0 | konsistent |
 
-### Domain I — Mobilität (2)
+### Domain I — Mobilität (4)
 
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
 | I33 | KREISLAUF-AUTO | kreislauf_auto | band4-canonical | -1.0 | Promoted 2026-05-28 stub→band4-canonical (Kap. 10 Domäne I in Band 4 v4.2); STUB-File `Kreislauf-Auto/Konzept_Kreislauf-Auto.md` bleibt als ausführliche Konzept-Historie |
 | I34 | — (in eigenem File) | kreislauf_lnf | stub | ? | v1.23: vorher -0.3, Rechenfehler im Stub (10 % von I33 = -0.1), nicht belegt; STUB-File `Kreislauf-LNF/STUB_I34_Kreislauf_LNF.md`; Promotion zu band4-canonical analog I33 als Folge-Aufgabe |
+| I39 | UMSTIEG AUF ÖPNV UND RAD | umstieg_oepnv_rad | yaml-only | -0.70 | neu 2026-12-22: IPCC AR6 WGIII Tab. 12.3, ÖPNV 0,5 + Rad und E-Bike 0,2 (±50 %), 2030. Ersetzt den Kandidaten G25. SEC-J nicht bewertet (`canon/decisions/DEC_2026-12-22_belegte_hebel_aufnahme.md`) |
+| I40 | EFFIZIENZ LKW UND BUS | effizienz_lkw_bus | yaml-only | -0.40 | neu 2026-12-22: IPCC AR6 WGIII Tab. 12.3 (±50 %), 2030. Nicht identisch mit dem Kandidaten I36. SEC-J nicht bewertet (`canon/decisions/DEC_2026-12-22_belegte_hebel_aufnahme.md`) |
 
 ### Domain J — Konstruktion (1) · band4-canonical seit 2026-05-29
 
@@ -169,12 +174,18 @@ Plus verwandter Hebel **D19 Algen-Bioraffinerie** (AUTO_INTEGRATE Kategorie B Ka
 |---|---:|---|
 | **n_band4_canonical** | 38 | A01-A06, B07-B10, B13, C11-C14, D15-D19, E19-E22, F23-F26, G27, H30-H32, I33, J01, K01-K04 (v1.5: +D19 +K01-K04 +J01) |
 | **n_stub** | 1 | I34 (v1.5: K01-K04 + J01 zu band4-canonical promoted) |
-| **n_yaml_only** | 7 | B11, B12, D20, D21, F22, G28, G29 (echte Hebel laut DEC_2026-05-09 Q1=(a); D20 und D21 seit 2026-12-21) |
+| **n_yaml_only** | 12 | B11, B12, C15, D14, D20, D21, D22, F22, G28, G29, I39, I40 (echte Hebel laut DEC_2026-05-09 Q1=(a); C15, D14, D22, I39, I40 seit 2026-12-22; D20 und D21 seit 2026-12-21) |
 | **n_communities_integrated** | 5 | C-2026-001/003/004/007/008 |
-| **n_total_kanonisch** | **51** | v1.26: +D21 Moorschutz und Wiedervernässung (=50+1); v1.24: +D20 Entwaldungsstopp (=49+1); v1.5: +D19 (=48+1) |
+| **n_total_kanonisch** | **56** | v1.27: +C15, D14, D22, I39, I40 (=51+5); v1.26: +D21 Moorschutz und Wiedervernässung (=50+1); v1.24: +D20 Entwaldungsstopp (=49+1); v1.5: +D19 (=48+1) |
 | **n_domains** | **11** | A–K (Domain K voll-integriert 2026-05-28 v1.5) |
-| **n_yaml_quantified** | 43 | YAML SSOT (42 apps + 1 community; abgeleitet, CI-geprüft seit 2026-10-14) — **Subset** des Katalogs |
-| CO2-Reduktion (YAML, hart) | -30.30 Gt/yr | v1.15: D21 Moorschutz und Wiedervernässung -1.072 neu, D16 -3.762 → -3.368 (vorher v1.14 -29.62). v1.14: C11 -15.0 → -11.04 (Strom-Deckel, IEA) (vorher v1.13 -30.88). v1.13: D16 -3.762 (Griscom 2017), D20 Entwaldungsstopp -2.897 neu (vorher v1.12 -29.22). v1.12, ohne die indirekten Domänen A, E bis H (-13.2 Gt) und ohne die nicht belegten J01, I34, C-2026-008; B07 -3.7, Domäne B -9.8 (vorher v1.11 -40.32; v1.10 -56.20; v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
+| **n_yaml_quantified** | 48 | YAML SSOT (47 apps + 1 community; abgeleitet, CI-geprüft seit 2026-10-14) — **Subset** des Katalogs |
+| CO2-Reduktion (YAML, hart) | -32.54 Gt/yr | v1.16: C15 -0.70, I39 -0.70, D14 -0.439, I40 -0.40, D22 0.0 neu (vorher v1.15 -30.30). v1.15: D21 Moorschutz und Wiedervernässung -1.072 neu, D16 -3.762 → -3.368 (vorher v1.14 -29.62). v1.14: C11 -15.0 → -11.04 (Strom-Deckel, IEA) (vorher v1.13 -30.88). v1.13: D16 -3.762 (Griscom 2017), D20 Entwaldungsstopp -2.897 neu (vorher v1.12 -29.22). v1.12, ohne die indirekten Domänen A, E bis H (-13.2 Gt) und ohne die nicht belegten J01, I34, C-2026-008; B07 -3.7, Domäne B -9.8 (vorher v1.11 -40.32; v1.10 -56.20; v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
+
+---
+
+## Zu prüfen (Prognose, zählt nicht)
+
+Acht Hebel ohne ausreichenden Beleg stehen mit Potenzialrechnung in `canon/data/zu_pruefen.yaml`: Holzbau, grüner Wasserstoff, CO₂-Abscheidung Industrie, elektrische Lkw und Busse, Grüngürtel, Hanf auf belasteten Böden, Tempo-Assistent (I35), Resiliente Städte (ohne Zahl). Zusammen -0.5 bis -1.8 Gt CO₂e/yr. Sie gehören nicht zu den 56 Hebeln und zählen in keiner Summe mit.
 
 ---
 
@@ -306,6 +317,9 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 ---
 
 ## Versions-History
+
+**v1.27 (2026-12-22, belegte Hebel und Prognosezeile):**
+- Neu: C15 Gebäudebetrieb -0.70, I39 Umstieg auf ÖPNV und Rad -0.70, I40 Effizienz Lkw und Bus -0.40 (IPCC AR6 WGIII Kap. 12), D14 Agroforst -0.439 (Griscom et al. 2017), D22 Ernährungswandel 0.0. reduktion_hart -30.30 → -32.54. Hebel-Anzahl 51 → 56. SEC-J unverändert, die neuen Hebel sind nicht bewertet. Unbelegte Hebel getrennt in `canon/data/zu_pruefen.yaml`. Entscheidung: `canon/decisions/DEC_2026-12-22_belegte_hebel_aufnahme.md` (Yoka)
 
 **v1.26 (2026-12-21, Moorschutz und Wiedervernässung):**
 - Neuer Hebel D21 Moorschutz und Wiedervernässung -1.072 Gt/yr (yaml-only, Griscom et al. 2017, SI Tab. S4: Avoided Peatland Impacts 0.678 + Peatland Restoration 0.394, kosteneffizient, 2030). D16 -3.762 → -3.368 (Moor-Wiederherstellung nach D21). reduktion_hart -29.62 → -30.30. Hebel-Anzahl 50 → 51. SEC-J unverändert, D21 nicht berechenbar (S nicht belegt, PS-U-Report `studies/AUTO_INTEGRATE_AUDIT_2026-12-21/PS_U_REPORT_D20_D21_2026-12-21.md`). Entscheidung: `canon/decisions/DEC_2026-12-21_moorschutz_d21.md` (Yoka, Option b)

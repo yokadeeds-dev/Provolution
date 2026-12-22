@@ -1,0 +1,112 @@
+# Zu prüfen: Hebel ohne belegten Wert, mit Potenzialrechnung als Spanne
+# Provolution Framework · Entscheidung: canon/decisions/DEC_2026-12-22_belegte_hebel_aufnahme.md
+#
+# REGEL: Diese Zahlen sind PROGNOSEN. Sie zählen nie in co2_master.yaml gesamt.reduktion_hart,
+# nie in die Monte-Carlo-Bilanz und nie in eine Headline. Sie stehen immer als eigene Zeile.
+# Ein Hebel verlässt diese Liste nur mit Beleg (Eintrag in belege.yaml) und eigener Entscheidung.
+#
+# Vorzeichen: negativ = weniger Emissionen. Einheit: Gt CO2e/Jahr. Geprüft von _tools/check_belege.py.
+# zahlen.art: annahme = Setzung von Provolution; quelle = Zahl aus der genannten Quelle.
+
+version: "0.1"
+datum: "2026-12-22"
+zaehlt_in_summe: false
+
+summe:
+  prognose: [-1.83, -0.50]  # einfache Addition der Grenzen; Wasserstoff und CCS überlappen B11
+  hinweis: "Obergrenze ohne Abzug von Überschneidungen; IPCC warnt, dass sich Potenziale nicht ohne Weiteres summieren lassen"
+
+eintraege:
+  wasserstoff:
+    name: "Grüner Wasserstoff (Herstellung umstellen)"
+    frueher: "B09 alt, -2.8 ohne Beleg"
+    zahlen:
+      emission_h2: {wert: 0.9, einheit: "Gt CO2/Jahr", quelle: "IEA 2021, Global Hydrogen Review, Executive Summary (2020), https://www.iea.org/reports/global-hydrogen-review-2021/executive-summary"}
+      anteil_tief: {wert: 0.10, einheit: "Anteil", art: annahme}
+      anteil_hoch: {wert: 0.50, einheit: "Anteil", art: annahme}
+    rechnung_hoch: "-emission_h2 * anteil_hoch"
+    rechnung_tief: "-emission_h2 * anteil_tief"
+    prognose: [-0.45, -0.09]
+    fehlt: "Abgrenzung zu B11 Industrielle Transformation"
+
+  holzbau:
+    name: "Holzbau (Beitrag zu J01)"
+    frueher: "I33 alt, ohne Zahl"
+    kanon_ziel: "co2_master.yaml#domains.J_konstruktion.apps.J01_kreislauf_gebaeude"
+    zahlen:
+      tief: {wert: 0.3, einheit: "Gt CO2e/Jahr", quelle: "IPCC AR6 WGIII Kap. 12, Tab. 12.3, Enhanced use of wood products"}
+      hoch: {wert: 0.5, einheit: "Gt CO2e/Jahr", quelle: "IPCC AR6 WGIII Kap. 12, Tab. 12.3, Enhanced use of wood products"}
+    rechnung_hoch: "-hoch"
+    rechnung_tief: "-tief"
+    prognose: [-0.50, -0.30]
+    fehlt: "Natur-Tor (mehr Einschlag in Naturwäldern möglich, Mishra et al. 2022, https://doi.org/10.1038/s41467-022-32244-w; Konflikt mit D20) und Kostengrenze (IPCC: varying carbon prices)"
+
+  ccs_industrie:
+    name: "CO2-Abscheidung in der Industrie"
+    frueher: "B10 alt, -1.2 ohne Beleg"
+    zahlen:
+      tief: {wert: 0.08, einheit: "Gt CO2e/Jahr", quelle: "IPCC AR6 WGIII Kap. 12, Tab. 12.3, CCU and CCS (Industry)"}
+      hoch: {wert: 0.36, einheit: "Gt CO2e/Jahr", quelle: "IPCC AR6 WGIII Kap. 12, Tab. 12.3, CCU and CCS (Industry)"}
+    rechnung_hoch: "-hoch"
+    rechnung_tief: "-tief"
+    prognose: [-0.36, -0.08]
+    fehlt: "Kosten liegen bei 100-200 USD/t, also über der Kanon-Grenze; Abgrenzung zu B11"
+
+  e_lkw:
+    name: "Elektrische Lkw und Busse (Zusatz zu I40)"
+    frueher: "Teil von I36, ohne Zahl"
+    zahlen:
+      potenzial: {wert: 0.2, einheit: "Gt CO2e/Jahr", quelle: "IPCC AR6 WGIII Kap. 12, Tab. 12.3, Heavy duty vehicles, electric vehicles"}
+      streuung: {wert: 0.5, einheit: "Anteil", quelle: "IPCC AR6 WGIII Kap. 12, Tab. 12.3, Notes Transport (±50%)"}
+    rechnung_hoch: "-potenzial * (1 + streuung)"
+    rechnung_tief: "-potenzial * (1 - streuung)"
+    prognose: [-0.30, -0.10]
+    fehlt: "Kosten (IPCC: variable)"
+
+  green_belts:
+    name: "Grüngürtel und Stadtbäume"
+    frueher: "U03, ohne Zahl"
+    zahlen:
+      mitte_mt: {wert: 82.4, einheit: "Mt CO2e/Jahr", quelle: "Teo et al. 2021, https://doi.org/10.1088/1748-9326/abe783 (nur Zusammenfassung gelesen)"}
+      streuung_mt: {wert: 25.7, einheit: "Mt CO2e/Jahr", quelle: "Teo et al. 2021, https://doi.org/10.1088/1748-9326/abe783 (nur Zusammenfassung gelesen)"}
+      anteil_neu_tief: {wert: 0, einheit: "Anteil", art: annahme}  # 0 = ganz in D16 enthalten
+    rechnung_hoch: "-(mitte_mt + streuung_mt) / 1000"
+    rechnung_tief: "-(mitte_mt + streuung_mt) / 1000 * anteil_neu_tief"
+    prognose: [-0.11, 0.0]
+    fehlt: "Überschneidung mit D16 Wiederbewaldung und Kosten"
+
+  tempo_assistent:
+    name: "Aktive Geschwindigkeits-Regulation (I35)"
+    frueher: "I35, Sicherheitshebel ohne CO2-Zahl"
+    zahlen:
+      strasse_gt: {wert: 6.1, einheit: "Gt CO2e/Jahr", quelle: "IPCC AR6 WGIII Kap. 10 (Straßenverkehr)"}
+      anteil_leicht: {wert: 0.60, einheit: "Anteil", art: annahme}
+      schnell_tief: {wert: 0.15, einheit: "Anteil Schnellstraße", art: annahme}
+      schnell_hoch: {wert: 0.30, einheit: "Anteil Schnellstraße", art: annahme}
+      effekt_schnell_tief: {wert: 0.034, einheit: "Anteil weniger CO2 bei 70 mph", quelle: "Carsten, Universität Leeds, Vortragsfolien zu ISA, https://www.zemo.org.uk/"}
+      effekt_schnell_hoch: {wert: 0.058, einheit: "Anteil weniger CO2 bei 70 mph", quelle: "Carsten, Universität Leeds, Vortragsfolien zu ISA, https://www.zemo.org.uk/"}
+      effekt_stadt: {wert: 0.028, einheit: "Anteil mehr CO2 bei 30 und 40 mph", quelle: "Carsten, Universität Leeds, Vortragsfolien zu ISA, https://www.zemo.org.uk/"}
+      stadt_im_guten_fall: {wert: 0, einheit: "Anteil", art: annahme}  # kein Mehrausstoß in der Stadt
+    rechnung_hoch: "-strasse_gt * anteil_leicht * (schnell_hoch * effekt_schnell_hoch - (1 - schnell_hoch) * effekt_stadt * stadt_im_guten_fall)"
+    rechnung_tief: "strasse_gt * anteil_leicht * ((1 - schnell_tief) * effekt_stadt - schnell_tief * effekt_schnell_tief)"
+    prognose: [-0.06, 0.07]
+    fehlt: "Vorzeichen unsicher; I35 bleibt ein Sicherheitshebel"
+
+  hanf_bodensanierung:
+    name: "Hanf auf belasteten Böden"
+    frueher: "Hanf-Familie I35-I38 der Erweiterung E11"
+    zahlen:
+      flaeche_hoch: {wert: 20, einheit: "Mio ha", art: annahme}
+      rate: {wert: 2.46, einheit: "t CO2/ha", quelle: "wie D17 (belege.yaml, Deng et al. 2026)"}
+      anteil_verbleib_tief: {wert: 0, einheit: "Anteil", art: annahme}  # belastete Biomasse wird verbrannt
+    rechnung_hoch: "-flaeche_hoch * rate / 1000"
+    rechnung_tief: "-flaeche_hoch * rate / 1000 * anteil_verbleib_tief"
+    prognose: [-0.05, 0.0]
+    fehlt: "Verbleib der belasteten Biomasse"
+
+  resiliente_staedte:
+    name: "Resiliente Städte (G26)"
+    frueher: "G26, ohne Zahl"
+    zahlen: {}
+    prognose: null  # Anpassung, nicht in Gt messbar
+    fehlt: "eigene Kennzahl für Anpassung; der Kanon misst nur Minderung"

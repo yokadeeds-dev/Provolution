@@ -1,0 +1,4 @@
+# Die Spanne passt nicht zur Rechnung.
+erwartet: PROGNOSE_RECHNUNG
+prognose_zusatz:
+  probe: {name: "Probe", zahlen: {x: {wert: 1, art: annahme}}, rechnung_hoch: "-x", rechnung_tief: "-x", prognose: [-2.0, -1.0], fehlt: "Probe"}

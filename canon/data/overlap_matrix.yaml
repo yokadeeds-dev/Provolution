@@ -12,9 +12,9 @@
 # Entscheidung: canon/decisions/DEC_2026-10-14_overlap_matrix_ghg_point.md
 
 meta:
-  version: "1.4"
-  last_updated: "2026-12-21"
-  basis_co2: "canon/data/co2_master.yaml v1.15"
+  version: "1.5"
+  last_updated: "2026-12-22"
+  basis_co2: "canon/data/co2_master.yaml v1.16"
   basis_gases: "canon/data/impact_master.yaml v2.10 (GWP100 IPCC AR6)"
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -40,7 +40,7 @@ lever_overlaps:
     gross_sum: 16.14  # v1.14 2026-12-21: 11.04 + 2.1 + 1.8 + 1.2 (C11 Strom-Deckel); vorher 20.1
     net: 11.04  # v1.14: = C11; vorher 12.3
     overlap: 5.1  # v1.14: vorher 7.8
-    additive: []
+    additive: [C15_gebaeudebetrieb]  # v1.5 2026-12-22: nur direkte Emissionen im Gebäude (IPCC Tab. 12.4, Dir); der Stromteil (Ind) liegt in C11 und zählt nicht
     rule: "C11 Erneuerbare schluckt C12–C14 teilweise; Speicher, Smart Grid und Dezentralisierung sind Voraussetzungen der EE-Penetration, keine zusätzliche Erzeugung"
     source: "studies/CO2_BILANZ_2026-05-28/CO2_BILANZ_KOMPLETT.md §2; co2_master.yaml C_energy.hinweis"
     pair_coefficients: not_sourced  # Recherche 2026-10-14: Band 4 C11–C14 nur 'kompatibel mit', ohne Mengenaufteilung
@@ -52,11 +52,11 @@ lever_overlaps:
     gross_sum: 7.368
     net: 3.368
     overlap: 4.0
-    additive: [D17_hanf_oekosystem, D18_urbane_landwirtschaft, D19_algen_bioraffinerie, D20_entwaldungsstopp, D21_moorschutz_wiedervernaessung]
-    rule: "v1.4 (2026-12-21, DEC_2026-12-21_moorschutz_d21): Moor-Wiederherstellung (0.394) aus D16 in den neuen Hebel D21 verschoben, D16 = Wiederbewaldung + Biochar (3.368); Abzug D15/D16 bleibt 4.0, Netto der Gruppe = D16. D21 additiv: Griscom et al. 2017 schließt Moorwälder aus Avoided Forest Conversion aus (SI Tab. S2), also kein Overlap D20/D21 (Paar-Koeffizient 0); Avoided Peatland Impacts und Peatland Restoration sind getrennte Flächen (Schutz intakter vs. Wiedervernässung entwässerter Moore). D15 ist Ackerboden auf Mineralboden, D17 Hanf: im CO₂-Wert keine Moorfläche angesetzt, kein Overlap belegt; Flächenrisiko (Hanf auf wiedervernässten Mooren) als offene Auflage. v1.3 (2026-12-21, DEC_2026-12-21_entwaldungsstopp_d16): D16 = Wiederbewaldung + Biochar + Moor-Wiederherstellung nach Griscom et al. 2017 (3.762). D15 (-4.0, ohne Herleitung) zählt weiter nicht zusätzlich: Abzug 4.0 unverändert, Netto der Gruppe = D16, wie bisher. Inhaltlich überlappt die neue D16 kaum mit D15 (Ackerboden-Kohlenstoff); ob D15 zusätzlich zählt, entscheidet erst eine eigene Herleitung von D15. D20 Entwaldungsstopp additiv: Griscom schließt Mangroven, Moore und bewirtschaftete Wälder aus und meldet keine räumliche Überlappung mit anderen Pfaden (SI Tab. S2). D17a/D17b sind Multiplikatoren innerhalb D17 (kein eigener Wert)"
+    additive: [D14_agroforst, D22_ernaehrungswandel, D17_hanf_oekosystem, D18_urbane_landwirtschaft, D19_algen_bioraffinerie, D20_entwaldungsstopp, D21_moorschutz_wiedervernaessung]
+    rule: "v1.5 (2026-12-22, DEC_2026-12-22_belegte_hebel_aufnahme): D14 Agroforst additiv: Griscom et al. 2017 beschränkt Trees in Croplands auf Acker mit wenig Baumbestand und schließt Doppelzählung mit Wiederbewaldung aus (SI Tab. S2, S. 15); D15 nennt keine Bäume. D22 Ernährungswandel additiv mit 0.0: Wirkung liegt in ch4_D_food_land, Landeffekt überlappt D16/D20. v1.4 (2026-12-21, DEC_2026-12-21_moorschutz_d21): Moor-Wiederherstellung (0.394) aus D16 in den neuen Hebel D21 verschoben, D16 = Wiederbewaldung + Biochar (3.368); Abzug D15/D16 bleibt 4.0, Netto der Gruppe = D16. D21 additiv: Griscom et al. 2017 schließt Moorwälder aus Avoided Forest Conversion aus (SI Tab. S2), also kein Overlap D20/D21 (Paar-Koeffizient 0); Avoided Peatland Impacts und Peatland Restoration sind getrennte Flächen (Schutz intakter vs. Wiedervernässung entwässerter Moore). D15 ist Ackerboden auf Mineralboden, D17 Hanf: im CO₂-Wert keine Moorfläche angesetzt, kein Overlap belegt; Flächenrisiko (Hanf auf wiedervernässten Mooren) als offene Auflage. v1.3 (2026-12-21, DEC_2026-12-21_entwaldungsstopp_d16): D16 = Wiederbewaldung + Biochar + Moor-Wiederherstellung nach Griscom et al. 2017 (3.762). D15 (-4.0, ohne Herleitung) zählt weiter nicht zusätzlich: Abzug 4.0 unverändert, Netto der Gruppe = D16, wie bisher. Inhaltlich überlappt die neue D16 kaum mit D15 (Ackerboden-Kohlenstoff); ob D15 zusätzlich zählt, entscheidet erst eine eigene Herleitung von D15. D20 Entwaldungsstopp additiv: Griscom schließt Mangroven, Moore und bewirtschaftete Wälder aus und meldet keine räumliche Überlappung mit anderen Pfaden (SI Tab. S2). D17a/D17b sind Multiplikatoren innerhalb D17 (kein eigener Wert)"
     source: "canon/decisions/DEC_2026-12-21_moorschutz_d21.md; canon/decisions/DEC_2026-12-21_entwaldungsstopp_d16.md; Griscom et al. 2017, SI Tab. S2 und S4; vorher studies/CO2_BILANZ_2026-05-28/CO2_BILANZ_KOMPLETT.md §2"
     pair_coefficients: {D15_regen_landwirtschaft__D16_co2_senken_boden: 4.0}  # Gruppe = genau ein Paar → Koeffizient belegt
-    history: "D19 (−0.3) am 2026-05-28 additiv ergänzt (−9.4 → −9.7); D18 −1.6 → −0.05 am 2026-10-14 (−9.7 → −8.15); D19 −0.3 → −0.0003 am 2026-12-19 (−8.15 → −7.85); D17 −2.8 → −0.12 am 2026-12-20 (−7.85 → −5.17); D16 −5.0 → −3.762 und D20 −2.897 neu am 2026-12-21 (−5.17 → −6.83); D16 −3.762 → −3.368 und D21 −1.072 neu am 2026-12-21 (−6.83 → −7.51). Bis v1.2: absorber D15, gross 9.0, net 5.0, Regel 'Boden-Senken (D16) sind primär Mechanismus der Regenerativen Landwirtschaft (D15)'"
+    history: "D19 (−0.3) am 2026-05-28 additiv ergänzt (−9.4 → −9.7); D18 −1.6 → −0.05 am 2026-10-14 (−9.7 → −8.15); D19 −0.3 → −0.0003 am 2026-12-19 (−8.15 → −7.85); D17 −2.8 → −0.12 am 2026-12-20 (−7.85 → −5.17); D16 −5.0 → −3.762 und D20 −2.897 neu am 2026-12-21 (−5.17 → −6.83); D16 −3.762 → −3.368 und D21 −1.072 neu am 2026-12-21 (−6.83 → −7.51); D14 −0.439 neu am 2026-12-22 (−7.51 → −7.95). Bis v1.2: absorber D15, gross 9.0, net 5.0, Regel 'Boden-Senken (D16) sind primär Mechanismus der Regenerativen Landwirtschaft (D15)'"
 
 gas_layer_overlaps:
   ch4_B_production:

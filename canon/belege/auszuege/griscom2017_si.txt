@@ -20,6 +20,9 @@ All 10,124 2,727 – 17,867 30% 3,037 0% 0
 [Tabelle S4, S. 24, Biochar, Zeile "All"]
 All 1,102 642 – 1,455 30% 331 0% 0
 
+[Tabelle S4, S. 25, Trees in Croplands, Zeile "All"]
+All 1,040 469 – 1,855 42% 439 0% 0
+
 [Tabelle S4, S. 26, Avoided Peatland Impacts, Zeile "All"]
 All 754 237 – 1,212 90% 678 60% 452
 

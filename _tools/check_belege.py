@@ -21,6 +21,12 @@ Fehlercodes (jeder macht die CI rot):
                     (z. B. ein Anteil trägt eine Einsparung: EMF-45-%-Fall)
   GRENZE            Annahme liegt über der belegten Obergrenze aus einer Quelle
   SCHEMA            Pflichtfeld fehlt oder hat einen unbekannten Wert
+  PROGNOSE_IM_KANON   Prognose aus zu_pruefen.yaml steht zugleich als Wert im Kanon oder zählt in der Summe
+  PROGNOSE_HERKUNFT   Eingangszahl der Prognose hat weder quelle noch art: annahme
+  PROGNOSE_RECHNUNG   Spanne oder Summe der Prognosen passt nicht zur Rechnung
+
+canon/data/zu_pruefen.yaml hält Prognosen für nicht belegte Hebel. Optionales Feld kanon_ziel
+nennt den Kanon-Wert, zu dem die Prognose gehört; der muss null (nicht belegt) sein.
 
 Zahlen mit art: annahme sind Setzungen von Provolution (z. B. Zielfläche).
 Sie werden gezählt und, wo vorhanden, gegen obergrenze {quelle, wert, zitat} geprüft.
@@ -50,6 +56,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 BELEGE = ROOT / "canon/data/belege.yaml"
+ZU_PRUEFEN = ROOT / "canon/data/zu_pruefen.yaml"
 FEHLFAELLE = ROOT / "canon/belege/fehlfaelle"
 KANON = {"co2_master.yaml": ROOT / "canon/data/co2_master.yaml"}
 
@@ -318,6 +325,45 @@ def pruefe(belege: dict, kanon: dict[str, dict], root: Path = ROOT) -> tuple[lis
     return fehler, stat
 
 
+def pruefe_prognosen(zp: dict, kanon: dict[str, dict]) -> list[tuple[str, str, str]]:
+    """Prognosen bleiben vom Kanon getrennt, haben eine Herkunft und rechnen auf."""
+    fehler: list[tuple[str, str, str]] = []
+    if zp.get("zaehlt_in_summe") is not False:
+        fehler.append(("PROGNOSE_IM_KANON", "zu_pruefen", "zaehlt_in_summe muss false sein"))
+    summe = [0.0, 0.0]
+    for eid, e in (zp.get("eintraege") or {}).items():
+        for feld in ("name", "zahlen", "fehlt"):
+            if feld not in e:
+                fehler.append(("SCHEMA", eid, f"Feld {feld} fehlt"))
+        ziel = e.get("kanon_ziel")
+        if ziel:
+            try:
+                if wert_an(kanon, ziel) is not None:
+                    fehler.append(("PROGNOSE_IM_KANON", eid, f"{ziel} hat einen Kanon-Wert"))
+            except KeyError:
+                fehler.append(("ZIEL_UNBEKANNT", eid, ziel))
+        zahlen = e.get("zahlen") or {}
+        for zn, z in zahlen.items():
+            if not z.get("quelle") and z.get("art") != "annahme":
+                fehler.append(("PROGNOSE_HERKUNFT", f"{eid}.{zn}", "weder quelle noch art: annahme"))
+        spanne = e.get("prognose")
+        if spanne is None:
+            continue
+        werte = {n: float(z["wert"]) for n, z in zahlen.items()}
+        try:
+            for i, feld in enumerate(("rechnung_hoch", "rechnung_tief")):
+                erg = rechne(e[feld], werte)
+                if abs(erg - spanne[i]) > 0.005 + 1e-9:
+                    fehler.append(("PROGNOSE_RECHNUNG", eid, f"{feld} = {erg:.4g}, eingetragen {spanne[i]}"))
+                summe[i] += spanne[i]
+        except (KeyError, NameError, SyntaxError, ValueError, ZeroDivisionError) as err:
+            fehler.append(("PROGNOSE_RECHNUNG", eid, str(err)))
+    soll = (zp.get("summe") or {}).get("prognose") or [None, None]
+    if None in soll or any(abs(a - b) > 0.005 for a, b in zip(summe, soll)):
+        fehler.append(("PROGNOSE_RECHNUNG", "summe", f"Summe der Grenzen {summe[0]:.2f} bis {summe[1]:.2f}, eingetragen {soll}"))
+    return fehler
+
+
 def lade_kanon() -> dict[str, dict]:
     return {k: yaml.safe_load(p.read_text(encoding="utf-8")) for k, p in KANON.items()}
 
@@ -350,6 +396,10 @@ def selbsttest() -> int:
             ersetzt = fall["beleg"]
             belege["belege"] = [b for b in belege["belege"] if b.get("id") != ersetzt.get("id")] + [ersetzt]
         fehler, _ = pruefe(belege, kanon)
+        if "prognose_zusatz" in fall:
+            zp = yaml.safe_load(ZU_PRUEFEN.read_text(encoding="utf-8"))
+            zp["eintraege"].update(fall["prognose_zusatz"])
+            fehler += pruefe_prognosen(zp, kanon)
         codes = {c for c, _, _ in fehler}
         ok = fall["erwartet"] in codes
         durch += not ok
@@ -388,7 +438,10 @@ def main() -> int:
     if "--pdf" in sys.argv:
         return pdf_pruefung(sys.argv[sys.argv.index("--pdf") + 1])
     belege = yaml.safe_load(BELEGE.read_text(encoding="utf-8"))
-    fehler, s = pruefe(belege, lade_kanon())
+    kanon = lade_kanon()
+    fehler, s = pruefe(belege, kanon)
+    zp = yaml.safe_load(ZU_PRUEFEN.read_text(encoding="utf-8"))
+    fehler += pruefe_prognosen(zp, kanon)
     for code, wo, text in fehler:
         print(f"❌ {code} {wo}: {text}")
     print(f"\nBelegt: {s['belegt']} Werte · offen: {s['offen']} · "
@@ -400,6 +453,8 @@ def main() -> int:
           f"{s['zitate_intern']} nur gegen Repo-Text (keine Primärquelle) · "
           f"{s['zitate_auszug_unbestaetigt']} nur gegen Auszug (PDF-Abgleich fehlt) · "
           f"{s['zitate_ausstehend']} ausstehend")
+    hoch, tief = zp["summe"]["prognose"]
+    print(f"Zu prüfen: {len(zp['eintraege'])} Einträge · Prognose {hoch} bis {tief} Gt/Jahr, zählt nicht in der Summe")
     print("✅ keine Fehler" if not fehler else f"\n{len(fehler)} Fehler")
     return 1 if fehler else 0
 

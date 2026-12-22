@@ -1,0 +1,5 @@
+# Eine Prognose aus zu_pruefen.yaml steht als Wert im Kanon: Hintertür für unbelegte Zahlen.
+erwartet: PROGNOSE_IM_KANON
+prognose_zusatz:
+  probe: {name: "Probe", kanon_ziel: "co2_master.yaml#domains.B_production.apps.B11_transformation", zahlen: {x: {wert: 1, art: annahme}},
+    rechnung_hoch: "-x", rechnung_tief: "-x", prognose: [-1.0, -1.0], fehlt: "Probe"}
