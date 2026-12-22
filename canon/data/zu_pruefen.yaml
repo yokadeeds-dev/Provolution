@@ -8,7 +8,7 @@
 # Vorzeichen: negativ = weniger Emissionen. Einheit: Gt CO2e/Jahr. Geprüft von _tools/check_belege.py.
 # zahlen.art: annahme = Setzung von Provolution; quelle = Zahl aus der genannten Quelle.
 
-version: "0.2"  # 2026-12-22: klinkerarmer Zement ergänzt
+version: "0.3"  # 2026-12-22: B12 Biomasse ergänzt (ohne Zahl)
 datum: "2026-12-22"
 zaehlt_in_summe: false
 
@@ -128,3 +128,11 @@ eintraege:
     zahlen: {}
     prognose: null  # Nutzen bei Gesundheit und Ernährung; CO2-Vorzeichen offen, Kalkung setzt CO2 frei
     fehlt: "S (erreichbare Fläche) und Kennzahl für Boden und Biodiversität; E 0,75, C 0,50, J 0,50, SEC-J nicht berechenbar, siehe DEC_2026-12-22_bodensanierung"
+
+  nachhaltige_biomasse:
+    name: "Nachhaltige Biomasse (B12)"
+    frueher: "B12, -2.5 ohne Herleitung, bis 2026-12-22 in der Kanon-Summe"
+    kanon_ziel: "co2_master.yaml#domains.B_production.apps.B12_biomasse"
+    zahlen: {}
+    prognose: null  # kein zusätzlicher Betrag erkennbar: Biostrom in C11, Industrie in B11, Biokraftstoffe und BECCS keine Hebel
+    fehlt: "Konzept mit Rohstoff, Herkunft, Menge und Nutzung; Teil, der nicht schon in B11 oder C11 zählt; Natur-Tor. Siehe DEC_2026-12-22_b12_biomasse"
