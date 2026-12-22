@@ -10,7 +10,7 @@
 # weitere: zusätzliche Quellen zum selben Feld, mit denselben Pflichtangaben.
 # Geprüft von _tools/check_belege.py.
 
-version: "0.2"  # D15 und D21 geprüft: studies/BODEN_ARTEN_PROFIL_2026-12-22/PROFIL_D15_D21_2026-12-22.md
+version: "0.3"  # D17 Arten geprüft: studies/BODEN_ARTEN_PROFIL_2026-12-22/PROFIL_D17_HANF_BIENEN_2026-12-22.md
 datum: "2026-12-22"
 verrechnet: false
 
@@ -45,7 +45,17 @@ hebel:
                    {doi: "10.1038/s44185-023-00034-2", kurz: "Cozim-Melges 2024", befund: "Pflugverzicht und Zwischenfrüchte durchgehend positiv für Regenwürmer, nicht für Pilze und Fadenwürmer", gelesen: volltext}]}
       arten: {doi: "10.1007/s13593-022-00803-6", kurz: "Müller 2022", befund: "Laufkäfer häufiger bei weniger Bodenbearbeitung (0,68; 0,05 bis 1,32); nur eine Tiergruppe", gelesen: volltext, vorlaeufig: true}
   D16: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
-  D17: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
+  D17:
+    status: teilweise_geprueft
+    schadstoff: "?"
+    giftwirkung: "?"
+    bodenleben: "?"
+    arten: "+-"
+    auflage: "Hanf nicht auf Brache oder Wiese anbauen; auf sauberem Boden mit Blühstreifen oder Mischanbau; kein blühender Hanf auf PFAS-Böden"
+    belege:
+      arten:
+        {doi: "10.3390/agriculture14040636", kurz: "Dingha 2024", befund: "Hanf allein 4,5 % der Bestäuber, Augenbohne allein 11,4 %, Kürbis allein 6,0 %, Mischungen rund 79 %; nur Bestäuber, kleine Parzellen, kein Vergleich mit Getreide oder Mais", gelesen: volltext, vorlaeufig: true,
+         weitere: [{doi: "10.3390/insects16070724", kurz: "Egbon 2025", befund: "Hanf allein 24 gezählte Bestäuber, Wassermelone 26, Augenbohne 66; Hanf mit Augenbohne 205 bei mehr Parzellen", gelesen: volltext}]}
   D18: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
   D19: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
   D20: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
