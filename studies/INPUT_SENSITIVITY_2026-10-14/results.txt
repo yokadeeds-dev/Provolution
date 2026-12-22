@@ -1,7 +1,7 @@
 ==============================================================================
 INPUT-SENSITIVITÄT · Szenario B (Median, Gt/yr) · seed 42 · N = 10000
 ==============================================================================
-Basis: CO₂ netto -16.14 · all-GHG netto -22.66
+Basis: CO₂ netto -16.14 · all-GHG netto -20.20
 Schicht 1 = -30.04 = Σ Hebel × Overlap-Faktor (geprüft)
 
 TOP 15 · CO₂-Netto (Swing = |Δ oben − Δ unten|)
@@ -22,16 +22,16 @@ TOP 15 · CO₂-Netto (Swing = |Δ oben − Δ unten|)
   Szenario-Parameter  Schicht 2 Kaskaden                 Swing  0.46   (+0.25 … -0.21)
 
 TOP 10 · all-GHG-Netto
-  Szenario-Parameter  Umsetzungsrate                     Swing  5.25
-  Szenario-Parameter  Rebound-Rate                       Swing  2.77
-  Gasmenge            CH₄-Menge                          Swing  2.76
-  Hebel               C11_erneuerbare                    Swing  2.40
+  Szenario-Parameter  Umsetzungsrate                     Swing  4.75
+  Szenario-Parameter  Rebound-Rate                       Swing  2.79
+  Hebel               C11_erneuerbare                    Swing  2.41
   Szenario-Parameter  Material-Engpässe                  Swing  2.00
-  Overlap             Overlap C_energy                   Swing  1.62
+  Gasmenge            CH₄-Menge                          Swing  1.88
+  Overlap             Overlap C_energy                   Swing  1.63
   Szenario-Parameter  Klima-Verschlechterung             Swing  1.50
-  Overlap             Overlap D_food_land                Swing  1.27
+  Overlap             Overlap D_food_land                Swing  1.28
   Hebel               D20_entwaldungsstopp               Swing  0.92
-  Overlap             Overlap B_production               Swing  0.79
+  Overlap             Overlap B_production               Swing  0.80
 
 Varianz-Zerlegung Schicht 1 (Eingangsunsicherheit der Hebel-Werte):
   C11_erneuerbare                     59.9 %
