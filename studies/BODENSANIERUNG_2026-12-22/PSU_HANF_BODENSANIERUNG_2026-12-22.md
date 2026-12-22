@@ -104,7 +104,7 @@ Ob Metalle im Pollen Bienen schaden, ist offen. Einen J_Natur-Wert setze ich des
 2. Auf **PFAS-Böden** kein blühender Hanf.
 3. Auf Metallböden **Pollen messen**, bevor der Anbau als Bienenweide gilt.
 
-**Grundsätzlich:** Der Kanon hat keine eigene Kennzahl für Biodiversität. Das Natur-Tor verhindert Schaden, misst aber keinen Nutzen. Eine eigene Kennzahl wäre der passende Ort für dieses Thema.
+**Grundsätzlich (berichtigt am 22.12.2026):** Der Kanon hat keine belegte Kennzahl für Biodiversität. In `impact_master.yaml` steht ein Wert (MSA 0,58 → 0,72), aber ohne Quelle. Das Natur-Tor verhindert Schaden, misst aber keinen Nutzen. Eine eigene Kennzahl wäre der passende Ort für dieses Thema.
 
 ## 7. CO2
 

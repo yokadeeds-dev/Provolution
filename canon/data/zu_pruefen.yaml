@@ -110,3 +110,10 @@ eintraege:
     zahlen: {}
     prognose: null  # Anpassung, nicht in Gt messbar
     fehlt: "eigene Kennzahl für Anpassung; der Kanon misst nur Minderung"
+
+  bodensanierung:
+    name: "Bodensanierung metallbelasteter Äcker"
+    frueher: "neu 2026-12-22, aus der Prüfung von I35"
+    zahlen: {}
+    prognose: null  # Nutzen bei Gesundheit und Ernährung; CO2-Vorzeichen offen, Kalkung setzt CO2 frei
+    fehlt: "S (erreichbare Fläche) und Kennzahl für Boden und Biodiversität; E 0,75, C 0,50, J 0,50, SEC-J nicht berechenbar, siehe DEC_2026-12-22_bodensanierung"
