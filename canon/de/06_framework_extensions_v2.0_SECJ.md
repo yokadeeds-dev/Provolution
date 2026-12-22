@@ -303,6 +303,7 @@ Revisionen werden in der Versionierung dokumentiert.
 | 1.x | bis 2026-05-09 | PS-U mit J=0,15, keine J-Veto-Flag, kein JUSTICE-Modus |
 | **2.0** | **2026-05-10 *(Draft)*** | STANDARD-Modus mit J<0,40-Flag SOZIALE INKONSISTENZ; neuer JUSTICE-Modus mit J=0,40 + J<0,50-Hard-Stop; VFP-V4 Achsen-Erkennung |
 | 2.0, Ergänzung | 2026-12-18 | §12 Natur-Tor (J-Nature) als eigenes Veto der Provolution-Anwendung; Engine, Formeln, Gewichte und Werte unverändert |
+| 2.0, Ergänzung | 2026-12-22 | §13 Boden-und-Arten-Profil als eigene Angabe der Provolution-Anwendung; Engine, Formeln, Gewichte und Werte unverändert |
 
 ---
 
@@ -367,6 +368,41 @@ J-Veto und Natur-Tor gelten nebeneinander. Das Natur-Tor rechtfertigt keine Maß
 **Normative Setzung, keine Messung:** Verknüpfungen, Skalen und die Schwelle 0,50 sind Wertentscheidungen. Jeder Bericht mit einem J_Natur-Wert nennt das.
 
 **Stand der Hebel-Prüfung:** siehe `canon/STATUS.md` §3.
+
+---
+
+## §13 · Boden-und-Arten-Profil *(2026-12-22)*
+
+> **Anwendungsebene:** Regel der Provolution-**Anwendung**, kein Teil von PS-U. Entscheidung: `canon/decisions/DEC_2026-12-22_boden_arten_profil.md`. Daten: `canon/data/boden_arten_profil.yaml`.
+
+Das Profil zeigt, was eine Maßnahme bei Boden und Arten bewirkt. Es besteht aus vier Feldern und ergibt keine Gesamtnote.
+
+| Feld | Frage | Messgröße |
+|---|---|---|
+| Schadstoff | Ist weniger Gift verfügbar? | Gehalt im Boden, pflanzenverfügbarer Anteil, Gehalt in der Ernte im Verhältnis zum Grenzwert |
+| Giftwirkung | Schadet der Boden Lebewesen noch? | Labortest, zum Beispiel mit Regenwürmern oder Pflanzen |
+| Bodenleben | Erholt sich das Leben im Boden? | Regenwürmer, Bakterien und Pilze (DNA), Bodenatmung |
+| Arten über dem Boden | Kommen mehr Arten vor? | Artenzahl und Häufigkeit gegen eine Kontrollfläche; MSA nur mit naturnaher Vergleichsfläche |
+
+| Zeichen | Bedeutung |
+|---|---|
+| **+** | Verbesserung gegenüber einer Kontrolle gemessen |
+| **0** | gemessen, kein klarer Unterschied |
+| **−** | Verschlechterung gemessen |
+| **±** | gemessen, Ergebnisse gemischt |
+| **?** | nicht gemessen oder kein gelesener Beleg |
+
+### Regeln
+
+1. **Beleg:** Jedes Zeichen außer „?“ nennt Quelle und Befund. Wurde nur die Zusammenfassung gelesen, gilt es als vorläufig.
+2. **Messung im Freien** mit Kontrolle oder Vorher-Vergleich. Fließen Topf- oder Gewächshausversuche ein, gilt das Zeichen als vorläufig; allein genügen sie nicht. Ausgenommen ist das Feld Giftwirkung, das auf Labortests beruht.
+3. **Aufnahme in Pflanzen ist kein Beleg** für saubereren Boden.
+4. **Ein Minus wird nie mit einem Plus verrechnet.** Es löst eine Auflage aus.
+5. **Kein Verrechnen** mit CO₂ oder SEC-J. Das Natur-Tor (§12) bleibt vorrangig, ein gutes Profil hebt kein Veto auf.
+6. **Pflicht** für Hebel mit Eingriff in Boden oder Fläche, zuerst B12 und D14 bis D22. Für alle anderen freiwillig.
+7. **Flächenangaben** in Mio. Hektar nur mit Beleg.
+
+**Normative Setzung, keine Messung:** Die Auswahl der Felder und die fünf Zeichen sind Festlegungen. Die ersten drei Felder folgen der Gliederung von ISO 19204 (Chemie, Ökotoxikologie, Ökologie), das vierte ist eine Ergänzung.
 
 ---
 

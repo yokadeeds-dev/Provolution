@@ -186,7 +186,7 @@ validation:
 | **GHG Total** | -64.5 | Gt CO₂eq/year | +27% (all gases) |
 | **Water Saved** | -1,085 | km³/year | NEW |
 | **Land Freed** | +420 | Mha | NEW |
-| **Biodiversity** | +24% | MSA improvement | NEW |
+| **Biodiversity** | – | MSA improvement | withdrawn 2026-12-22, no source |
 | **Equity Score** | +0.68 | -1 to +1 scale | NEW |
 | **Jobs Created** | 42 | Million | NEW |
 | **Health Value** | $420 | Billion/year | NEW |
@@ -197,7 +197,7 @@ validation:
 |--------|-------|------|---------|
 | **GHG Impact** | -680 | t CO₂eq/year | 50 ha, -13.6 t/ha |
 | **Water** | -25,000 | m³/year | -50% vs baseline |
-| **Biodiversity** | +12% | MSA | 0.42→0.54 |
+| **Biodiversity** | – | MSA | withdrawn 2026-12-22, no source |
 | **SEC Score** | 0.90 | 0-1 scale | Excellent (>0.85) |
 | **NPV** | €804,000 | 20 years | 5% discount rate |
 | **Payback** | 4.5 | years | CAPEX €450k |

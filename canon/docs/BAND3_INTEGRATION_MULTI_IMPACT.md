@@ -135,14 +135,14 @@ Methodik:
     - Functional Diversity (Ökologische Rollen)
 
 Provolution_Metrik:
-  MSA_improvement: +24%
+  MSA_improvement: null  # zurückgezogen 2026-12-22, keine Quelle; Ersatz: canon/data/boden_arten_profil.yaml
   Pestizid_reduktion: -85% Neonikotinoide, -72% Glyphosat
 ```
 
 **Beispiel H01:**
 - Wasser: -25,000 m³/Jahr (-50% vs. Baseline)
 - Boden: +2.0 t CO₂/ha/Jahr SOC-Aufbau
-- Biodiversität: +12% MSA (0.42 → 0.54)
+- Biodiversität: MSA-Wert zurückgezogen 2026-12-22, keine Quelle
 
 ---
 

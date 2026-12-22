@@ -1,0 +1,86 @@
+# Boden-und-Arten-Profil: Wirkung einer Maßnahme auf Boden und Arten, vier Felder statt einer Zahl
+# Provolution Framework · Regel: canon/de/06_framework_extensions_v2.0_SECJ.md §13
+# Entscheidung: canon/decisions/DEC_2026-12-22_boden_arten_profil.md
+#
+# REGEL: Das Profil wird mit nichts verrechnet, weder mit CO2 noch mit SEC-J noch zu einer Gesamtnote.
+# Zeichen: "+" besser · "0" gemessen, kein klarer Unterschied · "-" schlechter · "+-" gemischt · "?" kein Beleg
+# Jedes Zeichen außer "?" braucht einen Beleg (doi, befund, gelesen). Ein "-" braucht zusätzlich eine auflage.
+# gelesen: volltext (als automatische Zusammenfassung des Volltexts) oder zusammenfassung (nur Abstract).
+# vorlaeufig: true ist Pflicht bei gelesen: zusammenfassung und dort, wo Topfversuche mitzählen.
+# Geprüft von _tools/check_belege.py.
+
+version: "0.1"
+datum: "2026-12-22"
+verrechnet: false
+
+felder: [schadstoff, giftwirkung, bodenleben, arten]
+
+# Hebel mit Eingriff in Boden oder Fläche. Fehlt einer unter hebel, wird die CI rot.
+pflicht: [B12, D14, D15, D16, D17, D18, D19, D20, D21, D22]
+
+hebel:
+  B12: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
+  D14:
+    status: teilweise_geprueft
+    schadstoff: "?"
+    giftwirkung: "?"
+    bodenleben: "?"
+    arten: "+"
+    belege:
+      arten: {doi: "10.1186/s12862-021-01911-9", kurz: "Mupepele 2021", befund: "Bäume auf Acker rund 1,6-mal so viele Arten, Effekt klein", gelesen: volltext}
+  D15: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
+  D16: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
+  D17: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
+  D18: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
+  D19: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
+  D20: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
+  D21: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
+  D22: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
+
+# Verfahren der Bodensanierung (Eintrag bodensanierung in zu_pruefen.yaml) und Hanf auf belasteten Böden
+massnahmen:
+  kalkung:
+    name: "Stabilisierung mit Kalk"
+    status: teilweise_geprueft
+    schadstoff: "+"
+    giftwirkung: "?"
+    bodenleben: "?"
+    arten: "?"
+    belege:
+      schadstoff: {doi: "10.3390/biology15030207", kurz: "Qin 2026", befund: "verfügbares Cadmium -33 %, Cadmium im Korn -45 %; Topfversuche sind enthalten", gelesen: volltext, vorlaeufig: true}
+  bodenwaesche:
+    name: "Bodenwäsche"
+    status: teilweise_geprueft
+    schadstoff: "+"
+    giftwirkung: "?"
+    bodenleben: "+-"
+    arten: "?"
+    belege:
+      schadstoff: {doi: "10.3390/toxics10110652", kurz: "Noller 2022", befund: "Blei -76 %", gelesen: volltext}
+      bodenleben: {doi: "10.3390/toxics10110652", kurz: "Noller 2022", befund: "Mikroben nicht gehemmt, Bodenstruktur schlechter", gelesen: volltext}
+  bodenmischung:
+    name: "Bodenmischung"
+    status: teilweise_geprueft
+    schadstoff: "+-"
+    giftwirkung: "?"
+    bodenleben: "0"
+    arten: "?"
+    belege:
+      schadstoff: {doi: "10.1371/journal.pone.0255137", kurz: "Huang 2021", befund: "die meisten Metalle gesunken, Cadmium nicht", gelesen: volltext}
+      bodenleben: {doi: "10.1371/journal.pone.0255137", kurz: "Huang 2021", befund: "Vielfalt der Bakterien gleich", gelesen: volltext}
+  weide:
+    name: "Weide statt Acker"
+    status: teilweise_geprueft
+    schadstoff: "?"
+    giftwirkung: "?"
+    bodenleben: "?"
+    arten: "+-"
+    belege:
+      arten: {doi: "10.1016/j.biombioe.2010.08.046", kurz: "Rowe 2010", befund: "mehr Hautflügler, Fluginsekten insgesamt gleich", gelesen: zusammenfassung, vorlaeufig: true}
+  hanf_belastet:
+    name: "Hanf auf belasteten Böden"
+    status: teilweise_geprueft
+    schadstoff: "?"
+    giftwirkung: "?"
+    bodenleben: "?"
+    arten: "?"

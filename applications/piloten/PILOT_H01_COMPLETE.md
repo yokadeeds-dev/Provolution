@@ -13,7 +13,7 @@
 **Kernwirkung:**
 - **CO₂-Bilanz:** -680 t CO₂eq/Jahr (-11.6 t/ha/Jahr)
 - **Wasser:** -25,000 m³/Jahr eingespart
-- **Biodiversität:** +12% Mean Species Abundance (MSA)
+- **Biodiversität:** MSA-Wert zurückgezogen 2026-12-22, keine Quelle
 - **Sozial:** 15 Jobs (3 neu, 12 transformiert), Equity Score +0.68
 - **SEC-Score:** 0.90 (exzellent)
 
@@ -123,7 +123,7 @@ fpic_status: true  # Free, Prior, Informed Consent aller Beteiligten
 - Bodenstruktur: Stark verbessert (Tiefwurzler)
 
 **Biodiversität:**
-- MSA-Verbesserung: +12%
+- MSA-Verbesserung: zurückgezogen 2026-12-22, keine Quelle
 - Pestizid-Einsatz: -85% (Hanf ist natürlich resistent)
 - Pollenangebot: Wichtig für Insekten
 - Bodenlebewesen: Diversität +45%
@@ -406,9 +406,10 @@ boden:
 **Mean Species Abundance (MSA):**
 ```yaml
 biodiversität:
-  msa_baseline: 0.42  # Konventionelle Monokultur
-  msa_projekt: 0.54   # Hanf-System
-  verbesserung: +0.12  # (+28% relativ)
+  # zurückgezogen 2026-12-22, keine Quelle (DEC_2026-12-22_boden_arten_profil)
+  msa_baseline: null
+  msa_projekt: null
+  verbesserung: null
 ```
 
 **Mechanismen:**

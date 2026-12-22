@@ -75,7 +75,6 @@ PLACEHOLDERS = {
     # Environmental
     '{{WATER_SAVED}}': ('impact', 'environmental.water.gesamt'),
     '{{LAND_FREED}}': ('impact', 'environmental.land_use.land_use_change.freed_land'),
-    '{{BIODIVERSITY_MSA}}': ('impact', 'environmental.biodiversity.msa_index.improvement'),
     '{{SOC_INCREASE}}': ('impact', 'environmental.land_use.soil_quality.soil_organic_carbon_increase'),
     
     # Social & Equity

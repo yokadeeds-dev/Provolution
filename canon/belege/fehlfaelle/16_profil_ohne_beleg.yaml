@@ -1,0 +1,4 @@
+# Ein Plus ohne Beleg.
+erwartet: PROFIL_OHNE_BELEG
+profil_zusatz:
+  D15: {status: teilweise_geprueft, schadstoff: "+", giftwirkung: "?", bodenleben: "?", arten: "?"}

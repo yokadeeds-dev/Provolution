@@ -1,0 +1,4 @@
+# Ein Pflicht-Hebel fehlt im Profil.
+erwartet: PROFIL_PFLICHT
+profil_zusatz:
+  D15: null

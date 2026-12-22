@@ -1,0 +1,3 @@
+# Der zurückgezogene MSA-Wert kehrt ohne Quelle zurück.
+erwartet: MSA_OHNE_QUELLE
+msa_zusatz: {provolution_scenario_2050: 0.72}

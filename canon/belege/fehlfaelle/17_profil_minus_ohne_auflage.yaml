@@ -1,0 +1,4 @@
+# Ein Minus ohne Auflage.
+erwartet: PROFIL_AUFLAGE
+profil_zusatz:
+  D15: {status: teilweise_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "-", arten: "?", belege: {bodenleben: {doi: "10.0/probe", befund: "Probe", gelesen: volltext}}}
