@@ -1,0 +1,4 @@
+# Eine Eingangszahl der Prognose hat weder Quelle noch die Kennzeichnung als Annahme.
+erwartet: PROGNOSE_HERKUNFT
+prognose_zusatz:
+  probe: {name: "Probe", zahlen: {x: {wert: 1}}, rechnung_hoch: "-x", rechnung_tief: "-x", prognose: [-1.0, -1.0], fehlt: "Probe"}

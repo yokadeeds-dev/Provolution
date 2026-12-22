@@ -1,17 +1,17 @@
 # Provolution CO₂ Budget — Figure Captions (submission-ready, EN)
 
 Monte-Carlo uncertainty study, n = 10,000 iterations per scenario, seed = 42.
-Data basis: `co2_master.yaml` v1.15 (layer 1 = −30.30 Gt, read live) + balance study §6, layers 2/3 cleaned. As of 2026-12-21 (`canon/decisions/DEC_2026-12-21_co2_posten_vorschlag.md`).
+Data basis: `co2_master.yaml` v1.16 (layer 1 = −32.54 Gt, read live) + balance study §6, layers 2/3 cleaned. As of 2026-12-22 (`canon/decisions/DEC_2026-12-21_co2_posten_vorschlag.md`).
 Global baseline: UNEP Emissions Gap Report 2025 (year 2024) = 57.7 Gt CO₂eq/yr; read live from `canon/data/co2_master.yaml`.
 
 Scenarios:
 
 | Code | Scenario | impl | rebound | Median (Gt CO₂eq/yr) | 90% CI | % baseline |
 |---|---|---|---|---|---|---|
-| **S** | stress test, 50% deployment | 50% | 30% | −2.72 | [−5.6, −0.1] | 4.7% |
-| **A** | conservative-realistic | 70% | 20% | −12.2 | [−16.0, −8.5] | 21.1% |
-| **B** | expected value (mid-realistic) | 75% | 15% | −16.3 | [−20.7, −12.3] | 28.3% |
-| **C** | optimistic-realistic | 85% | 8% | −23.1 | [−28.1, −18.5] | 40.1% |
+| **S** | stress test, 50% deployment | 50% | 30% | −3.50 | [−6.6, −0.7] | 6.1% |
+| **A** | conservative-realistic | 70% | 20% | −13.4 | [−17.5, −9.5] | 23.2% |
+| **B** | expected value (mid-realistic) | 75% | 15% | −17.7 | [−22.5, −13.4] | 30.7% |
+| **C** | optimistic-realistic | 85% | 8% | −24.9 | [−30.2, −19.9] | 43.1% |
 
 Negative values denote net reduction. All figures are reproducible from
 `monte_carlo.py` (single source of truth); the figure scripts import that module
@@ -27,8 +27,8 @@ scenarios S/A/B/C. Overlaid per scenario: median (white dot), 50% interquartile
 range (thick bar, p25–p75), and 90% confidence interval (thin whisker, p5–p95).
 The red dashed line marks net-zero (−57.7 Gt CO₂eq/yr, full compensation of the
 global baseline). Median labels give the share of the baseline. No scenario
-reaches the net-zero threshold at the median. Scenario C (optimistic-realistic)
-is on the climate-positive path (60% or more) at 81%; scenario B is just below it at 55%.
+reaches the net-zero threshold at the median. The climate-positive path
+(60% or more) is not reached at the median either: scenario C is at 43%, scenario B at 31%.
 
 ## Figure 2 — Sensitivity analysis
 **File:** `Figure2_Sensitivity.png` / `.svg` · Data: `variance_contributions_en.csv`
@@ -38,11 +38,11 @@ by scenario. Computed as a first-order covariance decomposition
 Var(net) = Σᵢ Cov(Xᵢ, net), valid because the net budget is the exact sum of its
 components; contributions sum to 100% per scenario (`sum_check` column). Layer 1
 (direct leverage, coupled to the deployment rate) dominates the uncertainty in
-all scenarios (95–113%, as of 2026-12-21). The **negative** rebound contribution (−27% to 0%) is
+all scenarios (96–116%, as of 2026-12-22). The **negative** rebound contribution (−27% to 0%) is
 not an artefact: rebound is anti-correlated with net reduction and therefore
 **dampens** the variance; its magnitude declines from scenario S (high rebound
 rate) to C (low rate). Material bottlenecks and climate deterioration each
-contribute < 6% except in scenario S (9%) — their additive input uncertainty is negligible against the
+contribute < 5% except in scenario S (8%) — their additive input uncertainty is negligible against the
 multiplicative deployment uncertainty.
 
 ## Figure 3 — Layer attribution (waterfall)
@@ -69,13 +69,13 @@ target-attainment probabilities:
 |---|---|---|
 | S · stress test 50% | 0.0% | 0.0% |
 | A · conservative | 0.0% | 0.0% |
-| B · expected value | 23.7% | 0.0% |
-| C · optimistic | 99.1% | 3.2% |
+| B · expected value | 0.0% | 0.0% |
+| C · optimistic | 0.1% | 0.0% |
 
 Translating the distribution into decision probabilities directly addresses
-robustness: even in the expected-value scenario B the climate-positive path is
-very likely (91.9%), while full net-zero becomes likely only under optimistic
-assumptions (C: 58.8%).
+robustness: even under optimistic assumptions (C) the climate-positive path is
+reached with a probability of only 0.1%, and net-zero in no scenario
+(as of 2026-12-22).
 
 ## Figure 5 — Convergence diagnostic
 **File:** `Figure5_Convergence.png` / `.svg`

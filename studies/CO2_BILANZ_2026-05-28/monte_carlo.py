@@ -222,7 +222,7 @@ print(f"PF-Report E7-Adressierung: Stresstest 50%-Umsetzung als 4. Szenario ✓"
 
 # ─────────────────────────────────────────────────────────────────────────────
 # SENKEN-SENSITIVITÄT (2026-10-14, DEC_2026-10-14_overlap_matrix_ghg_point)
-# Senken (Boden D15∪D16 netto, Blue Carbon K01–K04) haben keinen Effizienz-Rebound.
+# Senken (Boden D15∪D16 netto, Agroforst D14, Blue Carbon K01–K04) haben keinen Effizienz-Rebound.
 # Headline bleibt die konservative Methodik (Rebound auf ganze Schicht 1); diese
 # Variante quantifiziert den Effekt. Senken-Netto aus den YAML-SSoT-Dateien, nicht hartkodiert.
 # ─────────────────────────────────────────────────────────────────────────────
@@ -238,7 +238,8 @@ def _sink_net_gt():
         ovl = yaml.safe_load(f)
     soil = ovl["lever_overlaps"]["D_food_land"]["net"]       # D15∪D16 nach Overlap-Bereinigung
     marine = abs(co2["domains"]["K_marine"]["total"])        # K01–K04
-    return soil + marine
+    trees = abs(co2["domains"]["D_food_land"]["apps"]["D14_agroforst"])  # Bäume im Acker, seit 2026-12-22
+    return soil + trees + marine
 
 
 SINK_NET = _sink_net_gt()
@@ -257,7 +258,7 @@ for name, params in szenarios.items():
 
 print()
 print("=" * 78)
-print("SENKEN-SENSITIVITÄT · Rebound ohne Senken (Boden D15∪D16 + Blue Carbon K)")
+print("SENKEN-SENSITIVITÄT · Rebound ohne Senken (Boden D15∪D16 + Agroforst D14 + Blue Carbon K)")
 print("=" * 78)
 print(f"Senken-Netto: {SINK_NET:.1f} Gt = {SINK_SHARE:.1%} von Schicht 1 (aus co2_master + overlap_matrix)")
 print(f"{'Szenario':<48} {'Headline':>10} {'ohne Senken':>12} {'Δ':>7}")

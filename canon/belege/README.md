@@ -29,6 +29,10 @@ Die Fehlercodes stehen oben in `_tools/check_belege.py`. Kurz: Zahl ohne Beleg, 
 
 `canon/belege/fehlfaelle/` enthält absichtlich falsche Belege, darunter den alten B07-Fall (45 % Anteil als Einsparung). `--selbsttest` läuft in jeder CI. Winkt der Prüfer einen davon durch, wird die CI rot.
 
+## Prognosen für nicht belegte Hebel
+
+`canon/data/zu_pruefen.yaml` hält Hebel mit dem Status „zu prüfen“. Jeder Eintrag hat eine Potenzialrechnung mit Spanne. Jede Eingangszahl nennt eine `quelle` oder trägt `art: annahme`. Die Prognosen zählen **nie** in die Kanon-Summe. Der Prüfer rechnet Spannen und Summe nach und wird rot, wenn eine Prognose zugleich als Kanon-Wert steht.
+
 ## PDF-Abgleich (lokal)
 
 ```
