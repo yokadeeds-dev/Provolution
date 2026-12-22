@@ -93,7 +93,7 @@ eintraege:
     fehlt: "Vorzeichen unsicher; I35 bleibt ein Sicherheitshebel"
 
   hanf_bodensanierung:
-    name: "Hanf auf belasteten Böden"
+    name: "Sichere Nutzung belasteter Böden mit Hanf"
     frueher: "Hanf-Familie I35-I38 der Erweiterung E11"
     zahlen:
       flaeche_hoch: {wert: 20, einheit: "Mio ha", art: annahme}
@@ -102,7 +102,7 @@ eintraege:
     rechnung_hoch: "-flaeche_hoch * rate / 1000"
     rechnung_tief: "-flaeche_hoch * rate / 1000 * anteil_verbleib_tief"
     prognose: [-0.05, 0.0]
-    fehlt: "Verbleib der belasteten Biomasse"
+    fehlt: "geeignete Fläche, Kosten und Verbleib der Ernte; SEC-J nicht berechenbar (S ?, E ?, C 0,50, J 0,50), siehe DEC_2026-12-22_hanf_belastete_boeden"
 
   resiliente_staedte:
     name: "Resiliente Städte (G26)"
