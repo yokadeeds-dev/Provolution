@@ -28,4 +28,5 @@ Shift to sustainable healthy diets | Feasible potential 1.7 (1.0–2.7). Estimat
 [Tabelle 12.4, Kosten unter 100 USD/tCO2-eq, Zeile Buildings: Best-Schätzung | Spanne]
 Other energy sector (methane) | 1.6 | 1.1–2.1 (ergänzt 2026-12-22 aus dem Seitentext)
 Waste and wastewater | 0.7 | 0.6–0.8 (ergänzt 2026-12-22 aus dem Seitentext)
+Fluorinated gases (all sectors) | 1.2 | 0.7–1.5 (ergänzt 2026-12-22 aus dem Seitentext)
 Buildings | Dir 0.7 (1.1) Ind 1.3 (2.1) Tot 2.0 (3.2) | 0.5–1.0 (0.7–1.5)

@@ -1,5 +1,5 @@
 scenario,co2_p50,ghg_p5,ghg_p50,ghg_p95,ghg_p50_rebound_on_gases
-A · konservativ-realistisch,-12.01,-19.73,-15.79,-12.14,-15.03
-B · mittel-realistisch,-16.14,-24.70,-20.20,-16.15,-19.59
-C · optimistisch-realistisch,-22.92,-32.62,-27.53,-22.86,-27.16
-S · Stresstest 50%-Umsetzung,-2.63,-8.29,-5.32,-2.68,-4.54
+A · konservativ-realistisch,-12.01,-20.03,-16.07,-12.42,-15.26
+B · mittel-realistisch,-16.14,-25.01,-20.49,-16.44,-19.84
+C · optimistisch-realistisch,-22.92,-32.96,-27.88,-23.20,-27.47
+S · Stresstest 50%-Umsetzung,-2.63,-8.49,-5.52,-2.87,-4.68
