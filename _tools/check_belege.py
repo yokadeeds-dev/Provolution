@@ -396,6 +396,9 @@ def pruefe_profil(profil: dict) -> list[tuple[str, str, str]]:
                 fehler.append(("PROFIL_OHNE_BELEG", wo, "doi, befund oder gelesen fehlt"))
             elif beleg["gelesen"] == "zusammenfassung" and beleg.get("vorlaeufig") is not True:
                 fehler.append(("PROFIL_OHNE_BELEG", wo, "nur Zusammenfassung gelesen, vorlaeufig: true fehlt"))
+            for w in beleg.get("weitere") or []:
+                if not (w.get("doi") and w.get("befund")) or w.get("gelesen") not in PROFIL_GELESEN:
+                    fehler.append(("PROFIL_OHNE_BELEG", wo, f"weitere Quelle {w.get('kurz')}: doi, befund oder gelesen fehlt"))
             if zeichen == "-" and not e.get("auflage"):
                 fehler.append(("PROFIL_AUFLAGE", wo, "Minus ohne auflage"))
     return fehler

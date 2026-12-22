@@ -78,7 +78,7 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 | Belegte J-Werte | **11 von 25** | 0,50: B07, B10, C11, C12, C13, C14, D15, D16, D18, K01 · 0,75: I35. Übrige 14 `?`. Domänen-Mittel für J (A, E bis H) entfallen. `canon/decisions/DEC_2026-12-21_j_belege_pruefung.md` |
 | J-Veto-Auslösungen | **0 von 11 geprüften** | Veto bei 14 Hebeln ungeprüft (`J = ?`). Hinweis B12: Die Quelle zu Biokraftstoffen deutet auf höchstens 0,50, bei großer Menge auf ein Veto |
 | Natur-Tor, geprüfte Hebel | **4 von 56** | KI-Ersteinschätzung 2026-12-19: C11, C12, K03 bestanden mit Auflage, D19 nicht berührt. B12 nicht bestimmbar (Herkunft der Biomasse fehlt). Für die übrigen 51 keine Aussage. `studies/NATUR_TOR_2026-12-19/REPORT.md` |
-| Boden-und-Arten-Profil, geprüfte Pflicht-Hebel | **1 von 10** (teilweise) | D14: Arten +, übrige Felder ?. B12 und D15 bis D22 nicht geprüft. `canon/data/boden_arten_profil.yaml` |
+| Boden-und-Arten-Profil, geprüfte Pflicht-Hebel | **3 von 10** (teilweise) | D14: Arten +. D15: Schadstoff ±, Bodenleben +, Arten + (vorläufig). D21: Schadstoff − (vorläufig, Quecksilber im Wasser, mit Auflage), Bodenleben ±, Arten ±. Übrige Felder ?. B12, D16 bis D20 und D22 nicht geprüft. `canon/data/boden_arten_profil.yaml` · `studies/BODEN_ARTEN_PROFIL_2026-12-22/` |
 | J-Warnschwellen (`J < 0.80`) | **11** | alle elf belegten J-Werte (zehnmal 0,50, I35 0,75). Die Schwelle liegt über dem Anker 0,50 „gemischt“; ob sie bleibt, ist offen. Bis 2026-12-21: 3 (B09, B11, B12, jetzt `?`) |
 | Querschnitts-Auflage Just Transition | **1** | gilt für alle Hebel mit Arbeitsplatzabbau in einem Sektor, unabhängig vom J-Wert; keine Score-Wirkung. Band 4 E21 Sektion 9 · `canon/decisions/DEC_2026-12-18_just_transition_querschnitt.md` |
 
@@ -106,7 +106,7 @@ Das Repository führt **mehrere verschiedene Totale**, weil sie **verschiedene M
 | `canon/data/overlap_matrix.yaml` v1.2 | ✅ CURRENT — maschinenlesbare Doppelzählungs-Bereinigung (Hebel-Gruppen B/C/D + CO₂eq-↔-Gas-Schicht); geprüft durch Check 11. v1.2 (2026-12-21): Gruppe B neu (B07 −3,7 schließt B10 ein, B09 indirekt), Gas-Overlap B10 2,0 → 0 |
 | `canon/data/impact_master.yaml` v2.25 | ✅ CURRENT — Multi-Impact-SSoT (inkl. SEC-J-Scores); v2.25: MSA-Werte zurückgezogen; v2.24: Sync mit co2 v1.16, Monte Carlo neu; v2.23: Sync mit co2 v1.15 (D21 Moor), Monte Carlo neu; v2.22: Sync mit co2 v1.14 (C11 Strom-Deckel); v2.21: J-Werte quellengeprüft; v2.20: Sync mit co2 v1.13 (D20); v2.19: Sync mit co2 v1.12, Monte Carlo neu; v2.7: GWP100 auf IPCC AR6 korrigiert (CH₄ −7,38 · N₂O −5,77 Gt CO₂eq/a); v2.12: Querschnitts-Auflage Just Transition (keine Wertänderung); v2.17: S und C nur mit Beleg; v2.18: Sync mit co2_master v1.11 |
 | `canon/data/zu_pruefen.yaml` v0.1 | ⏳ PROGNOSE — Hebel ohne Beleg mit Potenzialrechnung, zählt nie in eine Summe |
-| `canon/data/boden_arten_profil.yaml` v0.1 | ✅ CURRENT — Wirkung auf Boden und Arten, mit nichts verrechnet; die meisten Felder noch ? |
+| `canon/data/boden_arten_profil.yaml` v0.2 | ✅ CURRENT — Wirkung auf Boden und Arten, mit nichts verrechnet; die meisten Felder noch ? |
 | `canon/de/04_Band4_Anwendungen_v4.2.md` | ✅ CURRENT — Anwendungs-Kanon |
 | `canon/de/HEBEL_KATALOG_v1.0.md` (v1.27) | ✅ CURRENT — Hebel-Index |
 | `canon/de/06_framework_extensions_v2.0_SECJ.md` | ✅ CURRENT — autoritative SEC-J-Spec |

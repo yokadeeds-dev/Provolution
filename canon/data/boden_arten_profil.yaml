@@ -7,9 +7,10 @@
 # Jedes Zeichen außer "?" braucht einen Beleg (doi, befund, gelesen). Ein "-" braucht zusätzlich eine auflage.
 # gelesen: volltext (als automatische Zusammenfassung des Volltexts) oder zusammenfassung (nur Abstract).
 # vorlaeufig: true ist Pflicht bei gelesen: zusammenfassung und dort, wo Topfversuche mitzählen.
+# weitere: zusätzliche Quellen zum selben Feld, mit denselben Pflichtangaben.
 # Geprüft von _tools/check_belege.py.
 
-version: "0.1"
+version: "0.2"  # D15 und D21 geprüft: studies/BODEN_ARTEN_PROFIL_2026-12-22/PROFIL_D15_D21_2026-12-22.md
 datum: "2026-12-22"
 verrechnet: false
 
@@ -28,13 +29,46 @@ hebel:
     arten: "+"
     belege:
       arten: {doi: "10.1186/s12862-021-01911-9", kurz: "Mupepele 2021", befund: "Bäume auf Acker rund 1,6-mal so viele Arten, Effekt klein", gelesen: volltext}
-  D15: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
+  D15:
+    status: teilweise_geprueft
+    schadstoff: "+-"
+    giftwirkung: "?"
+    bodenleben: "+"
+    arten: "+"
+    belege:
+      schadstoff:
+        {doi: "10.3390/agronomy14122942", kurz: "Tang 2024", befund: "Mist im Feld: Cadmium im Boden +33,4 %, im Korn -38,4 %", gelesen: volltext,
+         weitere: [{doi: "10.1021/acs.est.0c06405", kurz: "Riedo 2021", befund: "ohne Pflug ähnlich viele Pestizid-Rückstände wie gepflügt, im Mittel je 17", gelesen: volltext}]}
+      bodenleben:
+        {doi: "10.1111/gcb.13744", kurz: "Briones 2017", befund: "Regenwürmer ohne Pflug +137 %, konservierende Landwirtschaft +127 %", gelesen: volltext,
+         weitere: [{doi: "10.1016/j.scitotenv.2020.137164", kurz: "Li 2020", befund: "mikrobielle Vielfalt ohne Pflug +4 %", gelesen: zusammenfassung},
+                   {doi: "10.1038/s44185-023-00034-2", kurz: "Cozim-Melges 2024", befund: "Pflugverzicht und Zwischenfrüchte durchgehend positiv für Regenwürmer, nicht für Pilze und Fadenwürmer", gelesen: volltext}]}
+      arten: {doi: "10.1007/s13593-022-00803-6", kurz: "Müller 2022", befund: "Laufkäfer häufiger bei weniger Bodenbearbeitung (0,68; 0,05 bis 1,32); nur eine Tiergruppe", gelesen: volltext, vorlaeufig: true}
   D16: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
   D17: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
   D18: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
   D19: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
   D20: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
-  D21: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
+  D21:
+    status: teilweise_geprueft
+    schadstoff: "-"
+    giftwirkung: "?"
+    bodenleben: "+-"
+    arten: "+-"
+    auflage: "Vor der Vernässung Quecksilber (gesamt und Methylquecksilber) im ablaufenden Wasser messen, danach mindestens zwei Jahre überwachen; bei bekannter Vorbelastung erst die Fläche prüfen"
+    belege:
+      schadstoff:
+        {doi: "10.5194/egusphere-egu25-8515", kurz: "Eklöf 2025", befund: "Quecksilber gesamt im Wasser von 25 vernässten Gebieten höher als an unbehandelten Gräben, Methylquecksilber nicht", gelesen: zusammenfassung, vorlaeufig: true,
+         weitere: [{doi: "10.1038/s41598-023-47528-4", kurz: "Laudon 2023", befund: "Quecksilber gesamt nach Vernässung 4,1 auf 5,7 ng/l, kein Wert relativ zur Kontrolle", gelesen: volltext}]}
+      bodenleben:
+        {doi: "10.1038/s41396-020-0639-x", kurz: "Emsens 2020", befund: "Mikroben vernässter Moore nicht mehr klar verschieden von unberührten", gelesen: volltext,
+         weitere: [{doi: "10.1186/s12862-025-02458-9", kurz: "Mäenpää 2025", befund: "Bärtierchen nicht häufiger als auf entwässerten Flächen", gelesen: volltext}]}
+      arten:
+        {doi: "10.1002/ece3.3243", kurz: "Haapalehto 2017", befund: "typische Moorpflanzen nach 10 Jahren dichter, Artenzahl nicht höher als entwässert", gelesen: volltext,
+         weitere: [{doi: "10.1111/rec.13304", kurz: "Alsila 2021", befund: "keine nachweisbare Wirkung auf Moor-Vögel", gelesen: volltext},
+                   {doi: "10.1186/s12898-015-0042-z", kurz: "Elo 2015", befund: "mehr Libellenlarven im dritten Jahr, auf 3 von 7 Flächen", gelesen: volltext},
+                   {doi: "10.1016/j.biocon.2016.02.014", kurz: "Noreika 2016", befund: "Moor-Schmetterlinge 1,4 auf 1,8, entwässert 1,7 auf 0,8", gelesen: zusammenfassung},
+                   {doi: "10.1038/s41467-021-25619-y", kurz: "Kreyling 2021", befund: "vernässte Niedermoore artenärmer als naturnahe (Shannon 1,46 gegen 1,75)", gelesen: volltext}]}
   D22: {status: nicht_geprueft, schadstoff: "?", giftwirkung: "?", bodenleben: "?", arten: "?"}
 
 # Verfahren der Bodensanierung (Eintrag bodensanierung in zu_pruefen.yaml) und Hanf auf belasteten Böden
