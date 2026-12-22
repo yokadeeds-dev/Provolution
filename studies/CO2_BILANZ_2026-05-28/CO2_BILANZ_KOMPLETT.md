@@ -7,6 +7,8 @@
 **Hinweis 2026-12-12:** Datierter Stand v1.5. Die Baseline (55 Gt) ist seither durch 57,7 Gt (UNEP 2024) ersetzt (`canon/decisions/DEC_2026-12-12_baseline_global_emissions.md`), aktuelle Werte stehen in `canon/STATUS.md` und `canon/data/*.yaml`. Die Prozentwerte unten gelten für 55 Gt.
 **Zweck:** ehrliche Gesamtbilanz aller Provolution-Hebel inkl. Effekte 2./3. Ordnung, mit klar dokumentierten Annahmen, Unsicherheiten und Quellen.
 
+> ⚠️ **Update 2026-12-22 (Biomasse):** B12 (−2,5 Gt) ist nicht belegt und zählt nicht mehr (`canon/decisions/DEC_2026-12-22_b12_biomasse.md`). Aktuell: Schicht 1 −30,04 Gt (52,1 %), netto Szenario B −16,1 Gt (28,0 %), alle Treibhausgase netto −26,7 Gt CO₂eq. Diese Werte ersetzen die in den folgenden Hinweisen.
+
 > ⚠️ **Update 2026-12-22 (belegte Hebel):** Neu sind C15 Gebäudebetrieb −0,70, I39 Umstieg auf ÖPNV und Rad −0,70, D14 Agroforst −0,439, I40 Effizienz Lkw und Bus −0,40 und D22 Ernährungswandel 0,0 (`canon/decisions/DEC_2026-12-22_belegte_hebel_aufnahme.md`). Aktuell: Schicht 1 −32,54 Gt (56,4 %), netto Szenario B −17,7 Gt (30,7 %), alle Treibhausgase netto −28,3 Gt CO₂eq. Diese Werte ersetzen die in den folgenden Hinweisen.
 >
 > ⚠️ **Update 2026-12-21 (Moor):** Neuer Hebel D21 Moorschutz und Wiedervernässung (−1,072 Gt: Moorschutz 0,678 + Moor-Wiederherstellung 0,394 aus D16), D16 −3,762 → −3,368 (`canon/decisions/DEC_2026-12-21_moorschutz_d21.md`). Aktuell: Schicht 1 −30,30 Gt (52,5 %), netto Szenario B −16,3 Gt (28,3 %), alle Treibhausgase netto −26,9 Gt CO₂eq. Diese Werte ersetzen die in den folgenden Hinweisen.

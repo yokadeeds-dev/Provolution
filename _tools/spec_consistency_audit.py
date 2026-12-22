@@ -617,7 +617,7 @@ def check_overlap_matrix(co2, imp, ovl) -> int:
         if not _close(g["gross_sum"] - g["overlap"], g["net"], 0.01):
             issues += _fail(f"{dkey}: gross_sum − overlap ≠ net")
         domain_total = abs(co2["domains"][dkey]["total"])
-        if not _close(g["net"] + sum(abs(apps[m]) for m in g["additive"]), domain_total, 0.01):
+        if not _close(g["net"] + sum(abs(apps[m] or 0) for m in g["additive"]), domain_total, 0.01):
             issues += _fail(f"{dkey}: net + additive ≠ Domain-total {domain_total}")
         pc = g["pair_coefficients"]
         if pc != "not_sourced" and (not isinstance(pc, dict) or not _close(sum(pc.values()), g["overlap"], 0.01)):

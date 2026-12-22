@@ -1,6 +1,6 @@
 # CO₂-Bilanz Master Data - Single Source of Truth (CO2-spezifisch)
 # Provolution Framework - Hebel-Katalog (A-K) + Community-Integrations
-# Version: 1.16 (Erstanlage 1.0 am 2026-01-24)
+# Version: 1.17 (Erstanlage 1.0 am 2026-01-24)
 # Datum: 2026-12-22
 # Alle Werte in Gt CO₂eq/Jahr (negativ = Reduktion/Senke)
 #
@@ -9,8 +9,8 @@
 # Diese YAML-Datei ist das CO2-quantifizierte Subset davon.
 
 meta:
-  version: "1.14"
-  last_updated: "2026-12-21"
+  version: "1.17"
+  last_updated: "2026-12-22"
   description: "Zentrale CO₂-Bilanz aller Provolution-Hebel + Community-Integrations"
   source: "Band 5, Kapitel 5.5 - Gesamtbilanz"
   changelog_v1_2: "PF-Report-Adressierung (E4 Datenlage): A03-A06/E20/E21/F23 Tag-Drifts korrigiert; B13 -0.3 ergänzt; Domain K Marine & Küste mit 4 Stub-Hebeln K01-K04 angelegt (-1.5 Gt); Gesamt-Werte aktualisiert: reduktion_hart -58.0 → -59.8; B09/B10 inhaltliche Drift bleibt als offener Punkt"
@@ -22,6 +22,7 @@ meta:
   changelog_v1_9: "D19/K03-Flächenrechnung 2026-12-19 (DEC_2026-12-19_d19_k03_flaechenrechnung): D19 -0.3 → -0.0003 und K03 -0.20 → -0.01, jeweils aus Fläche x Ertrag in Band 4. Beide alten Werte standen seit Commit 12ba394 (2026-05-28) ohne Herleitung im YAML. Domain D -8.15 → -7.85; Domain K -1.5 → -1.31; reduktion_hart -57.05 → -56.56; total_potenzial -85.55 → -85.06; Anteil 0.989 → 0.980"
   changelog_v1_10: "K01/K02/K04 hergeleitet 2026-12-20 (DEC_2026-12-20_k01_k02_k04_herleitung): Schutz + Wiederherstellung, Raten aus Griscom et al. 2017 (SI Table S1), Flächen aus Band 4. K01 -0.75 → -0.60, K02 -0.35 → -0.26, K04 -0.20 → -0.08; Domain K -1.31 → -0.95; reduktion_hart -56.56 → -56.20; total_potenzial -85.06 → -84.70; Anteil 0.980 → 0.974"
   changelog_v1_11: "Indirekte Domänen 2026-12-20 (DEC_2026-12-20_d17_enabler_co2_vorschlag, Entscheidung Yoka): A, E, F, G und H (zusammen -13.2 Gt) bleiben mit ihren Werten ausgewiesen, zählen aber nicht mehr in reduktion_hart (neues Feld zaehlt_in_summe: false), weil sie über andere, schon gezählte Hebel wirken. D17 Hanf -2.8 → -0.12 (50 Mio ha x 2,46 t CO₂/ha, vorläufig, nur aus der Zusammenfassung belegt (doi 10.1016/j.indcrop.2026.124623)); Domain D -7.85 → -5.17. Zusammen: reduktion_hart -56.20 → -40.32, total_potenzial -84.70 → -68.82, anteil 0.974 → 0.699. Kein weiterer Einzelwert geändert."
+  changelog_v1_17: "B12 Nachhaltige Biomasse 2026-12-22 (DEC_2026-12-22_b12_biomasse, Entscheidung Yoka): -2.5 → null (nicht belegt; keine Herleitung, Biostrom in C11, Industrie-Biomasse in B11, Biokraftstoffe und BECCS keine Hebel). Domäne B -9.8 → -7.3; reduktion_hart -32.54 → -30.04; total_potenzial ebenso; anteil 0.564 → 0.521."
   changelog_v1_12: "Weitere CO₂-Posten 2026-12-21 (DEC_2026-12-21_co2_posten_vorschlag, Option A, Entscheidung Yoka): B07 -23.0 → -3.7 (EMF 2019, Materialteil Zement/Stahl/Kunststoff/Aluminium 2050); Domäne B -14.6 → -9.8 (B09 indirekt, B10 in B07 enthalten); J01 -3.0 → null (nicht belegt, Domäne J nicht addiert); I34 -0.3 → null (Rechenfehler im Stub, nicht belegt); C-2026-008 -3.0 → null (nicht belegt, Methan doppelt mit CH4-Schicht); vermeidung_weich -28.5 → 0 (ohne Herleitung seit v1.1). Zusammen: reduktion_hart -40.32 → -29.22, total_potenzial -68.82 → -29.22, anteil 0.699 → 0.506. null = nicht belegt, nicht 0."
   changelog_v1_16: "Belegte Hebel aus der Prüfung der 29 verlorenen Einträge 2026-12-22 (DEC_2026-12-22_belegte_hebel_aufnahme, Entscheidung Yoka): C15 Gebäudebetrieb -0.70 (IPCC AR6 WGIII Tab. 12.4, nur direkte Emissionen), D14 Agroforst -0.439 (Griscom et al. 2017, SI Tab. S4), I39 Umstieg ÖPNV und Rad -0.70 und I40 Effizienz Lkw/Bus -0.40 (IPCC AR6 WGIII Tab. 12.3), D22 Ernährungswandel 0.0 (Wirkung liegt in der CH4-Schicht, kein Zusatz). Domäne C -11.04 → -11.74, D -7.51 → -7.95, I -1.0 → -2.10; reduktion_hart -30.30 → -32.54; total_potenzial ebenso; anteil 0.525 → 0.564. Prognosen für nicht belegte Hebel stehen getrennt in canon/data/zu_pruefen.yaml und zählen nie in diese Summe."
   changelog_v1_15: "Moorschutz und Wiedervernässung 2026-12-21 (DEC_2026-12-21_moorschutz_d21, Entscheidung Yoka Option b nach PS-U-Report PS_U_REPORT_D20_D21_2026-12-21): neuer Hebel D21 Moorschutz und Wiedervernässung -1.072 = Avoided Peatland Impacts 0.678 (neu) + Peatland Restoration 0.394 (aus D16 verschoben), beide Griscom et al. 2017, SI Tab. S4, kosteneffizient < 100 USD/t, 2030. D16 -3.762 → -3.368 (Wiederbewaldung 3.037 + Biochar 0.331). Netto neu nur 0.678. Senken-Anteil 0 (Griscom rechnet bei Moor-Wiederherstellung keine Bindung wegen CH4). CH4/N2O-Rückkopplung der Wiedervernässung (+0.024, eigene Rechnung) nicht hier, Empfehlung Gas-Schicht. D-Gruppe D15/D16 netto 3.368 < 4,1 (Deckel aus v1.14 eingehalten). Domäne D -6.83 → -7.51; reduktion_hart -29.62 → -30.30; total_potenzial -29.62 → -30.30; anteil 0.513 → 0.525"
@@ -100,7 +101,7 @@ methodology:
   
   double_counting_prevention:
     method: "Hierarchical domain allocation with overlap matrices"
-    example_b_production: "v1.12: B07 (Circular Economy, materials only, EMF 2019) -3.7 Gt absorbs B10 (waste-to-resource, -2.0); B09 (material-flow tracking) acts indirectly and is not summed; B08, B11, B12, B13 additive; domain total -9.8 Gt (before v1.12: B07 -23 gross, domain -14.6 without documented overlap calculation)"
+    example_b_production: "v1.12: B07 (Circular Economy, materials only, EMF 2019) -3.7 Gt absorbs B10 (waste-to-resource, -2.0); B09 (material-flow tracking) acts indirectly and is not summed; B08, B11, B13 additive; B12 not evidenced since v1.17; domain total -7.3 Gt (v1.12 to v1.16: -9.8 incl. B12 -2.5; before v1.12: B07 -23 gross, domain -14.6 without documented overlap calculation)"
     verification: "Cross-reference matrix in Band 5, Chapter 5.5"
     baseline_consistency: "Common baseline scenario (BAU 2023) for all applications"
   
@@ -132,15 +133,15 @@ methodology:
     internal: "SEC-Score correlation with CO₂ impact (r=0.94)"
     external: "Comparison with sectoral deep-dive studies (IEA, McKinsey, Project Drawdown)"
     sensitivity: "Key parameter variation ±20% changes total by <±15%"
-    plausibility: "Total -32.54 Gt/year = 56.4% of global emissions (57.7 Gt baseline, UNEP 2024; indirect domains A, E-H with -13.2 Gt not summed; J01, I34 and C-2026-008 not evidenced and not summed; soft avoidance no longer added) (screened potential, not a forecast)"
+    plausibility: "Total -30.04 Gt/year = 52.1% of global emissions (57.7 Gt baseline, UNEP 2024; indirect domains A, E-H with -13.2 Gt not summed; J01, I34, B12 and C-2026-008 not evidenced and not summed; soft avoidance no longer added) (screened potential, not a forecast)"
 
 gesamt:
-  reduktion_hart: -32.54  # v1.16 2026-12-22: -30.297 - 0.70 (C15) - 0.439 (D14) - 0.70 (I39) - 0.40 (I40) = -32.536 (DEC_2026-12-22_belegte_hebel_aufnahme). v1.15 2026-12-21: -29.619 + 0.394 (Moor-Wiederherstellung aus D16) - 1.072 (D21 Moorschutz und Wiedervernässung neu) = -30.297 (DEC_2026-12-21_moorschutz_d21). v1.14 2026-12-21: -30.88 + 1.26 (C11/Domäne C -12.3 → -11.04, Strom-Deckel IEA) (DEC_2026-12-21_c11_strom_deckel). v1.13 2026-12-21: -29.22 + 1.238 (D16 -5.0 → -3.762) - 2.897 (D20 Entwaldungsstopp neu) (DEC_2026-12-21_entwaldungsstopp_d16). v1.12 2026-12-21: -40.32 + 4.8 (Domäne B -14.6 → -9.8) + 3.0 (J01 nicht belegt) + 0.3 (I34 nicht belegt) + 3.0 (C-2026-008 nicht belegt) (DEC_2026-12-21_co2_posten_vorschlag). v1.11 2026-12-20: -56.20 + 13.2 (Domänen A, E-H nicht mehr addiert) + 2.68 (D17 -2.8 → -0.12). v1.10 2026-12-20: -56.56 + 0.36 (K01/K02/K04 hergeleitet, DEC_2026-12-20_k01_k02_k04_herleitung). v1.9 2026-12-19: -57.05 + D19 (+0.30) + K03 (+0.19) = -56.56 (DEC_2026-12-19_d19_k03_flaechenrechnung). v1.7 2026-10-14: -58.6 + D18-Drift-Resolution (+1.55) = -57.05. Historie: v1.3 -59.8 + B09/B10 (+1.5) + D19 (-0.3) = -58.6
+  reduktion_hart: -30.04  # v1.17 2026-12-22: -32.536 + 2.5 (B12 nicht belegt) = -30.036 (DEC_2026-12-22_b12_biomasse). v1.16 2026-12-22: -30.297 - 0.70 (C15) - 0.439 (D14) - 0.70 (I39) - 0.40 (I40) = -32.536 (DEC_2026-12-22_belegte_hebel_aufnahme). v1.15 2026-12-21: -29.619 + 0.394 (Moor-Wiederherstellung aus D16) - 1.072 (D21 Moorschutz und Wiedervernässung neu) = -30.297 (DEC_2026-12-21_moorschutz_d21). v1.14 2026-12-21: -30.88 + 1.26 (C11/Domäne C -12.3 → -11.04, Strom-Deckel IEA) (DEC_2026-12-21_c11_strom_deckel). v1.13 2026-12-21: -29.22 + 1.238 (D16 -5.0 → -3.762) - 2.897 (D20 Entwaldungsstopp neu) (DEC_2026-12-21_entwaldungsstopp_d16). v1.12 2026-12-21: -40.32 + 4.8 (Domäne B -14.6 → -9.8) + 3.0 (J01 nicht belegt) + 0.3 (I34 nicht belegt) + 3.0 (C-2026-008 nicht belegt) (DEC_2026-12-21_co2_posten_vorschlag). v1.11 2026-12-20: -56.20 + 13.2 (Domänen A, E-H nicht mehr addiert) + 2.68 (D17 -2.8 → -0.12). v1.10 2026-12-20: -56.56 + 0.36 (K01/K02/K04 hergeleitet, DEC_2026-12-20_k01_k02_k04_herleitung). v1.9 2026-12-19: -57.05 + D19 (+0.30) + K03 (+0.19) = -56.56 (DEC_2026-12-19_d19_k03_flaechenrechnung). v1.7 2026-10-14: -58.6 + D18-Drift-Resolution (+1.55) = -57.05. Historie: v1.3 -59.8 + B09/B10 (+1.5) + D19 (-0.3) = -58.6
   vermeidung_weich: 0.0  # v1.12 2026-12-21: gestrichen, vorher -28.5 seit v1.1 (2026-01-24) ohne Herleitung; nicht Teil der Netto-Rechnung (Schicht 2/3 stehen in monte_carlo.py)
-  total_potenzial: -32.54  # v1.16: = reduktion_hart; v1.15: = reduktion_hart; v1.14: = reduktion_hart; v1.13: = reduktion_hart; v1.12: = reduktion_hart (weiche Vermeidung gestrichen); v1.11: -40.32 + -28.5; v1.10: -56.20 + -28.5; v1.9: -56.56 + -28.5 = -85.06; v1.7: -57.05 + -28.5 = -85.55 (v1.3: -87.1)
-  anteil_global_emissions: 0.564  # v1.16: 32,54 / 57,7 = 56,4 %; v1.15: 30,30 / 57,7 = 52,5 %; v1.14: 29,62 / 57,7 = 51,3 %; v1.13: 30,88 / 57,7 = 53,5 %; v1.12: 29,22 / 57,7 = 50,6 %; v1.11: 40,32 / 57,7 = 69,9 %; v1.10: 56,20 / 57,7 = 97,4 %; v1.9: 56,56 / 57,7 = 98,0 %. Baseline-Entscheidung 2026-12-12: 98,9 % der globalen Emissionen (57,7 Gt, UNEP 2024); v1.7: 1.037 (55 Gt); v1.3: 1.065
+  total_potenzial: -30.04  # v1.17: = reduktion_hart; v1.16: = reduktion_hart; v1.15: = reduktion_hart; v1.14: = reduktion_hart; v1.13: = reduktion_hart; v1.12: = reduktion_hart (weiche Vermeidung gestrichen); v1.11: -40.32 + -28.5; v1.10: -56.20 + -28.5; v1.9: -56.56 + -28.5 = -85.06; v1.7: -57.05 + -28.5 = -85.55 (v1.3: -87.1)
+  anteil_global_emissions: 0.521  # v1.17: 30,04 / 57,7 = 52,1 %; v1.16: 32,54 / 57,7 = 56,4 %; v1.15: 30,30 / 57,7 = 52,5 %; v1.14: 29,62 / 57,7 = 51,3 %; v1.13: 30,88 / 57,7 = 53,5 %; v1.12: 29,22 / 57,7 = 50,6 %; v1.11: 40,32 / 57,7 = 69,9 %; v1.10: 56,20 / 57,7 = 97,4 %; v1.9: 56,56 / 57,7 = 98,0 %. Baseline-Entscheidung 2026-12-12: 98,9 % der globalen Emissionen (57,7 Gt, UNEP 2024); v1.7: 1.037 (55 Gt); v1.3: 1.065
   indirekt_nicht_addiert: -13.2  # Domänen A, E, F, G, H: Wirkung über andere Hebel, nur ausgewiesen
-  unbelegt_nicht_addiert: [J01_kreislauf_gebaeude, I34_kreislauf_lnf, C-2026-008]  # v1.12: CO₂-Wert null = nicht belegt (DEC_2026-12-21_co2_posten_vorschlag)
+  unbelegt_nicht_addiert: [J01_kreislauf_gebaeude, I34_kreislauf_lnf, C-2026-008, B12_biomasse]  # v1.17: B12 (DEC_2026-12-22_b12_biomasse); v1.12: CO₂-Wert null = nicht belegt (DEC_2026-12-21_co2_posten_vorschlag)
   korrelation_theorie_praxis: 0.94  # Mathematische Validierung (intern, Theorie↔Praxis r=0,94; keine externe Begutachtung — vgl. methodology.validation_approach.internal)
   
 # Domain-spezifische Bilanzen (A-K)
@@ -160,7 +161,7 @@ domains:
       
   B_production:
     name: "Produktion & Industrie"
-    total: -9.8  # v1.12 2026-12-21: B07 -3.7 (schließt B10 ein) + B08 -1.5 + B11 -1.8 + B12 -2.5 + B13 -0.3; B09 indirekt, nicht addiert (DEC_2026-12-21_co2_posten_vorschlag). v1.3 2026-05-28: -14.6 (Overlap-Abzug nie gerechnet)
+    total: -7.3  # v1.17 2026-12-22: -9.8 + 2.5 (B12 nicht belegt); v1.12 2026-12-21: B07 -3.7 (schließt B10 ein) + B08 -1.5 + B11 -1.8 + B12 -2.5 + B13 -0.3; B09 indirekt, nicht addiert (DEC_2026-12-21_co2_posten_vorschlag). v1.3 2026-05-28: -14.6 (Overlap-Abzug nie gerechnet)
     beschreibung: "Kreislaufwirtschaft, Materialeffizienz, Prozessinnovation"
     apps:
       B07_kreislaufwirtschaft: -3.7  # v1.12 2026-12-21: Ellen MacArthur Foundation 2019, Completing the Picture, S. 24-25: Kreislaufstrategien für Zement, Stahl, Kunststoff, Aluminium -3,7 Gt CO₂ im Jahr 2050 (-40 %). Vorher -23.0 ohne Herleitung (Band 4: "45 % von globalem Total" = Anteil der Produktherstellung an allen Emissionen, kein Einsparpotenzial)
@@ -168,9 +169,9 @@ domains:
       B09_materialfluss_steuerung: -0.5  # v1.3 2026-05-28 Drift-Resolution: Tag wasserstoff/-2.8 ersetzt durch band4-canonical Inhalt (Band 4 v4.2 §3 B09 = MATERIALFLUSS-STEUERUNG, SEC 0.87, ROI 1.2 Monate). CO₂-Wirkung indirekt (Tracking enables andere Hebel); konservativer Wert -0.5 Gt. H2-Wirkung ehemals hier ist partial in B11_transformation -1.8 (enthält H2-Direktreduktion) abgedeckt; eigenständiger H2-Hebel-Vorschlag separat in zukünftiger Sub-Phase.
       B10_abfall_zu_ressource: -2.0  # v1.3 2026-05-28 Drift-Resolution: Tag ccs/-1.2 ersetzt durch band4-canonical Inhalt (Band 4 v4.2 §3 B10 = ABFALL-ZU-RESSOURCE, SEC 0.91, CO₂ -2 Gt/Jahr). CCS-Wirkung ehemals hier ist separater zukünftiger Hebel-Kandidat (Domain D oder neu).
       B11_transformation: -1.8  # Wert unverändert, geprüft 2026-12-22 (studies/B11_HERLEITUNG_2026-12-22/PRUEFUNG_B11_2026-12-22.md): Umfang = Brennstoffwechsel (Strom, Wasserstoff, Biomasse) + Prozessumstellung in der Industrie. IPCC AR6 WGIII Tab. 12.3, 2030, < 100 USD/t: 1.28 + 0.67 + 0.38 = 2.33, ±25 % = 1.75 bis 2.91; -1.8 liegt nahe der Untergrenze. Gestützt, nicht exakt hergeleitet. Nicht enthalten: Kreislauf (B07), Klinkerersatz und CO2-Abscheidung (zu_pruefen.yaml). Offen: Überschneidung mit B12 Biomasse; Erdgas-Umstieg steckt im IPCC-Wert, gehört aber nicht zu B11
-      B12_biomasse: -2.5
+      B12_biomasse: null  # v1.17 2026-12-22: nicht belegt, vorher -2.5 ohne Herleitung (seit Commit 6bc312e). Biostrom liegt in C11, Biomasse als Brennstoff der Industrie in B11, Biokraftstoffe und BECCS sind laut LEVER_SELECTION keine Hebel. Rohstoff, Herkunft und Menge fehlen (DEC_2026-12-22_b12_biomasse)
       B13_lokale_on_demand_fertigung: -0.3  # Konservativer Mittelwert (Bandbreite -0.2 bis -0.5); neu 2026-05-28 nach band4-canonical Promotion (Kapitel 3 Domäne B, Band 4 v4.2)
-    hinweis: "v1.12: B10 liegt im Umfang von B07 (Recycling von Material) und B09 wirkt indirekt; beide sind ausgewiesen, aber im Domain-Total nicht addiert. Werte von B08, B12, B13 nicht geprüft; B11 am 2026-12-22 geprüft und gestützt. Früher: B07 Überschneidungen bereits in Domain-Total bereinigt; B13 -0.3 hinzugefügt 2026-05-28; B09/B10 Drift-Resolution 2026-05-28 (v1.3): Tags + Werte auf band4-canonical korrigiert, ehemalige wasserstoff/-2.8 und ccs/-1.2-Werte als separate zukünftige Hebel zurückgestellt"
+    hinweis: "v1.12: B10 liegt im Umfang von B07 (Recycling von Material) und B09 wirkt indirekt; beide sind ausgewiesen, aber im Domain-Total nicht addiert. Werte von B08, B13 nicht geprüft; B11 am 2026-12-22 geprüft und gestützt; B12 seit v1.17 nicht belegt. Früher: B07 Überschneidungen bereits in Domain-Total bereinigt; B13 -0.3 hinzugefügt 2026-05-28; B09/B10 Drift-Resolution 2026-05-28 (v1.3): Tags + Werte auf band4-canonical korrigiert, ehemalige wasserstoff/-2.8 und ccs/-1.2-Werte als separate zukünftige Hebel zurückgestellt"
       
   C_energy:
     name: "Energie & Infrastruktur"
