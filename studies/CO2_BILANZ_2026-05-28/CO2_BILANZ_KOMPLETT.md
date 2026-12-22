@@ -7,6 +7,8 @@
 **Hinweis 2026-12-12:** Datierter Stand v1.5. Die Baseline (55 Gt) ist seither durch 57,7 Gt (UNEP 2024) ersetzt (`canon/decisions/DEC_2026-12-12_baseline_global_emissions.md`), aktuelle Werte stehen in `canon/STATUS.md` und `canon/data/*.yaml`. Die Prozentwerte unten gelten für 55 Gt.
 **Zweck:** ehrliche Gesamtbilanz aller Provolution-Hebel inkl. Effekte 2./3. Ordnung, mit klar dokumentierten Annahmen, Unsicherheiten und Quellen.
 
+> ⚠️ **Update 2026-12-22 (F-Gase):** Die F-Gas-Schicht steht bei −1,2 statt −0,7 Gt CO₂eq (`canon/decisions/DEC_2026-12-22_f_gas_schicht.md`). Alle Treibhausgase: brutto −36,01, netto Szenario B −20,5 Gt CO₂eq. Diese Werte ersetzen die in den folgenden Hinweisen.
+
 > ⚠️ **Update 2026-12-22 (Methan):** Die Methan-Schicht steht bei −4,28 statt −7,38 Gt CO₂eq (`canon/decisions/DEC_2026-12-22_methan_schicht.md`). Alle Treibhausgase: brutto −35,51, netto Szenario B −20,2 Gt CO₂eq. Diese Werte ersetzen die in den folgenden Hinweisen.
 
 > ⚠️ **Update 2026-12-22 (Lachgas):** Die Lachgas-Schicht steht bei −0,49 statt −5,77 Gt CO₂eq (`canon/decisions/DEC_2026-12-22_lachgas_schicht.md`). Alle Treibhausgase: brutto −38,61, netto Szenario B −22,7 Gt CO₂eq. CO₂-Werte unverändert.

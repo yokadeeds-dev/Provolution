@@ -25,5 +25,5 @@ All values in Gt CO₂(eq)/yr; percentages relative to 57.7 Gt CO₂eq (2024). A
 
 ## 3. Known remaining issues
 
-- The fluorinated gas layer (−0.7 Gt CO₂eq) has not been reviewed.
+- The fluorinated gas layer was reviewed the same day; the all-greenhouse-gas totals above are superseded by [`CORRIGENDUM_2026-12-22_F_GAS_LAYER.md`](CORRIGENDUM_2026-12-22_F_GAS_LAYER.md).
 - See `canon/LIMITATIONS.md` #16.

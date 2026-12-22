@@ -90,11 +90,11 @@ gas_layer_overlaps:
     evidence: "belegt"
     rationale: "Industrielle N₂O-Katalysatoren (Salpeter-/Adipinsäure) und Abwasser — kein CO₂-Schicht-Hebel deckt Prozess-N₂O ab"
   f_gases:
-    gas_total: 0.70
+    gas_total: 1.20
     overlap_with_co2_layer: 0.0
     co2_lever: null
     evidence: "belegt"
-    rationale: "Kältemittel (Wärmepumpen) und SF₆-Ersatz — kein CO₂-Schicht-Hebel deckt F-Gase ab"
+    rationale: "Kältemittel (Kühlung, Klimaanlagen, Wärmepumpen) und SF₆-Ersatz — kein CO₂-Schicht-Hebel deckt F-Gase ab"
 
   summary:
     overlap_total: 0.0       # v1.2: B10 nicht mehr in der CO₂-Summe (v1.1: 2.0 nur B10; v1.0: 3.6 inkl. D18-Annahme 1.6)
