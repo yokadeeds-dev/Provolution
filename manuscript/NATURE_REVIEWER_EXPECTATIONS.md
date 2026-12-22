@@ -229,7 +229,7 @@
 ⚠️  "Nur 1 von 30 Anwendungen vollständig dokumentiert"
 ⚠️  "Rebound-Effekte könnten höher sein als 50%"
 ⚠️  "Politische Umsetzbarkeit nicht quantifiziert"
-⚠️  "Biodiversität MSA mit höchster Unsicherheit (±35%)"
+⚠️  "Biodiversität: MSA-Wert am 2026-12-22 zurückgezogen, keine Quelle; Ersatz ist das Boden-und-Arten-Profil"
 
 ---
 

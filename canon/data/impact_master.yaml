@@ -9,13 +9,15 @@
 # mit quantifizierten Werten.
 
 meta:
-  version: "2.24"
+  version: "2.25"
   last_updated: "2026-12-22"
   description: "Zentrale Impact-Datenbank aller Provolution-Hebel + Community-Integrations"
   source: "Band 5, Kapitel 5.5 + ProjectImpactSchema v0.1"
   schema_version: "0.1"
 
   changelog:
+    v2_25_2026-12-22:
+      - "MSA-Werte zurückgezogen (DEC_2026-12-22_boden_arten_profil, Entscheidung Yoka): baseline 0.58, Szenario 2050 0.72 und +24% auf null, weil keine Quelle vorliegt. Ersatz: Boden-und-Arten-Profil (boden_arten_profil.yaml). Keine Änderung an CO2, Gas-Schichten, S, E, C, J oder SEC-J"
     v2_24_2026-12-22:
       - "Belegte Hebel aus der Prüfung der 29 verlorenen Einträge (DEC_2026-12-22_belegte_hebel_aufnahme, Entscheidung Yoka): Sync mit co2_master v1.16. C15 Gebäudebetrieb -0.70, D14 Agroforst -0.439, I39 Umstieg ÖPNV und Rad -0.70, I40 Effizienz Lkw/Bus -0.40, D22 Ernährungswandel 0.0 (Wirkung in methane_ch4.D_food_land). C_energy -11.04 → -11.74, D_food_land -7.51 → -7.95, I_mobilitaet -1.0 → -2.10; reduktion_hart -30.30 → -32.54; anteil 0.525 → 0.564"
       - "ghg_total: naive Summe -44.15 → -46.39 (kein Overlap); Monte-Carlo neu: CO2 B -17.7 [-22.5 … -13.4], A -13.4, C -24.9, S -3.50; all-GHG B -28.3 [-33.3 … -23.7], A -23.2, C -36.9, S -10.5. Keine Änderung an S, E, C, J, SEC-J oder Gas-Schichten; die fünf neuen Hebel haben keinen SEC-J-Eintrag (nicht geprüft)"
@@ -368,10 +370,12 @@ environmental:
     
     msa_index:
       description: "Mean Species Abundance - Proxy für Biodiversität"
-      baseline: 0.58  # Aktuell (2025)
-      provolution_scenario_2050: 0.72  # Ziel
-      improvement: "+24%"
-      mechanism: "Habitat-Wiederherstellung, reduzierte Chemie, Agroforstwirtschaft"
+      status: "zurückgezogen 2026-12-22, keine Quelle (DEC_2026-12-22_boden_arten_profil)"
+      baseline: null
+      provolution_scenario_2050: null
+      improvement: null
+      werte_bis_v2_24: {baseline: 0.58, provolution_scenario_2050: 0.72, improvement: "+24%"}  # nicht zitieren
+      ersatz: "canon/data/boden_arten_profil.yaml"
     
     habitat_restoration:
       forest: +180  # Mha

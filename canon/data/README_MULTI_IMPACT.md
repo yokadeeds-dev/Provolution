@@ -101,9 +101,10 @@ land_use:
 ```yaml
 biodiversity:
   msa_index:
-    baseline: 0.58 (2025)
-    provolution_2050: 0.72
-    improvement: "+24%"
+    # zurückgezogen 2026-12-22, keine Quelle; Ersatz: boden_arten_profil.yaml
+    baseline: null
+    provolution_2050: null
+    improvement: null
   
   pesticide_reduction:
     neonicotinoids: "-85%"
@@ -257,7 +258,7 @@ interpretation: >
       "consumption_change_m3_per_year": -25000
     },
     "biodiversity": {
-      "msa_change": 0.12  // +12% Mean Species Abundance
+      "msa_change": null  // zurückgezogen 2026-12-22, keine Quelle
     }
   },
   "social": {
@@ -293,7 +294,7 @@ interpretation: >
 # Environmental
 -1085       # -1085 km³/Jahr
 420        # +420 Mha
-+24%  # +0.14 (Verbesserung)
+# Biodiversität (MSA): zurückgezogen 2026-12-22, keine Quelle
 
 # Social
 0.68      # +0.68
@@ -355,7 +356,7 @@ python build_impact_references.py --apply
 | **GHG Total** | Alle Gase | -64.5 | Gt CO₂eq/a |
 | **Water** | Einsparung | -1085 | km³/a |
 | **Land** | Freigesetzt | +420 | Mha |
-| **Biodiversity** | MSA Improvement | +24% | % |
+| **Biodiversity** | ~~MSA Improvement~~ (zurückgezogen 2026-12-22, keine Quelle) | – | – |
 | **Equity** | Score | +0.68 | -1 to +1 |
 | **Health** | Avoided Deaths | 2.8M | /Jahr |
 | **Jobs** | Created | 42M | Weltweit |
@@ -404,7 +405,7 @@ python build_impact_references.py --apply
 
 ### v2.0 (2026-01-24) - MULTI-IMPACT FRAMEWORK
 - ✅ GHG erweitert: CH₄, N₂O, F-Gase (+27% Potenzial)
-- ✅ Environmental: Wasser (-1085 km³), Land (+420 Mha), Biodiversität (+24% MSA)
+- ✅ Environmental: Wasser (-1085 km³), Land (+420 Mha), Biodiversität (MSA-Wert zurückgezogen 2026-12-22, keine Quelle)
 - ✅ Social: Equity Score (+0.68), Jobs (42M), Health (2.8M lives)
 - ✅ Energy: Digitalisierungs-Footprint (2.3 Mt), Rebound (50%)
 - ✅ Governance: Greenwashing-Schutz, Compliance-Checks

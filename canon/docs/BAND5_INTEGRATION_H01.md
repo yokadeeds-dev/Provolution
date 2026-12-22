@@ -122,7 +122,7 @@ Unsicherheit (95% CI): [-810, -480] t CO₂eq/Jahr (±26%)
 | **Pestizid-Einsatz** | 100% | 15% | **-85%** |
 | **SOC** | 1.8% | 2.4% (nach 10 J) | **+33%** |
 | **Erosion** | 5.8 t/ha | 2.0 t/ha | **-65%** |
-| **Biodiversität (MSA)** | 0.42 | 0.54 | **+0.12 (+28%)** |
+| **Biodiversität (MSA)** | – | – | zurückgezogen 2026-12-22, keine Quelle |
 
 **Social:**
 
@@ -306,15 +306,15 @@ Band 5 Gesamtbilanz-Tabelle
 
 | Domain | CO₂ | CH₄ | N₂O | Wasser | Land | Bio | Equity | Jobs |
 |--------|-----|-----|-----|--------|------|-----|--------|------|
-| A | -8.2 | -0.5 | -0.3 | -50 | +5 | +0.02 | +0.45 | 2M |
-| B | -15.8 | -2.8 | -0.8 | -280 | 0 | +0.05 | +0.58 | 12M |
-| C | -12.3 | -1.5 | 0 | +45 | 0 | -0.01 | +0.42 | 18M |
-| D | -9.4 | -3.2 | -4.8 | -850 | +420 | +0.14 | +0.72 | 8M |
-| E-H | -5.0 | -0.2 | -0.2 | -50 | +15 | +0.01 | +0.55 | 2M |
-| **TOTAL** | **-50.7** | **-7.5** | **-5.6** | **-1085** | **+420** | **+0.14** | **+0.68** | **42M** |
+| A | -8.2 | -0.5 | -0.3 | -50 | +5 | – | +0.45 | 2M |
+| B | -15.8 | -2.8 | -0.8 | -280 | 0 | – | +0.58 | 12M |
+| C | -12.3 | -1.5 | 0 | +45 | 0 | – | +0.42 | 18M |
+| D | -9.4 | -3.2 | -4.8 | -850 | +420 | – | +0.72 | 8M |
+| E-H | -5.0 | -0.2 | -0.2 | -50 | +15 | – | +0.55 | 2M |
+| **TOTAL** | **-50.7** | **-7.5** | **-5.6** | **-1085** | **+420** | – | **+0.68** | **42M** |
 
 Einheiten: CO₂/CH₄/N₂O in Gt/Jahr, Wasser in km³/Jahr,  
-Land in Mha, Bio = MSA-Verbesserung, Jobs in Millionen
+Land in Mha, Bio = MSA-Verbesserung (zurückgezogen 2026-12-22, keine Quelle), Jobs in Millionen
 
 ## Kapitel 5.6-5.8: [Bestehend - Kontrolle, Scoring, etc.]
 ```

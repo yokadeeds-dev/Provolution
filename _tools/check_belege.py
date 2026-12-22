@@ -24,6 +24,10 @@ Fehlercodes (jeder macht die CI rot):
   PROGNOSE_IM_KANON   Prognose aus zu_pruefen.yaml steht zugleich als Wert im Kanon oder zählt in der Summe
   PROGNOSE_HERKUNFT   Eingangszahl der Prognose hat weder quelle noch art: annahme
   PROGNOSE_RECHNUNG   Spanne oder Summe der Prognosen passt nicht zur Rechnung
+  PROFIL_OHNE_BELEG   Zeichen im Boden-und-Arten-Profil ohne vollständigen Beleg
+  PROFIL_AUFLAGE      Minus im Profil ohne Auflage
+  PROFIL_PFLICHT      Pflicht-Hebel fehlt im Profil oder das Profil wird verrechnet
+  MSA_OHNE_QUELLE     MSA-Wert in impact_master.yaml ohne Quelle
 
 canon/data/zu_pruefen.yaml hält Prognosen für nicht belegte Hebel. Optionales Feld kanon_ziel
 nennt den Kanon-Wert, zu dem die Prognose gehört; der muss null (nicht belegt) sein.
@@ -57,6 +61,8 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 BELEGE = ROOT / "canon/data/belege.yaml"
 ZU_PRUEFEN = ROOT / "canon/data/zu_pruefen.yaml"
+PROFIL = ROOT / "canon/data/boden_arten_profil.yaml"
+IMPACT = ROOT / "canon/data/impact_master.yaml"
 FEHLFAELLE = ROOT / "canon/belege/fehlfaelle"
 KANON = {"co2_master.yaml": ROOT / "canon/data/co2_master.yaml"}
 
@@ -65,6 +71,8 @@ BEDEUTUNGEN = {"einsparung", "anteil", "minderungsanteil", "bestand", "rate", "f
 # anteil           = Anteil an etwas (z. B. "45 % der Emissionen stammen aus Material"): trägt nie einen Kanon-Wert
 # minderungsanteil = Anteil eines Bestands, der wegfällt (in %, höchstens 100): Einsparung = minderungsanteil × bestand
 ROLLEN = {"einsparung", "bestand"}
+PROFIL_ZEICHEN = {"+", "0", "-", "+-", "?"}
+PROFIL_GELESEN = {"volltext", "zusammenfassung"}
 KONSTANTEN = {"C_ZU_CO2": 44 / 12}
 
 
@@ -364,6 +372,47 @@ def pruefe_prognosen(zp: dict, kanon: dict[str, dict]) -> list[tuple[str, str, s
     return fehler
 
 
+def pruefe_profil(profil: dict) -> list[tuple[str, str, str]]:
+    """Boden-und-Arten-Profil: jedes Zeichen außer ? hat einen Beleg, jedes Minus eine Auflage."""
+    fehler: list[tuple[str, str, str]] = []
+    if profil.get("verrechnet") is not False:
+        fehler.append(("PROFIL_PFLICHT", "profil", "verrechnet muss false sein"))
+    hebel = profil.get("hebel") or {}
+    for h in profil.get("pflicht") or []:
+        if not hebel.get(h):
+            fehler.append(("PROFIL_PFLICHT", h, "Pflicht-Hebel ohne Profil"))
+    for eid, e in [*hebel.items(), *(profil.get("massnahmen") or {}).items()]:
+        if not e:
+            continue
+        for feld in profil["felder"]:
+            wo, zeichen = f"{eid}.{feld}", e.get(feld)
+            if zeichen not in PROFIL_ZEICHEN:
+                fehler.append(("SCHEMA", wo, f"unbekanntes Zeichen {zeichen!r}"))
+                continue
+            if zeichen == "?":
+                continue
+            beleg = (e.get("belege") or {}).get(feld) or {}
+            if not (beleg.get("doi") and beleg.get("befund")) or beleg.get("gelesen") not in PROFIL_GELESEN:
+                fehler.append(("PROFIL_OHNE_BELEG", wo, "doi, befund oder gelesen fehlt"))
+            elif beleg["gelesen"] == "zusammenfassung" and beleg.get("vorlaeufig") is not True:
+                fehler.append(("PROFIL_OHNE_BELEG", wo, "nur Zusammenfassung gelesen, vorlaeufig: true fehlt"))
+            if zeichen == "-" and not e.get("auflage"):
+                fehler.append(("PROFIL_AUFLAGE", wo, "Minus ohne auflage"))
+    return fehler
+
+
+def pruefe_msa(msa: dict) -> list[tuple[str, str, str]]:
+    """MSA-Werte (zurückgezogen 2026-12-22) dürfen nur mit Quelle zurückkehren."""
+    felder = ("baseline", "provolution_scenario_2050", "improvement")
+    if msa.get("quelle"):
+        return []
+    return [("MSA_OHNE_QUELLE", f"msa_index.{f}", f"{msa[f]} ohne quelle") for f in felder if msa.get(f) is not None]
+
+
+def lade_msa() -> dict:
+    return yaml.safe_load(IMPACT.read_text(encoding="utf-8"))["environmental"]["biodiversity"]["msa_index"]
+
+
 def lade_kanon() -> dict[str, dict]:
     return {k: yaml.safe_load(p.read_text(encoding="utf-8")) for k, p in KANON.items()}
 
@@ -400,6 +449,12 @@ def selbsttest() -> int:
             zp = yaml.safe_load(ZU_PRUEFEN.read_text(encoding="utf-8"))
             zp["eintraege"].update(fall["prognose_zusatz"])
             fehler += pruefe_prognosen(zp, kanon)
+        if "profil_zusatz" in fall:
+            profil = yaml.safe_load(PROFIL.read_text(encoding="utf-8"))
+            profil["hebel"].update(fall["profil_zusatz"])
+            fehler += pruefe_profil(profil)
+        if "msa_zusatz" in fall:
+            fehler += pruefe_msa({**lade_msa(), **fall["msa_zusatz"]})
         codes = {c for c, _, _ in fehler}
         ok = fall["erwartet"] in codes
         durch += not ok
@@ -442,6 +497,8 @@ def main() -> int:
     fehler, s = pruefe(belege, kanon)
     zp = yaml.safe_load(ZU_PRUEFEN.read_text(encoding="utf-8"))
     fehler += pruefe_prognosen(zp, kanon)
+    profil = yaml.safe_load(PROFIL.read_text(encoding="utf-8"))
+    fehler += pruefe_profil(profil) + pruefe_msa(lade_msa())
     for code, wo, text in fehler:
         print(f"❌ {code} {wo}: {text}")
     print(f"\nBelegt: {s['belegt']} Werte · offen: {s['offen']} · "
@@ -455,6 +512,8 @@ def main() -> int:
           f"{s['zitate_ausstehend']} ausstehend")
     hoch, tief = zp["summe"]["prognose"]
     print(f"Zu prüfen: {len(zp['eintraege'])} Einträge · Prognose {hoch} bis {tief} Gt/Jahr, zählt nicht in der Summe")
+    geprueft = sum(e["status"] != "nicht_geprueft" for e in profil["hebel"].values() if e)
+    print(f"Boden-und-Arten-Profil: {geprueft} von {len(profil['pflicht'])} Pflicht-Hebeln mindestens teilweise geprüft")
     print("✅ keine Fehler" if not fehler else f"\n{len(fehler)} Fehler")
     return 1 if fehler else 0
 
