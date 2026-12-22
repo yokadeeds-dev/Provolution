@@ -25,5 +25,5 @@ All values in Gt CO₂(eq)/yr; percentages relative to 57.7 Gt CO₂eq (2024). A
 
 ## 3. Known remaining issues
 
-- The methane layer (−7.38 Gt CO₂eq) corresponds to about three quarters of direct anthropogenic methane emissions and is probably too large. Its review is open.
+- The methane layer (−7.38 Gt CO₂eq) corresponds to about three quarters of direct anthropogenic methane emissions and was corrected the same day; the all-greenhouse-gas totals above are superseded by [`CORRIGENDUM_2026-12-22_CH4_LAYER.md`](CORRIGENDUM_2026-12-22_CH4_LAYER.md).
 - See `canon/LIMITATIONS.md` #16.

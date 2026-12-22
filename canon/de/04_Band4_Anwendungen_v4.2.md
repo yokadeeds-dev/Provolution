@@ -2842,13 +2842,13 @@ Alle übrigen Hebel: nicht berechenbar, weil S, E oder C nicht belegt ist. Bis 2
 | **J-Veto-Auslösungen (J < 0,50)** | 0 (keine) |
 | **CO₂-Potential Schicht 1 (direkt, Domain B, C, D, I, J, K + Communities)** | **−30,04 Gt/Jahr** (`co2_master.yaml` v1.17: B12 Biomasse nicht belegt und nicht addiert; v1.16: −32,54, C15 −0,70, I39 −0,70, D14 −0,439, I40 −0,40 und D22 0,0 neu; v1.15: −30,30, D21 Moorschutz und Wiedervernässung −1,072 neu, D16 −3,762 → −3,368; v1.14: −29,62, C11 −15,0 → −11,04, Strom-Deckel nach IEA; v1.13: −30,88, D20 Entwaldungsstopp −2,897 neu, D16 −5,0 → −3,762 nach Griscom et al. 2017; v1.12: −29,22, B07 −3,7, Domäne B −9,8; J01, I34, C-2026-008 nicht belegt und nicht addiert; v1.11: −40,32, indirekte Domänen A, E bis H mit −13,2 Gt nicht addiert, D17 Hanf vorläufig −0,12; v1.10: −56,20; v1.9: −56,56; v1.8: −57,05; v1.4: −58,6; v1.2: −59,8) |
 | **CO₂-Potential netto Szenario B (Erwartungswert, Monte-Carlo)** | **Median −16,1 Gt/yr [90 %-KI: −20,5, −12,2]** (N=10 000, `monte_carlo.py`) |
-| **alle Treibhausgase netto Szenario B** | **Median −22,7 Gt CO₂eq/yr [90 %-KI: −27,3, −18,5]** (`ghg_monte_carlo.py`) |
+| **alle Treibhausgase netto Szenario B** | **Median −20,2 Gt CO₂eq/yr [90 %-KI: −24,7, −16,2]** (`ghg_monte_carlo.py`) |
 | **CO₂-Potential netto Szenario S (50 %-Stresstest, PF-E7)** | Median −2,63 Gt/yr [90 %-KI: −5,5, −0,1] |
 | **Finanzierung verfügbar** | €4.5 Billion/Jahr |
 | **Innovation-Beschleunigung** | -50% Time-to-Market |
 | **Fallbeispiele** | 200+ (inkl. Motorsport-Pilote I33; Pilot-Projekt-Register K01–K04 in KAPITEL 10b dokumentiert) |
 | **Real-World-validiert** | 100% (band4-canonical inkl. D19 + K01–K04 v1.5) |
-| **Zeithorizont Net-Zero** | 2040-2050 als Ziel (im Median erreicht es kein Szenario; optimistisches Szenario C: CO₂ 39,7 %, alle Treibhausgase 52,6 % der Baseline; Erwartungswert B: 28,0 % bzw. 39,3 %) |
+| **Zeithorizont Net-Zero** | 2040-2050 als Ziel (im Median erreicht es kein Szenario; optimistisches Szenario C: CO₂ 39,7 %, alle Treibhausgase 47,7 % der Baseline; Erwartungswert B: 28,0 % bzw. 35,0 %) |
 | **Methodik-Prüfung** | PF v1.0.1 (Probatio Familia, externe Methodik-Audit) — Verdict TEILBESTANDEN, alle 4 kritischen Ebenen ✅; E4/E7 in Bilanz-Studie v1.5 mit Monte-Carlo + Stresstest adressiert (Re-Run nach Drift-Resolution durchgeführt) |
 
 ---
@@ -2953,7 +2953,7 @@ Siehe `40_WORK/TEMPLATE_ANWENDUNG.md` für vollständiges Template und `40_WORK/
 ### Kernaussagen
 
 **1. Mathematischer Nachweis:**
-Provolution kann Klimakrise lösen. **-30.04 Gt CO₂/Jahr** Potenzial bei voller Implementation = 52,1 % der globalen Emissionen (Baseline 57,7 Gt CO₂eq 2024; realistischer Netto-Median −16,1 Gt CO₂ bzw. −22,7 Gt CO₂eq für alle Treibhausgase).
+Provolution kann Klimakrise lösen. **-30.04 Gt CO₂/Jahr** Potenzial bei voller Implementation = 52,1 % der globalen Emissionen (Baseline 57,7 Gt CO₂eq 2024; realistischer Netto-Median −16,1 Gt CO₂ bzw. −20,2 Gt CO₂eq für alle Treibhausgase).
 
 **2. System-Ansatz ist essentiell:**
 Einzelne Hebel reichen nicht. Die n kanonischen Hebel bilden ein vollständiges, konsistentes System.
