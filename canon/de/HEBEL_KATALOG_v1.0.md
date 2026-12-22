@@ -49,7 +49,7 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 | B08 | BIOPOLYMERE (HANF) | bio_polymere | band4-canonical | -1.5 | konsistent |
 | B09 | MATERIALFLUSS-STEUERUNG | materialfluss_steuerung | band4-canonical | -0.5 | ✅ konsistent (v1.5 Drift-Resolution 2026-05-28: Tag wasserstoff/-2.8 → materialfluss_steuerung/-0.5 nach band4-canonical) |
 | B10 | ABFALL-ZU-RESSOURCE | abfall_zu_ressource | band4-canonical | -2.0 | ✅ konsistent (v1.5 Drift-Resolution 2026-05-28: Tag ccs/-1.2 → abfall_zu_ressource/-2.0 nach band4-canonical) |
-| B11 | — | transformation | yaml-only | -1.8 | nicht in Band 4; YAML seit Commit 6bc312e |
+| B11 | — | transformation | yaml-only | -1.8 | nicht in Band 4; YAML seit Commit 6bc312e; Umfang und Wert geprüft 2026-12-22: Brennstoffwechsel und Prozessumstellung, gestützt durch IPCC (1,75 bis 2,91 Gt), `studies/B11_HERLEITUNG_2026-12-22/PRUEFUNG_B11_2026-12-22.md` |
 | B12 | — | biomasse | yaml-only | -2.5 | nicht in Band 4; YAML seit Commit 6bc312e |
 | B13 | LOKALE ON-DEMAND-FERTIGUNG | (noch nicht in YAML) | band4-canonical | -0.2 bis -0.5 | neu 2026-05-27 (aus Lesbare-Form integriert) — YAML-Eintrag ausstehend |
 

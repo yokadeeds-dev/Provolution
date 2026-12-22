@@ -312,7 +312,7 @@ offen:
   - {ziel: "co2_master.yaml#domains.B_production.apps.B08_bio_polymere", grund: summenwirksam_ohne_herleitung}
   - {ziel: "co2_master.yaml#domains.B_production.apps.B09_materialfluss_steuerung", grund: indirekt_nicht_addiert}
   - {ziel: "co2_master.yaml#domains.B_production.apps.B10_abfall_zu_ressource", grund: in_anderem_wert_enthalten}
-  - {ziel: "co2_master.yaml#domains.B_production.apps.B11_transformation", grund: summenwirksam_ohne_herleitung}
+  - {ziel: "co2_master.yaml#domains.B_production.apps.B11_transformation", grund: summenwirksam_ohne_herleitung}  # gestützt durch IPCC Tab. 12.3 (1.75 bis 2.91), exakte Herleitung fehlt; studies/B11_HERLEITUNG_2026-12-22/PRUEFUNG_B11_2026-12-22.md
   - {ziel: "co2_master.yaml#domains.B_production.apps.B12_biomasse", grund: summenwirksam_ohne_herleitung}
   - {ziel: "co2_master.yaml#domains.B_production.apps.B13_lokale_on_demand_fertigung", grund: summenwirksam_ohne_herleitung}
   - {ziel: "co2_master.yaml#domains.C_energy.apps.C12_speicher", grund: summenwirksam_ohne_herleitung}

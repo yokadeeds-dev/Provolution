@@ -16,6 +16,8 @@ Light duty vehicles – shift to bikes and e-bikes | 0.2
 Heavy duty vehicles – fuel efficiency | 0.4
 Heavy duty vehicles – electric vehicles | Estimated potential is 0.2 GtCO2-eq. Mitigation costs are variable.
 Carbon capture, utilisation and storage (CCU and CCS) | 0.15 (0.08–0.36)
+Fuel switching (Industry) | 1.28 | 0.67 | 0.15 (ergänzt 2026-12-22; 0.15 in der höchsten Kostenstufe 100–200, ohne Abzug von Überschneidungen)
+Feedstock decarbonisation, process change (Industry) | 0.38 (ergänzt 2026-12-22)
 Cementitious material substitution | 0.28 (ergänzt 2026-12-22 aus dem Seitentext; Kostenspalte dort nicht erkennbar)
 Enhanced use of wood products | Economic potential 0.38 (range 0.3–0.5) (varying carbon prices).
 Shift to sustainable healthy diets | Feasible potential 1.7 (1.0–2.7). Estimates reflect direct mitigation from diverted agricultural production only, not including land-use effects.
