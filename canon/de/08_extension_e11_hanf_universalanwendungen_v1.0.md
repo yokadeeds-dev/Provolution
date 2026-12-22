@@ -307,112 +307,80 @@ Integration wissenschaftlich validierter Hanf-Anwendungen in Gesundheit und Well
 
 ---
 
-## 9. CO2-POTENZIAL-MATRIX (ALLE 80 ANWENDUNGEN)
+## 9. CO₂-WIRKUNG DER HANF-ANWENDUNGEN (KEINE ZAHLEN)
 
-Hanf bietet einen "Doppelhebel" für die Klimatransformation: **Sequestrierung** (Anbau) + **Substitution** (Produkte).
+> **Zurückgezogen am 2026-12-22:** Alle CO₂-Potenziale dieses Kapitels (früher zusammen rund 3.227 Mt) sind gestrichen. Keiner der Werte hatte hier eine Quelle, mehrere der größten widersprechen der Literatur. Die Liste bleibt als Ideensammlung. Prüfung: `studies/E11_KAPITEL9_2026-12-22/PRUEFUNG_KAPITEL9_2026-12-22.md`, früher auch `studies/BODEN_ARTEN_PROFIL_2026-12-22/` (B02, B07, B14).
 
-### 9.1 Aggregiertes Gesamtpotenzial (100 Mio. ha Szenario)
+**Was für Hanf zählt:** nur D17 im Kanon mit −0,12 Gt, vorläufig (`canon/data/co2_master.yaml`).
 
-| Kategorie | Potenzial (Mt CO2/Jahr) | Anteil |
-|-----------|-------------------------|--------|
-| **B – Umwelt & Landwirtschaft** | **2.324** | 72% |
-| **A – Industrie & Fertigung** | **705** | 22% |
-| **E – Energie & Speicher** | **127** | 4% |
-| **D – Lebensmittel & Ernährung** | **62** | 2% |
-| **C – Medizin & Wellness** | **9** | <1% |
-| ~~**GESAMT**~~ zurückgezogen | ~~3.227 Mt (3,2 Gt)~~ | – |
+### 9.1 Industrie & Fertigung (A01-A20)
 
-> **Zurückgezogen am 2026-12-22:** Die Summe von 3,2 Gt und die Aussage „~8% der globalen Emissionen“ gelten nicht mehr. 1.814 Mt davon (B01, B02, B07, B14) sind gestrichen, die übrigen Werte haben in diesem Kapitel keine Quelle. Für das Klima gilt nur D17 im Kanon: −0,12 Gt, vorläufig (`canon/data/co2_master.yaml`).
+| ID | Anwendung | CO₂-Wirkung |
+|----|-----------|-------------|
+| A01 | Biokunststoffe | Richtung plausibel, Menge nicht belegt; der alte Wert lag über dem mittleren Ausstoß des ganzen Lebenswegs von Kunststoff |
+| A02 | Automobil-Composites | Richtung plausibel, Menge nicht belegt |
+| A03 | Hempcrete | Richtung plausibel, Menge nicht belegt; nicht tragend, ersetzt Beton nicht 1:1 |
+| A04 | Hanf-Isolierung | Richtung plausibel, Menge nicht belegt; der alte Wert lag über der gesamten Speicherung im Dämmstoff |
+| A05 | Hanfpapier | offen: keine Quelle und keine Herleitung |
+| A06 | Hanftextilien | offen: keine Quelle und keine Herleitung |
+| A07 | Superkondensatoren | offen, doppelt geführt (auch E01) |
+| A08 | Biodiesel | offen, doppelt geführt (auch E03) |
+| A09 | Hanfseile (Marine) | offen: keine Quelle und keine Herleitung |
+| A10 | 3D-Druck-Filamente | offen: keine Quelle und keine Herleitung |
+| A11 | Bremsbeläge | offen: keine Quelle und keine Herleitung |
+| A12 | Elektronikgehäuse | offen: keine Quelle und keine Herleitung |
+| A13 | Geotextilien | Richtung plausibel, Menge nicht belegt; die alte Marktmenge war mehr als das 150-Fache des Jahresvolumens in Europa |
+| A14 | Möbel (Pressplatten) | offen: keine Quelle und keine Herleitung |
+| A15 | Kosmetik-Verpackung | offen: keine Quelle und keine Herleitung |
+| A16 | Bodenbeläge | offen: keine Quelle und keine Herleitung |
+| A17 | Farben/Lacke | offen: keine Quelle und keine Herleitung |
+| A18 | Tierstreu | offen: keine Quelle und keine Herleitung |
+| A19 | Einwegbesteck | offen: keine Quelle und keine Herleitung |
+| A20 | Dachziegel-Komposit | offen: keine Quelle und keine Herleitung |
 
-### 9.2 Top 10 Klimahebel
+### 9.2 Umwelt & Landwirtschaft (B01-B15)
 
-> **B01 korrigiert am 2026-12-22:** Die 300 Mt und SEC-P 0.88 sind nicht belegt. Die Obergrenze der Prognose liegt bei 49 Mt (20 Mio. ha × 2,46 t), siehe `canon/data/zu_pruefen.yaml`. Rang und Summen dieses Kapitels sind nicht neu gerechnet und nicht zitierfähig.
+| ID | Anwendung | CO₂-Wirkung |
+|----|-----------|-------------|
+| B01 | Phytoremediation | gestrichen: Reinigung metallbelasteter Böden nicht belegt |
+| B02 | CO₂-Sequestrierung | gestrichen: Bruttoaufnahme, Netto zählt als D17 |
+| B03 | Bodenregeneration | nicht belegt; Bodenaufbau zählt als D15 |
+| B04 | Unkrautunterdrückung | nicht belegt; Herbizide verursachen nur rund 49 kg CO₂e/ha |
+| B05 | Erosionskontrolle | nicht belegt; Vorzeichen in der Forschung offen |
+| B06 | Stickstofffixierung | falsch: Hanf ist keine Leguminose und bindet keinen Luftstickstoff |
+| B07 | Bienenweide | kein CO₂-Wert (Nutzen für Arten) |
+| B08 | PAH-Sanierung | kein CO₂-Wert (Bodenreinigung) |
+| B09 | Radioaktive Isotope | kein CO₂-Wert (Bodenreinigung) |
+| B10 | Dioxin-Aufnahme | kein CO₂-Wert (Bodenreinigung) |
+| B11 | Biogas aus Biomasse | offen, doppelt geführt (auch E07) |
+| B12 | Mulch/Bodenbedeckung | offen: keine Quelle und keine Herleitung |
+| B13 | Agroforstsysteme | zählt als D14 Agroforst |
+| B14 | Biodiversität | kein CO₂-Wert (Nutzen für Arten) |
+| B15 | Wasserreinigung | offen: keine Quelle und keine Herleitung |
 
-| Rang | ID | Hebel | Potenzial (Mt CO2/Jahr) | SEC-P |
-|------|----|-----------|-------------------------|-------|
-| 🏆 1 | B02 | CO₂-Sequestrierung (Anbau) | nicht belegt, siehe 9.4 | 0.88 |
-| 🥇 2 | B01 | Phytoremediation | **300** | 0.88 |
-| 🥈 3 | A01 | Biokunststoffe | **275** | 0.88 |
-| 🥉 4 | A03 | Hempcrete | **190** | 0.83 |
-| 5 | B03 | Bodenregeneration | **150** | 0.89 |
-| 6 | B04 | Unkrautunterdrückung | **120** | 0.91 |
-| 7 | A13 | Geotextilien | **60** | 0.90 |
-| 7 | E06 | Biochar (Pyrolyse) | **60** | 0.79 |
-| 7 | B05 | Erosionskontrolle | **60** | 0.87 |
-| 10 | A04 | Hanf-Isolierung | **50** | 0.88 |
+### 9.3 Energie & Speicher (E01-E10)
 
-### 9.3 Vollständige Matrix: Industrie & Fertigung (A01-A20)
+| ID | Anwendung | CO₂-Wirkung |
+|----|-----------|-------------|
+| E01 | Superkondensatoren | offen, doppelt geführt (auch A07) |
+| E02 | Li-Ion Anoden | offen: keine Quelle und keine Herleitung |
+| E03 | Biodiesel | offen, doppelt geführt (auch A08) |
+| E04 | Bioethanol | offen: keine Quelle und keine Herleitung |
+| E05 | Pellets/Briketts | offen: keine Quelle und keine Herleitung |
+| E06 | Biochar (Pyrolyse) | zählt als Pflanzenkohle in D16 |
+| E07 | Biogas | offen, doppelt geführt (auch B11) |
+| E08 | Kraftwerk-Brennstoff | offen: keine Quelle und keine Herleitung |
+| E09 | H2-Produktion | offen: keine Quelle und keine Herleitung |
+| E10 | Netz-Speicher | offen: keine Quelle und keine Herleitung |
 
-| ID | Hebel | CO2/Einheit | Einheit | Markt 2030 | Potenzial (Mt/Jahr) |
-|----|-----------|-------------|---------|------------|---------------------|
-| A01 | Biokunststoffe | -5,5 | t Produkt | 50 Mio. t | **275** |
-| A02 | Automobil-Composites | -2,8 | t Produkt | 15 Mio. t | 42 |
-| A03 | Hempcrete | -0,38 | m³ | 500 Mio. m³ | **190** |
-| A04 | Hanf-Isolierung | -0,25 | m³ | 200 Mio. m³ | 50 |
-| A05 | Hanfpapier | -1,2 | t Produkt | 10 Mio. t | 12 |
-| A06 | Hanftextilien | -2,5 | t Produkt | 5 Mio. t | 12,5 |
-| A07 | Superkondensatoren | -0,8 | t Produkt | 2 Mio. t | 1,6 |
-| A08 | Biodiesel | -0,5 | t Produkt | 20 Mio. t | 10 |
-| A09 | Hanfseile (Marine) | -3,5 | t Produkt | 1 Mio. t | 3,5 |
-| A10 | 3D-Druck-Filamente | -4,0 | t Produkt | 0,5 Mio. t | 2 |
-| A11 | Bremsbeläge | -1,5 | t Produkt | 0,3 Mio. t | 0,45 |
-| A12 | Elektronikgehäuse | -3,2 | t Produkt | 2 Mio. t | 6,4 |
-| A13 | Geotextilien | -2,0 | t Produkt | 30 Mio. t | **60** |
-| A14 | Möbel (Pressplatten) | -0,8 | t Produkt | 15 Mio. t | 12 |
-| A15 | Kosmetik-Verpackung | -4,5 | t Produkt | 1 Mio. t | 4,5 |
-| A16 | Bodenbeläge | -0,6 | t Produkt | 5 Mio. t | 3 |
-| A17 | Farben/Lacke | -0,3 | t Produkt | 2 Mio. t | 0,6 |
-| A18 | Tierstreu | -0,1 | t Produkt | 10 Mio. t | 1 |
-| A19 | Einwegbesteck | -5,0 | t Produkt | 3 Mio. t | 15 |
-| A20 | Dachziegel-Komposit | -0,5 | t Produkt | 8 Mio. t | 4 |
+### 9.4 Medizin und Lebensmittel
 
-### 9.4 Vollständige Matrix: Umwelt & Landwirtschaft (B01-B15)
+Die früheren Summen (C: 9 Mt, D: 62 Mt) hatten keine Einzelwerte und keine Herleitung. Sie sind zurückgezogen.
 
-| ID | Hebel | CO2/Einheit | Einheit | Markt 2030 | Potenzial (Mt/Jahr) |
-|----|-----------|-------------|---------|------------|---------------------|
-| B01 | Phytoremediation (nicht belegt, siehe 9.2) | -15,0 | ha/Jahr | 20 Mio. ha | **300** |
-| B02 | CO₂-Sequestrierung (gestrichen, siehe unten) | nicht belegt | ha/Jahr | nicht belegt | – |
-| B03 | Bodenregeneration | -3,0 | ha/Jahr | 50 Mio. ha | **150** |
-| B04 | Unkrautunterdrückung | -1,5 | ha/Jahr | 80 Mio. ha | **120** |
-| B05 | Erosionskontrolle | -2,0 | ha/Jahr | 30 Mio. ha | **60** |
-| B06 | Stickstofffixierung | -0,5 | ha/Jahr | 50 Mio. ha | 25 |
-| B07 | Bienenweide (kein CO₂-Wert, siehe unten) | nicht belegt | ha/Jahr | nicht belegt | – |
-| B08 | PAH-Sanierung | -10,0 | ha/Jahr | 5 Mio. ha | 50 |
-| B09 | Radioaktive Isotope | -8,0 | ha/Jahr | 0,5 Mio. ha | 4 |
-| B10 | Dioxin-Aufnahme | -6,0 | ha/Jahr | 1 Mio. ha | 6 |
-| B11 | Biogas aus Biomasse | -0,8 | t Biomasse | 30 Mio. t | 24 |
-| B12 | Mulch/Bodenbedeckung | -0,5 | t Produkt | 40 Mio. t | 20 |
-| B13 | Agroforstsysteme | -5,0 | ha/Jahr | 10 Mio. ha | 50 |
-| B14 | Biodiversität (kein CO₂-Wert, siehe unten) | nicht belegt | ha/Jahr | nicht belegt | – |
-| B15 | Wasserreinigung | -0,3 | t Biomasse | 5 Mio. t | 1,5 |
+### 9.5 Was sich trotzdem sagen lässt
 
-> **B02 korrigiert am 2026-12-22:** Früher standen hier −15,0 t CO₂/ha auf 100 Mio. ha und 1.500 Mt. 15 t sind die **Bruttoaufnahme** der Pflanze. Verrottet oder verbrennt die Ernte, wird der Kohlenstoff wieder frei. Der Netto-Wert von 2,46 t je Saison ist schon als D17 im Kanon gezählt (50 Mio. ha, −0,12 Gt, vorläufig). B02 bekommt deshalb keinen eigenen Wert. Prüfung: `studies/BODEN_ARTEN_PROFIL_2026-12-22/PRUEFUNG_B02_SEQUESTRIERUNG_2026-12-22.md`.
-
-> **B07 und B14 korrigiert am 2026-12-22:** Früher standen hier +0,2 und +0,5 t CO₂/ha mit 4 und 10 Mt Potenzial, ohne Quelle. Das Pluszeichen bedeutet in dieser Spalte Mehrausstoß, gezählt wurde aber eine Einsparung. Nutzen für Bienen und Artenvielfalt ist kein CO₂-Wert. Für Bienen gilt das Boden-und-Arten-Profil (`canon/data/boden_arten_profil.yaml`, D17, Arten ±, vorläufig). Die Summe in 9.1 ist zurückgezogen. Prüfung: `studies/BODEN_ARTEN_PROFIL_2026-12-22/PRUEFUNG_B07_BIENENWEIDE_2026-12-22.md`.
-
-### 9.5 Vollständige Matrix: Energie & Speicher (E01-E10)
-
-| ID | Hebel | CO2/Einheit | Einheit | Markt 2030 | Potenzial (Mt/Jahr) |
-|----|-----------|-------------|---------|------------|---------------------|
-| E01 | Superkondensatoren | -2,0 | t Produkt | 5 Mio. t | 10 |
-| E02 | Li-Ion Anoden | -1,5 | t Produkt | 3 Mio. t | 4,5 |
-| E03 | Biodiesel | -0,5 | t Produkt | 20 Mio. t | 10 |
-| E04 | Bioethanol | -0,4 | t Produkt | 15 Mio. t | 6 |
-| E05 | Pellets/Briketts | -0,3 | t Produkt | 30 Mio. t | 9 |
-| E06 | Biochar (Pyrolyse) | -3,0 | t Biochar | 20 Mio. t | **60** |
-| E07 | Biogas | -0,5 | t Biomasse | 25 Mio. t | 12,5 |
-| E08 | Kraftwerk-Brennstoff | -0,2 | t Biomasse | 50 Mio. t | 10 |
-| E09 | H2-Produktion | -1,0 | t H2 | 2 Mio. t | 2 |
-| E10 | Netz-Speicher | -2,5 | t Produkt | 1 Mio. t | 2,5 |
-
-### 9.6 Schlüsselerkenntnis
-
-> **Zurückgezogen am 2026-12-22:** Die Aussage „72% des Klimapotenzials liegen im Anbau selbst“ beruhte vor allem auf B01 und B02. Laut [Deng et al. 2026](https://doi.org/10.1016/j.indcrop.2026.124623) entscheidet vor allem der Verbleib der Ernte in langlebigen Produkten.
-
-**Priorisierung:**
-1. **Sofort skalieren:** Bodenregeneration (B03, Wert ungeprüft); Phytoremediation (B01) und CO₂-Sequestrierung (B02) am 2026-12-22 gestrichen, siehe 9.2 und 9.4
-2. **Mittelfristig:** Biokunststoffe (A01), Hempcrete (A03), Geotextilien (A13)
-3. **Langfristig:** Energie-Hebel (E01-E10)
+- **Langlebige Produkte zählen:** Dämmung und Hanfbeton halten Kohlenstoff 50 bis 100 Jahre, Papier gibt ihn zurück ([Deng et al. 2026](https://doi.org/10.1016/j.indcrop.2026.124623)).
+- **Reihenfolge für eine spätere Prüfung mit Zahlen:** Dämmung (A04), Hanfbeton (A03), Verbundstoffe (A02).
 
 ---
 
