@@ -376,15 +376,17 @@ Hanf bietet einen "Doppelhebel" für die Klimatransformation: **Sequestrierung**
 | B04 | Unkrautunterdrückung | -1,5 | ha/Jahr | 80 Mio. ha | **120** |
 | B05 | Erosionskontrolle | -2,0 | ha/Jahr | 30 Mio. ha | **60** |
 | B06 | Stickstofffixierung | -0,5 | ha/Jahr | 50 Mio. ha | 25 |
-| B07 | Bienenweide | +0,2 | ha/Jahr | 20 Mio. ha | 4 |
+| B07 | Bienenweide (kein CO₂-Wert, siehe unten) | nicht belegt | ha/Jahr | nicht belegt | – |
 | B08 | PAH-Sanierung | -10,0 | ha/Jahr | 5 Mio. ha | 50 |
 | B09 | Radioaktive Isotope | -8,0 | ha/Jahr | 0,5 Mio. ha | 4 |
 | B10 | Dioxin-Aufnahme | -6,0 | ha/Jahr | 1 Mio. ha | 6 |
 | B11 | Biogas aus Biomasse | -0,8 | t Biomasse | 30 Mio. t | 24 |
 | B12 | Mulch/Bodenbedeckung | -0,5 | t Produkt | 40 Mio. t | 20 |
 | B13 | Agroforstsysteme | -5,0 | ha/Jahr | 10 Mio. ha | 50 |
-| B14 | Biodiversität | +0,5 | ha/Jahr | 20 Mio. ha | 10 |
+| B14 | Biodiversität (kein CO₂-Wert, siehe unten) | nicht belegt | ha/Jahr | nicht belegt | – |
 | B15 | Wasserreinigung | -0,3 | t Biomasse | 5 Mio. t | 1,5 |
+
+> **B07 und B14 korrigiert am 2026-12-22:** Früher standen hier +0,2 und +0,5 t CO₂/ha mit 4 und 10 Mt Potenzial, ohne Quelle. Das Pluszeichen bedeutet in dieser Spalte Mehrausstoß, gezählt wurde aber eine Einsparung. Nutzen für Bienen und Artenvielfalt ist kein CO₂-Wert. Für Bienen gilt das Boden-und-Arten-Profil (`canon/data/boden_arten_profil.yaml`, D17, Arten ±, vorläufig). Die Summen in 9.1 enthalten die alten 14 Mt noch (0,4 %) und bleiben nicht zitierfähig. Prüfung: `studies/BODEN_ARTEN_PROFIL_2026-12-22/PRUEFUNG_B07_BIENENWEIDE_2026-12-22.md`.
 
 ### 9.5 Vollständige Matrix: Energie & Speicher (E01-E10)
 
