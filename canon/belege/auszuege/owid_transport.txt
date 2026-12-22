@@ -1,0 +1,10 @@
+# Auszug: Ritchie, H. (Our World in Data): "Cars, planes, trains: where do CO2 emissions from transport come from?"
+# URL: https://ourworldindata.org/co2-emissions-from-transport
+# Abgerufen: 2026-12-22 über ein Lesewerkzeug (automatisch erzeugte Zitate der Seite). Wortlaut nicht gegen die Seite selbst bestätigt.
+# Die Aufteilung gilt für 2018 (Internationale Energieagentur), die Gesamtmenge für 2016 (WRI CAIT); die Seite nennt für 2018 rund 8 Milliarden Tonnen.
+
+[Text]
+Most of this comes from passenger vehicles — cars and buses — contributing 45.1%.
+
+[Endnote 1]
+emissions from transport were 7.9 billion tonnes of CO2
