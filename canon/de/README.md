@@ -28,7 +28,7 @@ Alle kanonischen Dokumente von Probatio Systemica und Provolution.
 | 03_Band3_Scientific_Core.md | Mathematische Formalisierung |
 | 00_Architektur_MMM_PS_Beziehung.md | MMM/PS-Architektur |
 
-## Provolution (Klimaanwendung, n = 59 dynamisch, −29,43 Gt/Jahr Potenzial · netto −15,8)
+## Provolution (Klimaanwendung, n = 60 dynamisch, −29,55 Gt/Jahr Potenzial · netto −15,8)
 
 **n wächst via AUTO-INTEGRATE — Aufnahmekriterium: SEC_total ≥ 0.82. Keine Obergrenze.**
 

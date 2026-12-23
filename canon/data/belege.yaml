@@ -1,10 +1,16 @@
 # Belege für Kanon-Zahlen (Stufe 1: Skript gegen Quelle)
 # Geprüft von _tools/check_belege.py (CI: data-consistency). Schema: canon/belege/README.md
-# Version 0.1 (Pilot, 2026-12-21): 7 Werte belegt, übrige unter "offen". 2026-12-21: D16, D20 aus Griscom 2017 SI Tab. S4. 2026-12-21: D21 neu, Moor-Wiederherstellung von D16 nach D21. 2026-12-22: C15, D14, I39, I40 neu, D22 offen (in der CH4-Schicht enthalten). 2026-12-22: I41 und B14 neu. 2026-12-23: I42 neu.
+# Version 0.1 (Pilot, 2026-12-21): 7 Werte belegt, übrige unter "offen". 2026-12-21: D16, D20 aus Griscom 2017 SI Tab. S4. 2026-12-21: D21 neu, Moor-Wiederherstellung von D16 nach D21. 2026-12-22: C15, D14, I39, I40 neu, D22 offen (in der CH4-Schicht enthalten). 2026-12-22: I41 und B14 neu. 2026-12-23: I42 und I43 neu.
 
 version: "0.1"
 
 quellen:
+  ipcc_ar6_wg3_kap12_sm_luft:
+    titel: "IPCC AR6 WGIII (2022), Kap. 12, Supplementary Material, 12.SM.1.2 Transport, Aviation"
+    url: "https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter12_SM.pdf"
+    typ: auszug
+    datei: canon/belege/auszuege/ipcc_ar6_wg3_kap12_sm_luft.txt
+    pdf_sha256: null
   ipcc_ar6_wg3_kap12_sm_schiff:
     titel: "IPCC AR6 WGIII (2022), Kap. 12, Supplementary Material, 12.SM.1.2 Transport, Shipping"
     url: "https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter12_SM.pdf"
@@ -358,6 +364,15 @@ belege:
       biokraftstoff: {wert: 33.3, einheit: "%", bedeutung: minderungsanteil, quelle: ipcc_ar6_wg3_kap12_sm_schiff, seite: "S. 12SM-5", zitat: "one-third (33.3%) of the potential is assumed to be for biofuels and is excluded"}  # Teil der Minderung, der wieder wegfällt; nur zusammen mit schiff_mt und minderung
     rechnung: "-schiff_mt * minderung / 100 * (1 - biokraftstoff / 100) / 1000"
     hinweis: "Bandbreite -0.19 bis -0.36. IPCC rechnet mit 1.8 Gt Ausstoß ohne Maßnahmen (0.5 Gt); hier heutiger Bestand (Setzung von Provolution, DEC_2026-12-23_i42_schifffahrt). Gegenprobe: CE Delft 2023 ohne Kraftstoffe 0.13-0.27, Weltbank 2025 0.25 ohne Mehrkosten"
+
+  - id: I43
+    ziel: co2_master.yaml#domains.I_mobilitaet.apps.I43_effizienter_luftverkehr
+    wert: -0.12
+    rolle: einsparung
+    zahlen:
+      luft_tief_gt: {wert: 0.12, einheit: "Gt CO2/Jahr", bedeutung: einsparung, quelle: ipcc_ar6_wg3_kap12_sm_luft, seite: "S. 12SM-5", zitat: "Emissions reduction potentials (excluding biofuels) in the range of 0.12 to 0.32 GtCO2 are reported"}
+    rechnung: "-luft_tief_gt"
+    hinweis: "Bandbreite -0.10 bis -0.32. Untere Grenze statt Mitte (Setzung von Provolution, DEC_2026-12-23_i43_luftverkehr). Gegenprobe: Gössling et al. 2026 (https://doi.org/10.1038/s43247-025-03069-4) 10.7 % ohne neue Flugzeuge, mal 942 Mt (IATA, 2024) = 0.10; UNEP-CCC 2024 0.1 (2030)"
 
   - id: C11
     ziel: co2_master.yaml#domains.C_energy.apps.C11_erneuerbare

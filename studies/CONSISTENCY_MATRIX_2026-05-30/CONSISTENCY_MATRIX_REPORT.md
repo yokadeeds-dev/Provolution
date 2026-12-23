@@ -90,7 +90,7 @@ Diese Konflikte habe ich **hypothetisch** ergänzt — sie sind **nicht** kanon-
 
 ## 7. Was als Nächstes
 
-- **Hälfte 2 von Punkt 4 — Carbon-Flow-Sankey:** Visualisierung der OVL-Bereinigung (Brutto-Potenzial, Stand 2026-12-23 −29,43 → Overlap-Abzug → realistischer Netto-Median −15,8). matplotlib ist verfügbar (3.10.8) → als Figur + Skript machbar. **Folge-PR.**
+- **Hälfte 2 von Punkt 4 — Carbon-Flow-Sankey:** Visualisierung der OVL-Bereinigung (Brutto-Potenzial, Stand 2026-12-23 −29,55 → Overlap-Abzug → realistischer Netto-Median −15,8). matplotlib ist verfügbar (3.10.8) → als Figur + Skript machbar. **Folge-PR.**
 - **Härtung:** systematische Paar-für-Paar-Konflikt-Elicitation (Domänen-Review), Adjudikation der inferierten Kanten (§6), Synergie-Stichproben extern prüfen lassen.
 
 ---
