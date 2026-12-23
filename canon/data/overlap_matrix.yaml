@@ -14,7 +14,7 @@
 meta:
   version: "1.6"
   last_updated: "2026-12-23"
-  basis_co2: "canon/data/co2_master.yaml v1.23"
+  basis_co2: "canon/data/co2_master.yaml v1.24"
   basis_gases: "canon/data/impact_master.yaml v2.10 (GWP100 IPCC AR6)"
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -28,8 +28,8 @@ lever_overlaps:
     gross_sum: 6.2
     net: 3.7
     overlap: 2.5
-    additive: [B08_bio_polymere, B11_transformation, B12_biomasse, B13_lokale_on_demand_fertigung, B14_energieeffizienz_industrie]
-    rule: "v1.2 (2026-12-21, DEC_2026-12-21_co2_posten_vorschlag, Option A): B07 = -3.7 (EMF 2019, Kreislaufstrategien Zement/Stahl/Kunststoff/Aluminium) schließt das Material-Recycling von B10 ein; B09 Materialfluss-Steuerung wirkt indirekt über andere Hebel (Regel wie Domänen A, E-H). B11 additiv; B14 additiv, der Wert ist schon um B07 gekürzt (co2 v1.20); B12 seit co2 v1.17, B08 und B13 seit co2 v1.18 null (nicht belegt), zählen nicht. B11/B07 geprüft 2026-12-22: getrennte Maßnahmen, EMF 2019 S. 27 führt neue Prozesse, Strom, Wasserstoff und Biomasse als zusätzlich zu den 3.7 Gt; B11/B12 aufgelöst 2026-12-22: Biomasse als Brennstoff der Industrie zählt nur in B11"
+    additive: [B08_bio_polymere, B11_transformation, B12_biomasse, B13_lokale_on_demand_fertigung, B14_energieeffizienz_industrie, B15_kaeltemittelwende]
+    rule: "v1.2 (2026-12-21, DEC_2026-12-21_co2_posten_vorschlag, Option A): B07 = -3.7 (EMF 2019, Kreislaufstrategien Zement/Stahl/Kunststoff/Aluminium) schließt das Material-Recycling von B10 ein; B09 Materialfluss-Steuerung wirkt indirekt über andere Hebel (Regel wie Domänen A, E-H). B11 additiv; B14 additiv, der Wert ist schon um B07 gekürzt (co2 v1.20); B15 Kältemittelwende seit co2 v1.24 mit 0.0, Wirkung nur in der F-Gas-Schicht; B12 seit co2 v1.17, B08 und B13 seit co2 v1.18 null (nicht belegt), zählen nicht. B11/B07 geprüft 2026-12-22: getrennte Maßnahmen, EMF 2019 S. 27 führt neue Prozesse, Strom, Wasserstoff und Biomasse als zusätzlich zu den 3.7 Gt; B11/B12 aufgelöst 2026-12-22: Biomasse als Brennstoff der Industrie zählt nur in B11"
     source: "canon/decisions/DEC_2026-12-21_co2_posten_vorschlag.md §1; Ellen MacArthur Foundation 2019, Completing the Picture, S. 24-25"
     pair_coefficients: not_sourced
     history: "bis v1.1: group B07-B12, absorber B07 (-23), gross 31.3, net 14.3, overlap 17.0, additive B13; der Overlap-Betrag war nie gerechnet (Bilanz-Studie §2 nennt nur das Ergebnis)"
@@ -94,7 +94,7 @@ gas_layer_overlaps:
     overlap_with_co2_layer: 0.0
     co2_lever: null
     evidence: "belegt"
-    rationale: "Kältemittel (Kühlung, Klimaanlagen, Wärmepumpen) und SF₆-Ersatz — kein CO₂-Schicht-Hebel deckt F-Gase ab"
+    rationale: "Kältemittel (Kühlung, Klimaanlagen, Wärmepumpen) und SF₆-Ersatz — der Hebel B15 steht in der CO₂-Schicht mit 0.0, daher keine Doppelzählung"
 
   summary:
     overlap_total: 0.0       # v1.2: B10 nicht mehr in der CO₂-Summe (v1.1: 2.0 nur B10; v1.0: 3.6 inkl. D18-Annahme 1.6)

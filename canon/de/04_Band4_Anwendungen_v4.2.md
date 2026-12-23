@@ -8,7 +8,7 @@
 
 ## ÜBERSICHT
 
-Band 4 dokumentiert **n kanonische Provolution-Hebel** (aktuell **60 Hebel im Kanon über 11 Domänen A–K**, davon **38 band4-canonical** mit Vollkonzept; Stand v1.5 2026-05-29). n wächst dynamisch via AUTO-INTEGRATE. Autoritative Zählung und Werte-Glossar: [`canon/STATUS.md`](../STATUS.md).
+Band 4 dokumentiert **n kanonische Provolution-Hebel** (aktuell **61 Hebel im Kanon über 11 Domänen A–K**, davon **38 band4-canonical** mit Vollkonzept; Stand v1.5 2026-05-29). n wächst dynamisch via AUTO-INTEGRATE. Autoritative Zählung und Werte-Glossar: [`canon/STATUS.md`](../STATUS.md).
 
 **Kernaussage:** Die n kanonischen Hebel bilden ein vollständiges, konsistentes System zur systematischen Klimatransformation. Bei voller Implementation reduzieren sie CO₂-Emissionen um **-29.92 Gt/Jahr** (51,9 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; gescreentes Potenzial, keine Prognose — realistischer Netto-Median −16,1 Gt/Jahr, siehe canon/STATUS.md §2).
 
@@ -2836,7 +2836,7 @@ Alle übrigen Hebel: nicht berechenbar, weil S, E oder C nicht belegt ist. Bis 2
 | Kategorie | Wert |
 |-----------|------|
 | **Hebel gesamt (Band 4 band4-canonical)** | 38 (Stand 2026-05-29 v1.5: +D19 + K01–K04 + J01 promoviert; vorher 32) |
-| **Hebel im Kanon insgesamt** | 60 (Domain A–K + Communities; inkl. C15 Gebäudebetrieb, D14 Agroforst, D22 Ernährungswandel, I39 Umstieg ÖPNV und Rad, I40 Effizienz Lkw und Bus, I41 Elektroautos, I42 Effiziente Schifffahrt, I43 Effizienter Luftverkehr, B14 Energieeffizienz Industrie, yaml-only seit 2026-12-22, D20 Entwaldungsstopp und D21 Moorschutz und Wiedervernässung, yaml-only seit 2026-12-21, D19, K01–K04, J01 band4-canonical, I34 STUB, yaml-only, community-integrated) |
+| **Hebel im Kanon insgesamt** | 61 (Domain A–K + Communities; inkl. B15 Kältemittelwende (yaml-only seit 2026-12-23), C15 Gebäudebetrieb, D14 Agroforst, D22 Ernährungswandel, I39 Umstieg ÖPNV und Rad, I40 Effizienz Lkw und Bus, I41 Elektroautos, I42 Effiziente Schifffahrt, I43 Effizienter Luftverkehr, B14 Energieeffizienz Industrie, yaml-only seit 2026-12-22, D20 Entwaldungsstopp und D21 Moorschutz und Wiedervernässung, yaml-only seit 2026-12-21, D19, K01–K04, J01 band4-canonical, I34 STUB, yaml-only, community-integrated) |
 | **Domänen** | 11 (A–I band4-canonical, J band4-canonical Konstruktion v1.5, K band4-canonical Marine & Küste v1.5) |
 | **Durchschnittlicher SEC-J-Score (PS-U 2.0)** | nicht berechenbar (S, E oder C bei 42 von 43 Hebeln nicht belegt; bis 2026-12-19: 0,90; siehe SEC-J-Master-Übersicht in `canon/de/HEBEL_KATALOG_v1.0.md` v1.21) |
 | **Domain-Ø SEC-J** | für alle Domänen nicht berechenbar (bis 2026-12-19: A 0,92 · B 0,884 · C 0,90 · D 0,894 · I 0,913 · J 0,93 · K 0,913; E, F, G, H schon seit 2026-12-18) |

@@ -1,15 +1,15 @@
 # CO₂-Bilanz Master Data - Single Source of Truth (CO2-spezifisch)
 # Provolution Framework - Hebel-Katalog (A-K) + Community-Integrations
-# Version: 1.23 (Erstanlage 1.0 am 2026-01-24)
+# Version: 1.24 (Erstanlage 1.0 am 2026-01-24)
 # Datum: 2026-12-23
 # Alle Werte in Gt CO₂eq/Jahr (negativ = Reduktion/Senke)
 #
-# Kanonische Hebel-Liste (aktuell 60 Hebel über 11 Domänen A–K inkl. Stubs + Communities):
+# Kanonische Hebel-Liste (aktuell 61 Hebel über 11 Domänen A–K inkl. Stubs + Communities):
 #   canon/de/HEBEL_KATALOG_v1.0.md · autoritative Zählung: canon/STATUS.md
 # Diese YAML-Datei ist das CO2-quantifizierte Subset davon.
 
 meta:
-  version: "1.23"
+  version: "1.24"
   last_updated: "2026-12-22"
   description: "Zentrale CO₂-Bilanz aller Provolution-Hebel + Community-Integrations"
   source: "Band 5, Kapitel 5.5 - Gesamtbilanz"
@@ -22,6 +22,7 @@ meta:
   changelog_v1_9: "D19/K03-Flächenrechnung 2026-12-19 (DEC_2026-12-19_d19_k03_flaechenrechnung): D19 -0.3 → -0.0003 und K03 -0.20 → -0.01, jeweils aus Fläche x Ertrag in Band 4. Beide alten Werte standen seit Commit 12ba394 (2026-05-28) ohne Herleitung im YAML. Domain D -8.15 → -7.85; Domain K -1.5 → -1.31; reduktion_hart -57.05 → -56.56; total_potenzial -85.55 → -85.06; Anteil 0.989 → 0.980"
   changelog_v1_10: "K01/K02/K04 hergeleitet 2026-12-20 (DEC_2026-12-20_k01_k02_k04_herleitung): Schutz + Wiederherstellung, Raten aus Griscom et al. 2017 (SI Table S1), Flächen aus Band 4. K01 -0.75 → -0.60, K02 -0.35 → -0.26, K04 -0.20 → -0.08; Domain K -1.31 → -0.95; reduktion_hart -56.56 → -56.20; total_potenzial -85.06 → -84.70; Anteil 0.980 → 0.974"
   changelog_v1_11: "Indirekte Domänen 2026-12-20 (DEC_2026-12-20_d17_enabler_co2_vorschlag, Entscheidung Yoka): A, E, F, G und H (zusammen -13.2 Gt) bleiben mit ihren Werten ausgewiesen, zählen aber nicht mehr in reduktion_hart (neues Feld zaehlt_in_summe: false), weil sie über andere, schon gezählte Hebel wirken. D17 Hanf -2.8 → -0.12 (50 Mio ha x 2,46 t CO₂/ha, vorläufig, nur aus der Zusammenfassung belegt (doi 10.1016/j.indcrop.2026.124623)); Domain D -7.85 → -5.17. Zusammen: reduktion_hart -56.20 → -40.32, total_potenzial -84.70 → -68.82, anteil 0.974 → 0.699. Kein weiterer Einzelwert geändert."
+  changelog_v1_24: "B15 Kältemittelwende 2026-12-23 (DEC_2026-12-23_b15_kaeltemittelwende, Merge-Regel Yoka 2026-12-21): neuer benannter Hebel B15 0.0 ohne Zusatz in der CO2-Schicht. Seine Wirkung steht schon in der F-Gas-Schicht (impact_master, -1.2). Keine Summe geändert; 60 → 61 Hebel."
   changelog_v1_23: "D15 Regenerative Landwirtschaft 2026-12-23 (DEC_2026-12-23_d15_regenerative_landwirtschaft, Merge-Regel Yoka 2026-12-21): -4.0 ohne Herleitung → -0.372 = Zwischenfrüchte nach Griscom et al. 2017 (SI Tab. S4, Conservation Agriculture, kosteneffizient). Zählt jetzt zusätzlich zu D16 (Overlap 4.0 → 0). Domäne D -7.95 → -8.32; reduktion_hart -29.55 → -29.92; total_potenzial ebenso; anteil 0.512 → 0.519; Hebelzahl bleibt 60."
   changelog_v1_22: "I43 Effizienter Luftverkehr 2026-12-23 (DEC_2026-12-23_i43_luftverkehr, Merge-Regel Yoka 2026-12-21): neuer Hebel I43 -0.12 = untere Grenze der IPCC-Spanne 0.12-0.32 (AR6 WGIII Kap. 12 SM, ohne Biokraftstoffe). Domäne I -2.35 → -2.47; reduktion_hart -29.43 → -29.55; total_potenzial ebenso; anteil 0.510 → 0.512; 59 → 60 Hebel."
   changelog_v1_21: "I42 Effiziente Schifffahrt 2026-12-23 (DEC_2026-12-23_i42_schifffahrt, Entscheidung Yoka): neuer Hebel I42 -0.25 = 972.8 Mt (OECD, 2024) x 39 % (IPCC AR6 WGIII Kap. 12 SM), ohne das Drittel für Biokraftstoffe. Domäne I -2.10 → -2.35; reduktion_hart -29.18 → -29.43; total_potenzial ebenso; anteil 0.506 → 0.510; 58 → 59 Hebel."
@@ -178,7 +179,8 @@ domains:
       B12_biomasse: null  # v1.17 2026-12-22: nicht belegt, vorher -2.5 ohne Herleitung (seit Commit 6bc312e). Biostrom liegt in C11, Biomasse als Brennstoff der Industrie in B11, Biokraftstoffe und BECCS sind laut LEVER_SELECTION keine Hebel. Rohstoff, Herkunft und Menge fehlen (DEC_2026-12-22_b12_biomasse)
       B13_lokale_on_demand_fertigung: null  # v1.18 2026-12-22: nicht belegt, vorher -0.3. Eigene Angabe in Band 4: 5-15 % des Containerverkehrs = 0.012-0.036 Gt; für den Rest keine Quelle (DEC_2026-12-22_b08_b13_i33). Prognose in zu_pruefen.yaml. Früher: Konservativer Mittelwert (Bandbreite -0.2 bis -0.5); neu 2026-05-28 nach band4-canonical Promotion (Kapitel 3 Domäne B, Band 4 v4.2)
       B14_energieeffizienz_industrie: -0.94  # v1.20 2026-12-22 neu: Bandbreite -0.70 bis -1.17; IPCC AR6 WGIII Kap. 12, Tab. 12.3: Energieeffizienz Industrie 1.14 Gt, 2030, ±25 %, nur Brennstoffe (kein Strom, daher getrennt von C11), unter 20 USD/t. Mal 0.82, weil B07 im Kanon mehr Material einspart als beim IPCC. Gegen B11 vom IPCC bereinigt. DEC_2026-12-22_b14_industrie_effizienz
-    hinweis: "v1.20: B14 ist um den über den IPCC hinausgehenden Teil von B07 gekürzt. v1.12: B10 liegt im Umfang von B07 (Recycling von Material) und B09 wirkt indirekt; beide sind ausgewiesen, aber im Domain-Total nicht addiert. B11 am 2026-12-22 geprüft und gestützt; B12 seit v1.17, B08 und B13 seit v1.18 nicht belegt. Früher: B07 Überschneidungen bereits in Domain-Total bereinigt; B13 -0.3 hinzugefügt 2026-05-28; B09/B10 Drift-Resolution 2026-05-28 (v1.3): Tags + Werte auf band4-canonical korrigiert, ehemalige wasserstoff/-2.8 und ccs/-1.2-Werte als separate zukünftige Hebel zurückgestellt"
+      B15_kaeltemittelwende: 0.0  # v1.24 2026-12-23 neu, benannter Hebel ohne Zusatzwert: Die Wirkung ist F-Gas, nicht CO2, und steht schon in der F-Gas-Schicht (impact_master, -1.2 für alle F-Gase, IPCC AR6 WGIII Tab. 12.4; Anteil der Kältemittel dort nicht getrennt). Stromersparnis effizienterer Kühlung nicht gezählt (überlappt C11, C15). 0.0 = kein Zusatz in der CO2-Schicht, nicht 'wirkungslos'. DEC_2026-12-23_b15_kaeltemittelwende
+    hinweis: "v1.24: B15 (Kältemittel) wirkt in der F-Gas-Schicht. v1.20: B14 ist um den über den IPCC hinausgehenden Teil von B07 gekürzt. v1.12: B10 liegt im Umfang von B07 (Recycling von Material) und B09 wirkt indirekt; beide sind ausgewiesen, aber im Domain-Total nicht addiert. B11 am 2026-12-22 geprüft und gestützt; B12 seit v1.17, B08 und B13 seit v1.18 nicht belegt. Früher: B07 Überschneidungen bereits in Domain-Total bereinigt; B13 -0.3 hinzugefügt 2026-05-28; B09/B10 Drift-Resolution 2026-05-28 (v1.3): Tags + Werte auf band4-canonical korrigiert, ehemalige wasserstoff/-2.8 und ccs/-1.2-Werte als separate zukünftige Hebel zurückgestellt"
       
   C_energy:
     name: "Energie & Infrastruktur"
@@ -305,7 +307,7 @@ community_integrations:
 # Zusätzliche Metriken für Analyse
 metrics:
   durchschnitt_sec_score: null  # nicht berechenbar seit 2026-12-19: S, E oder C ist bei fast allen Hebeln nicht belegt (DEC_2026-12-19_E_methode, DEC_2026-12-20_s_c_belege_pruefung; autoritativ STATUS.md §3). Bis dahin 0.90 (SEC-J), davor 0.914 (3-Achsen). Key-Name aus Kompat-Gründen beibehalten (gelesen von _tools/build_impact_references.py → {{SEC_SCORE_AVG}})
-  anzahl_anwendungen: 52  # ABGELEITET (v1.6): Summe domains.*.apps (51, v1.22 mit I43; v1.21 mit I42; v1.20 mit B14; v1.19 mit I41; v1.16 mit C15, D14, D22, I39, I40; v1.15 mit D21; v1.13 mit D20) + community_integrations (1) = CO₂-quantifiziertes Subset; Kanon-Gesamtzahl 60 siehe canon/STATUS.md §3. Wird von _tools/spec_consistency_audit.py gegen die Struktur geprüft.
+  anzahl_anwendungen: 53  # ABGELEITET (v1.6): Summe domains.*.apps (52, v1.24 mit B15; v1.22 mit I43; v1.21 mit I42; v1.20 mit B14; v1.19 mit I41; v1.16 mit C15, D14, D22, I39, I40; v1.15 mit D21; v1.13 mit D20) + community_integrations (1) = CO₂-quantifiziertes Subset; Kanon-Gesamtzahl 61 siehe canon/STATUS.md §3. Wird von _tools/spec_consistency_audit.py gegen die Struktur geprüft.
   anzahl_domains: 11  # ABGELEITET (v1.6): Anzahl Einträge unter domains (A–K)
   hoechste_einzelanwendung: 
     id: "C11"
