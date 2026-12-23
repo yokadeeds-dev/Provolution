@@ -12,7 +12,7 @@ Volume 4 documents **n canonical Provolution levers** (currently **60 levers acr
 
 **Core Statement:** The n canonical levers form a complete, consistent system for systematic climate transformation. At full implementation, they reduce CO₂ emissions by **-50.7 Gt/year** (92% of global emissions).
 
-> ⚠️ **Historical values.** The −50.7 Gt/year and 92% in this translation date from January 2026. Current: **−29.55 Gt/year** screened direct potential (51.2% of 57.7 Gt CO₂eq), realistic net median −15.8 Gt CO₂/year. Since 2026-12-22 (latest): B08 biopolymers (−1.5) and B13 on-demand manufacturing (−0.3) are not evidenced and no longer summed; I33 cars is −0.6 instead of −1.0 (IPCC AR6). Since 2026-12-22: B12 biomass (−2.5 Gt) is not evidenced ("?") and no longer summed. Since 2026-12-22: new levers C15 building operation (−0.70 Gt, direct emissions only), I39 shift to public transport and cycling (−0.70), D14 agroforestry (−0.439), I40 truck and bus fuel efficiency (−0.40) and D22 dietary shift (0.0, effect in the methane layer). Since 2026-12-21 (latest): new lever D21 peatland protection and rewetting (−1.072 Gt; protection 0.678 + restoration 0.394 moved from D16, D16 now −3.368). Since 2026-12-21 (later): new lever D20 halting deforestation (−2.897 Gt) and D16 derived from Griscom et al. 2017 (−5.0 → −3.762). The indirect domains A and E to H (−13.2 Gt) are listed but no longer summed; D17 hemp is provisionally −0.12 Gt. Since 2026-12-21: B07 −3.7 (was −23), J01, I34 and C-2026-008 not evidenced ("?") and not summed. See [`canon/STATUS.md`](../STATUS.md) §2.
+> ⚠️ **Historical values.** The −50.7 Gt/year and 92% in this translation date from January 2026. Current: **−29.92 Gt/year** screened direct potential (51.9% of 57.7 Gt CO₂eq), realistic net median −16.1 Gt CO₂/year. Since 2026-12-22 (latest): B08 biopolymers (−1.5) and B13 on-demand manufacturing (−0.3) are not evidenced and no longer summed; I33 cars is −0.6 instead of −1.0 (IPCC AR6). Since 2026-12-22: B12 biomass (−2.5 Gt) is not evidenced ("?") and no longer summed. Since 2026-12-22: new levers C15 building operation (−0.70 Gt, direct emissions only), I39 shift to public transport and cycling (−0.70), D14 agroforestry (−0.439), I40 truck and bus fuel efficiency (−0.40) and D22 dietary shift (0.0, effect in the methane layer). Since 2026-12-21 (latest): new lever D21 peatland protection and rewetting (−1.072 Gt; protection 0.678 + restoration 0.394 moved from D16, D16 now −3.368). Since 2026-12-21 (later): new lever D20 halting deforestation (−2.897 Gt) and D16 derived from Griscom et al. 2017 (−5.0 → −3.762). The indirect domains A and E to H (−13.2 Gt) are listed but no longer summed; D17 hemp is provisionally −0.12 Gt. Since 2026-12-21: B07 −3.7 (was −23), J01, I34 and C-2026-008 not evidenced ("?") and not summed. See [`canon/STATUS.md`](../STATUS.md) §2.
 
 **Foundation:** All levers are assessed by the **SEC Principle** (Volume 1). S, E and C count only with evidence. Since 2026-12-20 all three are evidenced for C11 only, so only C11 has a score, and there is no average (`canon/decisions/DEC_2026-12-19_E_methode.md`, `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`).
 
@@ -933,7 +933,9 @@ Community governance and ownership models decided by humans. Grid synchronizatio
 
 ### D15: REGENERATIVE AGRICULTURE
 
-**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 4 | **CO₂:** -4 Gt/year
+**SEC Score:** not calculable (S, E and C not evidenced) | **Volume:** 4 | **CO₂:** -0.372 Gt/year (cover crops only)
+
+> ⚠️ **Corrected 2026-12-23** (`canon/decisions/DEC_2026-12-23_d15_regenerative_landwirtschaft.md`): the earlier 4 Gt/year had no derivation. Only cover crops are counted now, at 0.372 Gt (Griscom et al. 2017, SI Table S4, <100 USD/t, 2030; range 0.04 to 0.46). The other figures in this section are not evidenced.
 
 #### 1. DEFINITION
 Agricultural system that regenerates soil instead of degrading it. Practices: no-till, cover crops, crop rotation, composting, mob grazing. Increases soil carbon, biodiversity, water retention.
@@ -943,15 +945,15 @@ Agricultural system that regenerates soil instead of degrading it. Practices: no
 **Target group:** Farmers, landowners, agricultural corporations, policy-makers
 
 #### 2. SEC PROOF
-- **Sufficient:** CO₂ sequestration 4 Gt/year (50% conversion), soil health +60%, W_min 2 Gt ✅
+- **Sufficient:** CO₂ sequestration 0.372 Gt/year from cover crops (until 2026-12-23: 4 Gt at 50% conversion, no derivation), soil health +60%, W_min 2 Gt ✅
 - **Efficient:** Yields constant/+10%, input costs -30%, profitable ✅
 - **Consistent:** Compatible with D16 (CO₂ sinks), D17 (hemp rotation), B07 (circular) ✅
 - **SEC Score: not calculable** (S:?, E:?, C:?)
 
 #### 3. IMPACT
-- **Primary:** CO₂ sequestration 4 Gt/year, soil health +60%, erosion -80%
+- **Primary:** CO₂ sequestration 0.372 Gt/year (cover crops), soil health +60%, erosion -80%
 - **Secondary:** Biodiversity +40%, water retention +50%, resilience +45%
-- **Indicators:** Regen-Ag area 2%→50% (30 years), soil-C +1–2 t/ha/year
+- **Indicators:** Regen-Ag area 2%→50% (30 years), soil-C +0.32 t/ha/year from cover crops (Poeplau & Don 2015, cited in Griscom et al. 2017)
 
 #### 4. RESOURCES
 - **Financial:** €200B initial, €50B/year (carbon credits), break-even 5 years
@@ -1988,7 +1990,7 @@ The n canonical levers form a **networked system** with three levels:
 **Priority per A01 (SEC Prioritization):**
 1. **B07 Circular Economy:** 10%→40% recycling → -10 Gt CO₂
 2. **C11 Renewable Integration:** 20%→60% → -10 Gt CO₂
-3. **D15 Regenerative Agriculture:** 2%→30% area → -2 Gt CO₂
+3. **D15 Regenerative Agriculture:** 2%→30% area → -2 Gt CO₂ (not evidenced; the canon counts -0.372 Gt for cover crops)
 4. **F25 Open-Source Tech:** Accelerate innovation
 5. **E19–E22 Social:** Awareness +40pp, acceptance +50%
 
@@ -2020,7 +2022,7 @@ All others: not calculable because S, E or C is not evidenced. Until 2026-12-20 
 1. B07 Circular Economy — -23 Gt/year
 2. C11 Renewable Integration — -11.04 Gt/year (until 2026-12-21: -15; now capped at 80% of power-sector CO₂, IEA 2025)
 3. D16 CO₂ Sinks Soil — -3.368 Gt/year (until 2026-12-21: -5; now derived from Griscom et al. 2017, without peatland)
-4. D15 Regenerative Agriculture — -4 Gt/year
+4. D15 Regenerative Agriculture — -0.372 Gt/year (until 2026-12-23: -4, no derivation; now cover crops only)
 5. B10 Waste-to-Resource — -2 Gt CO₂eq/year
 6. B08 Biopolymers Hemp — -1.5 Gt/year
 

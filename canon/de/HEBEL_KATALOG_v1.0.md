@@ -69,7 +69,7 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
 | D14 | AGROFORST | agroforst | yaml-only | -0.439 | neu 2026-12-22: Griscom et al. 2017, SI Tab. S4, Trees in Croplands (42 % von 1.040 Tg Maximum), < 100 USD/t, 2030. SEC-J nicht bewertet (`canon/decisions/DEC_2026-12-22_belegte_hebel_aufnahme.md`) |
-| D15 | REGENERATIVE LANDWIRTSCHAFT | regen_landwirtschaft | band4-canonical | -4.0 | konsistent |
+| D15 | REGENERATIVE LANDWIRTSCHAFT | regen_landwirtschaft | band4-canonical | -0.372 | hergeleitet 2026-12-23: Zwischenfrüchte, Griscom et al. 2017 SI Tab. S4; vorher -4.0 ohne Herleitung (`canon/decisions/DEC_2026-12-23_d15_regenerative_landwirtschaft.md`) |
 | D16 | CO₂-SENKEN (BODEN) | co2_senken_boden | band4-canonical | -3.368 | v1.26: Wiederbewaldung 3,037 + Biochar 0,331 (Griscom et al. 2017, SI Tab. S4, kosteneffizient, 2030); Moor-Wiederherstellung 0,394 nach D21 verschoben (`canon/decisions/DEC_2026-12-21_moorschutz_d21.md`). v1.24: -3.762 mit Moor; vorher -5.0 ohne Herleitung (`canon/decisions/DEC_2026-12-21_entwaldungsstopp_d16.md`) |
 | D17 | HANF-ANBAU (NUTZPFLANZE) | hanf_oekosystem | band4-canonical | -0.12 | ⏳ vorläufig, Einzelstudie [Pervaiz und Sain 2003](https://doi.org/10.1016/S0921-3449(02)00173-8), zitiert in [Deng et al. 2026](https://doi.org/10.1016/j.indcrop.2026.124623), S. 7; vorher -2.8 ohne Herleitung (`canon/decisions/DEC_2026-12-20_d17_enabler_co2_vorschlag.md`) |
 | D18 | URBANE LANDWIRTSCHAFT | urbane_landwirtschaft | band4-canonical | -0.05 | konsistent (v1.13: Tag `ernaehrung` −1.6 → band4-canonical) |
@@ -183,13 +183,13 @@ Plus verwandter Hebel **D19 Algen-Bioraffinerie** (AUTO_INTEGRATE Kategorie B Ka
 | **n_total_kanonisch** | **60** | v1.33: +I43 (=55+5); v1.32: +I42 (=54+5); v1.31: +B14 (=53+5); v1.30: +I41 (=52+5); v1.27: +C15, D14, D22, I39, I40 (=51+5); v1.26: +D21 Moorschutz und Wiedervernässung (=50+1); v1.24: +D20 Entwaldungsstopp (=49+1); v1.5: +D19 (=48+1) |
 | **n_domains** | **11** | A–K (Domain K voll-integriert 2026-05-28 v1.5) |
 | **n_yaml_quantified** | 52 | YAML SSOT (51 apps + 1 community; abgeleitet, CI-geprüft seit 2026-10-14) — **Subset** des Katalogs |
-| CO2-Reduktion (YAML, hart) | -29.55 Gt/yr | v1.22: I43 Effizienter Luftverkehr -0.12 neu (vorher v1.21 -29.43). v1.21: I42 Effiziente Schifffahrt -0.25 neu (vorher v1.20 -29.18). v1.20: B14 Energieeffizienz Industrie -0.94 neu (vorher v1.19 -28.24). v1.19: I41 Elektroautos -0.40 neu (vorher v1.18 -27.84). v1.18: B08, B13 nicht belegt, I33 -0.6 (vorher v1.17 -30.04). v1.17: B12 Biomasse nicht belegt (vorher v1.16 -32.54). v1.16: C15 -0.70, I39 -0.70, D14 -0.439, I40 -0.40, D22 0.0 neu (vorher v1.15 -30.30). v1.15: D21 Moorschutz und Wiedervernässung -1.072 neu, D16 -3.762 → -3.368 (vorher v1.14 -29.62). v1.14: C11 -15.0 → -11.04 (Strom-Deckel, IEA) (vorher v1.13 -30.88). v1.13: D16 -3.762 (Griscom 2017), D20 Entwaldungsstopp -2.897 neu (vorher v1.12 -29.22). v1.12, ohne die indirekten Domänen A, E bis H (-13.2 Gt) und ohne die nicht belegten J01, I34, C-2026-008; B07 -3.7, Domäne B -9.8 (vorher v1.11 -40.32; v1.10 -56.20; v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
+| CO2-Reduktion (YAML, hart) | -29.92 Gt/yr | v1.23: D15 -0.372 hergeleitet, zählt zusätzlich (vorher v1.22 -29.55). v1.22: I43 Effizienter Luftverkehr -0.12 neu (vorher v1.21 -29.43). v1.21: I42 Effiziente Schifffahrt -0.25 neu (vorher v1.20 -29.18). v1.20: B14 Energieeffizienz Industrie -0.94 neu (vorher v1.19 -28.24). v1.19: I41 Elektroautos -0.40 neu (vorher v1.18 -27.84). v1.18: B08, B13 nicht belegt, I33 -0.6 (vorher v1.17 -30.04). v1.17: B12 Biomasse nicht belegt (vorher v1.16 -32.54). v1.16: C15 -0.70, I39 -0.70, D14 -0.439, I40 -0.40, D22 0.0 neu (vorher v1.15 -30.30). v1.15: D21 Moorschutz und Wiedervernässung -1.072 neu, D16 -3.762 → -3.368 (vorher v1.14 -29.62). v1.14: C11 -15.0 → -11.04 (Strom-Deckel, IEA) (vorher v1.13 -30.88). v1.13: D16 -3.762 (Griscom 2017), D20 Entwaldungsstopp -2.897 neu (vorher v1.12 -29.22). v1.12, ohne die indirekten Domänen A, E bis H (-13.2 Gt) und ohne die nicht belegten J01, I34, C-2026-008; B07 -3.7, Domäne B -9.8 (vorher v1.11 -40.32; v1.10 -56.20; v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
 
 ---
 
 ## Zu prüfen (Prognose, zählt nicht)
 
-Siebzehn Hebel ohne ausreichenden Beleg stehen in `canon/data/zu_pruefen.yaml`: Holzbau, grüner Wasserstoff, CO₂-Abscheidung Industrie, klinkerarmer Zement (neu 2026-12-22), Brennstoffwende der Schifffahrt (neu 2026-12-23), weniger fliegen, Kondensstreifen vermeiden und E-Kerosin (alle neu 2026-12-23), elektrische Lkw und Busse, Grüngürtel, sichere Nutzung belasteter Böden mit Hanf, Tempo-Assistent (I35), Resiliente Städte (ohne Zahl), Nachhaltige Biomasse B12 (ohne Zahl), Biopolymere B08, On-Demand-Fertigung B13, Bodensanierung metallbelasteter Äcker (ohne Zahl). Die vierzehn mit Potenzialrechnung ergeben zusammen -0.7 bis -4.3 Gt CO₂e/yr. B08, B12 und B13 bleiben unter den 60 Hebeln, die übrigen gehören nicht dazu. Alle zählen in keiner Summe mit.
+Achtzehn Einträge ohne ausreichenden Beleg stehen in `canon/data/zu_pruefen.yaml`: Holzbau, grüner Wasserstoff, CO₂-Abscheidung Industrie, klinkerarmer Zement (neu 2026-12-22), Brennstoffwende der Schifffahrt (neu 2026-12-23), weniger fliegen, Kondensstreifen vermeiden und E-Kerosin (alle neu 2026-12-23), weiterer Bodenaufbau auf Acker und Weide (neu 2026-12-23), elektrische Lkw und Busse, Grüngürtel, sichere Nutzung belasteter Böden mit Hanf, Tempo-Assistent (I35), Resiliente Städte (ohne Zahl), Nachhaltige Biomasse B12 (ohne Zahl), Biopolymere B08, On-Demand-Fertigung B13, Bodensanierung metallbelasteter Äcker (ohne Zahl). Die fünfzehn mit Potenzialrechnung ergeben zusammen -0.7 bis -5.8 Gt CO₂e/yr. B08, B12 und B13 bleiben unter den 60 Hebeln, die übrigen gehören nicht dazu. Alle zählen in keiner Summe mit.
 
 ---
 
@@ -321,6 +321,9 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 ---
 
 ## Versions-History
+
+**v1.34 (2026-12-23, Regenerative Landwirtschaft):**
+- D15 -4.0 → -0.372 (Zwischenfrüchte, Griscom et al. 2017 SI Tab. S4). Zählt jetzt zusätzlich zu D16. Domäne D -7.95 → -8.32, reduktion_hart -29.55 → -29.92. Hebel-Anzahl bleibt 60. Neu auf „zu prüfen“: weiterer Bodenaufbau auf Acker und Weide. Entscheidung: `canon/decisions/DEC_2026-12-23_d15_regenerative_landwirtschaft.md` (nach Yokas Merge-Regel vom 2026-12-21)
 
 **v1.33 (2026-12-23, Luftverkehr):**
 - Neu: I43 Effizienter Luftverkehr -0.12 (untere Grenze IPCC AR6 WGIII Kap. 12 SM, ohne Biokraftstoffe). Domäne I -2.35 → -2.47, reduktion_hart -29.43 → -29.55. Hebel-Anzahl 59 → 60. SEC-J nicht bewertet. Neu auf „zu prüfen“: weniger fliegen, Kondensstreifen vermeiden, E-Kerosin. Entscheidung: `canon/decisions/DEC_2026-12-23_i43_luftverkehr.md` (nach Yokas Merge-Regel vom 2026-12-21)

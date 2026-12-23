@@ -1,6 +1,6 @@
 # Belege für Kanon-Zahlen (Stufe 1: Skript gegen Quelle)
 # Geprüft von _tools/check_belege.py (CI: data-consistency). Schema: canon/belege/README.md
-# Version 0.1 (Pilot, 2026-12-21): 7 Werte belegt, übrige unter "offen". 2026-12-21: D16, D20 aus Griscom 2017 SI Tab. S4. 2026-12-21: D21 neu, Moor-Wiederherstellung von D16 nach D21. 2026-12-22: C15, D14, I39, I40 neu, D22 offen (in der CH4-Schicht enthalten). 2026-12-22: I41 und B14 neu. 2026-12-23: I42 und I43 neu.
+# Version 0.1 (Pilot, 2026-12-21): 7 Werte belegt, übrige unter "offen". 2026-12-21: D16, D20 aus Griscom 2017 SI Tab. S4. 2026-12-21: D21 neu, Moor-Wiederherstellung von D16 nach D21. 2026-12-22: C15, D14, I39, I40 neu, D22 offen (in der CH4-Schicht enthalten). 2026-12-22: I41 und B14 neu. 2026-12-23: I42 und I43 neu, D15 hergeleitet.
 
 version: "0.1"
 
@@ -289,6 +289,15 @@ belege:
     rechnung: "-kosteneffizient_tg / 1000"
     hinweis: "Trees in Croplands, Tab. S4, Spalte <2°C Mitigation (42 % des Maximums 1.040), < 100 USD/t, Bezugsjahr 2030; Acker mit wenig Baumbestand, ohne Ertragsverlust (Tab. S2, S. 15) (DEC_2026-12-22_belegte_hebel_aufnahme)"
 
+  - id: D15
+    ziel: co2_master.yaml#domains.D_food_land.apps.D15_regen_landwirtschaft
+    wert: -0.372
+    rolle: einsparung
+    zahlen:
+      kosteneffizient_tg: {wert: 372, einheit: "Tg CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "24", zitat: "Agriculture All 413 310 - 516 90% 372 60% 248"}
+    rechnung: "-kosteneffizient_tg / 1000"
+    hinweis: "Conservation Agriculture = Zwischenfrüchte, Tab. S4, Spalte <2°C Mitigation (90 % des Maximums 413), < 100 USD/t, 2030; ohne pfluglosen Anbau (SI S. 66-67). Bandbreite -0.04 bis -0.46: oben 90 % von 516 Tg, unten Chaplot & Smith 2023 (https://doi.org/10.1111/gcb.16917, 0.03 statt 0.32 t C/ha/Jahr), bestritten von Poeplau et al. 2024 (https://doi.org/10.1111/gcb.17128) (DEC_2026-12-23_d15_regenerative_landwirtschaft)"
+
   - id: C15
     ziel: co2_master.yaml#domains.C_energy.apps.C15_gebaeudebetrieb
     wert: -0.70
@@ -405,7 +414,6 @@ offen:
   - {ziel: "co2_master.yaml#domains.C_energy.apps.C12_speicher", grund: summenwirksam_ohne_herleitung}
   - {ziel: "co2_master.yaml#domains.C_energy.apps.C13_smart_grid", grund: summenwirksam_ohne_herleitung}
   - {ziel: "co2_master.yaml#domains.C_energy.apps.C14_dezentral", grund: summenwirksam_ohne_herleitung}
-  - {ziel: "co2_master.yaml#domains.D_food_land.apps.D15_regen_landwirtschaft", grund: summenwirksam_ohne_herleitung}
   - {ziel: "co2_master.yaml#domains.D_food_land.apps.D22_ernaehrungswandel", grund: in_anderem_wert_enthalten}  # 0.0: Wirkung steht in der CH4-Schicht (impact_master)
   - {ziel: "co2_master.yaml#domains.E_education.apps.E19_sec_literacy", grund: indirekt_nicht_addiert}
   - {ziel: "co2_master.yaml#domains.E_education.apps.E20_partizipation", grund: indirekt_nicht_addiert}

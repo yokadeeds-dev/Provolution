@@ -28,3 +28,14 @@ All 754 237 – 1,212 90% 678 60% 452
 
 [Tabelle S4, S. 27, Peatland Restoration, Zeile "All"]
 All 815 705 – 2,471 48% 394 18% 149
+
+[Tabelle S4, S. 24, Conservation Agriculture, Zeile "All"]
+Agriculture All 413 310 - 516 90% 372 60% 248
+
+[Tabelle S2, S. 14, Conservation Agriculture: Definition und Doppelzählung]
+Additional soil carbon sequestration by planting cover crops during the part of the year when the main crop is not growing
+We did not include additional potential benefits from no-till farming
+
+[Tabelle S4, S. 25, Grazing - Optimal Intensity und Grazing - Legumes in Pastures, Zeilen "All"]
+All 148 148 - 699 60% 89 30% 45
+All 147 14 - 1500 90% 132 60% 88

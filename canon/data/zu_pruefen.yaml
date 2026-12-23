@@ -8,12 +8,12 @@
 # Vorzeichen: negativ = weniger Emissionen. Einheit: Gt CO2e/Jahr. Geprüft von _tools/check_belege.py.
 # zahlen.art: annahme = Setzung von Provolution; quelle = Zahl aus der genannten Quelle.
 
-version: "0.6"  # 2026-12-23: weniger fliegen, Kondensstreifen, E-Kerosin ergänzt; 2026-12-23: Brennstoffwende der Schifffahrt ergänzt; 2026-12-22: B08 Biopolymere, B13 On-Demand-Fertigung ergänzt; 2026-12-22: B12 Biomasse ergänzt (ohne Zahl)
+version: "0.7"  # 2026-12-23: weiterer Bodenaufbau (D15) ergänzt; 2026-12-23: weniger fliegen, Kondensstreifen, E-Kerosin ergänzt; 2026-12-23: Brennstoffwende der Schifffahrt ergänzt; 2026-12-22: B08 Biopolymere, B13 On-Demand-Fertigung ergänzt; 2026-12-22: B12 Biomasse ergänzt (ohne Zahl)
 datum: "2026-12-23"
 zaehlt_in_summe: false
 
 summe:
-  prognose: [-4.33, -0.67]  # einfache Addition der Grenzen; Wasserstoff überlappt B11, CCS nicht (eigene Zeile bei IPCC, geprüft 2026-12-22)
+  prognose: [-5.76, -0.67]  # einfache Addition der Grenzen; Wasserstoff überlappt B11, CCS nicht (eigene Zeile bei IPCC, geprüft 2026-12-22)
   hinweis: "Obergrenze ohne Abzug von Überschneidungen; IPCC warnt, dass sich Potenziale nicht ohne Weiteres summieren lassen"
 
 eintraege:
@@ -127,6 +127,20 @@ eintraege:
     rechnung_tief: "-(ausstoss - effizienz_i43) * anteil_tief * minderung"
     prognose: [-0.20, -0.01]
     fehlt: "Kosten über 100 USD/t (nötiger CO2-Preis 110-350 USD/t im Jahr 2050, ICCT 2022, https://theicct.org/publication/fuels-us-eu-cost-ekerosene-mar22/); zusätzlicher Grünstrom, nicht in C11 enthalten"
+
+  bodenaufbau_weitere:
+    name: "Weiterer Bodenaufbau auf Acker und Weide (über Zwischenfrüchte hinaus)"
+    frueher: "Teil von D15, -4.0 ohne Herleitung, bis 2026-12-23"
+    zahlen:
+      acker_hoch_c: {wert: 0.43, einheit: "Gt C/Jahr", quelle: "Lessmann et al. 2022, https://doi.org/10.1111/gcb.15954 (realistische Spanne 0,28-0,43 für Acker, einschließlich Zwischenfrüchte)"}
+      c_zu_co2: {wert: 3.6667, einheit: "t CO2 je t C", quelle: "Molmassen 44/12"}
+      d15: {wert: 0.372, einheit: "Gt CO2/Jahr", quelle: "co2_master.yaml, D15, schon gezählt und hier abgezogen"}
+      weide: {wert: 0.221, einheit: "Gt CO2e/Jahr", quelle: "Griscom et al. 2017, SI Tab. S4, S. 25: Grazing Optimal Intensity 89 + Legumes in Pastures 132 Tg, < 100 USD/t"}
+      anteil_tief: {wert: 0, einheit: "Anteil", art: annahme}  # 0 = Mehrspeicherung nicht nachweisbar oder durch Lachgas und Methan aufgezehrt
+    rechnung_hoch: "-(acker_hoch_c * c_zu_co2 - d15 + weide)"
+    rechnung_tief: "-(acker_hoch_c * c_zu_co2 - d15 + weide) * anteil_tief"
+    prognose: [-1.43, 0.0]
+    fehlt: "Kosten je Tonne für die Acker-Maßnahmen; Abgleich mit Biochar in D16 (gleiche Ernterückstände); Nachweis über das ganze Bodenprofil; Sättigung und Umkehrbarkeit; Lachgas. Weide: sehr breite Unsicherheit (14-1500 Tg bei Leguminosen). Prüfung: studies/REGENERATIVE_LANDWIRTSCHAFT_2026-12-23/PRUEFUNG_REGENERATIVE_LANDWIRTSCHAFT_2026-12-23.md"
 
   green_belts:
     name: "Grüngürtel und Stadtbäume"

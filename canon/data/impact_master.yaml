@@ -9,13 +9,16 @@
 # mit quantifizierten Werten.
 
 meta:
-  version: "2.34"
+  version: "2.35"
   last_updated: "2026-12-22"
   description: "Zentrale Impact-Datenbank aller Provolution-Hebel + Community-Integrations"
   source: "Band 5, Kapitel 5.5 + ProjectImpactSchema v0.1"
   schema_version: "0.1"
 
   changelog:
+    v2_35_2026-12-23:
+      - "D15 Regenerative Landwirtschaft (DEC_2026-12-23_d15_regenerative_landwirtschaft, Merge-Regel Yoka 2026-12-21): Sync mit co2_master v1.23. D15 -4.0 → -0.372 (Griscom 2017, SI Tab. S4, Zwischenfrüchte), zählt jetzt zusätzlich zu D16. D_food_land -7.95 → -8.32; reduktion_hart -29.55 → -29.92; anteil 0.512 → 0.519"
+      - "Monte-Carlo neu: CO2 B -16.1 [-20.4 … -12.1], A -11.9, C -22.8, S -2.59; all-GHG brutto -35.52 → -35.89, netto B -20.4 [-24.9 … -16.4], A -16.0, C -27.8, S -5.5. Keine Änderung an SEC-J oder Gas-Schichten"
     v2_34_2026-12-23:
       - "I43 Effizienter Luftverkehr (DEC_2026-12-23_i43_luftverkehr, Merge-Regel Yoka 2026-12-21): Sync mit co2_master v1.22. Neuer Hebel I43 -0.12 (untere Grenze der IPCC-Spanne 0.12-0.32, ohne Biokraftstoffe). I_mobilitaet -2.35 → -2.47; reduktion_hart -29.43 → -29.55; anteil 0.510 → 0.512"
       - "Monte-Carlo neu: CO2 B -15.8 [-20.2 … -11.9], A -11.7, C -22.5, S -2.46; all-GHG brutto -35.40 → -35.52, netto B -20.2 [-24.6 … -16.2], A -15.8, C -27.5, S -5.3. Keine Änderung an SEC-J oder Gas-Schichten; I43 ist nicht bewertet"
@@ -186,10 +189,10 @@ ghg_accounting:
   # CO2-Bilanz (synchron mit co2_master.yaml v1.6, Stand 2026-10-14; CO2-Werte unverändert seit v1.5)
   co2:
     gesamt:
-      reduktion_hart: -29.55  # v2.34 (I43 Effizienter Luftverkehr -0.12 neu). v2.33 (I42 Effiziente Schifffahrt -0.25 neu). v2.32 (B14 Energieeffizienz Industrie -0.94 neu). v2.31 (I41 Elektroautos -0.40 neu). v2.30 (B08, B13 nicht belegt, I33 -0.6). v2.26 (B12 nicht belegt). v2.24 (C15, D14, I39, I40 neu, D22 0.0). v2.23 (D16 -3.368, D21 -1.072 neu). v2.22 (C11 Strom-Deckel -11.04). v2.20 (D16 -3.762, D20 -2.897 neu). v2.19 (B -9.8, J01/I34/C-2026-008 nicht belegt). v2.18 (Domänen A, E-H nicht addiert, D17 -0.12). v2.16 (K01/K02/K04 hergeleitet). v2.14 (D19/K03-Flächenrechnung, vorher -57.05). v2.10 (D18-Drift-Resolution, vorher -58.6). Gt CO₂eq/Jahr v2.1 — n=49 (v2.0 hatte -58.0 vor B09/B10-Drift-Resolution + D19-Promotion); n=49 = 38 band4-canonical + 5 yaml-only + 5 community + 1 STUB (nach J01-Promotion PR #15)
+      reduktion_hart: -29.92  # v2.35 (D15 -0.372 hergeleitet, zählt zusätzlich). v2.34 (I43 Effizienter Luftverkehr -0.12 neu). v2.33 (I42 Effiziente Schifffahrt -0.25 neu). v2.32 (B14 Energieeffizienz Industrie -0.94 neu). v2.31 (I41 Elektroautos -0.40 neu). v2.30 (B08, B13 nicht belegt, I33 -0.6). v2.26 (B12 nicht belegt). v2.24 (C15, D14, I39, I40 neu, D22 0.0). v2.23 (D16 -3.368, D21 -1.072 neu). v2.22 (C11 Strom-Deckel -11.04). v2.20 (D16 -3.762, D20 -2.897 neu). v2.19 (B -9.8, J01/I34/C-2026-008 nicht belegt). v2.18 (Domänen A, E-H nicht addiert, D17 -0.12). v2.16 (K01/K02/K04 hergeleitet). v2.14 (D19/K03-Flächenrechnung, vorher -57.05). v2.10 (D18-Drift-Resolution, vorher -58.6). Gt CO₂eq/Jahr v2.1 — n=49 (v2.0 hatte -58.0 vor B09/B10-Drift-Resolution + D19-Promotion); n=49 = 38 band4-canonical + 5 yaml-only + 5 community + 1 STUB (nach J01-Promotion PR #15)
       vermeidung_weich: 0.0  # v2.19: gestrichen, vorher -28.5 ohne Herleitung
-      total_potenzial: -29.55  # v2.34: = reduktion_hart; v2.33: = reduktion_hart; v2.32: = reduktion_hart; v2.31: = reduktion_hart; v2.30: = reduktion_hart; v2.26: = reduktion_hart; v2.24: = reduktion_hart; v2.23: = reduktion_hart; v2.22: = reduktion_hart; v2.20: = reduktion_hart; v2.19: = reduktion_hart; v2.18: -40.32 + -28.5; v2.16: -56.20 + -28.5; v2.14: -56.56 + -28.5; v2.10: -57.05 + -28.5 (v2.1: -87.1)
-      anteil_global_emissions: 0.512  # v2.34: 51,2 % von 57,7 Gt; v2.33: 51,0 % von 57,7 Gt; v2.32: 50,6 % von 57,7 Gt; v2.31: 48,9 % von 57,7 Gt; v2.30: 48,2 % von 57,7 Gt; v2.26: 52,1 % von 57,7 Gt; v2.24: 56,4 % von 57,7 Gt; v2.23: 52,5 % von 57,7 Gt; v2.22: 51,3 % von 57,7 Gt; v2.20: 53,5 % von 57,7 Gt; v2.19: 50,6 % von 57,7 Gt; v2.18: 69,9 % von 57,7 Gt; v2.16: 97,4 % von 57,7 Gt; v2.14: 98,0 % von 57,7 Gt; 2026-12-12: 98,9 % von 57,7 Gt (UNEP 2024); v2.10: 1.037 (55 Gt); v2.1: 1.065
+      total_potenzial: -29.92  # v2.35: = reduktion_hart; v2.34: = reduktion_hart; v2.33: = reduktion_hart; v2.32: = reduktion_hart; v2.31: = reduktion_hart; v2.30: = reduktion_hart; v2.26: = reduktion_hart; v2.24: = reduktion_hart; v2.23: = reduktion_hart; v2.22: = reduktion_hart; v2.20: = reduktion_hart; v2.19: = reduktion_hart; v2.18: -40.32 + -28.5; v2.16: -56.20 + -28.5; v2.14: -56.56 + -28.5; v2.10: -57.05 + -28.5 (v2.1: -87.1)
+      anteil_global_emissions: 0.519  # v2.35: 51,9 % von 57,7 Gt; v2.34: 51,2 % von 57,7 Gt; v2.33: 51,0 % von 57,7 Gt; v2.32: 50,6 % von 57,7 Gt; v2.31: 48,9 % von 57,7 Gt; v2.30: 48,2 % von 57,7 Gt; v2.26: 52,1 % von 57,7 Gt; v2.24: 56,4 % von 57,7 Gt; v2.23: 52,5 % von 57,7 Gt; v2.22: 51,3 % von 57,7 Gt; v2.20: 53,5 % von 57,7 Gt; v2.19: 50,6 % von 57,7 Gt; v2.18: 69,9 % von 57,7 Gt; v2.16: 97,4 % von 57,7 Gt; v2.14: 98,0 % von 57,7 Gt; 2026-12-12: 98,9 % von 57,7 Gt (UNEP 2024); v2.10: 1.037 (55 Gt); v2.1: 1.065
       indirekt_nicht_addiert: -13.2  # Domänen A, E, F, G, H
       korrelation_theorie_praxis: 0.94
 
@@ -198,7 +201,7 @@ ghg_accounting:
       A_governance: -8.2
       B_production: -6.44  # v2.32: B14 -0.94 neu; v2.30: B08, B13 nicht belegt; v2.26: B12 nicht belegt; v2.19: B07 -3.7 + B08 + B11 + B12 + B13; v2.1: -15.8 → -14.6 nach B09/B10-Drift-Resolution (wasserstoff/ccs → materialfluss-steuerung/abfall-zu-ressource)
       C_energy: -11.74  # v2.24: C11 + C15 -0.70; v2.22: -11.04: = C11 (Strom-Deckel); vorher -12.3
-      D_food_land: -7.95  # v2.24: D14 -0.439 neu; v2.23: -7.51,: D16 -3.368, D21 -1.072 neu; v2.20: D16 -3.762, D20 -2.897 neu; v2.18: D17 -0.12; v2.14: -8.15 → -7.85 (D19 -0.0003); v2.10: -9.7 → -8.15 (D18 band4-canonical); v2.1: -9.4 → -9.7 (D19)
+      D_food_land: -8.32  # v2.35: D15 -0.372 zählt zusätzlich; v2.24: D14 -0.439 neu; v2.23: -7.51,: D16 -3.368, D21 -1.072 neu; v2.20: D16 -3.762, D20 -2.897 neu; v2.18: D17 -0.12; v2.14: -8.15 → -7.85 (D19 -0.0003); v2.10: -9.7 → -8.15 (D18 band4-canonical); v2.1: -9.4 → -9.7 (D19)
       E_education: -1.8
       F_technology: -2.1
       G_monitoring: -0.6
@@ -279,26 +282,26 @@ ghg_accounting:
   
   # Gesamt-GHG-Bilanz (ALLE Treibhausgase)
   ghg_total:
-    co2: -29.55  # v2.34 sync; v2.33 sync; v2.32 sync; v2.31 sync; v2.30 sync; v2.26 sync; v2.24 sync; v2.23 sync; v2.22 sync; v2.20 sync; v2.19 sync; v2.18 sync; v2.16 sync; v2.14 sync; v2.10 sync mit gesamt.reduktion_hart (vorher -58.6)
+    co2: -29.92  # v2.35 sync; v2.34 sync; v2.33 sync; v2.32 sync; v2.31 sync; v2.30 sync; v2.26 sync; v2.24 sync; v2.23 sync; v2.22 sync; v2.20 sync; v2.19 sync; v2.18 sync; v2.16 sync; v2.14 sync; v2.10 sync mit gesamt.reduktion_hart (vorher -58.6)
     ch4_co2eq: -4.28  # v2.28; vorher -7.38
     n2o_co2eq: -0.49  # v2.27; vorher -5.77
     f_gases_co2eq: -1.2  # v2.29; vorher -0.7
     # v2.8 (DEC_2026-10-14_overlap_matrix_ghg_point): Punktwert aus quellenweiser Zuordnung
     # (canon/data/overlap_matrix.yaml gas_layer_overlaps): total = naive Summe + Σ overlap_with_co2_layer.
-    total: -35.52  # v2.34: = naive Summe (CO2 -29.55); v2.33: = naive Summe (CO2 -29.43); v2.32: = naive Summe (CO2 -29.18); v2.31: = naive Summe (CO2 -28.24); v2.30: = naive Summe (CO2 -27.84); v2.29: = naive Summe (F-Gase -1.2); v2.28: = naive Summe (CH4 -4.28); v2.27: = naive Summe (N2O -0.49); v2.26: = naive Summe (CO2 -30.04); v2.24: = naive Summe (CO2 -32.54); v2.23: = naive Summe (CO2 -30.30); v2.22: = naive Summe (CO2 -29.62); v2.20: = naive Summe (CO2 -30.88); v2.19: = naive Summe, kein Overlap mehr (B10 nicht in der CO2-Summe); v2.18: -52.17 = naive -54.17 + Overlap 2.0 (B10-Deponie-CH4); v2.8: -68.85 mit D18-Annahme
+    total: -35.89  # v2.35: = naive Summe (CO2 -29.92); v2.34: = naive Summe (CO2 -29.55); v2.33: = naive Summe (CO2 -29.43); v2.32: = naive Summe (CO2 -29.18); v2.31: = naive Summe (CO2 -28.24); v2.30: = naive Summe (CO2 -27.84); v2.29: = naive Summe (F-Gase -1.2); v2.28: = naive Summe (CH4 -4.28); v2.27: = naive Summe (N2O -0.49); v2.26: = naive Summe (CO2 -30.04); v2.24: = naive Summe (CO2 -32.54); v2.23: = naive Summe (CO2 -30.30); v2.22: = naive Summe (CO2 -29.62); v2.20: = naive Summe (CO2 -30.88); v2.19: = naive Summe, kein Overlap mehr (B10 nicht in der CO2-Summe); v2.18: -52.17 = naive -54.17 + Overlap 2.0 (B10-Deponie-CH4); v2.8: -68.85 mit D18-Annahme
     total_status: "CURRENT"
-    total_evidence_only: -35.52  # = total (seit v2.10 keine angenommenen Overlaps mehr)
+    total_evidence_only: -35.89  # = total (seit v2.10 keine angenommenen Overlaps mehr)
     monte_carlo_net:  # v2.9: all-GHG nach Umsetzung, Verlusten und Rebound (CO2-Schicht) — studies/CO2_BILANZ_2026-05-28/ghg_monte_carlo.py, seed 42
       source: "studies/CO2_BILANZ_2026-05-28/ghg_percentiles.csv"
-      A_median: -15.8   # v2.34; v2.33: -15.7; v2.32: -15.6; v2.32; v2.31: -15.1; v2.31; v2.30: -14.8; v2.30; v2.29: -16.1; v2.29; v2.28: -15.8; v2.28; v2.27: -18.1; v2.27; v2.26; v2.24: -23.2; v2.24; v2.23: -22.0 (v2.22: -21.6)
-      B_median: -20.18   # v2.34; v2.33: -20.10; v2.32: -19.94; v2.32; v2.31: -19.35; v2.31; v2.30: -19.1; Erwartungswert; 90 % KI siehe B_ci90; v2.30; v2.29: -20.5; v2.29; v2.28: -20.2; v2.28; v2.27: -22.7; v2.27; v2.26: -26.7; v2.26; v2.24: -28.3; v2.23: -26.9 (v2.22: -26.4)
-      B_ci90: [-24.63, -16.18]
-      C_median: -27.5
-      S_median: -5.3
-      B_median_rebound_on_gases: -19.54  # v2.34; v2.33; v2.32; v2.31; v2.30; Sensitivität: Rebound auch auf Gas-Schicht
+      A_median: -16.0   # v2.35; v2.34: -15.8; v2.34; v2.33: -15.7; v2.32: -15.6; v2.32; v2.31: -15.1; v2.31; v2.30: -14.8; v2.30; v2.29: -16.1; v2.29; v2.28: -15.8; v2.28; v2.27: -18.1; v2.27; v2.26; v2.24: -23.2; v2.24; v2.23: -22.0 (v2.22: -21.6)
+      B_median: -20.42   # v2.35; v2.34: -20.18; v2.34; v2.33: -20.10; v2.32: -19.94; v2.32; v2.31: -19.35; v2.31; v2.30: -19.1; Erwartungswert; 90 % KI siehe B_ci90; v2.30; v2.29: -20.5; v2.29; v2.28: -20.2; v2.28; v2.27: -22.7; v2.27; v2.26: -26.7; v2.26; v2.24: -28.3; v2.23: -26.9 (v2.22: -26.4)
+      B_ci90: [-24.92, -16.38]
+      C_median: -27.8
+      S_median: -5.5
+      B_median_rebound_on_gases: -19.77  # v2.35; v2.34; v2.33; v2.32; v2.31; v2.30; Sensitivität: Rebound auch auf Gas-Schicht
     overlap_source: "canon/data/overlap_matrix.yaml"
-    range_lower_full_overlap: -29.55  # = co2: CH4/N2O vollständig schon in CO2eq-Werten enthalten (Grenzfall)
-    range_upper_no_overlap: -35.52    # = naive Summe co2 + ch4 + n2o + f_gases (keine Überlappung)
+    range_lower_full_overlap: -29.92  # = co2: CH4/N2O vollständig schon in CO2eq-Werten enthalten (Grenzfall)
+    range_upper_no_overlap: -35.89    # = naive Summe co2 + ch4 + n2o + f_gases (keine Überlappung)
     unsicherheit: null  # keine eigene all-GHG-Simulation; Monte-Carlo existiert nur für die CO2-Schicht (vorher pauschal [-81.2, -48.6])
     deprecated_total: -64.5  # NICHT ZITIEREN: war nie overlap-bereinigt, sondern die naive Summe auf CO2-Basis v2.0 (-50.7 + -7.5 + -5.6 + -0.7 = -64.5, Commit 1b683b2, 2026-01-24). Der spätere Kommentar 'enthält Overlap-Bereinigung' (2026-05-28) war unzutreffend.
     note: "Zuordnung pro Quelle in overlap_matrix.yaml: B10 (Band 4: CO2-Wert = Deponie-Methan) belegt; C11/D15/D16 reines CO2 (Verbrennung/Sequestrierung) → Gase zusätzlich; D18 seit v2.10 band4-canonical (Urbane Landwirtschaft) → Tierhaltungs-CH4 voll zusätzlich. Brutto-Potenzial vor Umsetzung/Rebound — keine Prognose."
@@ -563,10 +566,10 @@ energy_system:
       C_optimistisch: 0.08
       S_stresstest: 0.30
     reporting:
-      vor_rebound: -29.55  # = co2.gesamt.reduktion_hart (gescreentes Brutto-Potenzial, enthält KEINEN Rebound-Abzug)
-      nach_rebound_median_B: -15.83  # v2.34; v2.33: -15.75; v2.33; v2.32: -15.6; v2.32; v2.31: -15.0; v2.31; v2.30: -14.7; v2.30; v2.26: -16.1; v2.26; v2.24: -17.7; v2.24; v2.23: -16.3 (v2.22: -15.9); Monte-Carlo Szenario B (inkl. Umsetzungsrate, Rebound, Engpässe, Klima); canon/STATUS.md §2
-      nach_rebound_median_S: -2.46  # v2.34; v2.33: -2.42; v2.33; v2.32: -2.33; v2.32; v2.31: -2.00; v2.31; v2.30: -1.87; Stresstest; v2.30; v2.26: -2.63; v2.26; v2.24: -3.50; v2.24; v2.23: -2.72 (v2.22: -2.49)
-    ghg_total_rebound: -20.18  # v2.34; v2.33: -20.10; v2.33; v2.32: -19.94; v2.32; v2.31: -19.35; v2.31; v2.30: -19.1; v2.30; v2.29: -20.5; v2.29; v2.28: -20.2; v2.28; v2.27: -22.7; v2.27; v2.26: -26.7; v2.24: -28.3; v2.24; v2.23: -26.9 (v2.22: -26.4); v2.9: all-GHG nach Rebound = Monte-Carlo Szenario B Median (ghg_monte_carlo.py, gleiche Logik wie CO2, kein eigener Faktor); Rebound nur auf CO2-Schicht, siehe ghg_total.monte_carlo_net
+      vor_rebound: -29.92  # = co2.gesamt.reduktion_hart (gescreentes Brutto-Potenzial, enthält KEINEN Rebound-Abzug)
+      nach_rebound_median_B: -16.07  # v2.35; v2.34: -15.83; v2.34; v2.33: -15.75; v2.33; v2.32: -15.6; v2.32; v2.31: -15.0; v2.31; v2.30: -14.7; v2.30; v2.26: -16.1; v2.26; v2.24: -17.7; v2.24; v2.23: -16.3 (v2.22: -15.9); Monte-Carlo Szenario B (inkl. Umsetzungsrate, Rebound, Engpässe, Klima); canon/STATUS.md §2
+      nach_rebound_median_S: -2.59  # v2.35; v2.34: -2.46; v2.34; v2.33: -2.42; v2.33; v2.32: -2.33; v2.32; v2.31: -2.00; v2.31; v2.30: -1.87; Stresstest; v2.30; v2.26: -2.63; v2.26; v2.24: -3.50; v2.24; v2.23: -2.72 (v2.22: -2.49)
+    ghg_total_rebound: -20.42  # v2.35; v2.34: -20.18; v2.34; v2.33: -20.10; v2.33; v2.32: -19.94; v2.32; v2.31: -19.35; v2.31; v2.30: -19.1; v2.30; v2.29: -20.5; v2.29; v2.28: -20.2; v2.28; v2.27: -22.7; v2.27; v2.26: -26.7; v2.24: -28.3; v2.24; v2.23: -26.9 (v2.22: -26.4); v2.9: all-GHG nach Rebound = Monte-Carlo Szenario B Median (ghg_monte_carlo.py, gleiche Logik wie CO2, kein eigener Faktor); Rebound nur auf CO2-Schicht, siehe ghg_total.monte_carlo_net
     # ENTFERNT v2.7: net_rebound_factor 0.50 + adjusted_impact -32.3 (Pauschalfaktor auf nie bereinigten Wert -64.5,
     # widersprach Monte-Carlo-Methodik). ENTFERNT: Hinweis "bereits in -58.6 teilweise integriert" (falsch: -58.6 ist Brutto).
 
@@ -921,9 +924,9 @@ validation:
   uncertainty_overall:
     method: "Monte Carlo Simulation (10,000 iterations)"
     ghg_total:  # v2.7: mean -64.5 / p05 -81.2 / p95 -48.6 entfernt — war pauschal ±25 % um einen nie bereinigten Wert, keine Simulation (DEC_2026-10-14_ghg_total_range)
-      point: -35.52  # Brutto, quellenweise Zuordnung (overlap_matrix.yaml)
-      monte_carlo_B: [-24.6, -20.2, -16.2]  # p5, Median, p95 netto (ghg_monte_carlo.py)
-      range: [-35.52, -29.55]  # v2.34; Grenzfälle keine/volle Überlappung
+      point: -35.89  # Brutto, quellenweise Zuordnung (overlap_matrix.yaml)
+      monte_carlo_B: [-24.9, -20.4, -16.4]  # p5, Median, p95 netto (ghg_monte_carlo.py)
+      range: [-35.89, -29.92]  # v2.35; Grenzfälle keine/volle Überlappung
       co2_only_monte_carlo: "studies/CO2_BILANZ_2026-05-28/monte_carlo.py"  # einzige echte Simulation (CO2-Schicht)
     
     environmental:
