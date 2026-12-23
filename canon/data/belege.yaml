@@ -93,7 +93,7 @@ belege:
         seite: "24"
         zitat: "reduce global CO2 emissions from cement, steel, plastic, and aluminium by 40% or 3.7 Gt in 2050"
     rechnung: "-material_2050"
-    hinweis: "Zielwert 2050, kein Jahresmittel 2025-2050"
+    hinweis: "Zielwert 2050, kein Jahresmittel 2025-2050. Zweite Quelle: IPCC AR6 WGIII Tab. 12.3, Materialeffizienz 0.93 + Recycling 0.48 = 1.41 Gt, aber Bezugsjahr 2030. Bandbreite -1.41 bis -3.7 (DEC_2026-12-23_zweite_quelle_c11_b07_d16)"
 
   - id: D17
     ziel: co2_master.yaml#domains.D_food_land.apps.D17_hanf_oekosystem
@@ -259,7 +259,7 @@ belege:
       wiederbewaldung_tg: {wert: 3037, einheit: "Tg CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "23", zitat: "All 10,124 2,727 – 17,867 30% 3,037 0% 0"}
       biochar_tg: {wert: 331, einheit: "Tg CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "24", zitat: "All 1,102 642 – 1,455 30% 331 0% 0"}
     rechnung: "-(wiederbewaldung_tg + biochar_tg) / 1000"
-    hinweis: "Tab. S4, Spalte <2°C Mitigation (kosteneffizient < 100 USD/t), Bezugsjahr 2030. Wiederbewaldung und Biochar; Moor-Wiederherstellung (394) seit 2026-12-21 in D21 (DEC_2026-12-21_moorschutz_d21), Küsten-Feuchtgebiete stehen in K (DEC_2026-12-21_entwaldungsstopp_d16)"
+    hinweis: "Tab. S4, Spalte <2°C Mitigation (kosteneffizient < 100 USD/t), Bezugsjahr 2030. Wiederbewaldung und Biochar; Moor-Wiederherstellung (394) seit 2026-12-21 in D21 (DEC_2026-12-21_moorschutz_d21), Küsten-Feuchtgebiete stehen in K (DEC_2026-12-21_entwaldungsstopp_d16). Zweite Quelle: Roe et al. 2021 (https://doi.org/10.1111/gcb.15873), Regionalwerte: Aufforstung mindestens 0.94, Biochar mindestens 1.67 Gt, zusammen 2.6. Bandbreite -1.27 bis -4.71 (DEC_2026-12-23_zweite_quelle_c11_b07_d16)"
 
   - id: D20
     ziel: co2_master.yaml#domains.D_food_land.apps.D20_entwaldungsstopp
@@ -392,7 +392,7 @@ belege:
         zitat: "At about 13 800 million tonnes of CO2 in 2024, emissions from electricity generation remain the highest of any sector."}
       ee_anteil: {wert: 80, einheit: "%", bedeutung: minderungsanteil, art: annahme, quelle: band4, zitat: "Erneuerbare 20%→80%"}
     rechnung: "-strom_mt * ee_anteil / 100 / 1000"
-    hinweis: "Strom-Deckel (DEC_2026-12-21_c11_strom_deckel, Option A, Entscheidung Yoka): höchstens der ganze Stromsektor. Die 80 % sind Band 4s Ziel-Anteil der Erneuerbaren, hier als wegfallender Anteil des Strom-CO2 gesetzt (Annahme; geprüft 2026-12-23, DEC_2026-12-23_c11_herleitung: 2024 waren 59,1 % fossil und 9,0 % Kernkraft, Ember 2025; bei 80 % Erneuerbaren und gleicher Kernkraft fallen 81 % weg, also 11,2 Gt; ohne Kernkraft 66 %, 9,1 Gt; Nachfragewachstum nicht berücksichtigt)"
+    hinweis: "Strom-Deckel (DEC_2026-12-21_c11_strom_deckel, Option A, Entscheidung Yoka): höchstens der ganze Stromsektor. Die 80 % sind Band 4s Ziel-Anteil der Erneuerbaren, hier als wegfallender Anteil des Strom-CO2 gesetzt (Annahme; geprüft 2026-12-23, DEC_2026-12-23_c11_herleitung: 2024 waren 59,1 % fossil und 9,0 % Kernkraft, Ember 2025; bei 80 % Erneuerbaren und gleicher Kernkraft fallen 81 % weg, also 11,2 Gt; ohne Kernkraft 66 %, 9,1 Gt; Nachfragewachstum nicht berücksichtigt). Zweite Quelle: IPCC AR6 WGIII Tab. 12.4, Stromsektor 11.0 (7.9-12.5) Gt CO2e im Jahr 2030, < 100 USD/t. Bandbreite -7.9 bis -12.5 (DEC_2026-12-23_zweite_quelle_c11_b07_d16)"
 
 # Kanon-Zahlen ohne Beleg, mit Grund. Eine Kanon-Zahl, die weder unter belege
 # noch hier steht, macht die CI rot; ein Eintrag hier, den es im Kanon nicht

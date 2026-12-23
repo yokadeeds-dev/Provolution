@@ -34,6 +34,7 @@ Enhanced use of wood products | Economic potential 0.38 (range 0.3–0.5) (varyi
 Shift to sustainable healthy diets | Feasible potential 1.7 (1.0–2.7). Estimates reflect direct mitigation from diverted agricultural production only, not including land-use effects.
 
 [Tabelle 12.4, Kosten unter 100 USD/tCO2-eq, Zeile Buildings: Best-Schätzung | Spanne]
+Electricity sector | 11.0 | 7.9–12.5 (ergänzt 2026-12-23 aus dem Seitentext)
 Other energy sector (methane) | 1.6 | 1.1–2.1 (ergänzt 2026-12-22 aus dem Seitentext)
 Waste and wastewater | 0.7 | 0.6–0.8 (ergänzt 2026-12-22 aus dem Seitentext)
 Fluorinated gases (all sectors) | 1.2 | 0.7–1.5 (ergänzt 2026-12-22 aus dem Seitentext)

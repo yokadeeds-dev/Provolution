@@ -1,18 +1,18 @@
 kategorie,eingang,wert_unten,wert_oben,d_co2_unten,d_co2_oben,swing_co2,d_ghg_unten,d_ghg_oben,swing_ghg,quelle_bandbreite
-Hebel,B07_kreislaufwirtschaft,-2.775,-4.625,0.354,-0.351,0.705,0.352,-0.352,0.704,"Standard ±25 %, Overlap-Faktor 0.60"
+Hebel,B07_kreislaufwirtschaft,-1.410,-3.700,0.870,0.000,0.870,0.870,0.000,0.870,"YAML-Bandbreite, Overlap-Faktor 0.60"
 Hebel,B09_materialfluss_steuerung,-0.375,-0.625,0.049,-0.047,0.096,0.047,-0.047,0.094,"Standard ±25 %, Overlap-Faktor 0.60"
 Hebel,B10_abfall_zu_ressource,-1.500,-2.500,0.193,-0.190,0.383,0.189,-0.189,0.378,"Standard ±25 %, Overlap-Faktor 0.60"
 Hebel,B11_transformation,-1.350,-2.250,0.289,-0.285,0.574,0.286,-0.287,0.573,Standard ±25 %
 Hebel,B14_energieeffizienz_industrie,-0.700,-1.170,0.155,-0.145,0.300,0.152,-0.145,0.298,YAML-Bandbreite
 Hebel,B15_kaeltemittelwende,-0.000,-0.000,0.000,0.000,0.000,0.000,0.000,0.000,Standard ±25 %
-Hebel,C11_erneuerbare,-8.280,-13.800,1.201,-1.197,2.399,1.199,-1.202,2.400,"Standard ±25 %, Overlap-Faktor 0.68"
+Hebel,C11_erneuerbare,-7.900,-12.500,1.367,-0.635,2.002,1.364,-0.635,1.999,"YAML-Bandbreite, Overlap-Faktor 0.68"
 Hebel,C12_speicher,-1.575,-2.625,0.232,-0.229,0.461,0.227,-0.228,0.455,"Standard ±25 %, Overlap-Faktor 0.68"
 Hebel,C13_smart_grid,-1.350,-2.250,0.199,-0.196,0.395,0.194,-0.195,0.390,"Standard ±25 %, Overlap-Faktor 0.68"
 Hebel,C14_dezentral,-0.900,-1.500,0.133,-0.129,0.262,0.131,-0.129,0.259,"Standard ±25 %, Overlap-Faktor 0.68"
 Hebel,C15_gebaeudebetrieb,-0.500,-1.000,0.130,-0.191,0.321,0.127,-0.190,0.318,YAML-Bandbreite
 Hebel,D14_agroforst,-0.329,-0.549,0.072,-0.070,0.141,0.070,-0.069,0.139,Standard ±25 %
 Hebel,D15_regen_landwirtschaft,-0.040,-0.460,0.215,-0.056,0.270,0.210,-0.056,0.265,YAML-Bandbreite
-Hebel,D16_co2_senken_boden,-2.526,-4.210,0.538,-0.536,1.074,0.538,-0.536,1.074,Standard ±25 %
+Hebel,D16_co2_senken_boden,-1.270,-4.710,1.335,-0.850,2.185,1.333,-0.852,2.185,YAML-Bandbreite
 Hebel,D17_hanf_oekosystem,-0.090,-0.150,0.020,-0.019,0.038,0.018,-0.019,0.037,Standard ±25 %
 Hebel,D18_urbane_landwirtschaft,-0.038,-0.062,0.008,-0.008,0.016,0.008,-0.008,0.015,Standard ±25 %
 Hebel,D20_entwaldungsstopp,-2.173,-3.621,0.464,-0.462,0.926,0.464,-0.462,0.926,Standard ±25 %
