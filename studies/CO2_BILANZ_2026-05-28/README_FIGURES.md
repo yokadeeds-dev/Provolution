@@ -35,7 +35,7 @@ Abhängigkeiten: `numpy`, `matplotlib`, `pyyaml` (getestet np 2.4.4 / mpl 3.10.8
 
 ## all-GHG-Monte-Carlo (2026-10-14)
 
-`ghg_monte_carlo.py` erweitert die CO₂-Simulation um CH₄, N₂O und F-Gase (Mengen aus `impact_master.yaml`, Overlaps aus `overlap_matrix.yaml`). Die CO₂-Schicht reproduziert die Headline exakt (assert). Ergebnis: `ghg_monte_carlo_results.txt`, `ghg_percentiles.csv`. Szenario B: **−19,7 Gt CO₂eq/a** [90 % KI −24,1 … −15,0]. Begründung der Verteilungsannahmen: `canon/decisions/DEC_2026-10-14_ghg_monte_carlo.md`.
+`ghg_monte_carlo.py` erweitert die CO₂-Simulation um CH₄, N₂O und F-Gase (Mengen aus `impact_master.yaml`, Overlaps aus `overlap_matrix.yaml`). Die CO₂-Schicht reproduziert die Headline exakt (assert). Ergebnis: `ghg_monte_carlo_results.txt`, `ghg_percentiles.csv`. Szenario B: **−19,7 Gt CO₂eq/a** [90 % KI −24,1 … −15,8]. Begründung der Verteilungsannahmen: `canon/decisions/DEC_2026-10-14_ghg_monte_carlo.md`.
 
 ```bash
 python ghg_monte_carlo.py > ghg_monte_carlo_results.txt
