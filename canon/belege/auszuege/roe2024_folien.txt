@@ -1,0 +1,15 @@
+# Auszug: Stephanie Roe, Vortragsfolien, IPCC Expert Meeting on Reconciling Land Use Emissions, Ispra, 9.-11. Juli 2024.
+# URL: https://www.ipcc-nggip.iges.or.jp/public/mtdocs/pdfiles/2407_EM_Land/114_Roe_IPCC EM_Land Mitigation Potentials.pdf
+# Quelle der Zahlen laut Folie: Roe et al. 2021, Global Change Biology, https://doi.org/10.1111/gcb.15873
+# Abgerufen: 2026-12-23 über ein Web-Abruf-Werkzeug (Zahlen übernommen, Satz sinngemäß). Wortlaut gegen das PDF noch nicht bestätigt.
+
+[Folie "Highest cost-effective (<$100/tCO2e) potential by activity", Gt CO2e pro Jahr]
+Reduce deforestation: 3.6 Gt
+Biochar: 1.8 Gt
+Afforestation/reforestation: 1.2 Gt
+Agroforestry: 1.1 Gt
+Peatland restoration: 0.6 Gt
+
+[Gegenprobe im Volltext von Roe et al. 2021 (PMC9293189), Regionalwerte < 100 USD/t]
+Aufforstung und Wiederbewaldung: Afrika und Naher Osten 0.25, Industrieländer 0.29, Lateinamerika 0.4; zusammen 0.94, zwei Regionen nicht genannt
+Biochar: Asien und Pazifik 0.8, Industrieländer 0.45, Lateinamerika 0.42; zusammen 1.67, zwei Regionen nicht genannt
