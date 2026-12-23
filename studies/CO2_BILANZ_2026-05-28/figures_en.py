@@ -87,7 +87,7 @@ plt.rcParams.update({
     "font.family": "DejaVu Sans", "font.size": 10,
     "axes.labelsize": 11, "axes.titlesize": 12, "figure.dpi": 300,
 })
-SRC_NOTE = ("Source: monte_carlo.py · co2_master.yaml v1.22 + balance study §6 "
+SRC_NOTE = ("Source: monte_carlo.py · co2_master.yaml v1.23 + balance study §6 "
             "· n=10,000 · seed=42")
 
 

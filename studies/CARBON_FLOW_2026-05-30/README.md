@@ -8,12 +8,12 @@ Visualisiert für Reviewer-Q4 (Double-Counting / „Überclaiming?“), dass die
 
 ## Was die Figur zeigt
 
-- **Brutto-Gesamt −29,55 Gt** = **Hard-CO₂ −29,55** (Schicht 1, direkt). Die frühere „weiche Vermeidung“ (−28,5) ist seit 2026-12-21 gestrichen, weil sie ohne Herleitung stand (`canon/decisions/DEC_2026-12-21_co2_posten_vorschlag.md`).
-- **Hard-CO₂ −29,55** spaltet in den **realistischen Netto-Median −15,8** (Monte-Carlo Szen. B) + **Umsetzungs-/Unsicherheits-Abschlag −13,8**.
+- **Brutto-Gesamt −29,92 Gt** = **Hard-CO₂ −29,92** (Schicht 1, direkt). Die frühere „weiche Vermeidung“ (−28,5) ist seit 2026-12-21 gestrichen, weil sie ohne Herleitung stand (`canon/decisions/DEC_2026-12-21_co2_posten_vorschlag.md`).
+- **Hard-CO₂ −29,92** spaltet in den **realistischen Netto-Median −16,1** (Monte-Carlo Szen. B) + **Umsetzungs-/Unsicherheits-Abschlag −13,8**.
 - **Nicht enthalten:** die indirekten Domänen A, E bis H (−13,2 Gt). Sie wirken über andere, schon gezählte Hebel (seit 2026-12-20).
 - **Annotation:** 50 %-Umsetzungs-Stresstest (Szen. S) → Netto **−1,9**; Overlap-Beispiel **Gruppe B (B07, B09, B10) brutto −6,2 → −3,7** (Doppelzählung bereits in den Domain-Totalen entfernt).
 
-**Kernbotschaft:** Die −29,55 sind eine Potenzial-Obergrenze unter Annahmen; der **kommunizierbare realistische Wert ist der Monte-Carlo-Median −15,8 Gt** (bzw. −2,5 im Stresstest). Overlaps sind bereits bereinigt — kein Double-Counting auf Domain-Ebene.
+**Kernbotschaft:** Die −29,92 sind eine Potenzial-Obergrenze unter Annahmen; der **kommunizierbare realistische Wert ist der Monte-Carlo-Median −16,1 Gt** (bzw. −2,6 im Stresstest). Overlaps sind bereits bereinigt — kein Double-Counting auf Domain-Ebene.
 
 ## Reproduktion
 
@@ -21,7 +21,7 @@ Visualisiert für Reviewer-Q4 (Double-Counting / „Überclaiming?“), dass die
 python studies/CARBON_FLOW_2026-05-30/build_carbon_flow_sankey.py
 ```
 
-Brutto-Werte (−29,55; weiche Vermeidung 0) werden **live aus `canon/data/co2_master.yaml`** gelesen; die Monte-Carlo-Netto-Werte (−15,8 / −2,5) stammen seit 2026-10-14 live aus `percentiles.csv` (vorher dokumentierte Konstante aus der Bilanz-Studie (`studies/CO2_BILANZ_2026-05-28/`, `monte_carlo.py`)). Output: `carbon_flow_sankey.png` + `.svg`.
+Brutto-Werte (−29,92; weiche Vermeidung 0) werden **live aus `canon/data/co2_master.yaml`** gelesen; die Monte-Carlo-Netto-Werte (−16,1 / −2,6) stammen seit 2026-10-14 live aus `percentiles.csv` (vorher dokumentierte Konstante aus der Bilanz-Studie (`studies/CO2_BILANZ_2026-05-28/`, `monte_carlo.py`)). Output: `carbon_flow_sankey.png` + `.svg`.
 
 ## Grenzen
 

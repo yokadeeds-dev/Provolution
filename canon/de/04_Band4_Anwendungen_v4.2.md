@@ -10,7 +10,7 @@
 
 Band 4 dokumentiert **n kanonische Provolution-Hebel** (aktuell **60 Hebel im Kanon über 11 Domänen A–K**, davon **38 band4-canonical** mit Vollkonzept; Stand v1.5 2026-05-29). n wächst dynamisch via AUTO-INTEGRATE. Autoritative Zählung und Werte-Glossar: [`canon/STATUS.md`](../STATUS.md).
 
-**Kernaussage:** Die n kanonischen Hebel bilden ein vollständiges, konsistentes System zur systematischen Klimatransformation. Bei voller Implementation reduzieren sie CO₂-Emissionen um **-29.55 Gt/Jahr** (51,2 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; gescreentes Potenzial, keine Prognose — realistischer Netto-Median −15,8 Gt/Jahr, siehe canon/STATUS.md §2).
+**Kernaussage:** Die n kanonischen Hebel bilden ein vollständiges, konsistentes System zur systematischen Klimatransformation. Bei voller Implementation reduzieren sie CO₂-Emissionen um **-29.92 Gt/Jahr** (51,9 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; gescreentes Potenzial, keine Prognose — realistischer Netto-Median −16,1 Gt/Jahr, siehe canon/STATUS.md §2).
 
 **Basis:** Alle Hebel werden nach dem **SEC-Prinzip** (Band 1) geprüft. S, E und C zählen nur mit Beleg. Alle drei belegt sind seit 2026-12-20 nur bei C11, deshalb hat nur C11 einen Score; ein Durchschnitt entfällt (`canon/decisions/DEC_2026-12-19_E_methode.md`, `canon/decisions/DEC_2026-12-20_s_c_belege_pruefung.md`).
 
@@ -1009,7 +1009,9 @@ Community-Governance und Ownership-Modelle human-entschieden. Netzsynchronisatio
 
 ### D15: REGENERATIVE LANDWIRTSCHAFT
 
-**SEC-J-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4 | **CO₂:** -4 Gt/Jahr
+**SEC-J-Score:** nicht berechenbar (S, E und C nicht belegt) | **Band:** 4 | **CO₂:** -0,372 Gt/Jahr (nur Zwischenfrüchte)
+
+> ⚠️ **Berichtigt 2026-12-23** (`canon/decisions/DEC_2026-12-23_d15_regenerative_landwirtschaft.md`): Die früheren 4 Gt/Jahr hatten keine Herleitung. Gezählt werden jetzt nur Zwischenfrüchte mit 0,372 Gt (Griscom et al. 2017, SI Tab. S4, < 100 USD/t, 2030; Bandbreite 0,04 bis 0,46). Pflugloser Anbau speichert über das ganze Bodenprofil nicht verlässlich mehr Kohlenstoff. Weide, Kompost, Ernterückstände und Fruchtfolge stehen als „zu prüfen“ mit 0 bis 1,43 Gt. Die übrigen Zahlen in diesem Abschnitt (Bodengesundheit, Erträge, Biodiversität, Kosten) sind nicht belegt. LaCanne und Lundgren 2018 fanden bei Mais 29 % weniger Ertrag, aber höheren Gewinn.
 
 #### 1. DEFINITION
 Landwirtschafts-System das Boden regeneriert statt degradiert. Praktiken: No-Till, Cover-Crops, Crop-Rotation, Composting, Mob-Grazing. Erhöht Boden-Kohlenstoff, Biodiversität, Wasser-Retention.
@@ -1019,16 +1021,16 @@ Landwirtschafts-System das Boden regeneriert statt degradiert. Praktiken: No-Til
 **Zielgruppe:** Farmer, Landbesitzer, Agrar-Konzerne, Policy-Maker
 
 #### 2. SEC-NACHWEIS
-- **Sufficient:** CO₂-Sequestrierung 4 Gt/Jahr (50% Umstellung), Boden-Gesundheit +60%, W_min 2 Gt ✅
+- **Sufficient:** CO₂-Sequestrierung 0,372 Gt/Jahr durch Zwischenfrüchte (bis 2026-12-23: 4 Gt bei 50% Umstellung, ohne Herleitung), Boden-Gesundheit +60%, W_min 2 Gt ✅
 - **Efficient:** Yields konstant/+10%, Input-Kosten -30%, profitabel ✅
 - **Consistent:** Kompatibel mit D16 (CO₂-Senken), D17 (Hanf-Rotation), B07 (Kreislauf) ✅
 - **Just:** Input-Kosten-Senkung (Dünger/Pestizide -30%) sichert kleine Farmen ökonomisch (J3 Verteilung); Schutz der Existenzgrundlage Boden für kommende Generationen (J4 Vulnerabilität) ✅
 - **SEC-J-Score: nicht berechenbar** (S:?, E:?, C:?, J:0.50 — J quellengeprüft 2026-12-21, bis dahin 0.90)
 
 #### 3. WIRKUNG
-- **Primär:** CO₂-Sequestrierung 4 Gt/Jahr, Boden-Gesundheit +60%, Erosion -80%
+- **Primär:** CO₂-Sequestrierung 0,372 Gt/Jahr (Zwischenfrüchte), Boden-Gesundheit +60%, Erosion -80%
 - **Sekundär:** Biodiversität +40%, Wasser-Retention +50%, Resilience +45%
-- **Indikatoren:** Regen-Ag-Fläche 2%→50% (30 Jahre), Boden-C +1-2 t/ha/Jahr
+- **Indikatoren:** Regen-Ag-Fläche 2%→50% (30 Jahre), Boden-C +0,32 t/ha/Jahr durch Zwischenfrüchte (Poeplau & Don 2015, nach Griscom et al. 2017; bis 2026-12-23: +1-2 t ohne Quelle)
 
 #### 4. RESSOURCEN
 - **Finanziell:** €200 Mrd Initial, €50 Mrd/Jahr (Carbon-Credits), Break-Even 5 Jahre
@@ -2768,7 +2770,7 @@ Die n kanonischen Hebel bilden ein **vernetztes System** mit drei Ebenen:
 **Priorität nach A01 (SEC-Priorisierung):**
 1. **B07 Kreislaufwirtschaft:** 10%→40% Recycling → -10 Gt CO₂
 2. **C11 Erneuerbare Integration:** 20%→60% → -10 Gt CO₂
-3. **D15 Regen-Landwirtschaft:** 2%→30% Fläche → -2 Gt CO₂
+3. **D15 Regen-Landwirtschaft:** 2%→30% Fläche → -2 Gt CO₂ (nicht belegt; der Kanon zählt -0,372 Gt für Zwischenfrüchte)
 4. **F25 Open-Source Tech:** Innovation beschleunigen
 5. **E19-E22 Soziales:** Bewusstsein +40pp, Akzeptanz +50%
 
@@ -2783,7 +2785,7 @@ Die n kanonischen Hebel bilden ein **vernetztes System** mit drei Ebenen:
 - B07, C11, D16 auf voller Kapazität
 - **Net-Zero bis 2040-2050 als Ziel** (rechnerisch erreicht es im Median kein Szenario; am nächsten kommt C mit 98,9 % über alle Treibhausgase)
 
-**Impact:** -29.55 Gt CO₂/Jahr (Potenzial), System vollständig implementiert, Star Trek-Moment
+**Impact:** -29.92 Gt CO₂/Jahr (Potenzial), System vollständig implementiert, Star Trek-Moment
 
 ---
 
@@ -2801,12 +2803,12 @@ Alle übrigen Hebel: nicht berechenbar, weil S, E oder C nicht belegt ist. Bis 2
 2. D16 CO₂-Senken Boden - -3,368 Gt/Jahr (bis 2026-12-21: -5; jetzt aus Griscom et al. 2017 hergeleitet, ohne Moor)
    (neu 2026-12-21: D20 Entwaldungsstopp - -2,897 Gt/Jahr und D21 Moorschutz und Wiedervernässung - -1,072 Gt/Jahr, beide Griscom et al. 2017)
    (neu 2026-12-22: C15 Gebäudebetrieb - -0,70 Gt/Jahr, I39 Umstieg auf ÖPNV und Rad - -0,70 Gt/Jahr, D14 Agroforst - -0,439 Gt/Jahr, I40 Effizienz Lkw und Bus - -0,40 Gt/Jahr, I41 Elektroautos - -0,40 Gt/Jahr, B14 Energieeffizienz Industrie - -0,94 Gt/Jahr, I42 Effiziente Schifffahrt - -0,25 Gt/Jahr, I43 Effizienter Luftverkehr - -0,12 Gt/Jahr)
-3. D15 Regen-Landwirtschaft - -4 Gt/Jahr
+3. D15 Regen-Landwirtschaft - -0,372 Gt/Jahr (bis 2026-12-23: -4 ohne Herleitung; jetzt nur Zwischenfrüchte, Griscom et al. 2017)
 4. B07 Kreislaufwirtschaft - -3,7 Gt/Jahr (bis 2026-12-21: -23)
 5. B12 Biomasse - nicht belegt, zählt nicht (bis 2026-12-22: -2,5 Gt/Jahr)
 6. B10 Abfall-Ressource - -2 Gt CO₂eq/Jahr (Deponie-Methan; zählt seit 2026-12-21 in der CH₄-Schicht, nicht in der CO₂-Summe)
 
-**Total CO₂-Impact:** -29.55 Gt/Jahr (51,2 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; Potenzial, keine Prognose)
+**Total CO₂-Impact:** -29.92 Gt/Jahr (51,9 % der globalen Emissionen, Baseline 57,7 Gt CO₂eq 2024; Potenzial, keine Prognose)
 
 ---
 
@@ -2840,15 +2842,15 @@ Alle übrigen Hebel: nicht berechenbar, weil S, E oder C nicht belegt ist. Bis 2
 | **Domain-Ø SEC-J** | für alle Domänen nicht berechenbar (bis 2026-12-19: A 0,92 · B 0,884 · C 0,90 · D 0,894 · I 0,913 · J 0,93 · K 0,913; E, F, G, H schon seit 2026-12-18) |
 | **SEC-J Warnschwellen (J < 0,80)** | **3 Hebel:** B09 J=0,72 (Algorithmisches-Management) · **B11 J=0,78** (H2-Just-Transition, PR #13) · **B12 J=0,75** (Tank-oder-Teller, PR #13) — Implementierungs-Auflagen in `impact_master.yaml` v2.4 `sec_j_scores.implementation_constraints` |
 | **J-Veto-Auslösungen (J < 0,50)** | 0 (keine) |
-| **CO₂-Potential Schicht 1 (direkt, Domain B, C, D, I, J, K + Communities)** | **−29,55 Gt/Jahr** (`co2_master.yaml` v1.22: I43 Effizienter Luftverkehr −0,12 neu; v1.21: −29,43, I42 Effiziente Schifffahrt −0,25 neu; v1.20: −29,18, B14 Energieeffizienz Industrie −0,94 neu; v1.19: −28,24, I41 Elektroautos −0,40 neu; v1.18: −27,84, B08, B13 nicht belegt, I33 −0,6; v1.17: −30,04, B12 Biomasse nicht belegt und nicht addiert; v1.16: −32,54, C15 −0,70, I39 −0,70, D14 −0,439, I40 −0,40 und D22 0,0 neu; v1.15: −30,30, D21 Moorschutz und Wiedervernässung −1,072 neu, D16 −3,762 → −3,368; v1.14: −29,62, C11 −15,0 → −11,04, Strom-Deckel nach IEA; v1.13: −30,88, D20 Entwaldungsstopp −2,897 neu, D16 −5,0 → −3,762 nach Griscom et al. 2017; v1.12: −29,22, B07 −3,7, Domäne B −9,8; J01, I34, C-2026-008 nicht belegt und nicht addiert; v1.11: −40,32, indirekte Domänen A, E bis H mit −13,2 Gt nicht addiert, D17 Hanf vorläufig −0,12; v1.10: −56,20; v1.9: −56,56; v1.8: −57,05; v1.4: −58,6; v1.2: −59,8) |
-| **CO₂-Potential netto Szenario B (Erwartungswert, Monte-Carlo)** | **Median −15,8 Gt/yr [90 %-KI: −20,2, −11,9]** (N=10 000, `monte_carlo.py`) |
-| **alle Treibhausgase netto Szenario B** | **Median −20,2 Gt CO₂eq/yr [90 %-KI: −24,6, −16,2]** (`ghg_monte_carlo.py`) |
-| **CO₂-Potential netto Szenario S (50 %-Stresstest, PF-E7)** | Median −2,46 Gt/yr [90 %-KI: −5,3, +0,1] |
+| **CO₂-Potential Schicht 1 (direkt, Domain B, C, D, I, J, K + Communities)** | **−29,92 Gt/Jahr** (`co2_master.yaml` v1.23: D15 hergeleitet, −0,372 statt −4,0, zählt zusätzlich; v1.22: −29,55, I43 Effizienter Luftverkehr −0,12 neu; v1.21: −29,43, I42 Effiziente Schifffahrt −0,25 neu; v1.20: −29,18, B14 Energieeffizienz Industrie −0,94 neu; v1.19: −28,24, I41 Elektroautos −0,40 neu; v1.18: −27,84, B08, B13 nicht belegt, I33 −0,6; v1.17: −30,04, B12 Biomasse nicht belegt und nicht addiert; v1.16: −32,54, C15 −0,70, I39 −0,70, D14 −0,439, I40 −0,40 und D22 0,0 neu; v1.15: −30,30, D21 Moorschutz und Wiedervernässung −1,072 neu, D16 −3,762 → −3,368; v1.14: −29,62, C11 −15,0 → −11,04, Strom-Deckel nach IEA; v1.13: −30,88, D20 Entwaldungsstopp −2,897 neu, D16 −5,0 → −3,762 nach Griscom et al. 2017; v1.12: −29,22, B07 −3,7, Domäne B −9,8; J01, I34, C-2026-008 nicht belegt und nicht addiert; v1.11: −40,32, indirekte Domänen A, E bis H mit −13,2 Gt nicht addiert, D17 Hanf vorläufig −0,12; v1.10: −56,20; v1.9: −56,56; v1.8: −57,05; v1.4: −58,6; v1.2: −59,8) |
+| **CO₂-Potential netto Szenario B (Erwartungswert, Monte-Carlo)** | **Median −16,1 Gt/yr [90 %-KI: −20,4, −12,1]** (N=10 000, `monte_carlo.py`) |
+| **alle Treibhausgase netto Szenario B** | **Median −20,4 Gt CO₂eq/yr [90 %-KI: −24,9, −16,4]** (`ghg_monte_carlo.py`) |
+| **CO₂-Potential netto Szenario S (50 %-Stresstest, PF-E7)** | Median −2,59 Gt/yr [90 %-KI: −5,5, −0,0] |
 | **Finanzierung verfügbar** | €4.5 Billion/Jahr |
 | **Innovation-Beschleunigung** | -50% Time-to-Market |
 | **Fallbeispiele** | 200+ (inkl. Motorsport-Pilote I33; Pilot-Projekt-Register K01–K04 in KAPITEL 10b dokumentiert) |
 | **Real-World-validiert** | 100% (band4-canonical inkl. D19 + K01–K04 v1.5) |
-| **Zeithorizont Net-Zero** | 2040-2050 als Ziel (im Median erreicht es kein Szenario; optimistisches Szenario C: CO₂ 39,1 %, alle Treibhausgase 47,7 % der Baseline; Erwartungswert B: 27,4 % bzw. 35,0 %) |
+| **Zeithorizont Net-Zero** | 2040-2050 als Ziel (im Median erreicht es kein Szenario; optimistisches Szenario C: CO₂ 39,6 %, alle Treibhausgase 48,2 % der Baseline; Erwartungswert B: 27,8 % bzw. 35,4 %) |
 | **Methodik-Prüfung** | PF v1.0.1 (Probatio Familia, externe Methodik-Audit) — Verdict TEILBESTANDEN, alle 4 kritischen Ebenen ✅; E4/E7 in Bilanz-Studie v1.5 mit Monte-Carlo + Stresstest adressiert (Re-Run nach Drift-Resolution durchgeführt) |
 
 ---
@@ -2953,7 +2955,7 @@ Siehe `40_WORK/TEMPLATE_ANWENDUNG.md` für vollständiges Template und `40_WORK/
 ### Kernaussagen
 
 **1. Mathematischer Nachweis:**
-Provolution kann Klimakrise lösen. **-29.55 Gt CO₂/Jahr** Potenzial bei voller Implementation = 51,2 % der globalen Emissionen (Baseline 57,7 Gt CO₂eq 2024; realistischer Netto-Median −15,8 Gt CO₂ bzw. −20,2 Gt CO₂eq für alle Treibhausgase).
+Provolution kann Klimakrise lösen. **-29.92 Gt CO₂/Jahr** Potenzial bei voller Implementation = 51,9 % der globalen Emissionen (Baseline 57,7 Gt CO₂eq 2024; realistischer Netto-Median −16,1 Gt CO₂ bzw. −20,4 Gt CO₂eq für alle Treibhausgase).
 
 **2. System-Ansatz ist essentiell:**
 Einzelne Hebel reichen nicht. Die n kanonischen Hebel bilden ein vollständiges, konsistentes System.

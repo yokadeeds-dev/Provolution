@@ -25,6 +25,8 @@
 
 All values in Gt CO₂(eq)/yr; percentages relative to 57.7 Gt CO₂eq (2024). All totals remain *screened potentials under stated assumptions*, **not forecasts**.
 
+> The totals above are superseded by [`CORRIGENDUM_2026-12-23_D15_REGENERATIVE_AGRICULTURE.md`](CORRIGENDUM_2026-12-23_D15_REGENERATIVE_AGRICULTURE.md).
+
 ## 3. Known remaining issues
 
 - Counting the lower bound is a Provolution choice.
