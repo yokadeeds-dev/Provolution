@@ -1,0 +1,11 @@
+# Auszug: IPCC (2022): AR6 WGIII, Kapitel 12, Supplementary Material, Abschnitt 12.SM.1.2 "Fluorinated gases", Tabelle 12.SM.1.2.
+# URL: https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter12_SM.pdf
+# Abgerufen: 2026-12-23 über eine automatische Zusammenfassung der gespeicherten PDF-Fassung, nicht direkt aus dem PDF.
+# Wortlaut und Zahlen gegen das PDF noch nicht bestätigt. Rechnerisch passend: 0.26 + 0.68 + 0.18 + 0.09 = 1.21 (Tab. 12.4: 1.2).
+# Einheit: GtCO2-eq im Jahr 2030. Kostenspalten in USD/tCO2-eq: <0 | 0–20 | 20–50 | 50–100 | 100–200 | >200 | Summe
+
+IIASA | 0.50 | 0.90 | 0.10 | 0.00 | 0.00 | 0.00 | 1.50
+EPA | 0.01 | 0.55 | 0.01 | 0.07 | 0.05 | 0.00 | 0.70
+PBL | 0.58 | 0.42 | 0.20 | 0.05 | 0.00 | – | 1.25
+Best estimate | 0.26 | 0.68 | 0.18 | 0.09 | 0.03 | 0.00 | 1.24
+Data from IIASA are taken directly from Purohit and Höglund-Isaksson (2017).

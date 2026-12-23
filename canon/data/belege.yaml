@@ -1,6 +1,6 @@
 # Belege für Kanon-Zahlen (Stufe 1: Skript gegen Quelle)
 # Geprüft von _tools/check_belege.py (CI: data-consistency). Schema: canon/belege/README.md
-# Version 0.1 (Pilot, 2026-12-21): 7 Werte belegt, übrige unter "offen". 2026-12-21: D16, D20 aus Griscom 2017 SI Tab. S4. 2026-12-21: D21 neu, Moor-Wiederherstellung von D16 nach D21. 2026-12-22: C15, D14, I39, I40 neu, D22 offen (in der CH4-Schicht enthalten). 2026-12-22: I41 und B14 neu. 2026-12-23: I42 und I43 neu, D15 hergeleitet.
+# Version 0.1 (Pilot, 2026-12-21): 7 Werte belegt, übrige unter "offen". 2026-12-21: D16, D20 aus Griscom 2017 SI Tab. S4. 2026-12-21: D21 neu, Moor-Wiederherstellung von D16 nach D21. 2026-12-22: C15, D14, I39, I40 neu, D22 offen (in der CH4-Schicht enthalten). 2026-12-22: I41 und B14 neu. 2026-12-23: I42 und I43 neu, D15 hergeleitet, B15 offen (in der F-Gas-Schicht enthalten).
 
 version: "0.1"
 
@@ -411,6 +411,7 @@ offen:
   - {ziel: "co2_master.yaml#domains.B_production.apps.B11_transformation", grund: summenwirksam_ohne_herleitung}  # gestützt durch IPCC Tab. 12.3 (1.75 bis 2.91), exakte Herleitung fehlt; studies/B11_HERLEITUNG_2026-12-22/PRUEFUNG_B11_2026-12-22.md
   - {ziel: "co2_master.yaml#domains.B_production.apps.B12_biomasse", grund: null_nicht_belegt}
   - {ziel: "co2_master.yaml#domains.B_production.apps.B13_lokale_on_demand_fertigung", grund: null_nicht_belegt}
+  - {ziel: "co2_master.yaml#domains.B_production.apps.B15_kaeltemittelwende", grund: in_anderem_wert_enthalten}  # 0.0: Wirkung steht in der F-Gas-Schicht (impact_master)
   - {ziel: "co2_master.yaml#domains.C_energy.apps.C12_speicher", grund: summenwirksam_ohne_herleitung}
   - {ziel: "co2_master.yaml#domains.C_energy.apps.C13_smart_grid", grund: summenwirksam_ohne_herleitung}
   - {ziel: "co2_master.yaml#domains.C_energy.apps.C14_dezentral", grund: summenwirksam_ohne_herleitung}

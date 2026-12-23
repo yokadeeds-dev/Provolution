@@ -4,6 +4,7 @@ Hebel,B09_materialfluss_steuerung,-0.375,-0.625,0.049,-0.047,0.096,0.047,-0.047,
 Hebel,B10_abfall_zu_ressource,-1.500,-2.500,0.193,-0.190,0.383,0.189,-0.189,0.378,"Standard ±25 %, Overlap-Faktor 0.60"
 Hebel,B11_transformation,-1.350,-2.250,0.289,-0.285,0.574,0.286,-0.287,0.573,Standard ±25 %
 Hebel,B14_energieeffizienz_industrie,-0.700,-1.170,0.155,-0.145,0.300,0.152,-0.145,0.298,YAML-Bandbreite
+Hebel,B15_kaeltemittelwende,-0.000,-0.000,0.000,0.000,0.000,0.000,0.000,0.000,Standard ±25 %
 Hebel,C11_erneuerbare,-8.280,-13.800,1.201,-1.197,2.399,1.199,-1.202,2.400,"Standard ±25 %, Overlap-Faktor 0.68"
 Hebel,C12_speicher,-1.575,-2.625,0.232,-0.229,0.461,0.227,-0.228,0.455,"Standard ±25 %, Overlap-Faktor 0.68"
 Hebel,C13_smart_grid,-1.350,-2.250,0.199,-0.196,0.395,0.194,-0.195,0.390,"Standard ±25 %, Overlap-Faktor 0.68"

@@ -29,7 +29,7 @@ Dies ist ein **Fach-/Reviewer-Repository**, keine populäre Einführung. Die Dic
 ## Wichtige Lesehinweise
 
 - **Werte nur aus STATUS.md + `canon/data/*.yaml`.** Fließtext-Bände sind Lesefassung, nicht Wertequelle. Als DEPRECATED/SNAPSHOT/SUPERSEDED markierte Stände nicht zitieren.
-- **Reduktions-Totale = gescreente Potenziale**, keine Prognosen. Realistische Netto-Größen: Monte-Carlo-Mediane −16,1 Gt CO₂/Jahr (Szenario B) bzw. −2,6 Gt/Jahr (50 %-Stresstest); alle Treibhausgase −20,4 Gt CO₂eq/Jahr (Szenario B). Stand 2026-12-22 (co2_master v1.23).
+- **Reduktions-Totale = gescreente Potenziale**, keine Prognosen. Realistische Netto-Größen: Monte-Carlo-Mediane −16,1 Gt CO₂/Jahr (Szenario B) bzw. −2,6 Gt/Jahr (50 %-Stresstest); alle Treibhausgase −20,4 Gt CO₂eq/Jahr (Szenario B). Stand 2026-12-22 (co2_master v1.24).
 - **Status:** Preprint, bei Earth System Governance abgelehnt (Desk Rejection, 2026-06-22), derzeit nicht eingereicht, **nicht extern peer-reviewed**. Interne „Probatio-Familia"-Audits sind selbst-administriert, kein unabhängiges Review.
 - **Drift-Kontrolle:** `_tools/spec_consistency_audit.py` (Probatio Consistentia) prüft Cross-File-Konsistenz.
 

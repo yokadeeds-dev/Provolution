@@ -9,13 +9,15 @@
 # mit quantifizierten Werten.
 
 meta:
-  version: "2.35"
-  last_updated: "2026-12-22"
+  version: "2.36"
+  last_updated: "2026-12-23"
   description: "Zentrale Impact-Datenbank aller Provolution-Hebel + Community-Integrations"
   source: "Band 5, Kapitel 5.5 + ProjectImpactSchema v0.1"
   schema_version: "0.1"
 
   changelog:
+    v2_36_2026-12-23:
+      - "B15 Kältemittelwende (DEC_2026-12-23_b15_kaeltemittelwende, Merge-Regel Yoka 2026-12-21): Sync mit co2_master v1.24. Neuer benannter Hebel B15 0.0 in der CO2-Schicht; seine Wirkung ist die schon gezählte F-Gas-Schicht (-1.2). Keine Summe und kein Monte-Carlo-Wert geändert; B15 ist nicht bewertet (SEC-J)"
     v2_35_2026-12-23:
       - "D15 Regenerative Landwirtschaft (DEC_2026-12-23_d15_regenerative_landwirtschaft, Merge-Regel Yoka 2026-12-21): Sync mit co2_master v1.23. D15 -4.0 → -0.372 (Griscom 2017, SI Tab. S4, Zwischenfrüchte), zählt jetzt zusätzlich zu D16. D_food_land -7.95 → -8.32; reduktion_hart -29.55 → -29.92; anteil 0.512 → 0.519"
       - "Monte-Carlo neu: CO2 B -16.1 [-20.4 … -12.1], A -11.9, C -22.8, S -2.59; all-GHG brutto -35.52 → -35.89, netto B -20.4 [-24.9 … -16.4], A -16.0, C -27.8, S -5.5. Keine Änderung an SEC-J oder Gas-Schichten"
@@ -274,7 +276,7 @@ ghg_accounting:
       B_production:
         total: -1.2  # v2.29: alle F-Gase zusammen, IPCC AR6 WGIII Tab. 12.4: 1.2 (0.7–1.5), 2030, < 100 USD/t (DEC_2026-12-22_f_gas_schicht); vorher -0.3
         hauptquellen:
-          - "Kältemittel in Kühlung und Klimaanlagen (HFC): Natürliche Alternativen, dichte Anlagen, Rückgewinnung"
+          - "Kältemittelwende (B15, seit 2026-12-23 benannter Hebel, CO2-Schicht 0.0): Kühlung, Klimaanlagen, Wärmepumpen (HFC): Natürliche Alternativen, dichte Anlagen, Rückgewinnung"
           - "Elektroindustrie: SF6-Ersatz in Schaltanlagen"
     
     gesamt: -1.2  # Gt CO₂eq/Jahr; v2.29, IPCC AR6 WGIII Tab. 12.4 (GWP dort nicht auf AR6 umgestellt); vorher -0.7 ohne Quelle
