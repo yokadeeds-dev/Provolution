@@ -1,6 +1,6 @@
 # DEC 2026-12-23: Neuer Hebel I43 Effizienter Luftverkehr (−0,12 Gt)
 
-**Status:** vorgeschlagen im Pull Request, gilt mit dem Merge nach Entscheidung von Yoka · **Datum:** 2026-12-23
+**Status:** gilt mit dem Merge; gemergt nach Empfehlung der Session gemäß Yokas Merge-Regel vom 2026-12-21, ohne eigene Einzelentscheidung von Yoka · **Datum:** 2026-12-23
 **Auftrag:** Yoka, 2026-12-23 (Luftverkehr prüfen)
 **Grundlage:** `studies/LUFTVERKEHR_2026-12-23/PRUEFUNG_LUFTVERKEHR_2026-12-23.md`
 **Betroffen:** co2_master v1.22 · impact_master v2.34 · overlap_matrix (Bezug) · belege (neue Quelle `ipcc_ar6_wg3_kap12_sm_luft`) · zu_pruefen v0.6 · STATUS · LIMITATIONS #2, #16 · Hebel-Katalog v1.33 · Band 4 · Manuskript v0.2 · Bilanz-Studien

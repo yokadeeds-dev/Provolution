@@ -17,7 +17,7 @@ meta:
 
   changelog:
     v2_34_2026-12-23:
-      - "I43 Effizienter Luftverkehr (DEC_2026-12-23_i43_luftverkehr, Entscheidung Yoka): Sync mit co2_master v1.22. Neuer Hebel I43 -0.12 (untere Grenze der IPCC-Spanne 0.12-0.32, ohne Biokraftstoffe). I_mobilitaet -2.35 → -2.47; reduktion_hart -29.43 → -29.55; anteil 0.510 → 0.512"
+      - "I43 Effizienter Luftverkehr (DEC_2026-12-23_i43_luftverkehr, Merge-Regel Yoka 2026-12-21): Sync mit co2_master v1.22. Neuer Hebel I43 -0.12 (untere Grenze der IPCC-Spanne 0.12-0.32, ohne Biokraftstoffe). I_mobilitaet -2.35 → -2.47; reduktion_hart -29.43 → -29.55; anteil 0.510 → 0.512"
       - "Monte-Carlo neu: CO2 B -15.8 [-20.2 … -11.9], A -11.7, C -22.5, S -2.46; all-GHG brutto -35.40 → -35.52, netto B -20.2 [-24.6 … -16.2], A -15.8, C -27.5, S -5.3. Keine Änderung an SEC-J oder Gas-Schichten; I43 ist nicht bewertet"
     v2_33_2026-12-23:
       - "I42 Effiziente Schifffahrt (DEC_2026-12-23_i42_schifffahrt, Entscheidung Yoka): Sync mit co2_master v1.21. Neuer Hebel I42 -0.25 (39 % laut IPCC ohne Biokraftstoffe, mal 972.8 Mt). I_mobilitaet -2.10 → -2.35; reduktion_hart -29.18 → -29.43; anteil 0.506 → 0.510"

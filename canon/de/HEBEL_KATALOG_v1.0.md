@@ -323,7 +323,7 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 ## Versions-History
 
 **v1.33 (2026-12-23, Luftverkehr):**
-- Neu: I43 Effizienter Luftverkehr -0.12 (untere Grenze IPCC AR6 WGIII Kap. 12 SM, ohne Biokraftstoffe). Domäne I -2.35 → -2.47, reduktion_hart -29.43 → -29.55. Hebel-Anzahl 59 → 60. SEC-J nicht bewertet. Neu auf „zu prüfen“: weniger fliegen, Kondensstreifen vermeiden, E-Kerosin. Entscheidung: `canon/decisions/DEC_2026-12-23_i43_luftverkehr.md` (Yoka)
+- Neu: I43 Effizienter Luftverkehr -0.12 (untere Grenze IPCC AR6 WGIII Kap. 12 SM, ohne Biokraftstoffe). Domäne I -2.35 → -2.47, reduktion_hart -29.43 → -29.55. Hebel-Anzahl 59 → 60. SEC-J nicht bewertet. Neu auf „zu prüfen“: weniger fliegen, Kondensstreifen vermeiden, E-Kerosin. Entscheidung: `canon/decisions/DEC_2026-12-23_i43_luftverkehr.md` (nach Yokas Merge-Regel vom 2026-12-21)
 
 **v1.32 (2026-12-23, Schifffahrt):**
 - Neu: I42 Effiziente Schifffahrt -0.25 (IPCC AR6 WGIII Kap. 12 SM, ohne Biokraftstoffe, auf Ausstoß 2024). Domäne I -2.10 → -2.35, reduktion_hart -29.18 → -29.43. Hebel-Anzahl 58 → 59. SEC-J nicht bewertet. B13 On-Demand-Fertigung bleibt „zu prüfen“. Entscheidung: `canon/decisions/DEC_2026-12-23_i42_schifffahrt.md` (Yoka)
