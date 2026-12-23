@@ -8,12 +8,12 @@
 # Vorzeichen: negativ = weniger Emissionen. Einheit: Gt CO2e/Jahr. Geprüft von _tools/check_belege.py.
 # zahlen.art: annahme = Setzung von Provolution; quelle = Zahl aus der genannten Quelle.
 
-version: "0.4"  # 2026-12-22: B08 Biopolymere, B13 On-Demand-Fertigung ergänzt; 2026-12-22: B12 Biomasse ergänzt (ohne Zahl)
-datum: "2026-12-22"
+version: "0.5"  # 2026-12-23: Brennstoffwende der Schifffahrt ergänzt; 2026-12-22: B08 Biopolymere, B13 On-Demand-Fertigung ergänzt; 2026-12-22: B12 Biomasse ergänzt (ohne Zahl)
+datum: "2026-12-23"
 zaehlt_in_summe: false
 
 summe:
-  prognose: [-3.00, -0.50]  # einfache Addition der Grenzen; Wasserstoff überlappt B11, CCS nicht (eigene Zeile bei IPCC, geprüft 2026-12-22)
+  prognose: [-3.41, -0.53]  # einfache Addition der Grenzen; Wasserstoff überlappt B11, CCS nicht (eigene Zeile bei IPCC, geprüft 2026-12-22)
   hinweis: "Obergrenze ohne Abzug von Überschneidungen; IPCC warnt, dass sich Potenziale nicht ohne Weiteres summieren lassen"
 
 eintraege:
@@ -73,6 +73,20 @@ eintraege:
     rechnung_tief: "-potenzial * (1 - streuung)"
     prognose: [-0.30, -0.10]
     fehlt: "Kosten (IPCC: variable)"
+
+  schiff_brennstoffwende:
+    name: "Brennstoffwende der Schifffahrt (grünes Ammoniak, Wasserstoff, Methanol statt Schweröl)"
+    frueher: "neu 2026-12-23, aus der Prüfung der Schifffahrt (I42)"
+    zahlen:
+      ausstoss: {wert: 0.9728, einheit: "Gt CO2/Jahr", quelle: "OECD 2025, Schifffahrt 2024 (wie I42, belege.yaml)"}
+      effizienz_i42: {wert: 0.25, einheit: "Gt CO2/Jahr", quelle: "co2_master.yaml, I42 Effiziente Schifffahrt, vorab abgezogen"}
+      anteil_hoch: {wert: 0.66, einheit: "Anteil am Energiebedarf 2050", quelle: "IEA Net Zero Roadmap 2023: Ammoniak 44 %, Wasserstoff 19 %, Methanol 3 %, ohne 19 % Biokraftstoffe; nach https://engine.online/news/ammonia-will-dominate-alternative-marine-fuel-mix-in-2050-iea-5193"}
+      anteil_tief: {wert: 0.05, einheit: "Anteil am Energiebedarf 2030", quelle: "IMO-Strategie 2023, Mindestziel, https://www.imo.org/en/ourwork/environment/pages/2023-imo-strategy-on-reduction-of-ghg-emissions-from-ships.aspx"}
+      minderung: {wert: 0.85, einheit: "Anteil weniger THG im Lebensweg", quelle: "Kanchiralla et al. 2024, https://doi.org/10.1039/d4ee01641f (E-Kraftstoffe über 85 %)"}
+    rechnung_hoch: "-(ausstoss - effizienz_i42) * anteil_hoch * minderung"
+    rechnung_tief: "-(ausstoss - effizienz_i42) * anteil_tief * minderung"
+    prognose: [-0.41, -0.03]
+    fehlt: "Kosten über 100 USD/t (2040 rund 230-240, 2050 rund 300 USD/t, Longva et al. 2024, https://doi.org/10.1016/j.martra.2024.100112); zusätzlicher Grünstrom, nicht in C11 enthalten; Auflage strenge Grenzwerte für Ammoniak, NOx und Lachgas. Prüfung: studies/SCHIFFFAHRT_2026-12-23/PRUEFUNG_BRENNSTOFFWENDE_2026-12-23.md"
 
   green_belts:
     name: "Grüngürtel und Stadtbäume"
