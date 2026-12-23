@@ -345,7 +345,7 @@ belege:
         zitat: "At about 13 800 million tonnes of CO2 in 2024, emissions from electricity generation remain the highest of any sector."}
       ee_anteil: {wert: 80, einheit: "%", bedeutung: minderungsanteil, art: annahme, quelle: band4, zitat: "Erneuerbare 20%→80%"}
     rechnung: "-strom_mt * ee_anteil / 100 / 1000"
-    hinweis: "Strom-Deckel (DEC_2026-12-21_c11_strom_deckel, Option A, Entscheidung Yoka): höchstens der ganze Stromsektor. Die 80 % sind Band 4s Ziel-Anteil der Erneuerbaren, hier als wegfallender Anteil des Strom-CO2 gesetzt (Annahme; physikalisch fällt bei 20 → 80 % nur der fossile Rest von 80 auf 20 %, also 75 %; Nachfragewachstum nicht berücksichtigt)"
+    hinweis: "Strom-Deckel (DEC_2026-12-21_c11_strom_deckel, Option A, Entscheidung Yoka): höchstens der ganze Stromsektor. Die 80 % sind Band 4s Ziel-Anteil der Erneuerbaren, hier als wegfallender Anteil des Strom-CO2 gesetzt (Annahme; geprüft 2026-12-23, DEC_2026-12-23_c11_herleitung: 2024 waren 59,1 % fossil und 9,0 % Kernkraft, Ember 2025; bei 80 % Erneuerbaren und gleicher Kernkraft fallen 81 % weg, also 11,2 Gt; ohne Kernkraft 66 %, 9,1 Gt; Nachfragewachstum nicht berücksichtigt)"
 
 # Kanon-Zahlen ohne Beleg, mit Grund. Eine Kanon-Zahl, die weder unter belege
 # noch hier steht, macht die CI rot; ein Eintrag hier, den es im Kanon nicht

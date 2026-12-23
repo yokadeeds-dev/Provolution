@@ -182,7 +182,7 @@ domains:
     total: -11.74  # v1.16 2026-12-22: C11 -11.04 + C15 -0.70; v1.14 2026-12-21: -11.04 = C11 (Absorber der Gruppe C11-C14); vorher -12.3 ohne Herleitung
     beschreibung: "Erneuerbare Energie, Speicher, Smart Grids"
     apps:
-      C11_erneuerbare: -11.04  # v1.14 2026-12-21: 80 % (Band 4: Erneuerbare 20 % → 80 %) × 13,8 Gt CO2 aus Stromerzeugung 2024 (IEA Electricity 2025); Obergrenze = ganzer Stromsektor. Vorher -15.0 ohne Herleitung, über dem ganzen Sektor (DEC_2026-12-21_c11_strom_deckel)
+      C11_erneuerbare: -11.04  # Wert unverändert, geprüft 2026-12-23 (DEC_2026-12-23_c11_herleitung): 59,1 % fossil und 9,0 % Kernkraft 2024 (Ember 2025) → bei 80 % Erneuerbaren 81 % weniger = 11,2 Gt. v1.14 2026-12-21: 80 % (Band 4: Erneuerbare 20 % → 80 %) × 13,8 Gt CO2 aus Stromerzeugung 2024 (IEA Electricity 2025); Obergrenze = ganzer Stromsektor. Vorher -15.0 ohne Herleitung, über dem ganzen Sektor (DEC_2026-12-21_c11_strom_deckel)
       C12_speicher: -2.1  # Ermöglicht höhere EE-Penetration
       C13_smart_grid: -1.8  # Netz-Effizienz
       C14_dezentral: -1.2  # Lokale Resilienz

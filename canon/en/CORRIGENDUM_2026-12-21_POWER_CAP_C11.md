@@ -30,6 +30,6 @@ All values in Gt CO₂(eq)/yr; percentages relative to 57.7 Gt CO₂eq (2024). S
 
 ## 3. Known remaining issues
 
-- Treating the 80% renewable share as the avoided share of power CO₂ is a simplification; cutting the fossil share from 80% to 20% removes about 75% (≈ 10.35 Gt), before demand growth.
+- Treating the 80% renewable share as the avoided share of power CO₂ is a simplification; cutting the fossil share from 80% to 20% removes about 75% (≈ 10.35 Gt), before demand growth. **Resolved 2026-12-23:** the 80% fossil starting point was wrong. In 2024 the mix was 59.1% fossil and 9.0% nuclear (Ember 2025), so 80% renewables with constant nuclear removes about 81% (≈ 11.2 Gt). The value −11.04 stands ([decision](../decisions/DEC_2026-12-23_c11_herleitung.md)).
 - C12–C14 still have no derivation.
 - The IEA figure was read from the web page, not yet from the report PDF.

@@ -686,7 +686,7 @@ Hazardous material detection (batteries, chemicals) with human confirmation. Pol
 
 ### C11: RENEWABLE INTEGRATION
 
-**SEC Score:** 0.70 | **Volume:** 4 | **CO₂:** -15 Gt/year
+**SEC Score:** 0.70 | **Volume:** 4 | **CO₂:** -11.04 Gt/year
 
 #### 1. DEFINITION
 Systematic integration of renewable energies (solar, wind, hydro) into existing electricity grids. Solves intermittency through smart grid, demand response, storage combination.
@@ -696,13 +696,13 @@ Systematic integration of renewable energies (solar, wind, hydro) into existing 
 **Target group:** Grid operators, utilities, regulatory authorities
 
 #### 2. SEC PROOF
-- **Sufficient:** CO₂ reduction 15 Gt/year (80% renewables), W_min 10 Gt ✅
+- **Sufficient:** CO₂ reduction 11.04 Gt/year (80% renewables), W_min 10 Gt ✅
 - **Efficient:** LCOE solar/wind €30–40/MWh vs. coal €60–100/MWh, 50% cheaper ✅
 - **Consistent:** Compatible with C12 (storage), C13 (smart grids), C14 (decentralized) ✅
 - **SEC Score: 0.70** (S:0.75, E:0.75, C:0.50)
 
 #### 3. IMPACT
-- **Primary:** CO₂ reduction 11.04 Gt/year (80% × 13.8 Gt CO₂ from power generation 2024, IEA Electricity 2025; until 2026-12-21: 15 Gt without derivation, more than the entire power sector), renewables 20%→80%
+- **Primary:** CO₂ reduction 11.04 Gt/year (80% × 13.8 Gt CO₂ from power generation 2024, IEA Electricity 2025; until 2026-12-21: 15 Gt without derivation, more than the entire power sector), renewables 32%→80% (2024: about 32% renewables, 9% nuclear, 59% fossil, Ember 2025; `canon/decisions/DEC_2026-12-23_c11_herleitung.md`)
 - **Secondary:** Energy costs -30%, air quality +60%, jobs +10M
 - **Indicators:** Capacity 3→30 TW (20 years), fossils 80%→5%
 
@@ -716,7 +716,7 @@ Systematic integration of renewable energies (solar, wind, hydro) into existing 
 #### 5. SCALING
 - **Pilot:** 1 region (5%→30%), 5 years
 - **Regional:** 1 country (30%→60%), 10 years
-- **Global:** Worldwide (20%→80%), 20 years
+- **Global:** Worldwide (32%→80%), 20 years
 
 #### 6. CASE EXAMPLES
 **Success — Denmark 2023:** 90% wind, grid stable through interconnectors

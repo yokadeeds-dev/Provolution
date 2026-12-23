@@ -40,7 +40,7 @@ Neu: Die obere Grenze des 90-%-Intervalls im Stresstest liegt knapp über null.
 
 ## Offen
 
-1. **80 % ist eine Vereinfachung.** Band 4 meint den Ziel-Anteil der Erneuerbaren. Geht der fossile Anteil von 80 auf 20 % zurück, fallen physikalisch rund 75 % des heutigen Strom-CO₂ weg, also etwa −10,35 Gt. Nachfragewachstum (E-Mobilität, Wärmepumpen) ist nicht berücksichtigt. Nicht entschieden.
+1. **80 % ist eine Vereinfachung.** Band 4 meint den Ziel-Anteil der Erneuerbaren. Geht der fossile Anteil von 80 auf 20 % zurück, fallen physikalisch rund 75 % des heutigen Strom-CO₂ weg, also etwa −10,35 Gt. Nachfragewachstum (E-Mobilität, Wärmepumpen) ist nicht berücksichtigt. **Geklärt 2026-12-23:** Der Startwert 80 % fossil war falsch, −11,04 bleibt (`DEC_2026-12-23_c11_herleitung.md`).
 2. **Wortlaut der Quellen:** IEA [1] und IPCC [2] sind über einen Web-Abruf gelesen, nicht aus dem PDF. Der Auszug `canon/belege/auszuege/iea2025_electricity.txt` ist deshalb als „PDF-Abgleich fehlt“ markiert.
 3. **C12–C14** (Speicher, Smart Grid, dezentral) bleiben ohne Herleitung; sie zählen über den Overlap nicht zusätzlich.
 

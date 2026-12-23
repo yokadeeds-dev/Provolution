@@ -756,7 +756,7 @@ Datenschutz bei kundenspezifischen Bestellungen (DSGVO). Sicherheits- und Zulass
 
 ### C11: ERNEUERBARE INTEGRATION
 
-**SEC-J-Score:** 0.64 (J 0,50 belegt seit 2026-12-21, vorher 0.69) | **Band:** 4 | **CO₂:** -15 Gt/Jahr
+**SEC-J-Score:** 0.64 (J 0,50 belegt seit 2026-12-21, vorher 0.69) | **Band:** 4 | **CO₂:** -11,04 Gt/Jahr
 
 #### 1. DEFINITION
 Systematische Integration erneuerbarer Energien (Solar, Wind, Wasser) in bestehende Stromnetze. Löst Intermittenz durch Smart-Grid, Demand-Response, Speicher-Kombination.
@@ -766,7 +766,7 @@ Systematische Integration erneuerbarer Energien (Solar, Wind, Wasser) in bestehe
 **Zielgruppe:** Netzbetreiber, Energieversorger, Regulierungsbehörden
 
 #### 2. SEC-NACHWEIS
-- **Sufficient:** CO₂-Reduktion 15 Gt/Jahr (80% Erneuerbare), W_min 10 Gt ✅
+- **Sufficient:** CO₂-Reduktion 11,04 Gt/Jahr (80% Erneuerbare), W_min 10 Gt ✅
 - **Efficient:** LCOE Solar/Wind €30-40/MWh vs. Kohle €60-100/MWh, 50% günstiger ✅
 - **Consistent:** Kompatibel mit C12 (Speicherung), C13 (Smart Grids), C14 (Dezentral) ✅
 - **Just:** Schaffung von ~40 Mio. neuen EE-Arbeitsplätzen wird durch Just-Transition-Komponenten an Schutz der ~15 Mio. fossilen Sektor-Jobs gekoppelt (J3 Verteilung); lokale Luftverschmutzung -60% kommt überproportional marginalisierten Gruppen zugute (J4 Vulnerabilität) ✅
@@ -774,9 +774,9 @@ Systematische Integration erneuerbarer Energien (Solar, Wind, Wasser) in bestehe
 - **Natur-Tor:** bestanden mit Auflage (Ersteinschätzung 2026-12-19). Keine neuen Anlagen in Schutzgebieten, Key Biodiversity Areas oder Wildnis; keine neuen Staudämme an frei fließenden Flüssen; Standortprüfung und Abschaltregeln bei Windkraft; keine Rohstoffe aus Tiefseebergbau. Bericht: `studies/NATUR_TOR_2026-12-19/REPORT.md`
 
 #### 3. WIRKUNG
-- **Primär:** CO₂-Reduktion 11,04 Gt/Jahr (80 % × 13,8 Gt CO₂ aus Stromerzeugung 2024, IEA Electricity 2025; bis 2026-12-21: 15 Gt ohne Herleitung, mehr als der ganze Stromsektor), Erneuerbare 20%→80%
+- **Primär:** CO₂-Reduktion 11,04 Gt/Jahr (80 % × 13,8 Gt CO₂ aus Stromerzeugung 2024, IEA Electricity 2025; bis 2026-12-21: 15 Gt ohne Herleitung, mehr als der ganze Stromsektor), Erneuerbare 20%→80% (Startwert veraltet: 2024 rund 32 % Erneuerbare, 9 % Kernkraft, 59 % fossil, Ember 2025; Herleitung geprüft in `canon/decisions/DEC_2026-12-23_c11_herleitung.md`)
 - **Sekundär:** Energie-Kosten -30%, Luftqualität +60%, Jobs +10M
-- **Indikatoren:** Kapazität 3→30 TW (20 Jahre), Fossile 80%→5%
+- **Indikatoren:** Kapazität 3→30 TW (20 Jahre), Fossile 59%→11% (bei gleichbleibender Kernkraft)
 
 #### 4. RESSOURCEN
 - **Finanziell:** €2 Billionen Initial, €200 Mrd/Jahr laufend, Break-Even 8 Jahre
@@ -788,7 +788,7 @@ Systematische Integration erneuerbarer Energien (Solar, Wind, Wasser) in bestehe
 #### 5. SKALIERUNG
 - **Pilot:** 1 Region (5%→30%), 5 Jahre
 - **Regional:** 1 Land (30%→60%), 10 Jahre
-- **Global:** Weltweit (20%→80%), 20 Jahre
+- **Global:** Weltweit (32%→80%), 20 Jahre
 
 #### 6. FALLBEISPIELE
 **Erfolg - Dänemark 2023:** 90% Wind, Grid stabil durch Interconnectors
