@@ -25,6 +25,8 @@
 
 All values in Gt CO₂(eq)/yr; percentages relative to 57.7 Gt CO₂eq (2024). All totals remain *screened potentials under stated assumptions*, **not forecasts**.
 
+> The totals above are superseded by [`CORRIGENDUM_2026-12-23_I42_SHIPPING.md`](CORRIGENDUM_2026-12-23_I42_SHIPPING.md).
+
 ## 3. Known remaining issues
 
 - The overlap deduction is a Provolution assumption and mixes 2030 (IPCC) and 2050 (B07) values.

@@ -1,0 +1,11 @@
+# Auszug: IPCC AR6 WGIII (2022), Kap. 12, Supplementary Material, Abschnitt 12.SM.1.2 Transport, Shipping, S. 12SM-5.
+# URL: https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter12_SM.pdf
+# Abgerufen: 2026-12-23 über ein Web-Abruf-Werkzeug (kurze Zitate, Rest sinngemäß). Wortlaut gegen das PDF noch nicht bestätigt.
+
+[S. 12SM-5, Zitate]
+an emissions reduction potential of 39% (range 30 to 56%) compared to business as usual is quoted
+using an average business-as-usual emissions of approximately 1.8 GtCO2 (Bouman et al. 2017)
+
+[S. 12SM-5, sinngemäß]
+one-third (33.3%) of the potential is assumed to be for biofuels and is excluded, because biofuels are a separate category
+cost: mostly in the below-zero cost bin (zero costs or net cost savings)
