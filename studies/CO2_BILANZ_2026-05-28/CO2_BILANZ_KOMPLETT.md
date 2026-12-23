@@ -7,6 +7,8 @@
 **Hinweis 2026-12-12:** Datierter Stand v1.5. Die Baseline (55 Gt) ist seither durch 57,7 Gt (UNEP 2024) ersetzt (`canon/decisions/DEC_2026-12-12_baseline_global_emissions.md`), aktuelle Werte stehen in `canon/STATUS.md` und `canon/data/*.yaml`. Die Prozentwerte unten gelten für 55 Gt.
 **Zweck:** ehrliche Gesamtbilanz aller Provolution-Hebel inkl. Effekte 2./3. Ordnung, mit klar dokumentierten Annahmen, Unsicherheiten und Quellen.
 
+> ⚠️ **Update 2026-12-22 (Energieeffizienz Industrie):** B14 ist neu mit −0,94 (`canon/decisions/DEC_2026-12-22_b14_industrie_effizienz.md`). Aktuell: Schicht 1 −29,18 Gt (50,6 %), netto Szenario B −15,6 Gt (27,0 %), alle Treibhausgase brutto −35,15, netto −19,9 Gt CO₂eq. Diese Werte ersetzen die in den folgenden Hinweisen.
+
 > ⚠️ **Update 2026-12-22 (Elektroautos):** I41 ist neu mit −0,40 (`canon/decisions/DEC_2026-12-22_i41_elektroautos.md`). Aktuell: Schicht 1 −28,24 Gt (48,9 %), netto Szenario B −15,0 Gt (26,0 %), alle Treibhausgase brutto −34,21, netto −19,3 Gt CO₂eq. Diese Werte ersetzen die in den folgenden Hinweisen.
 
 > ⚠️ **Update 2026-12-22 (B08, B13, I33):** B08 und B13 sind nicht belegt, I33 steht bei −0,6 (`canon/decisions/DEC_2026-12-22_b08_b13_i33.md`). Aktuell: Schicht 1 −27,84 Gt (48,2 %), netto Szenario B −14,7 Gt (25,6 %), alle Treibhausgase brutto −33,81, netto −19,1 Gt CO₂eq. Diese Werte ersetzen die in den folgenden Hinweisen.

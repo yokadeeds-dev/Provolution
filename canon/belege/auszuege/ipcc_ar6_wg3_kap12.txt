@@ -10,6 +10,9 @@ Note that potentials within and across sectors cannot be summed, as the adoption
 [Tabelle 12.3, Transport, Notes]
 Options for the transportation sector have an uncertainty of ±50%.
 
+[Tabelle 12.3, Industry, Notes, sinngemäß]
+Unsicherheit ±25 %, wenn nicht anders angegeben. Um Überschneidungen zwischen den Optionen bereinigt, außer 0.15 in der höchsten Kostenstufe; der Rest ist addierbar. (ergänzt 2026-12-22)
+
 [Tabelle 12.3, Zeilen]
 Light duty vehicles – shift to public transport | 0.5
 Light duty vehicles – shift to bikes and e-bikes | 0.2
@@ -21,6 +24,9 @@ Carbon capture, utilisation and storage (CCU and CCS) | 0.15 (0.08–0.36)
 Bioelectricity (excluding BECCS) | 0.86 ±50 % (ergänzt 2026-12-22 aus dem Seitentext, Kostenspalte nicht erkennbar; ohne Wärme in Gebäuden und Industrie)
 Bioelectricity with CCS (BECCS) | 0.30 ±50 % (ergänzt 2026-12-22)
 Biofuels (Transport) | 0.6–0.8 (ergänzt 2026-12-22)
+Energy efficiency (Industry) | 1.14 (ergänzt 2026-12-22 aus dem Seitentext; nur Brennstoffe, Strom nicht enthalten; laut Abschnitt 12.2.2 unter 20 USD/tCO2-eq)
+Material efficiency (Industry) | 0.93 (ergänzt 2026-12-22 aus dem Seitentext)
+Circularity, enhanced recycling (Industry) | 0.48 (ergänzt 2026-12-22 aus dem Seitentext)
 Fuel switching (Industry) | 1.28 | 0.67 | 0.15 (ergänzt 2026-12-22; 0.15 in der höchsten Kostenstufe 100–200, ohne Abzug von Überschneidungen)
 Feedstock decarbonisation, process change (Industry) | 0.38 (ergänzt 2026-12-22)
 Cementitious material substitution | 0.28 (ergänzt 2026-12-22 aus dem Seitentext; Kostenspalte dort nicht erkennbar)

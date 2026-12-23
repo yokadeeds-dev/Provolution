@@ -41,7 +41,7 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 | A05 | PILOTPROJEKT-FRAMEWORK | pilotprojekt_framework | band4-canonical | -0.9 | ✅ konsistent (Tag-Drift resolved) |
 | A06 | SKALIERUNGS-PROTOKOLL | skalierungs_protokoll | band4-canonical | -0.8 | ✅ konsistent (Tag-Drift resolved) |
 
-### Domain B — Material/Produktion (7)
+### Domain B — Material/Produktion (8)
 
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
@@ -52,6 +52,7 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 | B11 | — | transformation | yaml-only | -1.8 | nicht in Band 4; YAML seit Commit 6bc312e; Umfang und Wert geprüft 2026-12-22: Brennstoffwechsel und Prozessumstellung, gestützt durch IPCC (1,75 bis 2,91 Gt), `studies/B11_HERLEITUNG_2026-12-22/PRUEFUNG_B11_2026-12-22.md` |
 | B12 | — | biomasse | yaml-only | ? | nicht in Band 4; bis 2026-12-22 -2.5 ohne Herleitung, jetzt nicht belegt (`DEC_2026-12-22_b12_biomasse`) |
 | B13 | LOKALE ON-DEMAND-FERTIGUNG | lokale_on_demand_fertigung | band4-canonical | ? | bis 2026-12-22 -0.3, jetzt nicht belegt (`DEC_2026-12-22_b08_b13_i33`); neu 2026-05-27 (aus Lesbare-Form integriert) — YAML-Eintrag ausstehend |
+| B14 | ENERGIEEFFIZIENZ INDUSTRIE | energieeffizienz_industrie | yaml-only | -0.94 | neu 2026-12-22: IPCC AR6 WGIII Tab. 12.3, 1,14 (±25 %), 2030, nur Brennstoffe, unter 20 USD/t, Überschneidung mit B07 abgezogen. SEC-J nicht bewertet (`canon/decisions/DEC_2026-12-22_b14_industrie_effizienz.md`) |
 
 ### Domain C — Energie & Infrastruktur (5)
 
@@ -175,18 +176,18 @@ Plus verwandter Hebel **D19 Algen-Bioraffinerie** (AUTO_INTEGRATE Kategorie B Ka
 |---|---:|---|
 | **n_band4_canonical** | 38 | A01-A06, B07-B10, B13, C11-C14, D15-D19, E19-E22, F23-F26, G27, H30-H32, I33, J01, K01-K04 (v1.5: +D19 +K01-K04 +J01) |
 | **n_stub** | 1 | I34 (v1.5: K01-K04 + J01 zu band4-canonical promoted) |
-| **n_yaml_only** | 13 | B11, B12, C15, D14, D20, D21, D22, F22, G28, G29, I39, I40, I41 (echte Hebel laut DEC_2026-05-09 Q1=(a); C15, D14, D22, I39, I40, I41 seit 2026-12-22; D20 und D21 seit 2026-12-21) |
+| **n_yaml_only** | 14 | B11, B12, B14, C15, D14, D20, D21, D22, F22, G28, G29, I39, I40, I41 (echte Hebel laut DEC_2026-05-09 Q1=(a); B14, C15, D14, D22, I39, I40, I41 seit 2026-12-22; D20 und D21 seit 2026-12-21) |
 | **n_communities_integrated** | 5 | C-2026-001/003/004/007/008 |
-| **n_total_kanonisch** | **57** | v1.30: +I41 (=52+5); v1.27: +C15, D14, D22, I39, I40 (=51+5); v1.26: +D21 Moorschutz und Wiedervernässung (=50+1); v1.24: +D20 Entwaldungsstopp (=49+1); v1.5: +D19 (=48+1) |
+| **n_total_kanonisch** | **58** | v1.31: +B14 (=53+5); v1.30: +I41 (=52+5); v1.27: +C15, D14, D22, I39, I40 (=51+5); v1.26: +D21 Moorschutz und Wiedervernässung (=50+1); v1.24: +D20 Entwaldungsstopp (=49+1); v1.5: +D19 (=48+1) |
 | **n_domains** | **11** | A–K (Domain K voll-integriert 2026-05-28 v1.5) |
-| **n_yaml_quantified** | 49 | YAML SSOT (48 apps + 1 community; abgeleitet, CI-geprüft seit 2026-10-14) — **Subset** des Katalogs |
-| CO2-Reduktion (YAML, hart) | -28.24 Gt/yr | v1.19: I41 Elektroautos -0.40 neu (vorher v1.18 -27.84). v1.18: B08, B13 nicht belegt, I33 -0.6 (vorher v1.17 -30.04). v1.17: B12 Biomasse nicht belegt (vorher v1.16 -32.54). v1.16: C15 -0.70, I39 -0.70, D14 -0.439, I40 -0.40, D22 0.0 neu (vorher v1.15 -30.30). v1.15: D21 Moorschutz und Wiedervernässung -1.072 neu, D16 -3.762 → -3.368 (vorher v1.14 -29.62). v1.14: C11 -15.0 → -11.04 (Strom-Deckel, IEA) (vorher v1.13 -30.88). v1.13: D16 -3.762 (Griscom 2017), D20 Entwaldungsstopp -2.897 neu (vorher v1.12 -29.22). v1.12, ohne die indirekten Domänen A, E bis H (-13.2 Gt) und ohne die nicht belegten J01, I34, C-2026-008; B07 -3.7, Domäne B -9.8 (vorher v1.11 -40.32; v1.10 -56.20; v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
+| **n_yaml_quantified** | 50 | YAML SSOT (49 apps + 1 community; abgeleitet, CI-geprüft seit 2026-10-14) — **Subset** des Katalogs |
+| CO2-Reduktion (YAML, hart) | -29.18 Gt/yr | v1.20: B14 Energieeffizienz Industrie -0.94 neu (vorher v1.19 -28.24). v1.19: I41 Elektroautos -0.40 neu (vorher v1.18 -27.84). v1.18: B08, B13 nicht belegt, I33 -0.6 (vorher v1.17 -30.04). v1.17: B12 Biomasse nicht belegt (vorher v1.16 -32.54). v1.16: C15 -0.70, I39 -0.70, D14 -0.439, I40 -0.40, D22 0.0 neu (vorher v1.15 -30.30). v1.15: D21 Moorschutz und Wiedervernässung -1.072 neu, D16 -3.762 → -3.368 (vorher v1.14 -29.62). v1.14: C11 -15.0 → -11.04 (Strom-Deckel, IEA) (vorher v1.13 -30.88). v1.13: D16 -3.762 (Griscom 2017), D20 Entwaldungsstopp -2.897 neu (vorher v1.12 -29.22). v1.12, ohne die indirekten Domänen A, E bis H (-13.2 Gt) und ohne die nicht belegten J01, I34, C-2026-008; B07 -3.7, Domäne B -9.8 (vorher v1.11 -40.32; v1.10 -56.20; v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
 
 ---
 
 ## Zu prüfen (Prognose, zählt nicht)
 
-Dreizehn Hebel ohne ausreichenden Beleg stehen in `canon/data/zu_pruefen.yaml`: Holzbau, grüner Wasserstoff, CO₂-Abscheidung Industrie, klinkerarmer Zement (neu 2026-12-22), elektrische Lkw und Busse, Grüngürtel, sichere Nutzung belasteter Böden mit Hanf, Tempo-Assistent (I35), Resiliente Städte (ohne Zahl), Nachhaltige Biomasse B12 (ohne Zahl), Biopolymere B08, On-Demand-Fertigung B13, Bodensanierung metallbelasteter Äcker (ohne Zahl). Die zehn mit Potenzialrechnung ergeben zusammen -0.5 bis -3.0 Gt CO₂e/yr. B08, B12 und B13 bleiben unter den 57 Hebeln, die übrigen gehören nicht dazu. Alle zählen in keiner Summe mit.
+Dreizehn Hebel ohne ausreichenden Beleg stehen in `canon/data/zu_pruefen.yaml`: Holzbau, grüner Wasserstoff, CO₂-Abscheidung Industrie, klinkerarmer Zement (neu 2026-12-22), elektrische Lkw und Busse, Grüngürtel, sichere Nutzung belasteter Böden mit Hanf, Tempo-Assistent (I35), Resiliente Städte (ohne Zahl), Nachhaltige Biomasse B12 (ohne Zahl), Biopolymere B08, On-Demand-Fertigung B13, Bodensanierung metallbelasteter Äcker (ohne Zahl). Die zehn mit Potenzialrechnung ergeben zusammen -0.5 bis -3.0 Gt CO₂e/yr. B08, B12 und B13 bleiben unter den 58 Hebeln, die übrigen gehören nicht dazu. Alle zählen in keiner Summe mit.
 
 ---
 
@@ -318,6 +319,9 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 ---
 
 ## Versions-History
+
+**v1.31 (2026-12-22, Energieeffizienz Industrie):**
+- Neu: B14 Energieeffizienz Industrie -0.94 (IPCC AR6 WGIII Tab. 12.3, ohne Überschneidung mit B07). Domäne B -5.5 → -6.44, reduktion_hart -28.24 → -29.18. Hebel-Anzahl 57 → 58. SEC-J nicht bewertet. C-2026-007 (Energie-Effizienz als Querschnittsprinzip) bleibt bei 0.0. Entscheidung: `canon/decisions/DEC_2026-12-22_b14_industrie_effizienz.md` (Yoka)
 
 **v1.30 (2026-12-22, Elektroautos):**
 - Neu: I41 Elektroautos -0.40 (IPCC AR6 WGIII Tab. 12.3, ohne Überschneidung mit I39 und I33). Domäne I -1.70 → -2.10, reduktion_hart -27.84 → -28.24. Hebel-Anzahl 56 → 57. SEC-J nicht bewertet. Entscheidung: `canon/decisions/DEC_2026-12-22_i41_elektroautos.md` (Yoka)
