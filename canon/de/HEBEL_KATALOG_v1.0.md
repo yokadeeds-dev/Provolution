@@ -188,7 +188,7 @@ Plus verwandter Hebel **D19 Algen-Bioraffinerie** (AUTO_INTEGRATE Kategorie B Ka
 
 ## Zu prüfen (Prognose, zählt nicht)
 
-Dreizehn Hebel ohne ausreichenden Beleg stehen in `canon/data/zu_pruefen.yaml`: Holzbau, grüner Wasserstoff, CO₂-Abscheidung Industrie, klinkerarmer Zement (neu 2026-12-22), elektrische Lkw und Busse, Grüngürtel, sichere Nutzung belasteter Böden mit Hanf, Tempo-Assistent (I35), Resiliente Städte (ohne Zahl), Nachhaltige Biomasse B12 (ohne Zahl), Biopolymere B08, On-Demand-Fertigung B13, Bodensanierung metallbelasteter Äcker (ohne Zahl). Die zehn mit Potenzialrechnung ergeben zusammen -0.5 bis -3.0 Gt CO₂e/yr. B08, B12 und B13 bleiben unter den 59 Hebeln, die übrigen gehören nicht dazu. Alle zählen in keiner Summe mit.
+Vierzehn Hebel ohne ausreichenden Beleg stehen in `canon/data/zu_pruefen.yaml`: Holzbau, grüner Wasserstoff, CO₂-Abscheidung Industrie, klinkerarmer Zement (neu 2026-12-22), Brennstoffwende der Schifffahrt (neu 2026-12-23), elektrische Lkw und Busse, Grüngürtel, sichere Nutzung belasteter Böden mit Hanf, Tempo-Assistent (I35), Resiliente Städte (ohne Zahl), Nachhaltige Biomasse B12 (ohne Zahl), Biopolymere B08, On-Demand-Fertigung B13, Bodensanierung metallbelasteter Äcker (ohne Zahl). Die elf mit Potenzialrechnung ergeben zusammen -0.5 bis -3.4 Gt CO₂e/yr. B08, B12 und B13 bleiben unter den 59 Hebeln, die übrigen gehören nicht dazu. Alle zählen in keiner Summe mit.
 
 ---
 
