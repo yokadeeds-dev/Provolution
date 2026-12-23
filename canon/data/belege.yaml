@@ -1,10 +1,22 @@
 # Belege für Kanon-Zahlen (Stufe 1: Skript gegen Quelle)
 # Geprüft von _tools/check_belege.py (CI: data-consistency). Schema: canon/belege/README.md
-# Version 0.1 (Pilot, 2026-12-21): 7 Werte belegt, übrige unter "offen". 2026-12-21: D16, D20 aus Griscom 2017 SI Tab. S4. 2026-12-21: D21 neu, Moor-Wiederherstellung von D16 nach D21. 2026-12-22: C15, D14, I39, I40 neu, D22 offen (in der CH4-Schicht enthalten). 2026-12-22: I41 und B14 neu.
+# Version 0.1 (Pilot, 2026-12-21): 7 Werte belegt, übrige unter "offen". 2026-12-21: D16, D20 aus Griscom 2017 SI Tab. S4. 2026-12-21: D21 neu, Moor-Wiederherstellung von D16 nach D21. 2026-12-22: C15, D14, I39, I40 neu, D22 offen (in der CH4-Schicht enthalten). 2026-12-22: I41 und B14 neu. 2026-12-23: I42 neu.
 
 version: "0.1"
 
 quellen:
+  ipcc_ar6_wg3_kap12_sm_schiff:
+    titel: "IPCC AR6 WGIII (2022), Kap. 12, Supplementary Material, 12.SM.1.2 Transport, Shipping"
+    url: "https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter12_SM.pdf"
+    typ: auszug
+    datei: canon/belege/auszuege/ipcc_ar6_wg3_kap12_sm_schiff.txt
+    pdf_sha256: null
+  oecd2025_schiff:
+    titel: "OECD (2025): Analysing recent trends and drivers of maritime transport CO2 emissions, nach Environment+Energy Leader"
+    url: "https://environmentenergyleader.com/stories/shipping-co2-emissions-rise-9-percent-since-2019,107317"
+    typ: auszug
+    datei: canon/belege/auszuege/oecd2025_schiff.txt
+    pdf_sha256: null
   unepccc2024_industrie:
     titel: "UNEP Copenhagen Climate Centre 2024: Sectoral greenhouse gas emissions reduction potentials in 2035, Industrie"
     url: "https://unepccc.org/wp-content/uploads/2024/10/sectoral-greenhouse-gas-emissions-reductions-potentials-in-2035.pdf"
@@ -335,6 +347,17 @@ belege:
       pkw_prozent: {wert: 45.1, einheit: "% von verkehr_gt", bedeutung: bestand, quelle: owid_transport, zitat: "contributing 45.1%"}  # Bestand der Pkw- und Bus-Emissionen als Teil von verkehr_gt, nur Nenner der Überschneidung
     rechnung: "-(epkw_tief_gt + epkw_hoch_gt) / 2 * (1 - (oepnv_gt + rad_gt) / (verkehr_gt * pkw_prozent / 100)) * (1 - effizienz_gt / (verkehr_gt * pkw_prozent / 100))"
     hinweis: "2030, ±50 %. Überschneidung mit I39 und I33 multiplikativ abgezogen (Setzung von Provolution). Kosten beim IPCC 'variable'; unter 100 USD/t gestützt durch Lam & Mercure 2022 (DEC_2026-12-22_i41_elektroautos)"
+
+  - id: I42
+    ziel: co2_master.yaml#domains.I_mobilitaet.apps.I42_effiziente_schifffahrt
+    wert: -0.25
+    rolle: einsparung
+    zahlen:
+      schiff_mt: {wert: 972.8, einheit: "Mt CO2/Jahr", bedeutung: bestand, quelle: oecd2025_schiff, zitat: "increasing from 889.5 to 972.8 million metric tons"}
+      minderung: {wert: 39, einheit: "%", bedeutung: minderungsanteil, quelle: ipcc_ar6_wg3_kap12_sm_schiff, seite: "S. 12SM-5", zitat: "an emissions reduction potential of 39% (range 30 to 56%) compared to business as usual is quoted"}
+      biokraftstoff: {wert: 33.3, einheit: "%", bedeutung: minderungsanteil, quelle: ipcc_ar6_wg3_kap12_sm_schiff, seite: "S. 12SM-5", zitat: "one-third (33.3%) of the potential is assumed to be for biofuels and is excluded"}  # Teil der Minderung, der wieder wegfällt; nur zusammen mit schiff_mt und minderung
+    rechnung: "-schiff_mt * minderung / 100 * (1 - biokraftstoff / 100) / 1000"
+    hinweis: "Bandbreite -0.19 bis -0.36. IPCC rechnet mit 1.8 Gt Ausstoß ohne Maßnahmen (0.5 Gt); hier heutiger Bestand (Setzung von Provolution, DEC_2026-12-23_i42_schifffahrt). Gegenprobe: CE Delft 2023 ohne Kraftstoffe 0.13-0.27, Weltbank 2025 0.25 ohne Mehrkosten"
 
   - id: C11
     ziel: co2_master.yaml#domains.C_energy.apps.C11_erneuerbare

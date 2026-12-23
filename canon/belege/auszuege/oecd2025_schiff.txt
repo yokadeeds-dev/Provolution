@@ -1,0 +1,6 @@
+# Auszug: OECD (2025), Analysing recent trends and drivers of maritime transport CO2 emissions, berichtet von Environment+Energy Leader, 2025-12-11.
+# URL: https://environmentenergyleader.com/stories/shipping-co2-emissions-rise-9-percent-since-2019,107317
+# OECD-Seite: https://www.oecd.org/en/publications/analysing-recent-trends-and-drivers-of-maritime-transport-co-emission_6bb2bd69-en.html (bestätigt dort: +9.3 % von 2019 bis 2024)
+# Abgerufen: 2026-12-23 über ein Web-Abruf-Werkzeug. Die Mt-Zahl stammt aus dem Bericht über die OECD-Studie, nicht aus der Studie selbst.
+
+increasing from 889.5 to 972.8 million metric tons
