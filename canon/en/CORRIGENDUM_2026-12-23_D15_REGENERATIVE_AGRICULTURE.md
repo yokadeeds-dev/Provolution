@@ -25,6 +25,8 @@
 
 All values in Gt CO₂(eq)/yr; percentages relative to 57.7 Gt CO₂eq (2024). All totals remain *screened potentials under stated assumptions*, **not forecasts**.
 
+> The totals above are superseded by [`CORRIGENDUM_2026-12-23_D16_FOREST_BIOCHAR.md`](CORRIGENDUM_2026-12-23_D16_FOREST_BIOCHAR.md).
+
 ## 3. Known remaining issues
 
 - The carbon gain per hectare is disputed: [Chaplot & Smith 2023](https://doi.org/10.1111/gcb.16917) report 0.03 instead of 0.32 t C/ha/yr; [Poeplau et al. 2024](https://doi.org/10.1111/gcb.17128) reject their study selection.

@@ -7,6 +7,8 @@
 **Hinweis 2026-12-12:** Datierter Stand v1.5. Die Baseline (55 Gt) ist seither durch 57,7 Gt (UNEP 2024) ersetzt (`canon/decisions/DEC_2026-12-12_baseline_global_emissions.md`), aktuelle Werte stehen in `canon/STATUS.md` und `canon/data/*.yaml`. Die Prozentwerte unten gelten für 55 Gt.
 **Zweck:** ehrliche Gesamtbilanz aller Provolution-Hebel inkl. Effekte 2./3. Ordnung, mit klar dokumentierten Annahmen, Unsicherheiten und Quellen.
 
+> ⚠️ **Update 2026-12-23 (Wald und Biokohle):** D16 ist neu aufgeteilt: −2,3 statt −3,368 (`canon/decisions/DEC_2026-12-23_d16_wald_biokohle.md`). Aktuell: Schicht 1 −28,85 Gt (50,0 %), netto Szenario B −15,4 Gt (26,7 %), alle Treibhausgase brutto −34,82, netto −19,7 Gt CO₂eq. Diese Werte ersetzen die in den folgenden Hinweisen.
+
 > ⚠️ **Update 2026-12-23 (Regenerative Landwirtschaft):** D15 ist hergeleitet: −0,372 statt −4,0, zählt jetzt zusätzlich zu D16 (`canon/decisions/DEC_2026-12-23_d15_regenerative_landwirtschaft.md`). Aktuell: Schicht 1 −29,92 Gt (51,9 %), netto Szenario B −16,1 Gt (27,8 %), alle Treibhausgase brutto −35,89, netto −20,4 Gt CO₂eq. Diese Werte ersetzen die in den folgenden Hinweisen.
 
 > ⚠️ **Update 2026-12-23 (Luftverkehr):** I43 ist neu mit −0,12 (`canon/decisions/DEC_2026-12-23_i43_luftverkehr.md`). Aktuell: Schicht 1 −29,55 Gt (51,2 %), netto Szenario B −15,8 Gt (27,4 %), alle Treibhausgase brutto −35,52, netto −20,2 Gt CO₂eq. Diese Werte ersetzen die in den folgenden Hinweisen.

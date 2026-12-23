@@ -1,5 +1,5 @@
 scenario,L1 direct,L2 cascades,L3 follow-on,Rebound,Bottlenecks,Climate,sum_check
-S · stress test 50%,113.5,1.0,0.0,-26.9,9.0,3.3,100.0
-A · conservative,105.6,0.7,0.0,-13.2,5.1,1.8,100.0
-B · expected value,101.3,1.2,0.0,-7.8,3.7,1.6,100.0
-C · optimistic,94.9,1.6,0.0,-0.4,2.9,1.0,100.0
+S · stress test 50%,112.5,1.0,0.0,-26.6,9.6,3.5,100.0
+A · conservative,105.0,0.7,0.0,-13.1,5.5,1.9,100.0
+B · expected value,100.9,1.3,0.0,-7.7,3.9,1.7,100.0
+C · optimistic,94.6,1.6,0.0,-0.4,3.1,1.1,100.0

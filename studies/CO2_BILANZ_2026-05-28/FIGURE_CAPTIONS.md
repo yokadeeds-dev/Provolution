@@ -1,17 +1,17 @@
 # Provolution CO₂-Bilanz — Abbildungslegenden (submission-ready)
 
 Monte-Carlo-Unsicherheitsstudie, n = 10 000 Iterationen pro Szenario, seed = 42.
-Datengrundlage: `co2_master.yaml` v1.23 (Schicht 1 = −29,92 Gt, live gelesen) + Bilanz-Studie §6, Schicht 2/3 bereinigt. Stand 2026-12-23 (`canon/decisions/DEC_2026-12-21_co2_posten_vorschlag.md`).
+Datengrundlage: `co2_master.yaml` v1.25 (Schicht 1 = −28,85 Gt, live gelesen) + Bilanz-Studie §6, Schicht 2/3 bereinigt. Stand 2026-12-23 (`canon/decisions/DEC_2026-12-21_co2_posten_vorschlag.md`).
 Globale Baseline: UNEP Emissions Gap Report 2025 (Jahr 2024) = 57,7 Gt CO₂eq/yr; live aus `canon/data/co2_master.yaml`.
 
 Szenarien:
 
 | Kürzel | Szenario | impl | rebound | Median (Gt CO₂eq/yr) | 90 % KI | % Baseline |
 |---|---|---|---|---|---|---|
-| **S** | Stresstest 50 %-Umsetzung | 50 % | 30 % | −2,59 | [−5,5; −0,0] | 4,5 % |
-| **A** | konservativ-realistisch | 70 % | 20 % | −11,9 | [−15,8; −8,4] | 20,7 % |
-| **B** | mittel-realistisch (Erwartungswert) | 75 % | 15 % | −16,1 | [−20,4; −12,1] | 27,8 % |
-| **C** | optimistisch-realistisch | 85 % | 8 % | −22,8 | [−27,8; −18,2] | 39,6 % |
+| **S** | Stresstest 50 %-Umsetzung | 50 % | 30 % | −2,22 | [−5,0; +0,3] | 3,8 % |
+| **A** | konservativ-realistisch | 70 % | 20 % | −11,3 | [−15,0; −7,9] | 19,7 % |
+| **B** | mittel-realistisch (Erwartungswert) | 75 % | 15 % | −15,4 | [−19,6; −11,6] | 26,7 % |
+| **C** | optimistisch-realistisch | 85 % | 8 % | −22,0 | [−26,8; −17,6] | 38,1 % |
 
 Negative Werte = Netto-Reduktion. Alle Kennzahlen sind reproduzierbar aus
 `monte_carlo.py` (Single Source of Truth); die Figuren-Skripte importieren das

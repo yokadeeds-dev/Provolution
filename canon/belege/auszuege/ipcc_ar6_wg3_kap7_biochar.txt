@@ -1,0 +1,9 @@
+# Auszug: IPCC AR6 WGIII (2022), Kap. 7, Abschnitt Biochar.
+# Bericht: https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter07.pdf
+# Gelesen über die Zweitquelle https://robertinventor.substack.com/p/dare-to-hope-climate-restoration (zitiert den IPCC-Text),
+# abgerufen 2026-12-23 über ein Web-Abruf-Werkzeug. Der Bericht selbst war an dieser Stelle nicht lesbar; Wortlaut und Seite noch nicht bestätigt.
+
+[Biochar, Zitat laut Zweitquelle; Einheit dort ausgeschrieben als gigatons per year]
+technical potential of 2.6 (0.2–6.6)
+of which 1.1 (0.3–1.8)
+available up to USD100 per ton of CO2
