@@ -25,6 +25,8 @@
 
 All values in Gt CO₂(eq)/yr; percentages relative to 57.7 Gt CO₂eq (2024). All totals remain *screened potentials under stated assumptions*, **not forecasts**.
 
+> The totals above are superseded by [`CORRIGENDUM_2026-12-23_I43_AVIATION.md`](CORRIGENDUM_2026-12-23_I43_AVIATION.md).
+
 ## 3. Known remaining issues
 
 - Applying the IPCC percentage to current emissions is a Provolution assumption.

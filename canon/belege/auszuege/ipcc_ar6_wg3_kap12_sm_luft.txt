@@ -1,0 +1,9 @@
+# Auszug: IPCC AR6 WGIII (2022), Kap. 12, Supplementary Material, Abschnitt 12.SM.1.2 Transport, Aviation, S. 12SM-5.
+# URL: https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter12_SM.pdf
+# Abgerufen: 2026-12-23 über ein Web-Abruf-Werkzeug (kurze Zitate). Wortlaut gegen das PDF noch nicht bestätigt.
+
+[S. 12SM-5, Zitate]
+For aviation, limited estimates are available.
+Emissions reduction potentials (excluding biofuels) in the range of 0.12 to 0.32 GtCO2 are reported
+(ICAO 2019; ICCT 2020; IEA 2020)
+but underlying assumptions are not very well documented.

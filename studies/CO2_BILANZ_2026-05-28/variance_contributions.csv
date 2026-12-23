@@ -1,5 +1,5 @@
 scenario,S1 direkt,S2 Kaskaden,S3 Folge,Rebound,Engpässe,Klima,sum_check
-S · Stresstest 50%,113.1,1.0,0.0,-26.7,9.3,3.4,100.0
-A · konservativ,105.3,0.7,0.0,-13.2,5.3,1.8,100.0
-B · Erwartungswert,101.1,1.2,0.0,-7.7,3.8,1.6,100.0
+S · Stresstest 50%,113.2,1.0,0.0,-26.8,9.2,3.4,100.0
+A · konservativ,105.4,0.7,0.0,-13.2,5.3,1.8,100.0
+B · Erwartungswert,101.2,1.2,0.0,-7.8,3.8,1.6,100.0
 C · optimistisch,94.8,1.6,0.0,-0.4,3.0,1.0,100.0

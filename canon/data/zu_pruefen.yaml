@@ -8,12 +8,12 @@
 # Vorzeichen: negativ = weniger Emissionen. Einheit: Gt CO2e/Jahr. Geprüft von _tools/check_belege.py.
 # zahlen.art: annahme = Setzung von Provolution; quelle = Zahl aus der genannten Quelle.
 
-version: "0.5"  # 2026-12-23: Brennstoffwende der Schifffahrt ergänzt; 2026-12-22: B08 Biopolymere, B13 On-Demand-Fertigung ergänzt; 2026-12-22: B12 Biomasse ergänzt (ohne Zahl)
+version: "0.6"  # 2026-12-23: weniger fliegen, Kondensstreifen, E-Kerosin ergänzt; 2026-12-23: Brennstoffwende der Schifffahrt ergänzt; 2026-12-22: B08 Biopolymere, B13 On-Demand-Fertigung ergänzt; 2026-12-22: B12 Biomasse ergänzt (ohne Zahl)
 datum: "2026-12-23"
 zaehlt_in_summe: false
 
 summe:
-  prognose: [-3.41, -0.53]  # einfache Addition der Grenzen; Wasserstoff überlappt B11, CCS nicht (eigene Zeile bei IPCC, geprüft 2026-12-22)
+  prognose: [-4.33, -0.67]  # einfache Addition der Grenzen; Wasserstoff überlappt B11, CCS nicht (eigene Zeile bei IPCC, geprüft 2026-12-22)
   hinweis: "Obergrenze ohne Abzug von Überschneidungen; IPCC warnt, dass sich Potenziale nicht ohne Weiteres summieren lassen"
 
 eintraege:
@@ -87,6 +87,46 @@ eintraege:
     rechnung_tief: "-(ausstoss - effizienz_i42) * anteil_tief * minderung"
     prognose: [-0.41, -0.03]
     fehlt: "Kosten über 100 USD/t (2040 rund 230-240, 2050 rund 300 USD/t, Longva et al. 2024, https://doi.org/10.1016/j.martra.2024.100112); zusätzlicher Grünstrom, nicht in C11 enthalten; Auflage strenge Grenzwerte für Ammoniak, NOx und Lachgas. Prüfung: studies/SCHIFFFAHRT_2026-12-23/PRUEFUNG_BRENNSTOFFWENDE_2026-12-23.md"
+
+  weniger_fliegen:
+    name: "Weniger fliegen (Vielflieger, Bahn statt Kurzstrecke)"
+    frueher: "neu 2026-12-23, aus der Prüfung des Luftverkehrs (I43)"
+    zahlen:
+      ausstoss: {wert: 0.942, einheit: "Gt CO2/Jahr", quelle: "IATA 2025, Luftverkehr 2024 (wie I43, belege.yaml)"}
+      effizienz_i43: {wert: 0.12, einheit: "Gt CO2/Jahr", quelle: "co2_master.yaml, I43 Effizienter Luftverkehr, vorab abgezogen"}
+      anteil_hoch: {wert: 0.40, einheit: "Anteil weniger THG bis 2050", quelle: "IPCC AR6 WGIII, 10-40 %, nach https://climateactiontracker.org/sectors/aviation/mitigation-options"}
+      anteil_tief: {wert: 0.10, einheit: "Anteil weniger THG bis 2050", quelle: "IPCC AR6 WGIII, 10-40 %, nach https://climateactiontracker.org/sectors/aviation/mitigation-options"}
+    rechnung_hoch: "-(ausstoss - effizienz_i43) * anteil_hoch"
+    rechnung_tief: "-(ausstoss - effizienz_i43) * anteil_tief"
+    prognose: [-0.33, -0.08]
+    fehlt: "Kosten je Tonne und ein benanntes Instrument (etwa Abgabe für Vielflieger); höchstens 1 % der Menschen verursachen mehr als die Hälfte der Emissionen im Passagierverkehr (Gössling & Humpe 2020, https://doi.org/10.1016/j.gloenvcha.2020.102194). Prüfung: studies/LUFTVERKEHR_2026-12-23/PRUEFUNG_LUFTVERKEHR_2026-12-23.md"
+
+  kondensstreifen:
+    name: "Kondensstreifen vermeiden (Flughöhe anpassen; CO2e, kein CO2)"
+    frueher: "neu 2026-12-23, aus der Prüfung des Luftverkehrs (I43)"
+    zahlen:
+      ausstoss: {wert: 0.942, einheit: "Gt CO2/Jahr", quelle: "IATA 2025, Luftverkehr 2024 (wie I43, belege.yaml)"}
+      verhaeltnis_hoch: {wert: 0.57, einheit: "Schaden Kondensstreifen je Schaden CO2", quelle: "Johansson et al. 2025, https://doi.org/10.1038/s41467-025-64355-5 (Mitte rund 0,15)"}
+      verhaeltnis_tief: {wert: 0.075, einheit: "Schaden Kondensstreifen je Schaden CO2", quelle: "Johansson et al. 2025, https://doi.org/10.1038/s41467-025-64355-5"}
+      vermeidbar: {wert: 0.73, einheit: "Anteil", quelle: "Martín Frías et al. 2024, https://doi.org/10.1088/2634-4505/ad310c (nur Zusammenfassung gelesen)"}
+    rechnung_hoch: "-ausstoss * verhaeltnis_hoch * vermeidbar"
+    rechnung_tief: "-ausstoss * verhaeltnis_tief * vermeidbar"
+    prognose: [-0.39, -0.05]
+    fehlt: "Sichere Vorhersage der Luftschichten und Nachweis im Regelbetrieb; Umrechnung in CO2e über Schadenskosten ist eine Setzung von Provolution. Bei einem Beleg gehört der Wert in eine eigene Nicht-CO2-Schicht, nicht in Schicht 1"
+
+  e_kerosin:
+    name: "E-Kerosin aus grünem Strom statt fossilem Kerosin"
+    frueher: "neu 2026-12-23, aus der Prüfung des Luftverkehrs (I43)"
+    zahlen:
+      ausstoss: {wert: 0.942, einheit: "Gt CO2/Jahr", quelle: "IATA 2025, Luftverkehr 2024 (wie I43, belege.yaml)"}
+      effizienz_i43: {wert: 0.12, einheit: "Gt CO2/Jahr", quelle: "co2_master.yaml, I43 Effizienter Luftverkehr, vorab abgezogen"}
+      anteil_hoch: {wert: 0.35, einheit: "Anteil am Kerosin 2050", quelle: "EU-Quote ReFuelEU Aviation, hier weltweit angenommen, https://transport.ec.europa.eu/transport-modes/air/environment/refueleu-aviation_en"}
+      anteil_tief: {wert: 0.012, einheit: "Anteil am Kerosin 2030", quelle: "EU-Quote ReFuelEU Aviation, hier weltweit angenommen, https://transport.ec.europa.eu/transport-modes/air/environment/refueleu-aviation_en"}
+      minderung: {wert: 0.70, einheit: "Anteil weniger THG im Lebensweg", art: annahme}
+    rechnung_hoch: "-(ausstoss - effizienz_i43) * anteil_hoch * minderung"
+    rechnung_tief: "-(ausstoss - effizienz_i43) * anteil_tief * minderung"
+    prognose: [-0.20, -0.01]
+    fehlt: "Kosten über 100 USD/t (nötiger CO2-Preis 110-350 USD/t im Jahr 2050, ICCT 2022, https://theicct.org/publication/fuels-us-eu-cost-ekerosene-mar22/); zusätzlicher Grünstrom, nicht in C11 enthalten"
 
   green_belts:
     name: "Grüngürtel und Stadtbäume"
