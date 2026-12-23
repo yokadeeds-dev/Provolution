@@ -7,14 +7,14 @@ Schicht 1 = -29.92 = Σ Hebel × Overlap-Faktor (geprüft)
 TOP 15 · CO₂-Netto (Swing = |Δ oben − Δ unten|)
   Szenario-Parameter  Umsetzungsrate                     Swing  3.93   (+1.32 … -2.62)
   Szenario-Parameter  Rebound-Rate                       Swing  2.76   (+1.15 … -1.61)
-  Hebel               C11_erneuerbare                    Swing  2.40   (+1.20 … -1.20)
+  Hebel               D16_co2_senken_boden               Swing  2.19   (+1.33 … -0.85)
+  Hebel               C11_erneuerbare                    Swing  2.00   (+1.37 … -0.64)
   Szenario-Parameter  Material-Engpässe                  Swing  2.00   (+1.00 … -1.00)
   Overlap             Overlap C_energy                   Swing  1.62   (-0.81 … +0.81)
   Szenario-Parameter  Klima-Verschlechterung             Swing  1.50   (+0.50 … -1.00)
-  Hebel               D16_co2_senken_boden               Swing  1.07   (+0.54 … -0.54)
   Hebel               D20_entwaldungsstopp               Swing  0.93   (+0.46 … -0.46)
+  Hebel               B07_kreislaufwirtschaft            Swing  0.87   (+0.87 … +0.00)
   Overlap             Overlap B_production               Swing  0.80   (-0.40 … +0.40)
-  Hebel               B07_kreislaufwirtschaft            Swing  0.71   (+0.35 … -0.35)
   Hebel               B11_transformation                 Swing  0.57   (+0.29 … -0.29)
   Szenario-Parameter  Schicht 2 Kaskaden                 Swing  0.46   (+0.25 … -0.22)
   Hebel               C12_speicher                       Swing  0.46   (+0.23 … -0.23)
@@ -24,24 +24,24 @@ TOP 15 · CO₂-Netto (Swing = |Δ oben − Δ unten|)
 TOP 10 · all-GHG-Netto
   Szenario-Parameter  Umsetzungsrate                     Swing  4.80
   Szenario-Parameter  Rebound-Rate                       Swing  2.77
-  Hebel               C11_erneuerbare                    Swing  2.40
+  Hebel               D16_co2_senken_boden               Swing  2.18
   Szenario-Parameter  Material-Engpässe                  Swing  2.00
+  Hebel               C11_erneuerbare                    Swing  2.00
   Gasmenge            CH₄-Menge                          Swing  1.88
   Overlap             Overlap C_energy                   Swing  1.62
   Szenario-Parameter  Klima-Verschlechterung             Swing  1.50
-  Hebel               D16_co2_senken_boden               Swing  1.07
   Hebel               D20_entwaldungsstopp               Swing  0.93
-  Overlap             Overlap B_production               Swing  0.80
+  Hebel               B07_kreislaufwirtschaft            Swing  0.87
 
 Varianz-Zerlegung Schicht 1 (Eingangsunsicherheit der Hebel-Werte):
-  C11_erneuerbare                     56.3 %
-  D16_co2_senken_boden                11.2 %
-  D20_entwaldungsstopp                 8.3 %
-  B07_kreislaufwirtschaft              4.8 %
-  B11_transformation                   3.2 %
-  C12_speicher                         2.0 %
-  I39_umstieg_oepnv_rad                1.9 %
-  C13_smart_grid                       1.5 %
-  Top 3 zusammen: 75.8 %
+  D16_co2_senken_boden                37.7 %
+  C11_erneuerbare                     32.5 %
+  B07_kreislaufwirtschaft              7.8 %
+  D20_entwaldungsstopp                 6.6 %
+  B11_transformation                   2.5 %
+  C12_speicher                         1.6 %
+  I39_umstieg_oepnv_rad                1.5 %
+  C13_smart_grid                       1.2 %
+  Top 3 zusammen: 78.0 %
 
-Implizite Streuung von Schicht 1 aus Hebel-Bandbreiten (unabhängig): σ = 1.03 Gt = 3.4 % · monte_carlo.py nimmt pauschal 10 % an
+Implizite Streuung von Schicht 1 aus Hebel-Bandbreiten (unabhängig): σ = 1.15 Gt = 3.9 % · monte_carlo.py nimmt pauschal 10 % an
