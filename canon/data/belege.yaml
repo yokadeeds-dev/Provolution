@@ -5,6 +5,12 @@
 version: "0.1"
 
 quellen:
+  ipcc_ar6_wg3_kap7_agroforst:
+    titel: "IPCC AR6 WGIII (2022), Kap. 7, Agroforestry (über Zweitquelle)"
+    url: "https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter07.pdf"
+    typ: auszug
+    datei: canon/belege/auszuege/ipcc_ar6_wg3_kap7_agroforst.txt
+    pdf_sha256: null
   roe2024_folien:
     titel: "Roe (2024), IPCC Expert Meeting on Reconciling Land Use Emissions, Ispra: Einzelwerte aus Roe et al. 2021 (https://doi.org/10.1111/gcb.15873)"
     url: "https://www.ipcc-nggip.iges.or.jp/public/mtdocs/pdfiles/2407_EM_Land/114_Roe_IPCC EM_Land Mitigation Potentials.pdf"
@@ -294,12 +300,12 @@ belege:
 
   - id: D14
     ziel: co2_master.yaml#domains.D_food_land.apps.D14_agroforst
-    wert: -0.439
+    wert: -0.8
     rolle: einsparung
     zahlen:
-      kosteneffizient_tg: {wert: 439, einheit: "Tg CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "25", zitat: "All 1,040 469 – 1,855 42% 439 0% 0"}
-    rechnung: "-kosteneffizient_tg / 1000"
-    hinweis: "Trees in Croplands, Tab. S4, Spalte <2°C Mitigation (42 % des Maximums 1.040), < 100 USD/t, Bezugsjahr 2030; Acker mit wenig Baumbestand, ohne Ertragsverlust (Tab. S2, S. 15) (DEC_2026-12-22_belegte_hebel_aufnahme)"
+      agroforst_gt: {wert: 0.8, einheit: "Gt CO2e/Jahr", bedeutung: einsparung, quelle: ipcc_ar6_wg3_kap7_agroforst, seite: "unbekannt", zitat: "0.8 (0.4-1.1) Gt of CO2eq per year"}
+    rechnung: "-agroforst_gt"
+    hinweis: "< 100 USD/t, Mittel 2020-2050, Acker und Weide. Roe et al. 2021 (https://doi.org/10.1111/gcb.15873): 1.1, Regionalwerte im Volltext 0.19 + 0.37 + 0.26 + 0.18 + 0.13 = 1.13; das ist die Obergrenze des IPCC. Erste Quelle: Griscom et al. 2017, SI Tab. S4, S. 25, nur Acker: 0.439. Bandbreite -0.4 bis -1.1 (DEC_2026-12-26_d14_agroforst)"
 
   - id: D15
     ziel: co2_master.yaml#domains.D_food_land.apps.D15_regen_landwirtschaft
