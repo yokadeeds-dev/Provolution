@@ -18,8 +18,8 @@ TOP 15 · CO₂-Netto (Swing = |Δ oben − Δ unten|)
   Hebel               B11_transformation                 Swing  0.57   (+0.28 … -0.29)
   Szenario-Parameter  Schicht 2 Kaskaden                 Swing  0.47   (+0.24 … -0.22)
   Hebel               C12_speicher                       Swing  0.45   (+0.23 … -0.23)
+  Hebel               D21_moorschutz_wiedervernaessung   Swing  0.44   (+0.30 … -0.15)
   Hebel               D14_agroforst                      Swing  0.44   (+0.25 … -0.19)
-  Hebel               I39_umstieg_oepnv_rad              Swing  0.44   (+0.22 … -0.22)
 
 TOP 10 · all-GHG-Netto
   Szenario-Parameter  Umsetzungsrate                     Swing  4.72
@@ -34,14 +34,14 @@ TOP 10 · all-GHG-Netto
   Hebel               B07_kreislaufwirtschaft            Swing  0.87
 
 Varianz-Zerlegung Schicht 1 (Eingangsunsicherheit der Hebel-Werte):
-  D16_co2_senken_boden                36.2 %
-  C11_erneuerbare                     30.7 %
-  D20_entwaldungsstopp                 9.8 %
+  D16_co2_senken_boden                35.9 %
+  C11_erneuerbare                     30.5 %
+  D20_entwaldungsstopp                 9.7 %
   B07_kreislaufwirtschaft              7.4 %
   B11_transformation                   2.4 %
   C12_speicher                         1.5 %
+  D21_moorschutz_wiedervernaessung     1.5 %
   D14_agroforst                        1.5 %
-  I39_umstieg_oepnv_rad                1.5 %
-  Top 3 zusammen: 76.7 %
+  Top 3 zusammen: 76.2 %
 
-Implizite Streuung von Schicht 1 aus Hebel-Bandbreiten (unabhängig): σ = 1.18 Gt = 4.1 % · monte_carlo.py nimmt pauschal 10 % an
+Implizite Streuung von Schicht 1 aus Hebel-Bandbreiten (unabhängig): σ = 1.19 Gt = 4.1 % · monte_carlo.py nimmt pauschal 10 % an
