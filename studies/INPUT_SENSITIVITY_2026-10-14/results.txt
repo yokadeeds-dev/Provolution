@@ -12,7 +12,7 @@ TOP 15 · CO₂-Netto (Swing = |Δ oben − Δ unten|)
   Hebel               C11_erneuerbare                    Swing  2.00   (+1.36 … -0.64)
   Overlap             Overlap C_energy                   Swing  1.62   (-0.81 … +0.81)
   Szenario-Parameter  Klima-Verschlechterung             Swing  1.50   (+0.50 … -1.00)
-  Hebel               D20_entwaldungsstopp               Swing  0.92   (+0.46 … -0.46)
+  Hebel               D20_entwaldungsstopp               Swing  1.14   (+0.70 … -0.44)
   Hebel               B07_kreislaufwirtschaft            Swing  0.87   (+0.87 … +0.00)
   Overlap             Overlap B_production               Swing  0.79   (-0.40 … +0.40)
   Hebel               B11_transformation                 Swing  0.57   (+0.29 … -0.28)
@@ -30,18 +30,18 @@ TOP 10 · all-GHG-Netto
   Gasmenge            CH₄-Menge                          Swing  1.88
   Overlap             Overlap C_energy                   Swing  1.61
   Szenario-Parameter  Klima-Verschlechterung             Swing  1.50
-  Hebel               D20_entwaldungsstopp               Swing  0.92
+  Hebel               D20_entwaldungsstopp               Swing  1.14
   Hebel               B07_kreislaufwirtschaft            Swing  0.86
 
 Varianz-Zerlegung Schicht 1 (Eingangsunsicherheit der Hebel-Werte):
-  D16_co2_senken_boden                38.0 %
-  C11_erneuerbare                     32.3 %
-  B07_kreislaufwirtschaft              7.8 %
-  D20_entwaldungsstopp                 6.6 %
-  B11_transformation                   2.5 %
+  D16_co2_senken_boden                36.6 %
+  C11_erneuerbare                     31.2 %
+  D20_entwaldungsstopp                 9.9 %
+  B07_kreislaufwirtschaft              7.5 %
+  B11_transformation                   2.4 %
   C12_speicher                         1.6 %
   I39_umstieg_oepnv_rad                1.5 %
-  C13_smart_grid                       1.2 %
-  Top 3 zusammen: 78.1 %
+  C13_smart_grid                       1.1 %
+  Top 3 zusammen: 77.7 %
 
-Implizite Streuung von Schicht 1 aus Hebel-Bandbreiten (unabhängig): σ = 1.15 Gt = 4.0 % · monte_carlo.py nimmt pauschal 10 % an
+Implizite Streuung von Schicht 1 aus Hebel-Bandbreiten (unabhängig): σ = 1.18 Gt = 4.1 % · monte_carlo.py nimmt pauschal 10 % an

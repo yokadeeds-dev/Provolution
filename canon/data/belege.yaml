@@ -280,7 +280,7 @@ belege:
     zahlen:
       kosteneffizient_tg: {wert: 2897, einheit: "Tg CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "23", zitat: "All 3,603 2,999 – 4,209 80% 2,897 50% 1,816"}
     rechnung: "-kosteneffizient_tg / 1000"
-    hinweis: "Avoided Forest Conversion, Tab. S4, Spalte <2°C Mitigation (80 % des Maximums 3.603), Bezugsjahr 2030; ohne Mangroven, Moore und bewirtschaftete Wälder (Tab. S2)"
+    hinweis: "Avoided Forest Conversion, Tab. S4, Spalte <2°C Mitigation (80 % des Maximums 3.603), Bezugsjahr 2030; ohne Mangroven, Moore und bewirtschaftete Wälder (Tab. S2). Zweite Quellen: IPCC AR6 WGIII Tab. 12.3, Schutz natürlicher Ökosysteme 4.03 bis 4.25 minus schon gezählter Moor- und Küstenschutz = 3.1 bis 3.3 (eigene Rechnung); Roe et al. 2021 3.6 (https://doi.org/10.1111/gcb.15873); Austin et al. 2020 0.3 bis 1.8 (https://doi.org/10.1038/s41467-020-19578-z). Bandbreite -1.8 bis -3.6 (DEC_2026-12-26_d20_zweite_quelle)"
 
   - id: D21
     ziel: co2_master.yaml#domains.D_food_land.apps.D21_moorschutz_wiedervernaessung
