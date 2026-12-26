@@ -60,9 +60,9 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
 | C11 | ERNEUERBARE INTEGRATION | erneuerbare | band4-canonical | -11.04 | konsistent |
-| C12 | ENERGIE-SPEICHERUNG | speicher | band4-canonical | -2.1 | konsistent |
-| C13 | SMART GRIDS | smart_grid | band4-canonical | -1.8 | konsistent |
-| C14 | DEZENTRALE VERSORGUNG | dezentral | band4-canonical | -1.2 | konsistent |
+| C12 | ENERGIE-SPEICHERUNG | speicher | band4-canonical | 0.0 | v1.38: kein Zusatz in der CO₂-Schicht, Wirkung steht in C11 (`canon/decisions/DEC_2026-12-26_c12_c14_ermoeglicher.md`). Bis 2026-12-26 -2.1 ohne Herleitung, voll mit C11 verrechnet |
+| C13 | SMART GRIDS | smart_grid | band4-canonical | 0.0 | v1.38: kein Zusatz in der CO₂-Schicht, Wirkung steht in C11 (`canon/decisions/DEC_2026-12-26_c12_c14_ermoeglicher.md`). Bis 2026-12-26 -1.8 ohne Herleitung, voll mit C11 verrechnet |
+| C14 | DEZENTRALE VERSORGUNG | dezentral | band4-canonical | 0.0 | v1.38: kein Zusatz in der CO₂-Schicht, Wirkung steht in C11 (`canon/decisions/DEC_2026-12-26_c12_c14_ermoeglicher.md`). Bis 2026-12-26 -1.2 ohne Herleitung, voll mit C11 verrechnet |
 | C15 | GEBÄUDEBETRIEB | gebaeudebetrieb | yaml-only | -0.70 | neu 2026-12-22: IPCC AR6 WGIII Tab. 12.4, nur direkte Emissionen (0,5–1,0), < 100 USD/t, 2030; Stromteil liegt in C11. Ersetzt die Kandidaten Gebäude-Sanierung und Wärmepumpen. SEC-J nicht bewertet (`canon/decisions/DEC_2026-12-22_belegte_hebel_aufnahme.md`) |
 
 ### Domain D — Ernährung & Landnutzung (9)
@@ -190,7 +190,7 @@ Plus verwandter Hebel **D19 Algen-Bioraffinerie** (AUTO_INTEGRATE Kategorie B Ka
 
 ## Zu prüfen (Prognose, zählt nicht)
 
-Achtzehn Einträge ohne ausreichenden Beleg stehen in `canon/data/zu_pruefen.yaml`: Holzbau, grüner Wasserstoff, CO₂-Abscheidung Industrie, klinkerarmer Zement (neu 2026-12-22), Brennstoffwende der Schifffahrt (neu 2026-12-23), weniger fliegen, Kondensstreifen vermeiden und E-Kerosin (alle neu 2026-12-23), weiterer Bodenaufbau auf Acker und Weide (neu 2026-12-23), elektrische Lkw und Busse, Grüngürtel, sichere Nutzung belasteter Böden mit Hanf, Tempo-Assistent (I35), Resiliente Städte (ohne Zahl), Nachhaltige Biomasse B12 (ohne Zahl), Biopolymere B08, On-Demand-Fertigung B13, Bodensanierung metallbelasteter Äcker (ohne Zahl). Die fünfzehn mit Potenzialrechnung ergeben zusammen -0.7 bis -5.8 Gt CO₂e/yr. B08, B12 und B13 bleiben unter den 60 Hebeln, die übrigen gehören nicht dazu. Alle zählen in keiner Summe mit.
+Neunzehn Einträge ohne ausreichenden Beleg stehen in `canon/data/zu_pruefen.yaml`: Holzbau, grüner Wasserstoff, CO₂-Abscheidung Industrie, klinkerarmer Zement (neu 2026-12-22), Brennstoffwende der Schifffahrt (neu 2026-12-23), weniger fliegen, Kondensstreifen vermeiden und E-Kerosin (alle neu 2026-12-23), weiterer Bodenaufbau auf Acker und Weide (neu 2026-12-23), Ersatz von Dieselgeneratoren (Teil von C14, neu 2026-12-26), elektrische Lkw und Busse, Grüngürtel, sichere Nutzung belasteter Böden mit Hanf, Tempo-Assistent (I35), Resiliente Städte (ohne Zahl), Nachhaltige Biomasse B12 (ohne Zahl), Biopolymere B08, On-Demand-Fertigung B13, Bodensanierung metallbelasteter Äcker (ohne Zahl). Die sechzehn mit Potenzialrechnung ergeben zusammen -0.7 bis -5.9 Gt CO₂e/yr. B08, B12 und B13 bleiben unter den 61 Hebeln, die übrigen gehören nicht dazu. Alle zählen in keiner Summe mit.
 
 ---
 
@@ -322,6 +322,9 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 ---
 
 ## Versions-History
+
+**v1.38 (2026-12-26, Speicher, Smart Grids, Dezentral):**
+- C12 -2.1, C13 -1.8, C14 -1.2 → 0.0. Sie ermöglichen C11 und waren schon voll verrechnet. Keine Summe geändert, Hebel-Anzahl bleibt 61. Neu auf „zu prüfen“: Ersatz von Dieselgeneratoren. Entscheidung: `canon/decisions/DEC_2026-12-26_c12_c14_ermoeglicher.md` (nach Yokas Merge-Regel vom 2026-12-21)
 
 **v1.37 (2026-12-26, Agroforst):**
 - D14 -0.439 → -0.8 (IPCC AR6 WGIII Kap. 7, Acker und Weide). Domäne D -7.25 → -7.61, reduktion_hart -28.85 → -29.21. Hebel-Anzahl bleibt 61. Entscheidung: `canon/decisions/DEC_2026-12-26_d14_agroforst.md` (nach Yokas Merge-Regel vom 2026-12-21)

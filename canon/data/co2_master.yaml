@@ -1,6 +1,6 @@
 # CO₂-Bilanz Master Data - Single Source of Truth (CO2-spezifisch)
 # Provolution Framework - Hebel-Katalog (A-K) + Community-Integrations
-# Version: 1.26 (Erstanlage 1.0 am 2026-01-24)
+# Version: 1.27 (Erstanlage 1.0 am 2026-01-24)
 # Datum: 2026-12-26
 # Alle Werte in Gt CO₂eq/Jahr (negativ = Reduktion/Senke)
 #
@@ -9,7 +9,7 @@
 # Diese YAML-Datei ist das CO2-quantifizierte Subset davon.
 
 meta:
-  version: "1.26"
+  version: "1.27"
   last_updated: "2026-12-26"
   description: "Zentrale CO₂-Bilanz aller Provolution-Hebel + Community-Integrations"
   source: "Band 5, Kapitel 5.5 - Gesamtbilanz"
@@ -22,6 +22,7 @@ meta:
   changelog_v1_9: "D19/K03-Flächenrechnung 2026-12-19 (DEC_2026-12-19_d19_k03_flaechenrechnung): D19 -0.3 → -0.0003 und K03 -0.20 → -0.01, jeweils aus Fläche x Ertrag in Band 4. Beide alten Werte standen seit Commit 12ba394 (2026-05-28) ohne Herleitung im YAML. Domain D -8.15 → -7.85; Domain K -1.5 → -1.31; reduktion_hart -57.05 → -56.56; total_potenzial -85.55 → -85.06; Anteil 0.989 → 0.980"
   changelog_v1_10: "K01/K02/K04 hergeleitet 2026-12-20 (DEC_2026-12-20_k01_k02_k04_herleitung): Schutz + Wiederherstellung, Raten aus Griscom et al. 2017 (SI Table S1), Flächen aus Band 4. K01 -0.75 → -0.60, K02 -0.35 → -0.26, K04 -0.20 → -0.08; Domain K -1.31 → -0.95; reduktion_hart -56.56 → -56.20; total_potenzial -85.06 → -84.70; Anteil 0.980 → 0.974"
   changelog_v1_11: "Indirekte Domänen 2026-12-20 (DEC_2026-12-20_d17_enabler_co2_vorschlag, Entscheidung Yoka): A, E, F, G und H (zusammen -13.2 Gt) bleiben mit ihren Werten ausgewiesen, zählen aber nicht mehr in reduktion_hart (neues Feld zaehlt_in_summe: false), weil sie über andere, schon gezählte Hebel wirken. D17 Hanf -2.8 → -0.12 (50 Mio ha x 2,46 t CO₂/ha, vorläufig, nur aus der Zusammenfassung belegt (doi 10.1016/j.indcrop.2026.124623)); Domain D -7.85 → -5.17. Zusammen: reduktion_hart -56.20 → -40.32, total_potenzial -84.70 → -68.82, anteil 0.974 → 0.699. Kein weiterer Einzelwert geändert."
+  changelog_v1_27: "C12 Speicher, C13 Smart Grids, C14 Dezentrale Versorgung 2026-12-26 (DEC_2026-12-26_c12_c14_ermoeglicher, Merge-Regel Yoka 2026-12-21): -2.1, -1.8, -1.2 ohne Herleitung → 0.0 ohne Zusatz in der CO2-Schicht. Sie sind Voraussetzungen von C11 und waren schon voll mit C11 verrechnet (Overlap 5.1 → 0). Keine Summe geändert; Hebelzahl bleibt 61."
   changelog_v1_26: "D14 Agroforst 2026-12-26 (DEC_2026-12-26_d14_agroforst, Merge-Regel Yoka 2026-12-21): -0.439 (Griscom et al. 2017, nur Acker) → -0.8 (IPCC AR6 WGIII Kap. 7, 0.8 (0.4-1.1), < 100 USD/t, Mittel 2020-2050, Acker und Weide). Domäne D -7.25 → -7.61; reduktion_hart -28.85 → -29.21; total_potenzial ebenso; anteil 0.500 → 0.506; Hebelzahl bleibt 61."
   changelog_v1_25: "D16 Wald und Biokohle neu aufgeteilt 2026-12-23 (DEC_2026-12-23_d16_wald_biokohle, Merge-Regel Yoka 2026-12-21): -3.368 (Wiederbewaldung 3.037 + Biochar 0.331, Griscom et al. 2017) → -2.3 (Aufforstung und Wiederbewaldung 1.2 nach Roe et al. 2021 + Biochar 1.1 nach IPCC AR6 WGIII Kap. 7, beide < 100 USD/t). Domäne D -8.32 → -7.25; reduktion_hart -29.92 → -28.85; total_potenzial ebenso; anteil 0.519 → 0.500; Hebelzahl bleibt 61."
   changelog_v1_24: "B15 Kältemittelwende 2026-12-23 (DEC_2026-12-23_b15_kaeltemittelwende, Merge-Regel Yoka 2026-12-21): neuer benannter Hebel B15 0.0 ohne Zusatz in der CO2-Schicht. Seine Wirkung steht schon in der F-Gas-Schicht (impact_master, -1.2). Keine Summe geändert; 60 → 61 Hebel."
@@ -190,11 +191,11 @@ domains:
     beschreibung: "Erneuerbare Energie, Speicher, Smart Grids"
     apps:
       C11_erneuerbare: -11.04  # Bandbreite -7.9 bis -12.5 (zweite Quelle: IPCC AR6 WGIII Tab. 12.4, Stromsektor 11.0, 2030; DEC_2026-12-23_zweite_quelle_c11_b07_d16). Wert unverändert, geprüft 2026-12-23 (DEC_2026-12-23_c11_herleitung): 59,1 % fossil und 9,0 % Kernkraft 2024 (Ember 2025) → bei 80 % Erneuerbaren 81 % weniger = 11,2 Gt. v1.14 2026-12-21: 80 % (Band 4: Erneuerbare 20 % → 80 %) × 13,8 Gt CO2 aus Stromerzeugung 2024 (IEA Electricity 2025); Obergrenze = ganzer Stromsektor. Vorher -15.0 ohne Herleitung, über dem ganzen Sektor (DEC_2026-12-21_c11_strom_deckel)
-      C12_speicher: -2.1  # Ermöglicht höhere EE-Penetration
-      C13_smart_grid: -1.8  # Netz-Effizienz
-      C14_dezentral: -1.2  # Lokale Resilienz
+      C12_speicher: 0.0  # v1.27 2026-12-26: kein Zusatz in der CO2-Schicht, vorher -2.1 ohne Herleitung. Speicher sind Voraussetzung für die 80 % Erneuerbaren in C11; IPCC AR6 WGIII Tab. 12.3 führt keine eigene Zeile für sie. 0.0 heißt nicht wirkungslos (DEC_2026-12-26_c12_c14_ermoeglicher)
+      C13_smart_grid: 0.0  # v1.27 2026-12-26: kein Zusatz, vorher -1.8 ohne Herleitung. Alle Netzverluste weltweit verursachen nur rund 1 Gt (Surana & Jordaan 2019), und die liegen im Stromsektor, den C11 abdeckt (DEC_2026-12-26_c12_c14_ermoeglicher)
+      C14_dezentral: 0.0  # v1.27 2026-12-26: kein Zusatz, vorher -1.2 ohne Herleitung. Solarstrom vom Dach zählt in C11. Ersatz von Dieselgeneratoren als Prognose in zu_pruefen.yaml (DEC_2026-12-26_c12_c14_ermoeglicher)
       C15_gebaeudebetrieb: -0.70  # v1.16 2026-12-22 neu: Bandbreite -0.5 bis -1.0; IPCC AR6 WGIII Kap. 12, Tab. 12.4: Gebäude direkt (Dir) 0.7 Gt CO2e im Jahr 2030, < 100 USD/t. Sanierung, Wärmepumpen und andere effiziente Heizung, Suffizienz, sparsamer Neubau, eigene Erneuerbare. Der Stromteil (Ind 1.3) zählt nicht, er liegt in C11. DEC_2026-12-22_belegte_hebel_aufnahme
-    hinweis: "Überschneidungen zwischen C11-C14 bereits bereinigt. v1.16: C15 additiv, weil nur direkte Emissionen (Öl, Gas, Kohle im Gebäude) zählen; graue Emissionen stehen in J01 (nicht belegt)"
+    hinweis: "v1.27: C12-C14 mit 0.0, ihre Wirkung steht in C11. Früher: Überschneidungen zwischen C11-C14 bereits bereinigt. v1.16: C15 additiv, weil nur direkte Emissionen (Öl, Gas, Kohle im Gebäude) zählen; graue Emissionen stehen in J01 (nicht belegt)"
       
   D_food_land:
     name: "Ernährung & Landnutzung"

@@ -9,13 +9,15 @@
 # mit quantifizierten Werten.
 
 meta:
-  version: "2.38"
+  version: "2.39"
   last_updated: "2026-12-26"
   description: "Zentrale Impact-Datenbank aller Provolution-Hebel + Community-Integrations"
   source: "Band 5, Kapitel 5.5 + ProjectImpactSchema v0.1"
   schema_version: "0.1"
 
   changelog:
+    v2_39_2026-12-26:
+      - "C12, C13, C14 (DEC_2026-12-26_c12_c14_ermoeglicher, Merge-Regel Yoka 2026-12-21): Sync mit co2_master v1.27. -2.1, -1.8, -1.2 → 0.0 in der CO2-Schicht, Wirkung steht in C11. Keine Summe und kein Monte-Carlo-Wert geändert; SEC-J-Bewertungen unverändert"
     v2_38_2026-12-26:
       - "D14 Agroforst (DEC_2026-12-26_d14_agroforst, Merge-Regel Yoka 2026-12-21): Sync mit co2_master v1.26. D14 -0.439 → -0.8 (IPCC AR6 WGIII Kap. 7). D_food_land -7.25 → -7.61; reduktion_hart -28.85 → -29.21; anteil 0.500 → 0.506"
       - "Monte-Carlo neu: CO2 B -15.6 [-19.9 … -11.7], A -11.6, C -22.3, S -2.34; all-GHG brutto -34.82 → -35.18, netto B -20.0 [-24.4 … -16.0], A -15.6, C -27.2, S -5.2. Keine Änderung an SEC-J oder Gas-Schichten"
