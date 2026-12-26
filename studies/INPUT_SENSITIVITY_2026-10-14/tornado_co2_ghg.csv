@@ -16,7 +16,7 @@ Hebel,D16_co2_senken_boden,-1.500,-4.840,0.506,-1.616,2.122,0.506,-1.619,2.125,Y
 Hebel,D17_hanf_oekosystem,-0.090,-0.150,0.019,-0.019,0.038,0.019,-0.019,0.038,Standard ±25 %
 Hebel,D18_urbane_landwirtschaft,-0.038,-0.062,0.008,-0.008,0.016,0.008,-0.008,0.016,Standard ±25 %
 Hebel,D20_entwaldungsstopp,-1.800,-3.600,0.696,-0.451,1.147,0.694,-0.450,1.144,YAML-Bandbreite
-Hebel,D21_moorschutz_wiedervernaessung,-0.804,-1.340,0.169,-0.171,0.340,0.168,-0.173,0.342,Standard ±25 %
+Hebel,D21_moorschutz_wiedervernaessung,-0.600,-1.300,0.298,-0.146,0.444,0.297,-0.147,0.444,YAML-Bandbreite
 Hebel,D22_ernaehrungswandel,-0.000,-0.000,0.000,0.000,0.000,0.000,0.000,0.000,Standard ±25 %
 Hebel,D19_algen_bioraffinerie,-0.000,-0.000,0.000,-0.000,0.000,0.000,-0.000,0.000,Standard ±25 %
 Hebel,I33_kreislauf_auto,-0.300,-0.900,0.189,-0.191,0.380,0.188,-0.195,0.383,YAML-Bandbreite
