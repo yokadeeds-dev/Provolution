@@ -5,10 +5,10 @@ Hebel,B10_abfall_zu_ressource,-1.500,-2.500,0.188,-0.190,0.378,0.187,-0.194,0.38
 Hebel,B11_transformation,-1.350,-2.250,0.284,-0.287,0.571,0.284,-0.290,0.574,Standard ±25 %
 Hebel,B14_energieeffizienz_industrie,-0.700,-1.170,0.151,-0.147,0.298,0.151,-0.148,0.299,YAML-Bandbreite
 Hebel,B15_kaeltemittelwende,-0.000,-0.000,0.000,0.000,0.000,0.000,0.000,0.000,Standard ±25 %
-Hebel,C11_erneuerbare,-7.900,-12.500,1.361,-0.639,2.000,1.354,-0.638,1.992,"YAML-Bandbreite, Overlap-Faktor 0.68"
-Hebel,C12_speicher,-1.575,-2.625,0.226,-0.228,0.454,0.225,-0.233,0.458,"Standard ±25 %, Overlap-Faktor 0.68"
-Hebel,C13_smart_grid,-1.350,-2.250,0.194,-0.196,0.390,0.193,-0.200,0.393,"Standard ±25 %, Overlap-Faktor 0.68"
-Hebel,C14_dezentral,-0.900,-1.500,0.129,-0.132,0.260,0.129,-0.132,0.262,"Standard ±25 %, Overlap-Faktor 0.68"
+Hebel,C11_erneuerbare,-7.900,-12.500,1.989,-0.933,2.922,1.988,-0.933,2.921,YAML-Bandbreite
+Hebel,C12_speicher,-0.000,-0.000,0.000,0.000,0.000,0.000,0.000,0.000,Standard ±25 %
+Hebel,C13_smart_grid,-0.000,-0.000,0.000,0.000,0.000,0.000,0.000,0.000,Standard ±25 %
+Hebel,C14_dezentral,-0.000,-0.000,0.000,0.000,0.000,0.000,0.000,0.000,Standard ±25 %
 Hebel,C15_gebaeudebetrieb,-0.500,-1.000,0.125,-0.191,0.317,0.126,-0.195,0.320,YAML-Bandbreite
 Hebel,D14_agroforst,-0.400,-1.100,0.252,-0.191,0.443,0.252,-0.195,0.446,YAML-Bandbreite
 Hebel,D15_regen_landwirtschaft,-0.040,-0.460,0.209,-0.056,0.265,0.208,-0.057,0.265,YAML-Bandbreite
@@ -30,7 +30,7 @@ Hebel,K02_seegras,-0.100,-0.410,0.100,-0.096,0.196,0.101,-0.097,0.198,YAML-Bandb
 Hebel,K03_kelp,-0.005,-0.016,0.003,-0.004,0.007,0.003,-0.004,0.007,YAML-Bandbreite
 Hebel,K04_salzmarschen,-0.020,-0.160,0.037,-0.051,0.088,0.038,-0.052,0.090,YAML-Bandbreite
 Overlap,Overlap B_production,1.875,3.125,-0.400,0.395,0.794,-0.401,0.394,0.795,Standard ±25 %
-Overlap,Overlap C_energy,3.825,6.375,-0.815,0.808,1.623,-0.815,0.807,1.622,Standard ±25 %
+Overlap,Overlap C_energy,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,Standard ±25 %
 Overlap,Overlap D_food_land,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,Standard ±25 %
 Szenario-Parameter,Umsetzungsrate,0.700,0.850,1.279,-2.563,3.842,1.576,-3.146,4.722,Szenario A ↔ C
 Szenario-Parameter,Rebound-Rate,0.200,0.080,1.121,-1.571,2.692,1.124,-1.583,2.708,Szenario A ↔ C

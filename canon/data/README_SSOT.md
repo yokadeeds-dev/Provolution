@@ -287,7 +287,7 @@ python migrate_co2_values.py --apply
 
 ### Fehlerbehandlung
 
-**Warnung: "Summe Apps ≠ Total"**
+**Warnung: "Summe Apps ≠ Total"** (Beispiel mit alten Werten; seit 2026-12-26 stehen C12–C14 mit 0.0)
 ```
 ⚠️  C_energy: Summe Apps (-20.1) ≠ Total (-12.3)
 ```

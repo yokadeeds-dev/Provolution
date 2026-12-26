@@ -8,12 +8,12 @@
 # Vorzeichen: negativ = weniger Emissionen. Einheit: Gt CO2e/Jahr. Geprüft von _tools/check_belege.py.
 # zahlen.art: annahme = Setzung von Provolution; quelle = Zahl aus der genannten Quelle.
 
-version: "0.7"  # 2026-12-23: weiterer Bodenaufbau (D15) ergänzt; 2026-12-23: weniger fliegen, Kondensstreifen, E-Kerosin ergänzt; 2026-12-23: Brennstoffwende der Schifffahrt ergänzt; 2026-12-22: B08 Biopolymere, B13 On-Demand-Fertigung ergänzt; 2026-12-22: B12 Biomasse ergänzt (ohne Zahl)
-datum: "2026-12-23"
+version: "0.8"  # 2026-12-26: Dieselgeneratoren (C14) ergänzt; 2026-12-23: weiterer Bodenaufbau (D15) ergänzt; 2026-12-23: weniger fliegen, Kondensstreifen, E-Kerosin ergänzt; 2026-12-23: Brennstoffwende der Schifffahrt ergänzt; 2026-12-22: B08 Biopolymere, B13 On-Demand-Fertigung ergänzt; 2026-12-22: B12 Biomasse ergänzt (ohne Zahl)
+datum: "2026-12-26"
 zaehlt_in_summe: false
 
 summe:
-  prognose: [-5.76, -0.67]  # einfache Addition der Grenzen; Wasserstoff überlappt B11, CCS nicht (eigene Zeile bei IPCC, geprüft 2026-12-22)
+  prognose: [-5.86, -0.67]  # einfache Addition der Grenzen; Wasserstoff überlappt B11, CCS nicht (eigene Zeile bei IPCC, geprüft 2026-12-22)
   hinweis: "Obergrenze ohne Abzug von Überschneidungen; IPCC warnt, dass sich Potenziale nicht ohne Weiteres summieren lassen"
 
 eintraege:
@@ -230,3 +230,15 @@ eintraege:
     rechnung_tief: "-container_gt * anteil_tief"
     prognose: [-0.04, 0.0]
     fehlt: "Beleg für weniger Überproduktion; 3D-Druck ist meist nur bei kleinen Stückzahlen im Vorteil (Jung et al. 2023, https://doi.org/10.1021/acs.est.2c04927). Siehe DEC_2026-12-22_b08_b13_i33"
+
+  dieselgeneratoren:
+    name: "Dieselgeneratoren durch Solarstrom und Speicher ersetzen (Teil von C14)"
+    frueher: "C14, -1.2 ohne Herleitung, war mit C11 verrechnet"
+    zahlen:
+      generatoren_gt: {wert: 0.10, einheit: "Gt CO2/Jahr", quelle: "IFC 2019, The Dirty Footprint of the Broken Grid, https://www.ifc.org/en/pressroom/2019/new-ifc-study-details-environmental-economic-health-costs-of-fossil-fuel-generators (mehr als 100 Mt im Jahr, Entwicklungsländer)"}
+      anteil_hoch: {wert: 1.0, einheit: "Anteil", art: annahme}  # alle Generatoren ersetzt
+      anteil_tief: {wert: 0, einheit: "Anteil", art: annahme}  # 0 = Ausstoß steckt schon in den Stromemissionen von C11
+    rechnung_hoch: "-generatoren_gt * anteil_hoch"
+    rechnung_tief: "-generatoren_gt * anteil_tief"
+    prognose: [-0.10, 0.0]
+    fehlt: "ob die IEA-Stromemissionen (C11) private Generatoren enthalten; Kosten je Tonne; Entsorgung der Batterien. Siehe DEC_2026-12-26_c12_c14_ermoeglicher"

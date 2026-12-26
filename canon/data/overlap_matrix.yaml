@@ -12,9 +12,9 @@
 # Entscheidung: canon/decisions/DEC_2026-10-14_overlap_matrix_ghg_point.md
 
 meta:
-  version: "1.8"
+  version: "1.9"
   last_updated: "2026-12-26"
-  basis_co2: "canon/data/co2_master.yaml v1.24"
+  basis_co2: "canon/data/co2_master.yaml v1.27"
   basis_gases: "canon/data/impact_master.yaml v2.10 (GWP100 IPCC AR6)"
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -37,11 +37,11 @@ lever_overlaps:
   C_energy:
     group: [C11_erneuerbare, C12_speicher, C13_smart_grid, C14_dezentral]
     absorber: C11_erneuerbare
-    gross_sum: 16.14  # v1.14 2026-12-21: 11.04 + 2.1 + 1.8 + 1.2 (C11 Strom-Deckel); vorher 20.1
+    gross_sum: 11.04  # v1.9 2026-12-26: C12-C14 jetzt 0.0; vorher 16.14, v1.14 2026-12-21: 11.04 + 2.1 + 1.8 + 1.2 (C11 Strom-Deckel); vorher 20.1
     net: 11.04  # v1.14: = C11; vorher 12.3
-    overlap: 5.1  # v1.14: vorher 7.8
+    overlap: 0.0  # v1.9: vorher 5.1 (= die nicht hergeleiteten Werte von C12-C14); v1.14: vorher 7.8
     additive: [C15_gebaeudebetrieb]  # v1.5 2026-12-22: nur direkte Emissionen im Gebäude (IPCC Tab. 12.4, Dir); der Stromteil (Ind) liegt in C11 und zählt nicht
-    rule: "C11 Erneuerbare schluckt C12–C14 teilweise; Speicher, Smart Grid und Dezentralisierung sind Voraussetzungen der EE-Penetration, keine zusätzliche Erzeugung"
+    rule: "v1.9 (2026-12-26, DEC_2026-12-26_c12_c14_ermoeglicher): C12–C14 stehen mit 0.0, ihre Wirkung zählt in C11, es gibt nichts mehr abzuziehen. Bis v1.8: C11 Erneuerbare schluckt C12–C14; Speicher, Smart Grid und Dezentralisierung sind Voraussetzungen der EE-Penetration, keine zusätzliche Erzeugung"
     source: "studies/CO2_BILANZ_2026-05-28/CO2_BILANZ_KOMPLETT.md §2; co2_master.yaml C_energy.hinweis"
     pair_coefficients: not_sourced  # Recherche 2026-10-14: Band 4 C11–C14 nur 'kompatibel mit', ohne Mengenaufteilung
     related: "Community C-2026-007 (Energie-Effizienz als Querschnittsprinzip) mit 0.0 Gt geführt wegen Overlap C11–C14 (HEBEL_KATALOG)"
