@@ -1,0 +1,8 @@
+# Auszug: IPCC AR6 WGIII (2022), Kap. 7, Agroforestry.
+# Bericht: https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter07.pdf
+# Gelesen über die Zweitquelle WWF, Food Forward NDCs: https://foodforwardndcsnbsaps.panda.org/food-production/implementing-agroforestry-practices/
+# (nennt den IPCC-Bericht als Quelle), abgerufen 2026-12-26 über ein Web-Abruf-Werkzeug. Wortlaut und Seite im Bericht noch nicht bestätigt.
+
+[Agroforestry, Zitat laut Zweitquelle, Zeitraum 2020-2050]
+technical mitigation potential: 4.1 (0.3-9.4) GtCO2eq per year
+0.8 (0.4-1.1) Gt of CO2eq per year of mitigation (bis USD 100 je Tonne CO2eq)
