@@ -1,0 +1,6 @@
+# Auszug: Adame et al. (2021), Global Change Biology 27, 2856-2866, https://doi.org/10.1111/gcb.15571
+# Volltext über PubMed Central (PMC8251893), abgerufen 2026-12-27. Nur die für K01 benutzten Stellen.
+[Discussion: Emissionen aus Mangrovenverlust bei gleichbleibender Verlustrate, mit entgangener Bindung im Boden]
+by the end of the century (2010-2100), or 3392 Tg CO2 eq if considering the lost opportunity for soil carbon sequestration
+[Abstract]
+global emissions could be more than halved if reduced loss rates remain in the future

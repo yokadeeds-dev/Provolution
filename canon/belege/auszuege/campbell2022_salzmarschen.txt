@@ -1,0 +1,4 @@
+# Auszug: Campbell et al. (2022), Nature 612, 701-706, https://doi.org/10.1038/s41586-022-05355-z
+# Nur die Zusammenfassung gelesen, abgerufen 2026-12-27 über OpenAlex. Berichtigungen von 2023 betreffen die Verlustrate im Text (0.28 % ist richtig) und eine Anhangtabelle.
+[Abstract]
+Net global losses resulted in 16.3 (0.4-33.2, 90% confidence interval) Tg CO2e year-1 emissions from 2000 to 2019

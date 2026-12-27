@@ -94,6 +94,21 @@ quellen:
     url: "https://doi.org/10.1038/s41467-023-36477-1"
     typ: auszug
     datei: canon/belege/auszuege/song2023_mangroven.txt
+  adame2021:
+    titel: "Adame et al. (2021): Future carbon emissions from global mangrove forest loss. Global Change Biology 27, 2856-2866"
+    url: "https://doi.org/10.1111/gcb.15571"
+    typ: auszug
+    datei: canon/belege/auszuege/adame2021_mangroven.txt
+  krause2025:
+    titel: "Krause et al. (2025): Global seagrass carbon stock variability and emissions from seagrass loss. Nature Communications 16, 3798"
+    url: "https://doi.org/10.1038/s41467-025-59204-4"
+    typ: auszug
+    datei: canon/belege/auszuege/krause2025_seegras.txt
+  campbell2022:
+    titel: "Campbell et al. (2022): Global hotspots of salt marsh change and carbon emissions. Nature 612, 701-706"
+    url: "https://doi.org/10.1038/s41586-022-05355-z"
+    typ: auszug
+    datei: canon/belege/auszuege/campbell2022_salzmarschen.txt
   deng2026:
     titel: "Deng et al. (2026): Unlocking the carbon sink potential of industrial hemp. Industrial Crops & Products 253, 124623"
     url: "https://doi.org/10.1016/j.indcrop.2026.124623"
@@ -142,24 +157,26 @@ belege:
 
   - id: K01
     ziel: co2_master.yaml#domains.K_marine.apps.K01_mangroven
-    wert: -0.16
+    wert: -0.07
     rolle: einsparung
     zahlen:
-      schutz_mt: {wert: 130, einheit: "Mt CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "26", zitat: "Mangrove 130 90% 117 60% 78"}
+      verlust_tg: {wert: 3392, einheit: "Tg CO2e bis 2100", bedeutung: einsparung, quelle: adame2021, seite: "Discussion", zitat: "by the end of the century (2010-2100), or 3392 Tg CO2 eq"}
+      jahr_start: {wert: 2010, einheit: "Jahr", bedeutung: rate, quelle: adame2021, seite: "Discussion", zitat: "by the end of the century (2010-2100)"}
+      jahr_ende: {wert: 2100, einheit: "Jahr", bedeutung: rate, quelle: adame2021, seite: "Discussion", zitat: "by the end of the century (2010-2100)"}
       flaeche_ha: {wert: 614467, einheit: "ha", bedeutung: flaeche, quelle: song2023, seite: "Results", zitat: "reduced to 614,467 ha as a biophysical constrain"}
       abbau_c: {wert: 8.80, einheit: "t C/ha/Jahr", bedeutung: rate, quelle: griscom2017_si, seite: "11", zitat: "Mangrove 11 Mha 9 - 13 8.80 MgCe ha-1yr-1 6.4 12.0 - 18.4"}
       bindung_c: {wert: 6.4, einheit: "t C/ha/Jahr", bedeutung: rate, quelle: griscom2017_si, seite: "11", zitat: "Mangrove 11 Mha 9 - 13 8.80 MgCe ha-1yr-1 6.4 12.0 - 18.4"}
-    rechnung: "-(schutz_mt + flaeche_ha / 1000000 * (abbau_c + bindung_c) * C_ZU_CO2) / 1000"
-    hinweis: "Bis 2026-12-27 -0.60 mit 8,5 Mio ha aus Band 4 ohne Quelle; Rest der Fläche steht in zu_pruefen.yaml"
+    rechnung: "-(verlust_tg / (jahr_ende - jahr_start) + flaeche_ha / 1000000 * (abbau_c + bindung_c) * C_ZU_CO2) / 1000"
+    hinweis: "Schutz mit heutiger Verlustrate, vorher 130 Mt nach Griscom et al. 2017 (DEC_2026-12-27_kueste_verlustraten). Bis 2026-12-27 -0.60 mit 8,5 Mio ha aus Band 4 ohne Quelle; Rest der Fläche steht in zu_pruefen.yaml"
 
   - id: K02
     ziel: co2_master.yaml#domains.K_marine.apps.K02_seegras
-    wert: -0.13
+    wert: -0.05
     rolle: einsparung
     zahlen:
-      schutz_mt: {wert: 132, einheit: "Mt CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "26", zitat: "Seagrass 132 90% 119 60% 79"}
-    rechnung: "-schutz_mt / 1000"
-    hinweis: "Nur Schutz. Wiederherstellung (10 Mio ha aus Band 4 ohne Quelle) steht in zu_pruefen.yaml"
+      schutz_gt: {wert: 0.05, einheit: "Gt CO2/Jahr", bedeutung: einsparung, quelle: krause2025, seite: "Results", zitat: "we derive an annualized rate of 0.05 (0.03-0.07) Pg CO2 yr-1"}
+    rechnung: "-schutz_gt"
+    hinweis: "Nur Schutz, vorher 132 Mt nach Griscom et al. 2017 (DEC_2026-12-27_kueste_verlustraten). Wiederherstellung (10 Mio ha aus Band 4 ohne Quelle) steht in zu_pruefen.yaml"
 
   - id: K03
     ziel: co2_master.yaml#domains.K_marine.apps.K03_kelp
@@ -175,10 +192,10 @@ belege:
 
   - id: K04
     ziel: co2_master.yaml#domains.K_marine.apps.K04_salzmarschen
-    wert: -0.08
+    wert: -0.05
     rolle: einsparung
     zahlen:
-      schutz_mt: {wert: 42, einheit: "Mt CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "26", zitat: "Salt Marsh 42 90% 38 60% 25"}
+      schutz_mt: {wert: 16.3, einheit: "Mt CO2e/Jahr", bedeutung: einsparung, quelle: campbell2022, seite: "Abstract", zitat: "Net global losses resulted in 16.3 (0.4-33.2, 90% confidence interval) Tg CO2e year-1"}
       wiederherstellung_mt: {wert: 36, einheit: "Mt CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "11", zitat: "Salt Marsh 2 Mha 0.2 - 3.2 3.57 Mg Ce ha-1yr-1 2.2 3.43 - 8.07 -22 57 36"}
     rechnung: "-(schutz_mt + wiederherstellung_mt) / 1000"
 
