@@ -190,7 +190,7 @@ Plus verwandter Hebel **D19 Algen-Bioraffinerie** (AUTO_INTEGRATE Kategorie B Ka
 
 ## Zu prüfen (Prognose, zählt nicht)
 
-Neunzehn Einträge ohne ausreichenden Beleg stehen in `canon/data/zu_pruefen.yaml`: Holzbau, grüner Wasserstoff, CO₂-Abscheidung Industrie, klinkerarmer Zement (neu 2026-12-22), Brennstoffwende der Schifffahrt (neu 2026-12-23), weniger fliegen, Kondensstreifen vermeiden und E-Kerosin (alle neu 2026-12-23), weiterer Bodenaufbau auf Acker und Weide (neu 2026-12-23), Ersatz von Dieselgeneratoren (Teil von C14, neu 2026-12-26), elektrische Lkw und Busse, Grüngürtel, sichere Nutzung belasteter Böden mit Hanf, Tempo-Assistent (I35), Resiliente Städte (ohne Zahl), Nachhaltige Biomasse B12 (ohne Zahl), Biopolymere B08, On-Demand-Fertigung B13, Bodensanierung metallbelasteter Äcker (ohne Zahl). Die sechzehn mit Potenzialrechnung ergeben zusammen -0.7 bis -5.9 Gt CO₂e/yr. B08, B12 und B13 bleiben unter den 61 Hebeln, die übrigen gehören nicht dazu. Alle zählen in keiner Summe mit.
+Neunzehn Einträge ohne ausreichenden Beleg stehen in `canon/data/zu_pruefen.yaml`: Holzbau, grüner Wasserstoff, CO₂-Abscheidung Industrie, klinkerarmer Zement (neu 2026-12-22), Brennstoffwende der Schifffahrt (neu 2026-12-23), weniger fliegen, Kondensstreifen vermeiden und E-Kerosin (alle neu 2026-12-23), weiterer Bodenaufbau auf Acker und Weide (neu 2026-12-23), Ersatz von Dieselgeneratoren (Teil von C14, neu 2026-12-26), elektrische Lkw und Busse, Grüngürtel, sichere Nutzung belasteter Böden mit Hanf, Tempo-Assistent (I35), Resiliente Städte (ohne Zahl), Nachhaltige Biomasse B12 (ohne Zahl), Biopolymere B08, On-Demand-Fertigung B13, Bodensanierung metallbelasteter Äcker (ohne Zahl). Die sechzehn mit Potenzialrechnung ergeben zusammen -0.7 bis -6.0 Gt CO₂e/yr. B08, B12 und B13 bleiben unter den 61 Hebeln, die übrigen gehören nicht dazu. Alle zählen in keiner Summe mit.
 
 ---
 
@@ -322,6 +322,9 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 ---
 
 ## Versions-History
+
+**v1.39 (2026-12-27, B13 Potenzialrechnung):**
+- B13 bleibt `?` und zählt in keiner Summe. Die Prognose in `canon/data/zu_pruefen.yaml` umfasst jetzt auch weniger Überproduktion und längere Nutzung: 0 bis -0.19 Gt (vorher 0 bis -0.04, nur Transport). Entscheidung: `canon/decisions/DEC_2026-12-27_b13_potenzial.md` (Merge-Regel Yoka 2026-12-21)
 
 **v1.38 (2026-12-26, Speicher, Smart Grids, Dezentral):**
 - C12 -2.1, C13 -1.8, C14 -1.2 → 0.0. Sie ermöglichen C11 und waren schon voll verrechnet. Keine Summe geändert, Hebel-Anzahl bleibt 61. Neu auf „zu prüfen“: Ersatz von Dieselgeneratoren. Entscheidung: `canon/decisions/DEC_2026-12-26_c12_c14_ermoeglicher.md` (nach Yokas Merge-Regel vom 2026-12-21)
