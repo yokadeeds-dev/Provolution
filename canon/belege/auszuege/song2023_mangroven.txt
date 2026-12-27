@@ -1,0 +1,7 @@
+# Auszug: Song et al. (2023), Nature Communications 14, 756, https://doi.org/10.1038/s41467-023-36477-1
+# Volltext über PubMed Central (PMC9918466), abgerufen 2026-12-27. Nur die für K01 benutzten Stellen.
+[Results: Fläche des weltweiten Mangrovenverlusts durch Entwaldung 1996 bis 2016, danach ohne Erosion und Siedlung]
+904,953 ha for the period of 1996 to 2016
+reduced to 614,467 ha as a biophysical constrain
+[Abstract: Aufnahme durch Wiederaufforstung aller geeigneten Flächen]
+671.5–688.8 Tg CO2-eq globally over a 40-year period

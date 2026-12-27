@@ -1,17 +1,17 @@
 # Provolution CO₂ Budget — Figure Captions (submission-ready, EN)
 
 Monte-Carlo uncertainty study, n = 10,000 iterations per scenario, seed = 42.
-Data basis: `co2_master.yaml` v1.28 (layer 1 = −29.09 Gt, read live) + balance study §6, layers 2/3 cleaned. As of 2026-12-27 (`canon/decisions/DEC_2026-12-21_co2_posten_vorschlag.md`).
+Data basis: `co2_master.yaml` v1.29 (layer 1 = −28.52 Gt, read live) + balance study §6, layers 2/3 cleaned. As of 2026-12-27 (`canon/decisions/DEC_2026-12-21_co2_posten_vorschlag.md`).
 Global baseline: UNEP Emissions Gap Report 2025 (year 2024) = 57.7 Gt CO₂eq/yr; read live from `canon/data/co2_master.yaml`.
 
 Scenarios:
 
 | Code | Scenario | impl | rebound | Median (Gt CO₂eq/yr) | 90% CI | % baseline |
 |---|---|---|---|---|---|---|
-| **S** | stress test, 50% deployment | 50% | 30% | −2.30 | [−5.1, +0.2] | 4.0% |
-| **A** | conservative-realistic | 70% | 20% | −11.5 | [−15.2, −8.0] | 19.9% |
-| **B** | expected value (mid-realistic) | 75% | 15% | −15.5 | [−19.8, −11.7] | 26.9% |
-| **C** | optimistic-realistic | 85% | 8% | −22.2 | [−27.0, −17.7] | 38.4% |
+| **S** | stress test, 50% deployment | 50% | 30% | −2.10 | [−4.9, +0.4] | 3.6% |
+| **A** | conservative-realistic | 70% | 20% | −11.2 | [−14.8, −7.7] | 19.3% |
+| **B** | expected value (mid-realistic) | 75% | 15% | −15.2 | [−19.4, −11.4] | 26.3% |
+| **C** | optimistic-realistic | 85% | 8% | −21.7 | [−26.5, −17.3] | 37.7% |
 
 Negative values denote net reduction. All figures are reproducible from
 `monte_carlo.py` (single source of truth); the figure scripts import that module

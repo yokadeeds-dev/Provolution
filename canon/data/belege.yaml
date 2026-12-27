@@ -89,6 +89,11 @@ quellen:
     datei: canon/belege/auszuege/griscom2017_si.txt
     pdf_sha256: "852c10f807741bb929d8876d70f0f63d8b2b4372be84430dbb0e17f2e399d8ec"  # PDF von Yoka, 2026-12-21
     pdf_geprueft: "2026-12-21: alle Zitate mit --pdf (pypdf) im PDF gefunden"
+  song2023:
+    titel: "Song et al. (2023): Mangrove reforestation provides greater blue carbon benefit than afforestation. Nature Communications 14, 756"
+    url: "https://doi.org/10.1038/s41467-023-36477-1"
+    typ: auszug
+    datei: canon/belege/auszuege/song2023_mangroven.txt
   deng2026:
     titel: "Deng et al. (2026): Unlocking the carbon sink potential of industrial hemp. Industrial Crops & Products 253, 124623"
     url: "https://doi.org/10.1016/j.indcrop.2026.124623"
@@ -137,83 +142,24 @@ belege:
 
   - id: K01
     ziel: co2_master.yaml#domains.K_marine.apps.K01_mangroven
-    wert: -0.6
+    wert: -0.16
     rolle: einsparung
     zahlen:
-      schutz_mt:
-        wert: 130
-        einheit: "Mt CO2e/Jahr"
-        bedeutung: einsparung
-        quelle: griscom2017_si
-        seite: "26"
-        zitat: "Mangrove 130 90% 117 60% 78"
-      flaeche_min:
-        wert: 7
-        einheit: "Mio ha"
-        bedeutung: flaeche
-        art: annahme
-        quelle: band4
-        zitat: "Wiederherstellungs-Potenzial ~7–10 Mio ha über 30 Jahre"
-        obergrenze: {quelle: griscom2017_si, wert: 13, seite: "11", zitat: "Mangrove 11 Mha 9 - 13 8.80 MgCe ha-1yr-1 6.4 12.0 - 18.4"}
-      flaeche_max:
-        wert: 10
-        einheit: "Mio ha"
-        bedeutung: flaeche
-        art: annahme
-        quelle: band4
-        zitat: "Wiederherstellungs-Potenzial ~7–10 Mio ha über 30 Jahre"
-        obergrenze: {quelle: griscom2017_si, wert: 13, seite: "11", zitat: "Mangrove 11 Mha 9 - 13 8.80 MgCe ha-1yr-1 6.4 12.0 - 18.4"}
-      abbau_c:
-        wert: 8.80
-        einheit: "t C/ha/Jahr"
-        bedeutung: rate
-        quelle: griscom2017_si
-        seite: "11"
-        zitat: "Mangrove 11 Mha 9 - 13 8.80 MgCe ha-1yr-1 6.4 12.0 - 18.4"
-      bindung_c:
-        wert: 6.4
-        einheit: "t C/ha/Jahr"
-        bedeutung: rate
-        quelle: griscom2017_si
-        seite: "11"
-        zitat: "Mangrove 11 Mha 9 - 13 8.80 MgCe ha-1yr-1 6.4 12.0 - 18.4"
-    rechnung: "-(schutz_mt + mitte(flaeche_min, flaeche_max) * (abbau_c + bindung_c) * C_ZU_CO2) / 1000"
+      schutz_mt: {wert: 130, einheit: "Mt CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "26", zitat: "Mangrove 130 90% 117 60% 78"}
+      flaeche_ha: {wert: 614467, einheit: "ha", bedeutung: flaeche, quelle: song2023, seite: "Results", zitat: "reduced to 614,467 ha as a biophysical constrain"}
+      abbau_c: {wert: 8.80, einheit: "t C/ha/Jahr", bedeutung: rate, quelle: griscom2017_si, seite: "11", zitat: "Mangrove 11 Mha 9 - 13 8.80 MgCe ha-1yr-1 6.4 12.0 - 18.4"}
+      bindung_c: {wert: 6.4, einheit: "t C/ha/Jahr", bedeutung: rate, quelle: griscom2017_si, seite: "11", zitat: "Mangrove 11 Mha 9 - 13 8.80 MgCe ha-1yr-1 6.4 12.0 - 18.4"}
+    rechnung: "-(schutz_mt + flaeche_ha / 1000000 * (abbau_c + bindung_c) * C_ZU_CO2) / 1000"
+    hinweis: "Bis 2026-12-27 -0.60 mit 8,5 Mio ha aus Band 4 ohne Quelle; Rest der Fläche steht in zu_pruefen.yaml"
 
   - id: K02
     ziel: co2_master.yaml#domains.K_marine.apps.K02_seegras
-    wert: -0.26
+    wert: -0.13
     rolle: einsparung
     zahlen:
-      schutz_mt:
-        wert: 132
-        einheit: "Mt CO2e/Jahr"
-        bedeutung: einsparung
-        quelle: griscom2017_si
-        seite: "26"
-        zitat: "Seagrass 132 90% 119 60% 79"
-      flaeche:
-        wert: 10
-        einheit: "Mio ha"
-        bedeutung: flaeche
-        art: annahme
-        quelle: band4
-        zitat: "Wiederherstellungs-Potenzial bei ~10 Mio ha realistisch"
-        obergrenze: {quelle: griscom2017_si, wert: 25.4, seite: "11", zitat: "Seagrass 17 Mha 8.3 - 25.4 2.00 MgCe ha-1yr-1 1.4 1.87 - 4.89"}
-      abbau_c:
-        wert: 2.00
-        einheit: "t C/ha/Jahr"
-        bedeutung: rate
-        quelle: griscom2017_si
-        seite: "11"
-        zitat: "Seagrass 17 Mha 8.3 - 25.4 2.00 MgCe ha-1yr-1 1.4 1.87 - 4.89"
-      bindung_c:
-        wert: 1.4
-        einheit: "t C/ha/Jahr"
-        bedeutung: rate
-        quelle: griscom2017_si
-        seite: "11"
-        zitat: "Seagrass 17 Mha 8.3 - 25.4 2.00 MgCe ha-1yr-1 1.4 1.87 - 4.89"
-    rechnung: "-(schutz_mt + flaeche * (abbau_c + bindung_c) * C_ZU_CO2) / 1000"
+      schutz_mt: {wert: 132, einheit: "Mt CO2e/Jahr", bedeutung: einsparung, quelle: griscom2017_si, seite: "26", zitat: "Seagrass 132 90% 119 60% 79"}
+    rechnung: "-schutz_mt / 1000"
+    hinweis: "Nur Schutz. Wiederherstellung (10 Mio ha aus Band 4 ohne Quelle) steht in zu_pruefen.yaml"
 
   - id: K03
     ziel: co2_master.yaml#domains.K_marine.apps.K03_kelp

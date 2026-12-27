@@ -1,47 +1,47 @@
 ==============================================================================
 INPUT-SENSITIVITÄT · Szenario B (Median, Gt/yr) · seed 42 · N = 10000
 ==============================================================================
-Basis: CO₂ netto -15.54 · all-GHG netto -19.86
-Schicht 1 = -29.09 = Σ Hebel × Overlap-Faktor (geprüft)
+Basis: CO₂ netto -15.18 · all-GHG netto -19.50
+Schicht 1 = -28.52 = Σ Hebel × Overlap-Faktor (geprüft)
 
 TOP 15 · CO₂-Netto (Swing = |Δ oben − Δ unten|)
-  Szenario-Parameter  Umsetzungsrate                     Swing  3.83   (+1.27 … -2.55)
+  Szenario-Parameter  Umsetzungsrate                     Swing  3.75   (+1.25 … -2.50)
   Hebel               C11_erneuerbare                    Swing  2.92   (+1.99 … -0.93)
-  Szenario-Parameter  Rebound-Rate                       Swing  2.68   (+1.12 … -1.56)
+  Szenario-Parameter  Rebound-Rate                       Swing  2.63   (+1.10 … -1.53)
   Hebel               D16_co2_senken_boden               Swing  2.12   (+0.51 … -1.62)
   Szenario-Parameter  Material-Engpässe                  Swing  2.00   (+1.00 … -1.00)
   Szenario-Parameter  Klima-Verschlechterung             Swing  1.50   (+0.50 … -1.00)
-  Hebel               D20_entwaldungsstopp               Swing  1.14   (+0.70 … -0.45)
+  Hebel               D20_entwaldungsstopp               Swing  1.14   (+0.69 … -0.44)
   Hebel               B07_kreislaufwirtschaft            Swing  0.87   (+0.87 … +0.00)
   Overlap             Overlap B_production               Swing  0.79   (-0.40 … +0.40)
-  Hebel               B11_transformation                 Swing  0.57   (+0.28 … -0.28)
-  Szenario-Parameter  Schicht 2 Kaskaden                 Swing  0.46   (+0.24 … -0.22)
+  Hebel               B11_transformation                 Swing  0.57   (+0.29 … -0.29)
+  Szenario-Parameter  Schicht 2 Kaskaden                 Swing  0.47   (+0.24 … -0.23)
+  Hebel               D14_agroforst                      Swing  0.45   (+0.26 … -0.19)
+  Hebel               D21_moorschutz_wiedervernaessung   Swing  0.45   (+0.30 … -0.15)
   Hebel               I39_umstieg_oepnv_rad              Swing  0.44   (+0.22 … -0.22)
-  Hebel               D14_agroforst                      Swing  0.44   (+0.25 … -0.19)
-  Hebel               D21_moorschutz_wiedervernaessung   Swing  0.44   (+0.30 … -0.14)
   Hebel               B10_abfall_zu_ressource            Swing  0.38   (+0.19 … -0.19)
 
 TOP 10 · all-GHG-Netto
-  Szenario-Parameter  Umsetzungsrate                     Swing  4.70
+  Szenario-Parameter  Umsetzungsrate                     Swing  4.62
   Hebel               C11_erneuerbare                    Swing  2.92
-  Szenario-Parameter  Rebound-Rate                       Swing  2.70
-  Hebel               D16_co2_senken_boden               Swing  2.13
+  Szenario-Parameter  Rebound-Rate                       Swing  2.64
+  Hebel               D16_co2_senken_boden               Swing  2.12
   Szenario-Parameter  Material-Engpässe                  Swing  2.00
   Gasmenge            CH₄-Menge                          Swing  1.88
   Szenario-Parameter  Klima-Verschlechterung             Swing  1.50
-  Hebel               D20_entwaldungsstopp               Swing  1.14
+  Hebel               D20_entwaldungsstopp               Swing  1.13
   Hebel               B07_kreislaufwirtschaft            Swing  0.86
   Overlap             Overlap B_production               Swing  0.79
 
 Varianz-Zerlegung Schicht 1 (Eingangsunsicherheit der Hebel-Werte):
-  C11_erneuerbare                     49.7 %
-  D16_co2_senken_boden                27.4 %
-  D20_entwaldungsstopp                 7.4 %
+  C11_erneuerbare                     50.1 %
+  D16_co2_senken_boden                27.6 %
+  D20_entwaldungsstopp                 7.5 %
   B07_kreislaufwirtschaft              5.6 %
   B11_transformation                   1.8 %
-  D21_moorschutz_wiedervernaessung     1.1 %
+  D21_moorschutz_wiedervernaessung     1.2 %
   D14_agroforst                        1.1 %
   I39_umstieg_oepnv_rad                1.1 %
-  Top 3 zusammen: 84.5 %
+  Top 3 zusammen: 85.1 %
 
-Implizite Streuung von Schicht 1 aus Hebel-Bandbreiten (unabhängig): σ = 1.36 Gt = 4.7 % · monte_carlo.py nimmt pauschal 10 % an
+Implizite Streuung von Schicht 1 aus Hebel-Bandbreiten (unabhängig): σ = 1.36 Gt = 4.8 % · monte_carlo.py nimmt pauschal 10 % an
