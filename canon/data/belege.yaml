@@ -323,7 +323,7 @@ belege:
     zahlen:
       direkt_gt: {wert: 0.7, einheit: "Gt CO2e/Jahr", bedeutung: einsparung, quelle: ipcc_ar6_wg3_kap12, seite: "Tab. 12.4", zitat: "Buildings | Dir 0.7 (1.1) Ind 1.3 (2.1) Tot 2.0 (3.2) | 0.5–1.0 (0.7–1.5)"}
     rechnung: "-direkt_gt"
-    hinweis: "Nur direkte Emissionen (Dir), < 100 USD/t, 2030, Spanne 0,5-1,0. Der indirekte Teil (Strom, 1,3) liegt in C11 und zählt nicht (DEC_2026-12-22_belegte_hebel_aufnahme)"
+    hinweis: "Nur direkte Emissionen (Dir), < 100 USD/t, 2030, Spanne 0,5-1,0. Der indirekte Teil (Strom, 1,3) liegt in C11 und zählt nicht (DEC_2026-12-22_belegte_hebel_aufnahme). Zweite Quelle: IEA 2022, direkte Gebäudeemissionen im Netto-Null-Szenario von rund 3 Gt (2020) auf unter 2 Gt (2030), also mindestens rund 1 Gt, ohne Kostengrenze (https://www.iea.org/reports/technology-and-innovation-pathways-for-zero-carbon-ready-buildings-by-2030/introduction). Wert und Bandbreite bestätigt (DEC_2026-12-27_c15_zweite_quelle)"
 
   - id: I39
     ziel: co2_master.yaml#domains.I_mobilitaet.apps.I39_umstieg_oepnv_rad
