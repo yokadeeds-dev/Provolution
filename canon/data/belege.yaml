@@ -333,7 +333,7 @@ belege:
       oepnv_gt: {wert: 0.5, einheit: "Gt CO2e/Jahr", bedeutung: einsparung, quelle: ipcc_ar6_wg3_kap12, seite: "Tab. 12.3", zitat: "Light duty vehicles – shift to public transport | 0.5"}
       rad_gt: {wert: 0.2, einheit: "Gt CO2e/Jahr", bedeutung: einsparung, quelle: ipcc_ar6_wg3_kap12, seite: "Tab. 12.3", zitat: "Light duty vehicles – shift to bikes and e-bikes | 0.2"}
     rechnung: "-(oepnv_gt + rad_gt)"
-    hinweis: "Kosten < 0 USD/t, 2030, ±50 % (DEC_2026-12-22_belegte_hebel_aufnahme). IPCC weist darauf hin, dass sich Potenziale gegenseitig beeinflussen können"
+    hinweis: "Kosten < 0 USD/t, 2030, ±50 % (DEC_2026-12-22_belegte_hebel_aufnahme). IPCC weist darauf hin, dass sich Potenziale gegenseitig beeinflussen können. Zweite Quelle: UNEP-CCC 2024 Tab. 10 (0.8 + 0.3 Gt für 2030, nach ITDP und UC Davis), bis 200 USD/t, Wert unverändert (DEC_2026-12-27_zweite_quelle_verkehr)"
 
   - id: I33
     ziel: co2_master.yaml#domains.I_mobilitaet.apps.I33_kreislauf_auto
@@ -346,7 +346,7 @@ belege:
       verkehr_gt: {wert: 7.9, einheit: "Gt CO2/Jahr", bedeutung: bestand, quelle: owid_transport, seite: "Endnote 1", zitat: "emissions from transport were 7.9 billion tonnes of CO2"}
       pkw_prozent: {wert: 45.1, einheit: "% von verkehr_gt", bedeutung: bestand, quelle: owid_transport, zitat: "contributing 45.1%"}
     rechnung: "-effizienz_gt * (1 - (oepnv_gt + rad_gt) / (verkehr_gt * pkw_prozent / 100))"
-    hinweis: "2030, ±50 %; Kostenspalte im gelesenen Seitentext nicht erkennbar; ohne E-Pkw (eigene Zeile, 0.5-0.7) (DEC_2026-12-22_b08_b13_i33). Überschneidung mit I39 anteilig abgezogen, Setzung von Provolution wie bei I41 (DEC_2026-12-27_i33_d21_bereinigung)"
+    hinweis: "Zweite Quelle: UNEP-CCC 2024 Tab. 10 (0.5 Gt für 2030, nach IEA), bis 200 USD/t, Wert unverändert (DEC_2026-12-27_zweite_quelle_verkehr). 2030, ±50 %; Kostenspalte im gelesenen Seitentext nicht erkennbar; ohne E-Pkw (eigene Zeile, 0.5-0.7) (DEC_2026-12-22_b08_b13_i33). Überschneidung mit I39 anteilig abgezogen, Setzung von Provolution wie bei I41 (DEC_2026-12-27_i33_d21_bereinigung)"
 
   - id: I40
     ziel: co2_master.yaml#domains.I_mobilitaet.apps.I40_effizienz_lkw_bus
@@ -355,7 +355,7 @@ belege:
     zahlen:
       effizienz_gt: {wert: 0.4, einheit: "Gt CO2e/Jahr", bedeutung: einsparung, quelle: ipcc_ar6_wg3_kap12, seite: "Tab. 12.3", zitat: "Heavy duty vehicles – fuel efficiency | 0.4"}
     rechnung: "-effizienz_gt"
-    hinweis: "Kosten < 0 USD/t, 2030, ±50 %; ohne E-Lkw und ohne Verlagerung auf die Schiene (DEC_2026-12-22_belegte_hebel_aufnahme)"
+    hinweis: "Kosten < 0 USD/t, 2030, ±50 %; ohne E-Lkw und ohne Verlagerung auf die Schiene (DEC_2026-12-22_belegte_hebel_aufnahme). Zweite Quelle: UNEP-CCC 2024 Tab. 10 (0.6 Gt für 2030, nach IEA), bis 200 USD/t, Wert unverändert (DEC_2026-12-27_zweite_quelle_verkehr)"
 
   - id: B14
     ziel: co2_master.yaml#domains.B_production.apps.B14_energieeffizienz_industrie
@@ -383,7 +383,7 @@ belege:
       verkehr_gt: {wert: 7.9, einheit: "Gt CO2/Jahr", bedeutung: bestand, quelle: owid_transport, seite: "Endnote 1", zitat: "emissions from transport were 7.9 billion tonnes of CO2"}
       pkw_prozent: {wert: 45.1, einheit: "% von verkehr_gt", bedeutung: bestand, quelle: owid_transport, zitat: "contributing 45.1%"}  # Bestand der Pkw- und Bus-Emissionen als Teil von verkehr_gt, nur Nenner der Überschneidung
     rechnung: "-(epkw_tief_gt + epkw_hoch_gt) / 2 * (1 - (oepnv_gt + rad_gt) / (verkehr_gt * pkw_prozent / 100)) * (1 - effizienz_gt / (verkehr_gt * pkw_prozent / 100))"
-    hinweis: "2030, ±50 %. Überschneidung mit I39 und I33 multiplikativ abgezogen (Setzung von Provolution). Kosten beim IPCC 'variable'; unter 100 USD/t gestützt durch Lam & Mercure 2022 (DEC_2026-12-22_i41_elektroautos)"
+    hinweis: "2030, ±50 %. Überschneidung mit I39 und I33 multiplikativ abgezogen (Setzung von Provolution). Kosten beim IPCC 'variable'; unter 100 USD/t gestützt durch Lam & Mercure 2022 (DEC_2026-12-22_i41_elektroautos). Zweite Quelle: UNEP-CCC 2024 Tab. 10 (0.3 Gt für 2030, 0.6 für 2035, nach IEA, vor Abzug der Überschneidungen), bis 200 USD/t, Wert unverändert (DEC_2026-12-27_zweite_quelle_verkehr)"
 
   - id: I42
     ziel: co2_master.yaml#domains.I_mobilitaet.apps.I42_effiziente_schifffahrt
