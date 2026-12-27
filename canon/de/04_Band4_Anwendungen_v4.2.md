@@ -739,7 +739,7 @@ Datenschutz bei kundenspezifischen Bestellungen (DSGVO). Sicherheits- und Zulass
 
 #### 9. OFFENE PUNKTE (Stand 2026-05-27)
 - SEC-J-Score (Gerechtigkeitsdimension) noch nicht gerechnet
-- CO₂-Wirkung präziser quantifizieren: welcher Anteil der Container-Standardware ist realistisch durch lokale Fertigung substituierbar?
+- CO₂-Wirkung präziser quantifizieren: Potenzialrechnung vom 2026-12-27 ergibt 0 bis -0,19 Gt/Jahr für Transport, Kleidung und IT-Geräte, zählt nicht in der Summe (`canon/decisions/DEC_2026-12-27_b13_potenzial.md`). Offen: Wirkt Fertigung nach Bestellung auf die Gesamtmenge? Auflage: 3D-Druck nur für Ersatzteile und kleine Serien
 - Domain-Doppelzuordnung: primär B (Material) oder mit Co-Verankerung in G (Steuerung/Logistik)?
 - Verbindung zu E12 (Urbane Transformation) prüfen — Cluster-Fabriken sind primär urbane/peri-urbane Strukturen
 

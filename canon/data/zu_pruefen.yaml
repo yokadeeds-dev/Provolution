@@ -8,12 +8,12 @@
 # Vorzeichen: negativ = weniger Emissionen. Einheit: Gt CO2e/Jahr. Geprüft von _tools/check_belege.py.
 # zahlen.art: annahme = Setzung von Provolution; quelle = Zahl aus der genannten Quelle.
 
-version: "0.8"  # 2026-12-26: Dieselgeneratoren (C14) ergänzt; 2026-12-23: weiterer Bodenaufbau (D15) ergänzt; 2026-12-23: weniger fliegen, Kondensstreifen, E-Kerosin ergänzt; 2026-12-23: Brennstoffwende der Schifffahrt ergänzt; 2026-12-22: B08 Biopolymere, B13 On-Demand-Fertigung ergänzt; 2026-12-22: B12 Biomasse ergänzt (ohne Zahl)
-datum: "2026-12-26"
+version: "0.9"  # 2026-12-27: B13 um Überproduktion und längere Nutzung erweitert; 2026-12-26: Dieselgeneratoren (C14) ergänzt; 2026-12-23: weiterer Bodenaufbau (D15) ergänzt; 2026-12-23: weniger fliegen, Kondensstreifen, E-Kerosin ergänzt; 2026-12-23: Brennstoffwende der Schifffahrt ergänzt; 2026-12-22: B08 Biopolymere, B13 On-Demand-Fertigung ergänzt; 2026-12-22: B12 Biomasse ergänzt (ohne Zahl)
+datum: "2026-12-27"
 zaehlt_in_summe: false
 
 summe:
-  prognose: [-5.86, -0.67]  # einfache Addition der Grenzen; Wasserstoff überlappt B11, CCS nicht (eigene Zeile bei IPCC, geprüft 2026-12-22)
+  prognose: [-6.01, -0.67]  # einfache Addition der Grenzen; Wasserstoff überlappt B11, CCS nicht (eigene Zeile bei IPCC, geprüft 2026-12-22)
   hinweis: "Obergrenze ohne Abzug von Überschneidungen; IPCC warnt, dass sich Potenziale nicht ohne Weiteres summieren lassen"
 
 eintraege:
@@ -224,12 +224,18 @@ eintraege:
     kanon_ziel: "co2_master.yaml#domains.B_production.apps.B13_lokale_on_demand_fertigung"
     zahlen:
       container_gt: {wert: 0.2406, einheit: "Gt CO2/Jahr", quelle: "Xeneta, Containerschifffahrt 2024, https://www.xeneta.com/blog/record-breaking-carbon-emissions-in-ocean-container-shipping-heres-what-shippers-need-to-know"}
-      anteil_hoch: {wert: 0.15, einheit: "Anteil", art: annahme}  # Band 4: 5-15 % ersetzte Standardware
-      anteil_tief: {wert: 0, einheit: "Anteil", art: annahme}  # 0 = höherer Energiebedarf im 3D-Druck gleicht den Vorteil aus
-    rechnung_hoch: "-container_gt * anteil_hoch"
-    rechnung_tief: "-container_gt * anteil_tief"
-    prognose: [-0.04, 0.0]
-    fehlt: "Beleg für weniger Überproduktion; 3D-Druck ist meist nur bei kleinen Stückzahlen im Vorteil (Jung et al. 2023, https://doi.org/10.1021/acs.est.2c04927). Siehe DEC_2026-12-22_b08_b13_i33"
+      container_anteil: {wert: 0.15, einheit: "Anteil", art: annahme}  # Band 4: 5-15 % ersetzte Standardware
+      kleidung_gt: {wert: 0.944, einheit: "Gt CO2e/Jahr", quelle: "Apparel Impact Institute 2025 (Jahr 2023), gelesen über https://www.fashiondive.com/news/overproduction-polyester-use-causing-fashion-industry-emissions-to-rise-aii/756817/"}
+      unverkauft: {wert: 0.21, einheit: "Anteil", quelle: "EEA 2024, Mittel der verfügbaren Quellen, Europa, https://www.eea.europa.eu/en/analysis/publications/the-destruction-of-returned-and-unsold-textiles-in-europes-circular-economy"}
+      kleidung_anteil: {wert: 0.50, einheit: "Anteil", art: annahme}  # Hälfte der Kleidung wird erst nach Bestellung gefertigt
+      geraete_gt: {wert: 0.58, einheit: "Gt CO2e/Jahr", quelle: "Singh & Ogunseitan 2022 (Jahr 2020, Herstellung von IT-Geräten), https://escholarship.org/content/qt49w8841m/qt49w8841m.pdf"}
+      reparatur_anteil: {wert: 0.29, einheit: "Anteil", quelle: "TU Delft, Opportunities for 3D-printable spare parts: 7,5 bis 29 % der in Repair-Cafés bisher nicht reparierten Produkte, https://repository.tudelft.nl/record/uuid:4005be15-69fc-4604-9dc3-01d8408dab95"}  # Übertragung auf alle Geräte ist Annahme
+      laengere_nutzung: {wert: 0.50, einheit: "Anteil", art: annahme}  # 50 % längere Nutzung spart 1 - 1/1,5 = ein Drittel der Herstellung
+      umsetzung_tief: {wert: 0, einheit: "Anteil", art: annahme}  # 0 = Druck großer Serien oder mehr Konsum zehrt den Vorteil auf
+    rechnung_hoch: "-(container_gt * container_anteil + kleidung_gt * unverkauft * kleidung_anteil + geraete_gt * reparatur_anteil * (1 - 1 / (1 + laengere_nutzung)))"
+    rechnung_tief: "-container_gt * umsetzung_tief"
+    prognose: [-0.19, 0.0]
+    fehlt: "Messung, dass Fertigung nach Bestellung die Gesamtmenge senkt; Zahlen für Möbel, Spielzeug und Haushaltswaren; Abzug für B07, B14, C11; Auflage: 3D-Druck nur für Ersatzteile und kleine Serien (Jung et al. 2023, https://doi.org/10.1021/acs.est.2c04927). Siehe DEC_2026-12-27_b13_potenzial"
 
   dieselgeneratoren:
     name: "Dieselgeneratoren durch Solarstrom und Speicher ersetzen (Teil von C14)"
