@@ -7,3 +7,7 @@
 technical potential of 2.6 (0.2–6.6)
 of which 1.1 (0.3–1.8)
 available up to USD100 per ton of CO2
+
+# Gegenprobe 2026-12-27 am Original (Kap. 12, Tabelle 12.3): Bodenkohlenstoff, Agroforst und Biokohle zusammen 3.44 Gt unter 100 USD/t.
+# Der Kanon zählt davon Biokohle 1.1 (D16), Agroforst 0.8 (D14) und Zwischenfrüchte 0.372 (D15), zusammen 2.27. Die Größenordnung passt.
+# Der Einzelwert 1.1 ist damit nicht bestätigt: Tabelle 12.3 weist Biokohle nicht getrennt aus. Vor einer Veröffentlichung im Bericht prüfen.

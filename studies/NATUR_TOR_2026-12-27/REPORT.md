@@ -72,7 +72,7 @@ Die Einstufungen für neue Trassen (I39) und für Geflügel und Fisch (D22) folg
 - Gelesen wurden Zusammenfassungen, keine Volltexte. Zu [7] und [8] gibt es Korrekturen der Zeitschrift, die nicht geöffnet wurden. [7] und [8] stammen aus PubMed.
 - Viele Belege sind Fallstudien aus einzelnen Ländern. Der Hebel gilt weltweit.
 - Für D20 liegt seit dem 2026-12-21 ein SEC-J-Vorschlag von 0,64 vor. Er ist hier nicht übernommen, weil S, E und C nicht neu geprüft wurden.
-- 44 Hebel haben noch kein Natur-Tor, B12 ist nicht bestimmbar.
+- Die 44 älteren Hebel stehen in [`REPORT_AELTERE_HEBEL.md`](REPORT_AELTERE_HEBEL.md), B12 ist nicht bestimmbar.
 
 ## Quellen
 

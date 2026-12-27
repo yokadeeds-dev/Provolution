@@ -9,13 +9,15 @@
 # mit quantifizierten Werten.
 
 meta:
-  version: "2.43"
+  version: "2.44"
   last_updated: "2026-12-27"
   description: "Zentrale Impact-Datenbank aller Provolution-Hebel + Community-Integrations"
   source: "Band 5, Kapitel 5.5 + ProjectImpactSchema v0.1"
   schema_version: "0.1"
 
   changelog:
+    v2_44_2026-12-27:
+      - "Natur-Tor für die 44 älteren Hebel (DEC_2026-12-27_natur_tor_aeltere_hebel, Merge-Regel Yoka 2026-12-21): neuer Block sec_j_scores.natur_tor_aeltere_hebel_2026_12_27; 29 nicht berührt, 15 bestanden mit Auflage. Kein CO2-Wert, kein J, keine Summe geändert"
     v2_43_2026-12-27:
       - "Küsten-Hebel, Schutz mit heutigen Verlustraten (DEC_2026-12-27_kueste_verlustraten, Merge-Regel Yoka 2026-12-21): Sync mit co2_master v1.30. K01 -0.16 → -0.07, K02 -0.13 → -0.05, K04 -0.08 → -0.05. K_marine -0.38 → -0.18; reduktion_hart -28.52 → -28.32; anteil 0.494 → 0.491"
       - "Monte-Carlo neu: CO2 B -15.0 [-19.2 … -11.3], A -11.1, C -21.6, S -2.03; all-GHG brutto -34.46 → -34.26, netto B -19.4 [-23.7 … -15.5], A -15.1, C -26.5, S -4.9. Keine Änderung an SEC-J oder Gas-Schichten"
@@ -822,6 +824,29 @@ sec_j_scores:
       I41_elektroautos: { j: 0.50, natur_tor: bestanden_mit_auflage, j_beleg: "Owen et al. 2022, doi 10.1038/s41893-022-00994-6; Banza Lubaba Nkulu et al. 2018, doi 10.1038/s41893-018-0139-4: Rohstoffe auf Land indigener und bäuerlicher Gruppen, Kobalt (knapp)", auflage: "FPIC und transparente Lieferketten; keine Rohstoffe aus Schutzgebieten und Wildnis; C12-Auflage gilt mit" }
       I42_effiziente_schifffahrt: { j: 0.50, natur_tor: nicht_beruehrt, j_beleg: "Vakili et al. 2023, doi 10.1186/s41072-023-00131-2: Vorteil langsamer Fahrt oft bei Reedereien, kleine Inselstaaten und ärmste Länder betroffen", auflage: "Ausgleich für kleine Inselstaaten und ärmste Länder" }
       I43_effizienter_luftverkehr: { j: null, natur_tor: nicht_beruehrt, j_beleg: null, auflage: null }
+
+  # Ältere Hebel: nur Natur-Tor (DEC_2026-12-27_natur_tor_aeltere_hebel)
+  natur_tor_aeltere_hebel_2026_12_27:
+    bericht: "studies/NATUR_TOR_2026-12-27/REPORT_AELTERE_HEBEL.md"
+    status: "KI-Ersteinschätzung, kein unabhängiges Review; J unverändert"
+    nicht_beruehrt: ["A01", "A02", "A03", "A04", "A05", "A06", "B07", "B09", "B10", "E19", "E20", "E21", "E22", "F22", "F23", "F24", "F25", "F26", "G27", "G28", "H30", "H31", "H32", "K02", "K04", "C-2026-001", "C-2026-003", "C-2026-004", "C-2026-007"]
+    bestanden_mit_auflage:
+      B08_biopolymere: "Rohstoffe zuerst aus Reststoffen oder bestehendem Ackerland; keine Umwandlung natürlicher Flächen"
+      B11_industrielle_transformation: "kein neuer Erzabbau in Schutzgebieten oder intakten Wäldern; Biomasse als Brennstoff nur nach den Grenzen aus B12"
+      B13_lokale_on_demand: "Bio-Filamente wie B08"
+      C13_smart_grids: "neue Leitungen außerhalb von Schutzgebieten und Vogelzugwegen, mit Markierung und Schutz vor Stromschlag, wo möglich als Erdkabel"
+      C14_dezentrale_versorgung: "keine Kleinwasserkraft an frei fließenden Flüssen; Batterien wie C12"
+      D15_regenerative_landwirtschaft: "Weide nur ohne zusätzliche Tiere und nicht auf neu gewonnenen Flächen"
+      D16_co2_senken_boden: "natürliche, artenreiche Wälder statt Monokulturen; keine Bäume in natürlichem Grasland und Savanne; Biokohle nur aus Reststoffen, angefeuchtet und vorher an Bodentieren getestet"
+      D17_hanf_anbau: "nur auf bestehendem Ackerland oder belasteten Böden, in Fruchtfolge und mit Blühstreifen; keine Umwandlung natürlicher Flächen"
+      D18_urbane_landwirtschaft: "ohne Fischhaltung (Aquaponik)"
+      G29_blockchain_tracking: "keine Verfahren mit stromintensivem Mining (Proof of Work)"
+      I33_kreislauf_auto: "Hanf- und Biopolymer-Teile wie B08; Batterierohstoffe wie I41"
+      I34_kreislauf_lnf: "wie I33"
+      J01_kreislauf_gebaeude: "Holz nicht aus Natur- und alten Wäldern; Hanf wie D17"
+      K01_mangroven: "Pflanzung nur auf früheren Mangrovenflächen mit heimischen Arten, nicht auf Watt oder Seegras"
+      C_2026_008_praezisionsfermentation: "Zucker und Hanf von bestehendem Ackerland; keine Umwandlung natürlicher Flächen"
+    nicht_bestimmbar: ["B12"]
 
   # Batch-bewertete Domain-Durchschnitte (PS-U:STANDARD/JUSTICE Batch-Audit)
   # Einzelhebel-Berechnung ausstehend
