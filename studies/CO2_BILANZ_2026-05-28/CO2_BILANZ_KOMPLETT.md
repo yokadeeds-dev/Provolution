@@ -7,6 +7,8 @@
 **Hinweis 2026-12-12:** Datierter Stand v1.5. Die Baseline (55 Gt) ist seither durch 57,7 Gt (UNEP 2024) ersetzt (`canon/decisions/DEC_2026-12-12_baseline_global_emissions.md`), aktuelle Werte stehen in `canon/STATUS.md` und `canon/data/*.yaml`. Die Prozentwerte unten gelten für 55 Gt.
 **Zweck:** ehrliche Gesamtbilanz aller Provolution-Hebel inkl. Effekte 2./3. Ordnung, mit klar dokumentierten Annahmen, Unsicherheiten und Quellen.
 
+> ⚠️ **Update 2026-12-27 (Küste, Verlustraten):** K01 zählt −0,07, K02 −0,05, K04 −0,05 (`canon/decisions/DEC_2026-12-27_kueste_verlustraten.md`). Aktuell: Schicht 1 −28,32 Gt (49,1 %), netto Szenario B −15,0 Gt (26,1 %), alle Treibhausgase brutto −34,26, netto −19,4 Gt CO₂eq. Diese Werte ersetzen die in den folgenden Hinweisen.
+>
 > ⚠️ **Update 2026-12-27 (Küsten-Hebel):** K01 zählt −0,16 statt −0,60, K02 −0,13 statt −0,26 (`canon/decisions/DEC_2026-12-27_kuesten_hebel.md`). Aktuell: Schicht 1 −28,52 Gt (49,4 %), netto Szenario B −15,2 Gt (26,3 %), alle Treibhausgase brutto −34,46, netto −19,5 Gt CO₂eq. Diese Werte ersetzen die in den folgenden Hinweisen.
 >
 > ⚠️ **Update 2026-12-27 (I33, Moor-Gase):** I33 zählt −0,48 statt −0,60, die Gase aus wiedervernässten Mooren stehen in den Gas-Schichten (`canon/decisions/DEC_2026-12-27_i33_d21_bereinigung.md`). Aktuell: Schicht 1 −29,09 Gt (50,4 %), netto Szenario B −15,5 Gt (26,9 %), alle Treibhausgase brutto −35,03, netto −19,9 Gt CO₂eq. Diese Werte ersetzen die in den folgenden Hinweisen.

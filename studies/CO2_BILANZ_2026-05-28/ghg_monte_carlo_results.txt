@@ -6,19 +6,19 @@ Gas-Punktwerte (AR6): CH₄ -4.22 · N₂O -0.52 · F-Gase -1.2 Gt CO₂eq/yr; O
 
 Szenario                                          CO₂ Median  GHG Median         GHG 90% KI
 ──────────────────────────────────────────────────────────────────────────────
-A · konservativ-realistisch                            -11.2       -15.2     [-19.0, -11.7]
-B · mittel-realistisch (Erwartungswert)                -15.2       -19.5     [-23.8, -15.6]
-C · optimistisch-realistisch                           -21.7       -26.7     [-31.5, -22.2]
-S · Stresstest 50%-Umsetzung (PF-E7-Adressierung)        -2.1        -5.0       [-7.8, -2.4]
+A · konservativ-realistisch                            -11.1       -15.1     [-18.8, -11.6]
+B · mittel-realistisch (Erwartungswert)                -15.0       -19.4     [-23.7, -15.5]
+C · optimistisch-realistisch                           -21.6       -26.5     [-31.3, -22.1]
+S · Stresstest 50%-Umsetzung (PF-E7-Adressierung)        -2.0        -4.9       [-7.7, -2.4]
 
 Sensitivität · Rebound auch auf Gas-Schicht:
-  A · konservativ-realistisch                    GHG-Median -14.4 (Δ +0.8)
-  B · mittel-realistisch (Erwartungswert)        GHG-Median -18.9 (Δ +0.6)
-  C · optimistisch-realistisch                   GHG-Median -26.3 (Δ +0.4)
+  A · konservativ-realistisch                    GHG-Median -14.3 (Δ +0.8)
+  B · mittel-realistisch (Erwartungswert)        GHG-Median -18.7 (Δ +0.6)
+  C · optimistisch-realistisch                   GHG-Median -26.1 (Δ +0.4)
   S · Stresstest 50%-Umsetzung (PF-E7-Adressierung) GHG-Median -4.1 (Δ +0.8)
 
 Anteil an globaler Baseline (57.7 Gt CO₂eq/yr), GHG-Median:
-  A · konservativ-realistisch                     26.3 %
-  B · mittel-realistisch (Erwartungswert)         33.8 %
-  C · optimistisch-realistisch                    46.2 %
-  S · Stresstest 50%-Umsetzung (PF-E7-Adressierung)   8.6 %
+  A · konservativ-realistisch                     26.1 %
+  B · mittel-realistisch (Erwartungswert)         33.6 %
+  C · optimistisch-realistisch                    45.9 %
+  S · Stresstest 50%-Umsetzung (PF-E7-Adressierung)   8.5 %

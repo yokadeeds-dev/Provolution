@@ -1,0 +1,4 @@
+# Auszug: Krause et al. (2025), Nature Communications 16, 3798, https://doi.org/10.1038/s41467-025-59204-4
+# Volltext über PubMed Central (PMC12056114), abgerufen 2026-12-27. Nur die für K02 benutzten Stellen.
+[Results: Emissionen aus gefährdeten Seegraswiesen, wenn sie nicht geschützt werden]
+we derive an annualized rate of 0.05 (0.03-0.07) Pg CO2 yr-1
