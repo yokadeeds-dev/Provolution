@@ -126,7 +126,7 @@ Diese Datei ist die **konsolidierte Hebel-Liste** für Provolution. Sie löst di
 
 | ID | Band 4 v4.2 Name | YAML Tag | Status | CO2 Gt/yr | Drift-Note |
 |---|---|---|---|---:|---|
-| I33 | KREISLAUF-AUTO | kreislauf_auto | band4-canonical | -0.6 | bis 2026-12-22 -1.0, jetzt IPCC Tab. 12.3 (`DEC_2026-12-22_b08_b13_i33`); Promoted 2026-05-28 stub→band4-canonical (Kap. 10 Domäne I in Band 4 v4.2); STUB-File `Kreislauf-Auto/Konzept_Kreislauf-Auto.md` bleibt als ausführliche Konzept-Historie |
+| I33 | KREISLAUF-AUTO | kreislauf_auto | band4-canonical | -0.48 | v1.40: ohne Überschneidung mit I39 (`canon/decisions/DEC_2026-12-27_i33_d21_bereinigung.md`), bis 2026-12-27 -0.6; bis 2026-12-22 -1.0, jetzt IPCC Tab. 12.3 (`DEC_2026-12-22_b08_b13_i33`); Promoted 2026-05-28 stub→band4-canonical (Kap. 10 Domäne I in Band 4 v4.2); STUB-File `Kreislauf-Auto/Konzept_Kreislauf-Auto.md` bleibt als ausführliche Konzept-Historie |
 | I34 | — (in eigenem File) | kreislauf_lnf | stub | ? | v1.23: vorher -0.3, Rechenfehler im Stub (10 % von I33 = -0.1), nicht belegt; STUB-File `Kreislauf-LNF/STUB_I34_Kreislauf_LNF.md`; Promotion zu band4-canonical analog I33 als Folge-Aufgabe |
 | I39 | UMSTIEG AUF ÖPNV UND RAD | umstieg_oepnv_rad | yaml-only | -0.70 | neu 2026-12-22: IPCC AR6 WGIII Tab. 12.3, ÖPNV 0,5 + Rad und E-Bike 0,2 (±50 %), 2030. Ersetzt den Kandidaten G25. SEC-J nicht bewertet (`canon/decisions/DEC_2026-12-22_belegte_hebel_aufnahme.md`) |
 | I40 | EFFIZIENZ LKW UND BUS | effizienz_lkw_bus | yaml-only | -0.40 | neu 2026-12-22: IPCC AR6 WGIII Tab. 12.3 (±50 %), 2030. Nicht identisch mit dem Kandidaten I36. SEC-J nicht bewertet (`canon/decisions/DEC_2026-12-22_belegte_hebel_aufnahme.md`) |
@@ -184,7 +184,7 @@ Plus verwandter Hebel **D19 Algen-Bioraffinerie** (AUTO_INTEGRATE Kategorie B Ka
 | **n_total_kanonisch** | **61** | v1.35: +B15 (=56+5); v1.33: +I43 (=55+5); v1.32: +I42 (=54+5); v1.31: +B14 (=53+5); v1.30: +I41 (=52+5); v1.27: +C15, D14, D22, I39, I40 (=51+5); v1.26: +D21 Moorschutz und Wiedervernässung (=50+1); v1.24: +D20 Entwaldungsstopp (=49+1); v1.5: +D19 (=48+1) |
 | **n_domains** | **11** | A–K (Domain K voll-integriert 2026-05-28 v1.5) |
 | **n_yaml_quantified** | 53 | YAML SSOT (52 apps + 1 community; abgeleitet, CI-geprüft seit 2026-10-14) — **Subset** des Katalogs |
-| CO2-Reduktion (YAML, hart) | -29.21 Gt/yr | v1.26: D14 -0.8 statt -0.439 (vorher v1.25 -28.85). v1.25: D16 -2.3 statt -3.368 (vorher v1.23 -29.92). v1.23: D15 -0.372 hergeleitet, zählt zusätzlich (vorher v1.22 -29.55). v1.22: I43 Effizienter Luftverkehr -0.12 neu (vorher v1.21 -29.43). v1.21: I42 Effiziente Schifffahrt -0.25 neu (vorher v1.20 -29.18). v1.20: B14 Energieeffizienz Industrie -0.94 neu (vorher v1.19 -28.24). v1.19: I41 Elektroautos -0.40 neu (vorher v1.18 -27.84). v1.18: B08, B13 nicht belegt, I33 -0.6 (vorher v1.17 -30.04). v1.17: B12 Biomasse nicht belegt (vorher v1.16 -32.54). v1.16: C15 -0.70, I39 -0.70, D14 -0.439, I40 -0.40, D22 0.0 neu (vorher v1.15 -30.30). v1.15: D21 Moorschutz und Wiedervernässung -1.072 neu, D16 -3.762 → -3.368 (vorher v1.14 -29.62). v1.14: C11 -15.0 → -11.04 (Strom-Deckel, IEA) (vorher v1.13 -30.88). v1.13: D16 -3.762 (Griscom 2017), D20 Entwaldungsstopp -2.897 neu (vorher v1.12 -29.22). v1.12, ohne die indirekten Domänen A, E bis H (-13.2 Gt) und ohne die nicht belegten J01, I34, C-2026-008; B07 -3.7, Domäne B -9.8 (vorher v1.11 -40.32; v1.10 -56.20; v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
+| CO2-Reduktion (YAML, hart) | -29.09 Gt/yr | v1.28: I33 -0.48 statt -0.60 (vorher v1.26 -29.21). v1.26: D14 -0.8 statt -0.439 (vorher v1.25 -28.85). v1.25: D16 -2.3 statt -3.368 (vorher v1.23 -29.92). v1.23: D15 -0.372 hergeleitet, zählt zusätzlich (vorher v1.22 -29.55). v1.22: I43 Effizienter Luftverkehr -0.12 neu (vorher v1.21 -29.43). v1.21: I42 Effiziente Schifffahrt -0.25 neu (vorher v1.20 -29.18). v1.20: B14 Energieeffizienz Industrie -0.94 neu (vorher v1.19 -28.24). v1.19: I41 Elektroautos -0.40 neu (vorher v1.18 -27.84). v1.18: B08, B13 nicht belegt, I33 -0.6 (vorher v1.17 -30.04). v1.17: B12 Biomasse nicht belegt (vorher v1.16 -32.54). v1.16: C15 -0.70, I39 -0.70, D14 -0.439, I40 -0.40, D22 0.0 neu (vorher v1.15 -30.30). v1.15: D21 Moorschutz und Wiedervernässung -1.072 neu, D16 -3.762 → -3.368 (vorher v1.14 -29.62). v1.14: C11 -15.0 → -11.04 (Strom-Deckel, IEA) (vorher v1.13 -30.88). v1.13: D16 -3.762 (Griscom 2017), D20 Entwaldungsstopp -2.897 neu (vorher v1.12 -29.22). v1.12, ohne die indirekten Domänen A, E bis H (-13.2 Gt) und ohne die nicht belegten J01, I34, C-2026-008; B07 -3.7, Domäne B -9.8 (vorher v1.11 -40.32; v1.10 -56.20; v1.9 -56.56; v1.7 -57.05; v1.3 -58.6; v1.2 -59.8) |
 
 ---
 
@@ -322,6 +322,9 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 ---
 
 ## Versions-History
+
+**v1.40 (2026-12-27, I33 und Moor-Gase):**
+- I33 -0.60 → -0.48 (Überschneidung mit I39 abgezogen). Domäne I -2.47 → -2.35, reduktion_hart -29.21 → -29.09. Gase aus wiedervernässten Mooren (D21) in den Gas-Schichten. Hebel-Anzahl bleibt 61. Entscheidung: `canon/decisions/DEC_2026-12-27_i33_d21_bereinigung.md` (nach Yokas Merge-Regel vom 2026-12-21)
 
 **v1.39 (2026-12-27, B13 Potenzialrechnung):**
 - B13 bleibt `?` und zählt in keiner Summe. Die Prognose in `canon/data/zu_pruefen.yaml` umfasst jetzt auch weniger Überproduktion und längere Nutzung: 0 bis -0.19 Gt (vorher 0 bis -0.04, nur Transport). Entscheidung: `canon/decisions/DEC_2026-12-27_b13_potenzial.md` (Merge-Regel Yoka 2026-12-21)

@@ -6,3 +6,7 @@
 [Agroforestry, Zitat laut Zweitquelle, Zeitraum 2020-2050]
 technical mitigation potential: 4.1 (0.3-9.4) GtCO2eq per year
 0.8 (0.4-1.1) Gt of CO2eq per year of mitigation (bis USD 100 je Tonne CO2eq)
+
+# Zweites, unabhängiges Zitat, abgerufen 2026-12-27: Begleitmaterial zu Deprez et al. (Science), Tab. S1.6, nennt Kap. 7.4.3.3:
+# https://ueaeprints.uea.ac.uk/id/eprint/94507/1/Supplementary_Material_for_Deprez_et_al_Sustainability_limits_needed_for_CO2_removal_Science_.pdf
+# Agroforestry economic 0.8 (0.4-1.1), technical 4.1 (0.3-9.4) GtCO2 per year. Seite im IPCC-Bericht weiter nicht bestätigt.
