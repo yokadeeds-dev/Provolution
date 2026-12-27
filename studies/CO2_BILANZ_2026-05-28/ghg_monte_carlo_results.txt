@@ -2,23 +2,23 @@
 PROVOLUTION ALL-GHG-BILANZ · MONTE-CARLO (CO₂ + CH₄ + N₂O + F-Gase)
 ==============================================================================
 N=10000 je Szenario · seed=42 · CO₂-Schicht = monte_carlo.py (identische Draws)
-Gas-Punktwerte (AR6): CH₄ -4.28 · N₂O -0.49 · F-Gase -1.2 Gt CO₂eq/yr; Overlap lt. overlap_matrix.yaml
+Gas-Punktwerte (AR6): CH₄ -4.22 · N₂O -0.52 · F-Gase -1.2 Gt CO₂eq/yr; Overlap lt. overlap_matrix.yaml
 
 Szenario                                          CO₂ Median  GHG Median         GHG 90% KI
 ──────────────────────────────────────────────────────────────────────────────
-A · konservativ-realistisch                            -11.6       -15.6     [-19.5, -12.0]
-B · mittel-realistisch (Erwartungswert)                -15.6       -20.0     [-24.4, -16.0]
-C · optimistisch-realistisch                           -22.3       -27.2     [-32.2, -22.7]
+A · konservativ-realistisch                            -11.5       -15.5     [-19.4, -12.0]
+B · mittel-realistisch (Erwartungswert)                -15.5       -19.9     [-24.2, -15.9]
+C · optimistisch-realistisch                           -22.2       -27.1     [-32.1, -22.6]
 S · Stresstest 50%-Umsetzung (PF-E7-Adressierung)        -2.3        -5.2       [-8.1, -2.6]
 
 Sensitivität · Rebound auch auf Gas-Schicht:
-  A · konservativ-realistisch                    GHG-Median -14.8 (Δ +0.8)
-  B · mittel-realistisch (Erwartungswert)        GHG-Median -19.3 (Δ +0.6)
-  C · optimistisch-realistisch                   GHG-Median -26.8 (Δ +0.4)
-  S · Stresstest 50%-Umsetzung (PF-E7-Adressierung) GHG-Median -4.4 (Δ +0.8)
+  A · konservativ-realistisch                    GHG-Median -14.7 (Δ +0.8)
+  B · mittel-realistisch (Erwartungswert)        GHG-Median -19.2 (Δ +0.6)
+  C · optimistisch-realistisch                   GHG-Median -26.7 (Δ +0.4)
+  S · Stresstest 50%-Umsetzung (PF-E7-Adressierung) GHG-Median -4.3 (Δ +0.8)
 
 Anteil an globaler Baseline (57.7 Gt CO₂eq/yr), GHG-Median:
-  A · konservativ-realistisch                     27.0 %
-  B · mittel-realistisch (Erwartungswert)         34.6 %
-  C · optimistisch-realistisch                    47.2 %
-  S · Stresstest 50%-Umsetzung (PF-E7-Adressierung)   9.1 %
+  A · konservativ-realistisch                     26.9 %
+  B · mittel-realistisch (Erwartungswert)         34.4 %
+  C · optimistisch-realistisch                    47.0 %
+  S · Stresstest 50%-Umsetzung (PF-E7-Adressierung)   9.0 %

@@ -7,6 +7,8 @@
 **Hinweis 2026-12-12:** Datierter Stand v1.5. Die Baseline (55 Gt) ist seither durch 57,7 Gt (UNEP 2024) ersetzt (`canon/decisions/DEC_2026-12-12_baseline_global_emissions.md`), aktuelle Werte stehen in `canon/STATUS.md` und `canon/data/*.yaml`. Die Prozentwerte unten gelten für 55 Gt.
 **Zweck:** ehrliche Gesamtbilanz aller Provolution-Hebel inkl. Effekte 2./3. Ordnung, mit klar dokumentierten Annahmen, Unsicherheiten und Quellen.
 
+> ⚠️ **Update 2026-12-27 (I33, Moor-Gase):** I33 zählt −0,48 statt −0,60, die Gase aus wiedervernässten Mooren stehen in den Gas-Schichten (`canon/decisions/DEC_2026-12-27_i33_d21_bereinigung.md`). Aktuell: Schicht 1 −29,09 Gt (50,4 %), netto Szenario B −15,5 Gt (26,9 %), alle Treibhausgase brutto −35,03, netto −19,9 Gt CO₂eq. Diese Werte ersetzen die in den folgenden Hinweisen.
+>
 > ⚠️ **Update 2026-12-26 (Agroforst):** D14 zählt −0,8 statt −0,439 (`canon/decisions/DEC_2026-12-26_d14_agroforst.md`). Aktuell: Schicht 1 −29,21 Gt (50,6 %), netto Szenario B −15,6 Gt (27,1 %), alle Treibhausgase brutto −35,18, netto −20,0 Gt CO₂eq. Diese Werte ersetzen die in den folgenden Hinweisen.
 >
 > ⚠️ **Update 2026-12-23 (Wald und Biokohle):** D16 ist neu aufgeteilt: −2,3 statt −3,368 (`canon/decisions/DEC_2026-12-23_d16_wald_biokohle.md`). Aktuell: Schicht 1 −28,85 Gt (50,0 %), netto Szenario B −15,4 Gt (26,7 %), alle Treibhausgase brutto −34,82, netto −19,7 Gt CO₂eq. Diese Werte ersetzen die in den folgenden Hinweisen.

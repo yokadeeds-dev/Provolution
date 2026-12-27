@@ -337,12 +337,16 @@ belege:
 
   - id: I33
     ziel: co2_master.yaml#domains.I_mobilitaet.apps.I33_kreislauf_auto
-    wert: -0.60
+    wert: -0.48
     rolle: einsparung
     zahlen:
       effizienz_gt: {wert: 0.6, einheit: "Gt CO2e/Jahr", bedeutung: einsparung, quelle: ipcc_ar6_wg3_kap12, seite: "Tab. 12.3", zitat: "Light duty vehicles – fuel efficiency | 0.6"}
-    rechnung: "-effizienz_gt"
-    hinweis: "2030, ±50 %; Kostenspalte im gelesenen Seitentext nicht erkennbar; ohne E-Pkw (eigene Zeile, 0.5-0.7) (DEC_2026-12-22_b08_b13_i33)"
+      oepnv_gt: {wert: 0.5, einheit: "Gt CO2e/Jahr", bedeutung: einsparung, quelle: ipcc_ar6_wg3_kap12, seite: "Tab. 12.3", zitat: "Light duty vehicles – shift to public transport | 0.5"}
+      rad_gt: {wert: 0.2, einheit: "Gt CO2e/Jahr", bedeutung: einsparung, quelle: ipcc_ar6_wg3_kap12, seite: "Tab. 12.3", zitat: "Light duty vehicles – shift to bikes and e-bikes | 0.2"}
+      verkehr_gt: {wert: 7.9, einheit: "Gt CO2/Jahr", bedeutung: bestand, quelle: owid_transport, seite: "Endnote 1", zitat: "emissions from transport were 7.9 billion tonnes of CO2"}
+      pkw_prozent: {wert: 45.1, einheit: "% von verkehr_gt", bedeutung: bestand, quelle: owid_transport, zitat: "contributing 45.1%"}
+    rechnung: "-effizienz_gt * (1 - (oepnv_gt + rad_gt) / (verkehr_gt * pkw_prozent / 100))"
+    hinweis: "2030, ±50 %; Kostenspalte im gelesenen Seitentext nicht erkennbar; ohne E-Pkw (eigene Zeile, 0.5-0.7) (DEC_2026-12-22_b08_b13_i33). Überschneidung mit I39 anteilig abgezogen, Setzung von Provolution wie bei I41 (DEC_2026-12-27_i33_d21_bereinigung)"
 
   - id: I40
     ziel: co2_master.yaml#domains.I_mobilitaet.apps.I40_effizienz_lkw_bus
