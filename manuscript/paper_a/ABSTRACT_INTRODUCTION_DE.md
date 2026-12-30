@@ -1,5 +1,7 @@
 # Paper A (npj Climate Action): Abstract und Einleitung, deutsche Lesefassung
 
+> **Ersetzt am 2026-12-30 durch [`PAPER_A_DE.md`](PAPER_A_DE.md)** (vollständiges Manuskript). Bleibt stehen, weil Entscheidungsdateien hierher verweisen. Bekannter Fehler in diesem Entwurf: Die Belegzahlen beziehen sich auf 43 bewertete Hebel (41 der 44 Kataloghebel und zwei Kandidaten), nicht auf 44 Kataloghebel.
+
 **Entwurf v1, 2026-12-21. Nicht eingereicht.** Lesefassung zu `ABSTRACT_INTRODUCTION_EN.md`. Maßgeblich für die Einreichung ist der englische Text; diese Fassung dient dem Lesen und Prüfen.
 
 > **Zuschnitt (Yoka, Entscheidungskarte 2026-12-21):** Protokollpaper ohne CO₂-Zahlen. Keine Rangfolge, keine Emissionspotenziale. Potenziale gehören ins Anwendungspaper, Hebeltiefe und Strategietyp in Paper B.
