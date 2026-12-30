@@ -31,7 +31,7 @@ Two of the 43 levers, I35 and I36, are candidates from outside the catalogue. Wi
 
 Most evidenced values sit in the middle of the scale. Eleven of the twelve C values are 0.50, meaning relevant but solvable conflicts, and one is 0.25. Ten of the eleven J values are 0.50, meaning mixed effects on disadvantaged groups, and one is 0.75. No evidenced J value lies below the veto threshold. For the other 14 levers the veto is recorded as not checked: these levers are neither excluded nor cleared.
 
-Not all evidenced values are equally well supported. The S value of H32 rests on a qualitative finding, that international treaties without sanctions mostly fail to produce their intended effects, and not on a ratio of contribution to need. It therefore does not meet a strict reading of our own S rule. The S value of I35 concerns road safety, not climate. One of the two sources for the C value of H30 was read only through a secondary report. Three J values (C11, C12 and I35) were recorded as close calls. For C12, reading the documented burden of cobalt mining as not avertable would give 0.25 and trigger the veto.
+Not all evidenced values are equally well supported. We retain three of them but mark them with † as weakly evidenced and worth pursuing. The S value of H32 rests on a qualitative finding, that international treaties without sanctions mostly fail to produce their intended effects, and not on a ratio of contribution to need. It therefore does not meet a strict reading of our own S rule. The S value of I35 concerns road safety, not climate. One of the two sources for the C value of H30 was read only through a secondary report. Without the three marked values, 30 would remain: S for three levers, E for five, C for eleven and J for eleven. The score of C11 depends on none of them. In addition, three J values (C11, C12 and I35) were recorded as close calls. For C12, reading the documented burden of cobalt mining as not avertable would give 0.25 and trigger the veto.
 
 ### The one computable score
 
@@ -102,6 +102,8 @@ A value counts only if a cited source supports it. Otherwise the axis is marked 
 *C.* The value follows the most severe documented conflict of a main component of the measure. The source must show how severe the conflict is and whether it can be solved. The values 0.75 and 1.00 require a source that covers the whole measure; finding no conflict is not sufficient.
 
 *J.* A value requires a source that describes the distributional effect of a main component on disadvantaged groups. The value 0.50 is given for mixed effects or for a serious burden that the source describes as avertable by design, participation or regulation. The values 0.25 and 0, which trigger the veto, require a source that concerns the measure as a whole and shows a clear worsening that is not avertable. The values 0.75 and 1.00 require evidence of an improvement for disadvantaged groups, and 1.00 additionally their participation.
+
+*Mark for weak evidence (†).* A value is marked as weakly evidenced and worth pursuing if its source meets the rule only in part but the author considers the lever worth a further search for evidence. The mark was introduced on 30 December 2026, after the evidence audit. It changes neither the value nor any calculation, and it is not a judgement on the quality of the lever. It applies to three values: S of H32, kept as a disclosed exception to the S rule because its sources give no ratio (needed: a source that sets the contribution of international coordination against the need); S of I35, whose source concerns road accidents (needed: a source on the emission effect of speed assistance); and C of H30, for which one of two sources was read only second-hand (needed: a check of that study in the original).
 
 ### Aggregation, veto and classes
 
@@ -252,15 +254,15 @@ Translated from the German rubric. J values below 0.50 trigger the veto.
 | D16 Carbon sinks (soil, forest, biochar) | – | 0.75 | 0.50 | 0.50 | **E:** afforestation 5–50, soil 0–100, biochar 30–120 USD/t against 100–300 USD/t for BECCS and direct air capture [39]; **C:** afforestation competes with agriculture; reducible by land planning [39]; **J:** higher local incomes, but insecure land rights and loss of forest access [40] |
 | D18 Urban agriculture | – | – | 0.50 | 0.50 | **C:** high electricity demand of vertical farms; does not apply to gardens [41]; **J:** benefits possible, but displacement and advantages for the better-off [42] |
 | D19 Algae biorefinery | 0 | – | 0.25 | – | **S:** negligible share (about 0.002%) of direct industrial emissions [43]; **C:** photobioreactors mostly have a negative energy balance [44, 45] |
-| H30 Financing mechanisms | – | – | 0.50 | – | **C:** distributional conflicts of subsidy removal and carbon pricing; solvable with compensation; first source read through a secondary report [46, 47] |
-| H32 Global coordination | 0.25 | – | – | – | **S:** treaties without sanctions mostly fail to produce intended effects; qualitative, no ratio [48, 49] |
-| I35 Intelligent speed adaptation (candidate) | 0.50 | – | – | 0.75 | **S:** modelled reduction of injury accidents by 36%, serious 48%, fatal 59%; road safety, not climate [50]; **J:** lower speeds reduce child pedestrian injuries and inequality; sources concern traffic calming; close call [51, 52] |
+| H30 Financing mechanisms | – | – | 0.50 † | – | **C:** distributional conflicts of subsidy removal and carbon pricing; solvable with compensation; first source read through a secondary report [46, 47] |
+| H32 Global coordination | 0.25 † | – | – | – | **S:** treaties without sanctions mostly fail to produce intended effects; qualitative, no ratio [48, 49] |
+| I35 Intelligent speed adaptation (candidate) | 0.50 † | – | – | 0.75 | **S:** modelled reduction of injury accidents by 36%, serious 48%, fatal 59%; road safety, not climate [50]; **J:** lower speeds reduce child pedestrian injuries and inequality; sources concern traffic calming; close call [51, 52] |
 | J01 Circular buildings | – | – | 0.50 | – | **C:** land demand of timber construction; solvable with strong governance [53] |
 | K01 Mangrove restoration | – | 0.50 | 0.50 | 0.50 | **E:** protection 12, restoration 270 USD/t against the alternatives in the second source [39, 54]; **C:** land tenure and shrimp ponds; surmountable [55]; **J:** income and coastal protection, but communities often left out of carbon projects [56] |
 | K02 Seagrass restoration | – | 0 | – | – | **E:** protection 2,370, restoration 2,430 USD/t, far above direct air capture [39, 54] |
 | K04 Salt marsh protection and restoration | – | 0 | 0.50 | – | **E:** protection 400, restoration 1,300 USD/t, above direct air capture [39, 54]; **C:** farmland lost to managed realignment; solvable by joint planning [57] |
 
-Order by code, not a ranking. "–" means not evidenced under the rule. Values are AI-assisted author judgements and have not been confirmed independently. USD/t refers to USD per tonne of CO₂; for K01, K02 and K04 only the CO₂ goal is compared, and coastal protection and fisheries are not included.
+Order by code, not a ranking. † Weakly evidenced, worth pursuing (see Methods). "–" means not evidenced under the rule. Values are AI-assisted author judgements and have not been confirmed independently. USD/t refers to USD per tonne of CO₂; for K01, K02 and K04 only the CO₂ goal is compared, and coastal protection and fisheries are not included.
 
 ### Table 3 | Decision rule of the rater test
 

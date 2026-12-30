@@ -34,7 +34,7 @@ Zwei der 43 Hebel, I35 und I36, sind Kandidaten von außerhalb des Katalogs. Ohn
 
 Die meisten belegten Werte liegen in der Mitte der Skala. Elf der zwölf C-Werte sind 0,50 (relevante, lösbare Konflikte), einer ist 0,25. Zehn der elf J-Werte sind 0,50 (gemischte Wirkung auf benachteiligte Gruppen), einer ist 0,75. Kein belegter J-Wert liegt unter der Veto-Schwelle. Für die übrigen 14 Hebel gilt das Veto als ungeprüft: Sie sind weder ausgeschlossen noch freigesprochen.
 
-Nicht alle belegten Werte sind gleich gut gestützt. Der S-Wert von H32 beruht auf einem qualitativen Befund und nicht auf einem Verhältnis von Beitrag zu Bedarf. Er erfüllt unsere eigene S-Regel bei strenger Lesart nicht. Der S-Wert von I35 betrifft die Verkehrssicherheit, nicht das Klima. Eine der zwei Quellen für den C-Wert von H30 wurde nur über einen Bericht aus zweiter Hand gelesen. Drei J-Werte (C11, C12, I35) sind als knapp vermerkt. Bei C12 ergäbe die Lesart, dass die belegte Belastung durch den Kobaltabbau nicht abwendbar ist, den Wert 0,25 und damit ein Veto.
+Nicht alle belegten Werte sind gleich gut gestützt. Drei behalten wir, kennzeichnen sie aber mit † als **schwach belegt, weiter verfolgen**. Der S-Wert von H32 beruht auf einem qualitativen Befund und nicht auf einem Verhältnis von Beitrag zu Bedarf. Er erfüllt unsere eigene S-Regel bei strenger Lesart nicht. Der S-Wert von I35 betrifft die Verkehrssicherheit, nicht das Klima. Eine der zwei Quellen für den C-Wert von H30 wurde nur über einen Bericht aus zweiter Hand gelesen. Ohne die drei gekennzeichneten Werte blieben 30: S für drei Hebel, E für fünf, C für elf und J für elf. Der Score von C11 hängt an keinem von ihnen. Außerdem sind drei J-Werte (C11, C12, I35) als knapp vermerkt. Bei C12 ergäbe die Lesart, dass die belegte Belastung durch den Kobaltabbau nicht abwendbar ist, den Wert 0,25 und damit ein Veto.
 
 ### Der eine berechenbare Score
 
@@ -111,6 +111,14 @@ Ein Wert zählt nur, wenn eine zitierte Quelle ihn stützt, sonst steht „?“ 
 - **C:** Es zählt der schwerste belegte Konflikt eines tragenden Bausteins. Die Quelle muss zeigen, wie schwer er ist und ob er lösbar ist. 0,75 und 1,00 brauchen eine Quelle für die ganze Maßnahme; keinen Konflikt gefunden zu haben reicht nicht.
 - **J:** Die Quelle beschreibt die Verteilungswirkung eines tragenden Bausteins auf benachteiligte Gruppen. 0,50 gilt bei gemischter Wirkung oder bei einer ernsten Belastung, die nach der Quelle abwendbar ist. 0,25 und 0 lösen das Veto aus und brauchen eine Quelle, die die Maßnahme als Ganzes betrifft und eine klare, nicht abwendbare Verschlechterung zeigt. 0,75 und 1,00 brauchen den Beleg einer Verbesserung, 1,00 zusätzlich die Beteiligung der Betroffenen.
 
+**Kennzeichnung †:** Ein Wert heißt „schwach belegt, weiter verfolgen“, wenn seine Quelle die Regel nur teilweise erfüllt, der Autor den Hebel aber für lohnend hält, um weiter nach Belegen zu suchen. Die Kennzeichnung wurde nach der Belegprüfung am 30. Dezember 2026 eingeführt. Sie ändert weder den Wert noch die Rechnung und ist kein Urteil über die Güte des Hebels.
+
+| Wert | Schwäche | Was ihn stützen würde |
+|---|---|---|
+| H32, S = 0,25 † | qualitativer Befund, kein Verhältnis; bleibt als offengelegte Ausnahme von der S-Regel stehen | eine Quelle, die den Beitrag internationaler Koordination, etwa mit Sanktionen, dem nötigen Beitrag gegenüberstellt |
+| I35, S = 0,50 † | Quelle betrifft Unfälle, nicht das Klima | eine Quelle zur Emissionswirkung von Geschwindigkeitsassistenten |
+| H30, C = 0,50 † | eine von zwei Quellen nur aus zweiter Hand gelesen | Prüfung der Studie von Jewell et al. am Original |
+
 ### Aggregation, Veto und Klassen
 
 Sind alle vier Achsen belegt und J ≥ 0,50, gilt:
@@ -151,7 +159,7 @@ Große Sprachmodelle wurden durchgehend eingesetzt. Claude (Anthropic) suchte un
 | Nr. | Punkt | Wer |
 |---:|---|---|
 | 1 | **Die 33 Werte und ihre Quellen selbst am Original prüfen** (Anhang B). Springer Nature erlaubt KI als Hilfe, verlangt aber Offenlegung und nachweisbare menschliche Prüfung | Autor |
-| 2 | Drei schwache Belege entscheiden: H32 S (kein Verhältnis), I35 S (Verkehrssicherheit), H30 C (Jewell nur aus zweiter Hand gelesen) | Autor |
+| 2 | Drei schwache Belege (H32, I35, H30) weiter verfolgen: bessere Quellen suchen, Jewell am Original lesen. Entschieden am 2026-12-30: behalten und mit † kennzeichnen | Claude, auf Auftrag |
 | 3 | Passung zum Journal: npj Climate Action verlangt „substantial original primary research“. Ein Protokollpaper ohne Raterdaten kann daran scheitern. Der Belegbefund ist der stärkste eigene Beitrag | Autor |
 | 4 | Ratertest vorab registrieren, Rater gewinnen, Ethikfrage klären | Autor |
 | 5 | Auswertung der Wiederholungsrunde in `analyze.py` ergänzen, Fallmappen bei Bedarf übersetzen | Claude, auf Auftrag |
@@ -164,7 +172,7 @@ Große Sprachmodelle wurden durchgehend eingesetzt. Claude (Anthropic) suchte un
 
 ## Anhang B: Prüfliste der 33 belegten Werte
 
-Reihenfolge nach Kürzel, keine Rangfolge. Zu prüfen ist je Zeile: Steht die Aussage so in der Quelle, und passt sie zum Anker? Die Nummern der Quellen stehen im Verzeichnis von `PAPER_A_EN.md`.
+Reihenfolge nach Kürzel, keine Rangfolge. † = schwach belegt, weiter verfolgen. Zu prüfen ist je Zeile: Steht die Aussage so in der Quelle, und passt sie zum Anker? Die Nummern der Quellen stehen im Verzeichnis von `PAPER_A_EN.md`.
 
 | Hebel | Achse | Wert | Kern des Belegs | Quelle | geprüft (Autor) |
 |---|---|---:|---|---|---|
@@ -190,9 +198,9 @@ Reihenfolge nach Kürzel, keine Rangfolge. Zu prüfen ist je Zeile: Steht die Au
 | D18 Urbane Landwirtschaft | J | 0,50 | Nutzen möglich, aber Verdrängung | [42] | ☐ |
 | D19 Algen-Bioraffinerie | S | 0,00 | verschwindender Anteil (rund 0,002 %) der direkten Industrieemissionen | [43] | ☐ |
 | D19 Algen-Bioraffinerie | C | 0,25 | Photobioreaktoren meist mit negativer Energiebilanz | [44, 45] | ☐ |
-| H30 Finanzierungsmechanismen | C | 0,50 | Verteilungskonflikte, mit Ausgleich lösbar; Jewell nur über Carbon Brief gelesen | [46, 47] | ☐ |
-| H32 Globale Koordination | S | 0,25 | Verträge ohne Sanktionen wirken meist nicht; qualitativ, kein Verhältnis | [48, 49] | ☐ |
-| I35 Intelligente Geschwindigkeitsassistenz (Kandidat) | S | 0,50 | Unfälle −36, −48, −59 % (Modell); Verkehrssicherheit, nicht Klima | [50] | ☐ |
+| H30 Finanzierungsmechanismen | C | 0,50 † | Verteilungskonflikte, mit Ausgleich lösbar; Jewell nur über Carbon Brief gelesen | [46, 47] | ☐ |
+| H32 Globale Koordination | S | 0,25 † | Verträge ohne Sanktionen wirken meist nicht; qualitativ, kein Verhältnis | [48, 49] | ☐ |
+| I35 Intelligente Geschwindigkeitsassistenz (Kandidat) | S | 0,50 † | Unfälle −36, −48, −59 % (Modell); Verkehrssicherheit, nicht Klima | [50] | ☐ |
 | I35 Intelligente Geschwindigkeitsassistenz (Kandidat) | J | 0,75 | weniger Kinderunfälle und Ungleichheit; Quellen zu Verkehrsberuhigung; knapp | [51, 52] | ☐ |
 | J01 Kreislauf-Gebäude | C | 0,50 | Flächenbedarf für Holzbau; mit starker Steuerung lösbar | [53] | ☐ |
 | K01 Mangroven | E | 0,50 | Schutz 12, Wiederherstellung 270 USD/t gegen Alternativen aus Fuss | [39, 54] | ☐ |
