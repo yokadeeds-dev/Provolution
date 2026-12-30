@@ -1,5 +1,7 @@
 # Paper A (npj Climate Action): Abstract and Introduction
 
+> **Superseded on 2026-12-30 by [`PAPER_A_EN.md`](PAPER_A_EN.md)** (complete manuscript). Kept because decision files link here. Known error in this draft: the evidence counts refer to 43 rated levers (41 of the 44 catalogue levers and two candidates), not to 44 catalogue levers.
+
 **Draft v1 — 2026-12-21. Not submitted.** Replaces the abstract and introduction draft of 2026-12-12 (project file `knowledge/claude/PaperA-Einleitung-Entwurf.md`), which rested on a SEC-J ranking of 25 levers and its Spearman stability. That ranking no longer holds: since the evidence rule of 2026-12-19/20, SEC-J is calculable for one lever only (C11, 0.69).
 
 > **Scope (decided by the author on 2026-12-21):** Paper A is a **protocol paper without CO₂ figures**. It presents SEC-J as a screening protocol, reports how far the evidence currently carries it, and specifies the independent rater test. Emission potentials belong to the application paper; lever depth and strategy type (sufficiency/efficiency/consistency) belong to Paper B.
