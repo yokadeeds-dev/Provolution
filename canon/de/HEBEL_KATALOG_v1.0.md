@@ -285,7 +285,7 @@ Batch-bewertete Domain-Durchschnitte (Einzelhebel-Berechnung ausstehend):
 |---|:---:|:---:|:---:|:---:|:---:|---|
 | **I33** Kreislauf-Auto | ? | ? | ? | 0,88 | **?** | TCO-Demokratisierung; Reparierbarkeit |
 | **I34** Kreislauf-LNF | ? | ? | ? | 0,85 | **?** | Schutz Handwerk/Kleinflotten vor Entwertung |
-| **I35** Aktive Geschwindigkeits-Regulation | 0,50 | ? | ? | 0,82 | **?** | J4 vulnerable Verkehrsteilnehmer (Fußgänger/Radfahrer/Kinder) |
+| **I35** Aktive Geschwindigkeits-Regulation | 0,25 | ? | ? | 0,82 | **?** | J4 vulnerable Verkehrsteilnehmer (Fußgänger/Radfahrer/Kinder) |
 | **I36** Kreislauf-Schwere-Nfz | ? | ? | ? | 0,88 | **?** | Leistbarer ÖPNV-Ausbau für finanzschwache Kommunen |
 | **J01** Kreislauf-Gebäude | ? | ? | 0,50 | 0,85 | **?** | Urban Mining → leistbarer Wohnraum |
 | **K01** Mangroven | ? | 0,50 | 0,50 | 0,92 | **?** | Küstenschutz Globaler Süden; Fischerei-Einkommen |

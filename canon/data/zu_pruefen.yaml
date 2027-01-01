@@ -169,7 +169,7 @@ eintraege:
     rechnung_hoch: "-strasse_gt * anteil_leicht * (schnell_hoch * effekt_schnell_hoch - (1 - schnell_hoch) * effekt_stadt * stadt_im_guten_fall)"
     rechnung_tief: "strasse_gt * anteil_leicht * ((1 - schnell_tief) * effekt_stadt - schnell_tief * effekt_schnell_tief)"
     prognose: [-0.06, 0.07]
-    fehlt: "Vorzeichen unsicher; I35 bleibt ein Sicherheitshebel"
+    fehlt: "Vorzeichen unsicher, deshalb ohne CO2-Zahl; S am Klimaziel gemessen 0,25 als Obergrenze (DEC_2027-01-01_i35_klimamassstab)"
 
   hanf_bodensanierung:
     name: "Sichere Nutzung belasteter Böden mit Hanf"

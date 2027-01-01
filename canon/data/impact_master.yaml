@@ -9,13 +9,15 @@
 # mit quantifizierten Werten.
 
 meta:
-  version: "2.44"
-  last_updated: "2026-12-27"
+  version: "2.45"
+  last_updated: "2027-01-01"
   description: "Zentrale Impact-Datenbank aller Provolution-Hebel + Community-Integrations"
   source: "Band 5, Kapitel 5.5 + ProjectImpactSchema v0.1"
   schema_version: "0.1"
 
   changelog:
+    v2_45_2027-01-01:
+      - "I35 S 0.50 → 0.25 (DEC_2027-01-01_i35_klimamassstab, Entscheidung Yoka): Maßstab ist das Klimaziel, nicht die Zahl der Unfälle. SEC-J von I35 bleibt nicht berechenbar. Kein CO2-Wert, kein J, keine Summe geändert"
     v2_44_2026-12-27:
       - "Natur-Tor für die 44 älteren Hebel (DEC_2026-12-27_natur_tor_aeltere_hebel, Merge-Regel Yoka 2026-12-21): neuer Block sec_j_scores.natur_tor_aeltere_hebel_2026_12_27; 29 nicht berührt, 15 bestanden mit Auflage. Kein CO2-Wert, kein J, keine Summe geändert"
     v2_43_2026-12-27:
@@ -788,7 +790,7 @@ sec_j_scores:
     # Domain I — Mobilität (PR #13, 2026-05-29)
     I33_kreislauf_auto:                { s: null, e: null, c: null, j: null, sec_j: null, j_bis_v2_20: 0.88, s_bis_v2_16: 0.95, c_bis_v2_16: 0.90, e_bis_v2_14: 0.98, sec_j_bis_v2_14: 0.93 }
     I34_kreislauf_lnf:                 { s: null, e: null, c: null, j: null, sec_j: null, j_bis_v2_20: 0.85, s_bis_v2_16: 0.88, c_bis_v2_16: 1.00, e_bis_v2_14: 0.90, sec_j_bis_v2_14: 0.92 }
-    I35_aktive_geschwindigkeits_regulation: { s: 0.50, e: null, c: null, j: 0.75, sec_j: null, j_beleg: "Jones et al. 2005, doi 10.1136/ip.2004.007252; Morency et al. 2012, doi 10.2105/ajph.2011.300528: niedrigere Geschwindigkeit senkt Unfälle von Kindern zu Fuß und die Ungleichheit dabei; ärmere Viertel tragen mehr Verletzte (Verkehrsberuhigung, nicht ISA selbst)", j_bis_v2_20: 0.82, s_beleg: "Carsten & Tate 2005, doi 10.1016/j.aap.2004.02.007: -36 % Unfälle mit Verletzten, -48 % schwere, -59 % tödliche (Modell)", s_bis_v2_16: 0.90, c_bis_v2_16: 0.90, e_bis_v2_14: 0.95, sec_j_bis_v2_14: 0.90, note: "ISA Mode d — schützt vulnerabelste Verkehrsteilnehmer (J4); algorithmische Egalisierung im Straßenraum (J1/J3)", warning: "J 0,75 (DEC_2026-12-21_j_belege_pruefung), knapp unter der Warnschwelle; Beleg betrifft Verkehrsberuhigung, nicht ISA selbst" }
+    I35_aktive_geschwindigkeits_regulation: { s: 0.25, e: null, c: null, j: 0.75, sec_j: null, j_beleg: "Jones et al. 2005, doi 10.1136/ip.2004.007252; Morency et al. 2012, doi 10.2105/ajph.2011.300528: niedrigere Geschwindigkeit senkt Unfälle von Kindern zu Fuß und die Ungleichheit dabei; ärmere Viertel tragen mehr Verletzte (Verkehrsberuhigung, nicht ISA selbst)", j_bis_v2_20: 0.82, s_beleg: "Carsten & Tate 2005, doi 10.1016/j.aap.2004.02.007: Kraftstoff -1 bis -8 % je Straßentyp (Modell) gegen 35 % nötige Minderung für 2 °C (UNEP 2025); Obergrenze, Feldversuch CO2 -5,8 bis +2,8 % (Carsten, Folien). Maßstab Klimaziel, nicht Unfälle (DEC_2027-01-01_i35_klimamassstab)", s_bis_v2_44: 0.50, s_bis_v2_16: 0.90, c_bis_v2_16: 0.90, e_bis_v2_14: 0.95, sec_j_bis_v2_14: 0.90, note: "ISA Mode d — schützt vulnerabelste Verkehrsteilnehmer (J4); algorithmische Egalisierung im Straßenraum (J1/J3)", warning: "J 0,75 (DEC_2026-12-21_j_belege_pruefung), knapp unter der Warnschwelle; Beleg betrifft Verkehrsberuhigung, nicht ISA selbst" }
     I36_kreislauf_schwere_nfz:         { s: null, e: null, c: null, j: null, sec_j: null, j_bis_v2_20: 0.88, s_bis_v2_16: 0.92, c_bis_v2_16: 0.90, e_bis_v2_14: 0.88, sec_j_bis_v2_14: 0.90, note: "Lkw/Bus/Reisebus — leistbarer ÖPNV-Ausbau (J1); Transitkorridor-Entlastung (J4)" }
 
     # Domain J — Konstruktion (PR #13 SEC-J, PR #15 band4-canonical 2026-05-29)
